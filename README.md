@@ -98,4 +98,4 @@ This version, tag `v2026.12.11`, is the same as the Lean appendix of the paper (
 
 ## License
 
-Apache License 2.0, see [LICENSE](LICENSE).
+Copyright 2026 Yoonsu Lee. Licensed under the Apache License 2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
