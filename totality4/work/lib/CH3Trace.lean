@@ -1,0 +1,34 @@
+/-
+  lib/CH3Trace.lean — T46 shared library, cycle 630 (G405, G409): trace version of 3×3 Cayley–Hamilton and c₄(Sym³A).
+
+  Any commutative ring:
+    ch3_tr4    M 3×3: tr M⁴ = c₁ tr M³ − c₂ tr M² + c₃ tr M        (c is CharPolyC.c)
+    c4_sym3    A 2×2: c₄(Sym³A) = d⁶
+  Lean 4 core only, no axioms.
+-/
+import lib.FixExists
+
+namespace LibCH3Trace
+open DetChain LibRing LibSum LibSemi LibMat LibCharPolyC LibCharThree
+
+variable {R : Type} (K : CRing R) (M : Nat → Nat → R)
+
+theorem ch3_tr4 :
+    trace (toSemi K) 3 (mmul (toSemi K) 3 (mmul (toSemi K) 3 (mmul (toSemi K) 3 M M) M) M)
+      = K.add (K.add (K.mul (c K 1 3 M) (trace (toSemi K) 3 (mmul (toSemi K) 3 (mmul (toSemi K) 3 M M) M)))
+          (K.neg (K.mul (c K 2 3 M) (trace (toSemi K) 3 (mmul (toSemi K) 3 M M)))))
+          (K.mul (c K 3 3 M) (trace (toSemi K) 3 M)) := by
+  rw [c1_3, c2_3, c3_3]
+  show (K.add (K.add (K.mul (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 0)) (K.add (K.mul (M 0 1) (M 1 0)) (K.add (K.mul (M 0 2) (M 2 0)) K.zero))) (M 0 0)) (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 1)) (K.add (K.mul (M 0 1) (M 1 1)) (K.add (K.mul (M 0 2) (M 2 1)) K.zero))) (M 1 0)) (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 2)) (K.add (K.mul (M 0 1) (M 1 2)) (K.add (K.mul (M 0 2) (M 2 2)) K.zero))) (M 2 0)) K.zero))) (M 0 0)) (K.add (K.mul (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 0)) (K.add (K.mul (M 0 1) (M 1 0)) (K.add (K.mul (M 0 2) (M 2 0)) K.zero))) (M 0 1)) (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 1)) (K.add (K.mul (M 0 1) (M 1 1)) (K.add (K.mul (M 0 2) (M 2 1)) K.zero))) (M 1 1)) (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 2)) (K.add (K.mul (M 0 1) (M 1 2)) (K.add (K.mul (M 0 2) (M 2 2)) K.zero))) (M 2 1)) K.zero))) (M 1 0)) (K.add (K.mul (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 0)) (K.add (K.mul (M 0 1) (M 1 0)) (K.add (K.mul (M 0 2) (M 2 0)) K.zero))) (M 0 2)) (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 1)) (K.add (K.mul (M 0 1) (M 1 1)) (K.add (K.mul (M 0 2) (M 2 1)) K.zero))) (M 1 2)) (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 2)) (K.add (K.mul (M 0 1) (M 1 2)) (K.add (K.mul (M 0 2) (M 2 2)) K.zero))) (M 2 2)) K.zero))) (M 2 0)) K.zero))) (K.add (K.add (K.mul (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 0)) (K.add (K.mul (M 1 1) (M 1 0)) (K.add (K.mul (M 1 2) (M 2 0)) K.zero))) (M 0 0)) (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 1)) (K.add (K.mul (M 1 1) (M 1 1)) (K.add (K.mul (M 1 2) (M 2 1)) K.zero))) (M 1 0)) (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 2)) (K.add (K.mul (M 1 1) (M 1 2)) (K.add (K.mul (M 1 2) (M 2 2)) K.zero))) (M 2 0)) K.zero))) (M 0 1)) (K.add (K.mul (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 0)) (K.add (K.mul (M 1 1) (M 1 0)) (K.add (K.mul (M 1 2) (M 2 0)) K.zero))) (M 0 1)) (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 1)) (K.add (K.mul (M 1 1) (M 1 1)) (K.add (K.mul (M 1 2) (M 2 1)) K.zero))) (M 1 1)) (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 2)) (K.add (K.mul (M 1 1) (M 1 2)) (K.add (K.mul (M 1 2) (M 2 2)) K.zero))) (M 2 1)) K.zero))) (M 1 1)) (K.add (K.mul (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 0)) (K.add (K.mul (M 1 1) (M 1 0)) (K.add (K.mul (M 1 2) (M 2 0)) K.zero))) (M 0 2)) (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 1)) (K.add (K.mul (M 1 1) (M 1 1)) (K.add (K.mul (M 1 2) (M 2 1)) K.zero))) (M 1 2)) (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 2)) (K.add (K.mul (M 1 1) (M 1 2)) (K.add (K.mul (M 1 2) (M 2 2)) K.zero))) (M 2 2)) K.zero))) (M 2 1)) K.zero))) (K.add (K.add (K.mul (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 0)) (K.add (K.mul (M 2 1) (M 1 0)) (K.add (K.mul (M 2 2) (M 2 0)) K.zero))) (M 0 0)) (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 1)) (K.add (K.mul (M 2 1) (M 1 1)) (K.add (K.mul (M 2 2) (M 2 1)) K.zero))) (M 1 0)) (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 2)) (K.add (K.mul (M 2 1) (M 1 2)) (K.add (K.mul (M 2 2) (M 2 2)) K.zero))) (M 2 0)) K.zero))) (M 0 2)) (K.add (K.mul (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 0)) (K.add (K.mul (M 2 1) (M 1 0)) (K.add (K.mul (M 2 2) (M 2 0)) K.zero))) (M 0 1)) (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 1)) (K.add (K.mul (M 2 1) (M 1 1)) (K.add (K.mul (M 2 2) (M 2 1)) K.zero))) (M 1 1)) (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 2)) (K.add (K.mul (M 2 1) (M 1 2)) (K.add (K.mul (M 2 2) (M 2 2)) K.zero))) (M 2 1)) K.zero))) (M 1 2)) (K.add (K.mul (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 0)) (K.add (K.mul (M 2 1) (M 1 0)) (K.add (K.mul (M 2 2) (M 2 0)) K.zero))) (M 0 2)) (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 1)) (K.add (K.mul (M 2 1) (M 1 1)) (K.add (K.mul (M 2 2) (M 2 1)) K.zero))) (M 1 2)) (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 2)) (K.add (K.mul (M 2 1) (M 1 2)) (K.add (K.mul (M 2 2) (M 2 2)) K.zero))) (M 2 2)) K.zero))) (M 2 2)) K.zero))) K.zero))) = K.add (K.add (K.mul _ (K.add (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 0)) (K.add (K.mul (M 0 1) (M 1 0)) (K.add (K.mul (M 0 2) (M 2 0)) K.zero))) (M 0 0)) (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 1)) (K.add (K.mul (M 0 1) (M 1 1)) (K.add (K.mul (M 0 2) (M 2 1)) K.zero))) (M 1 0)) (K.add (K.mul (K.add (K.mul (M 0 0) (M 0 2)) (K.add (K.mul (M 0 1) (M 1 2)) (K.add (K.mul (M 0 2) (M 2 2)) K.zero))) (M 2 0)) K.zero))) (K.add (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 0)) (K.add (K.mul (M 1 1) (M 1 0)) (K.add (K.mul (M 1 2) (M 2 0)) K.zero))) (M 0 1)) (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 1)) (K.add (K.mul (M 1 1) (M 1 1)) (K.add (K.mul (M 1 2) (M 2 1)) K.zero))) (M 1 1)) (K.add (K.mul (K.add (K.mul (M 1 0) (M 0 2)) (K.add (K.mul (M 1 1) (M 1 2)) (K.add (K.mul (M 1 2) (M 2 2)) K.zero))) (M 2 1)) K.zero))) (K.add (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 0)) (K.add (K.mul (M 2 1) (M 1 0)) (K.add (K.mul (M 2 2) (M 2 0)) K.zero))) (M 0 2)) (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 1)) (K.add (K.mul (M 2 1) (M 1 1)) (K.add (K.mul (M 2 2) (M 2 1)) K.zero))) (M 1 2)) (K.add (K.mul (K.add (K.mul (M 2 0) (M 0 2)) (K.add (K.mul (M 2 1) (M 1 2)) (K.add (K.mul (M 2 2) (M 2 2)) K.zero))) (M 2 2)) K.zero))) K.zero)))) (K.neg (K.mul _ (K.add (K.add (K.mul (M 0 0) (M 0 0)) (K.add (K.mul (M 0 1) (M 1 0)) (K.add (K.mul (M 0 2) (M 2 0)) K.zero))) (K.add (K.add (K.mul (M 1 0) (M 0 1)) (K.add (K.mul (M 1 1) (M 1 1)) (K.add (K.mul (M 1 2) (M 2 1)) K.zero))) (K.add (K.add (K.mul (M 2 0) (M 0 2)) (K.add (K.mul (M 2 1) (M 1 2)) (K.add (K.mul (M 2 2) (M 2 2)) K.zero))) K.zero)))))) (K.mul _ (K.add (M 0 0) (K.add (M 1 1) (K.add (M 2 2) K.zero))))
+  lib_ring
+
+theorem c4_sym3 (A : Nat → Nat → R) : c K 4 4 (LibSym3.s3 K A)
+    = K.mul (K.mul (K.mul (K.add (K.mul (A 0 0) (A 1 1)) (K.neg (K.mul (A 0 1) (A 1 0)))) (K.add (K.mul (A 0 0) (A 1 1)) (K.neg (K.mul (A 0 1) (A 1 0)))))
+        (K.mul (K.add (K.mul (A 0 0) (A 1 1)) (K.neg (K.mul (A 0 1) (A 1 0)))) (K.add (K.mul (A 0 0) (A 1 1)) (K.neg (K.mul (A 0 1) (A 1 0))))))
+        (K.mul (K.add (K.mul (A 0 0) (A 1 1)) (K.neg (K.mul (A 0 1) (A 1 0)))) (K.add (K.mul (A 0 0) (A 1 1)) (K.neg (K.mul (A 0 1) (A 1 0))))) := by
+  rw [cn, LibSym3.det_s3]
+
+end LibCH3Trace
+
+#print axioms LibCH3Trace.ch3_tr4
+#print axioms LibCH3Trace.c4_sym3

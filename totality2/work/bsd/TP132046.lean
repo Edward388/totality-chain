@@ -1,0 +1,132 @@
+/-
+  bsd/TP132046.lean — T39 (goal G289f-4h-5e2/5e3): the image V of E_132046 (32 classes: three Rank3Cert points and E[2])
+  and five translation points away from E[2] whose first coordinates span all 32 sign/prime classes, with their
+  certificates (points and square roots from tools/g289f4h_tp.py, a computation tool; everything is rechecked here by rfl).
+    beqB, beqL, beqCL, inV132046    V-membership by Boolean comparison (no decidability instances)
+    vtor132046                       the classes of E[2] lie in V
+    tp1 … tp5, ok1 … ok5           the translation points and AssembleN.TPok for each
+  Lean 4 core plus bsd/AssembleN, bsd/Tor132046, bsd/PtCertZ.
+-/
+import bsd.AssembleN
+import bsd.Tor132046
+import bsd.PtCertZ
+
+set_option maxRecDepth 100000
+
+namespace TP132046
+open DetChain LibRing LibRat LibInt QModel QCls SqUniqueL SqClassL TransStepL StepN DblClsN PtClsN PtClsN2 Rank3FinalN
+  QModelZ TorGen Tor132046 AssembleN PtCertZ
+
+def beqB : Bool → Bool → Bool
+  | true, true => true
+  | true, false => false
+  | false, true => false
+  | false, false => true
+
+theorem beqB_eq : ∀ a b : Bool, beqB a b = true → a = b
+  | true, true, _ => rfl
+  | true, false, h => Bool.noConfusion h
+  | false, true, h => Bool.noConfusion h
+  | false, false, _ => rfl
+
+def beqL : List Bool → List Bool → Bool
+  | [], [] => true
+  | [], _ :: _ => false
+  | _ :: _, [] => false
+  | a :: l, b :: m => beqB a b && beqL l m
+
+def beqCL (c d : CL) : Bool := beqB c.s d.s && beqL c.b d.b
+
+def Vlist : List (CL × CL) := [
+  (⟨false, [false, false, false]⟩, ⟨false, [false, false, false]⟩),
+  (⟨false, [false, false, false]⟩, ⟨false, [false, false, true]⟩),
+  (⟨false, [false, false, true]⟩, ⟨false, [false, false, false]⟩),
+  (⟨false, [false, false, true]⟩, ⟨false, [false, false, true]⟩),
+  (⟨false, [false, true, false]⟩, ⟨false, [true, false, false]⟩),
+  (⟨false, [false, true, false]⟩, ⟨false, [true, false, true]⟩),
+  (⟨false, [false, true, true]⟩, ⟨false, [true, false, false]⟩),
+  (⟨false, [false, true, true]⟩, ⟨false, [true, false, true]⟩),
+  (⟨false, [true, false, false]⟩, ⟨false, [false, false, false]⟩),
+  (⟨false, [true, false, false]⟩, ⟨false, [false, false, true]⟩),
+  (⟨false, [true, false, true]⟩, ⟨false, [false, false, false]⟩),
+  (⟨false, [true, false, true]⟩, ⟨false, [false, false, true]⟩),
+  (⟨false, [true, true, false]⟩, ⟨false, [true, false, false]⟩),
+  (⟨false, [true, true, false]⟩, ⟨false, [true, false, true]⟩),
+  (⟨false, [true, true, true]⟩, ⟨false, [true, false, false]⟩),
+  (⟨false, [true, true, true]⟩, ⟨false, [true, false, true]⟩),
+  (⟨true, [false, false, false]⟩, ⟨true, [true, true, false]⟩),
+  (⟨true, [false, false, false]⟩, ⟨true, [true, true, true]⟩),
+  (⟨true, [false, false, true]⟩, ⟨true, [true, true, false]⟩),
+  (⟨true, [false, false, true]⟩, ⟨true, [true, true, true]⟩),
+  (⟨true, [false, true, false]⟩, ⟨true, [false, true, false]⟩),
+  (⟨true, [false, true, false]⟩, ⟨true, [false, true, true]⟩),
+  (⟨true, [false, true, true]⟩, ⟨true, [false, true, false]⟩),
+  (⟨true, [false, true, true]⟩, ⟨true, [false, true, true]⟩),
+  (⟨true, [true, false, false]⟩, ⟨true, [true, true, false]⟩),
+  (⟨true, [true, false, false]⟩, ⟨true, [true, true, true]⟩),
+  (⟨true, [true, false, true]⟩, ⟨true, [true, true, false]⟩),
+  (⟨true, [true, false, true]⟩, ⟨true, [true, true, true]⟩),
+  (⟨true, [true, true, false]⟩, ⟨true, [false, true, false]⟩),
+  (⟨true, [true, true, false]⟩, ⟨true, [false, true, true]⟩),
+  (⟨true, [true, true, true]⟩, ⟨true, [false, true, false]⟩),
+  (⟨true, [true, true, true]⟩, ⟨true, [false, true, true]⟩)]
+
+def inV132046 (β β' : CL) : Bool := Vlist.any (fun p => beqCL p.1 β && beqCL p.2 β')
+
+theorem vtor132046 : ∀ s t : Bool, inV132046 (tcA P132046 td132046 s t) (tcB P132046 td132046 s t) = true
+  | false, false => rfl
+  | true, false => rfl
+  | false, true => rfl
+  | true, true => rfl
+
+def invChk (c c' : CL) : Bool :=
+  allCL 3 (fun β => allCL 3 (fun β' => beqB (inV132046 (cxor β c) (cxor β' c')) (inV132046 β β')))
+
+theorem inv_of_chk (c c' : CL) (h : invChk c c' = true) :
+    ∀ β β' : CL, WF P132046 β → WF P132046 β' → inV132046 (cxor β c) (cxor β' c') = inV132046 β β' := fun β β' w w' =>
+  beqB_eq _ _ (allCL_app P132046 _ (allCL_app P132046 _ h β w) β' w')
+
+theorem ne_ofNat (k : Nat) : Int.ofNat (k + 1) ≠ 0 := fun h => Nat.noConfusion (Int.ofNat.inj h)
+
+-- point 1: x = 323008
+def tp1 : TP := ⟨PtCert.mkQ (323008) 1 (Nat.succ_pos 0) (0) (1) rfl, PtCert.mkQ (167537328) 1 (Nat.succ_pos 0) (0) (1) rfl, ⟨false, [false, true, false]⟩, ⟨false, [true, false, false]⟩⟩
+theorem ok1 : TPok n132046 P132046 inV132046 tp1 :=
+  ⟨onE_of_intZ 132046 _ _ rfl, nd_ofZ 132046 _ rfl rfl rfl,
+   hc_of_intZ 132046 P132046 _ (PtCert.mkQ (56) 1 (Nat.succ_pos 0) (0) (1) rfl) (PtCert.mkQ (309) 1 (Nat.succ_pos 0) (0) (1) rfl) _ _ _ _
+     (fun h => Nat.noConfusion (Int.ofNat.inj h)) (fun h => Nat.noConfusion (Int.ofNat.inj h)) rfl rfl,
+   rfl, rfl, inv_of_chk _ _ rfl⟩
+
+-- point 2: x = -1039682/9
+def tp2 : TP := ⟨PtCert.mkQ (-1039682) 9 (Nat.succ_pos 8) (-4) (462081) rfl, PtCert.mkQ (586974752) 27 (Nat.succ_pos 26) (8) (-173918445) rfl, ⟨true, [true, false, false]⟩, ⟨true, [true, true, false]⟩⟩
+theorem ok2 : TPok n132046 P132046 inV132046 tp2 :=
+  ⟨onE_of_intZ 132046 _ _ rfl, nd_ofZ 132046 _ rfl rfl rfl,
+   hc_of_intZ 132046 P132046 _ (PtCert.mkQ (721) 3 (Nat.succ_pos 2) (1) (-240) rfl) (PtCert.mkQ (104) 3 (Nat.succ_pos 2) (-1) (35) rfl) _ _ _ _
+     (fun h => Nat.noConfusion (Int.ofNat.inj h)) (fun h => Nat.noConfusion (Int.ofNat.inj h)) rfl rfl,
+   rfl, rfl, inv_of_chk _ _ rfl⟩
+
+-- point 3: x = 2831938/9
+def tp3 : TP := ⟨PtCert.mkQ (2831938) 9 (Nat.succ_pos 8) (4) (-1258639) rfl, PtCert.mkQ (-4325755168) 27 (Nat.succ_pos 26) (-8) (1281705235) rfl, ⟨false, [true, false, true]⟩, ⟨false, [false, false, false]⟩⟩
+theorem ok3 : TPok n132046 P132046 inV132046 tp3 :=
+  ⟨onE_of_intZ 132046 _ _ rfl, nd_ofZ 132046 _ rfl rfl rfl,
+   hc_of_intZ 132046 P132046 _ (PtCert.mkQ (47) 3 (Nat.succ_pos 2) (-1) (16) rfl) (PtCert.mkQ (1282) 3 (Nat.succ_pos 2) (1) (-427) rfl) _ _ _ _
+     (fun h => Nat.noConfusion (Int.ofNat.inj h)) (fun h => Nat.noConfusion (Int.ofNat.inj h)) rfl rfl,
+   rfl, rfl, inv_of_chk _ _ rfl⟩
+
+-- point 4: x = 7395858/49
+def tp4 : TP := ⟨PtCert.mkQ (7395858) 49 (Nat.succ_pos 48) (8) (-1207487) rfl, PtCert.mkQ (9742810272) 343 (Nat.succ_pos 342) (-85) (2414399047) rfl, ⟨false, [true, false, false]⟩, ⟨false, [false, false, true]⟩⟩
+theorem ok4 : TPok n132046 P132046 inV132046 tp4 :=
+  ⟨onE_of_intZ 132046 _ _ rfl, nd_ofZ 132046 _ rfl rfl rfl,
+   hc_of_intZ 132046 P132046 _ (PtCert.mkQ (1923) 7 (Nat.succ_pos 6) (3) (-824) rfl) (PtCert.mkQ (38) 7 (Nat.succ_pos 6) (-2) (11) rfl) _ _ _ _
+     (fun h => Nat.noConfusion (Int.ofNat.inj h)) (fun h => Nat.noConfusion (Int.ofNat.inj h)) rfl rfl,
+   rfl, rfl, inv_of_chk _ _ rfl⟩
+
+end TP132046
+
+#print axioms TP132046.beqB_eq
+#print axioms TP132046.vtor132046
+#print axioms TP132046.inv_of_chk
+#print axioms TP132046.ne_ofNat
+#print axioms TP132046.ok1
+#print axioms TP132046.ok2
+#print axioms TP132046.ok3
+#print axioms TP132046.ok4

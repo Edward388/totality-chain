@@ -1,0 +1,58 @@
+/-
+  bsd/CongruentPoints74.lean — T39 goal G87: points for analytic-rank-1 congruent curves n ≤ 1200 that had none
+  (n = 103, 118, 142, 166, 191, 197, 213, 223, 237, 262, 271, 309, 326, 359, 383, 413, 421, 431, 437, 439, 463, 493, 501, 526, 589, 638, 679, 685, 742, 767, 1191), found by the C quartic search bsd_quartic.c (box 6·10⁴, Kamiak a2_quart1 31938100;
+  bsd_quartic_post.py maps E' points by φ'). Lean 4 core, rfl.
+    on_curve   y² = x³ − n²x  (x = ±a/b², y = c/b³, CongruentPoints5.onC)
+    indep      the 2-descent image (X, X − nb²) differs from every torsion image (Rank2Cert.nontriv)
+  With DescentHomFull/TorsionShift/TorsionImage, NoFour/NoThree and Mazur's list (cited): rank ≥ 1, n congruent.
+-/
+import bsd.Rank2Cert
+
+namespace CongruentPoints74
+open CongruentPoints5 DescentCert Rank2Cert
+
+def pts : List (Nat × Bool × Nat × Nat × Nat) := [
+   (103, true, 16332534559428025, 3453823, 2081363685506152106939880),
+   (118, false, 1394025602, 3531, 17559310380200),
+   (142, false, 11649004151, 49590, 37668574106458757),
+   (166, false, 203253122, 1881, 7856071604632),
+   (191, true, 789685245763654321, 10173863, 701527812575741617269925680),
+   (197, true, 392290477717831225, 10192154, 245369125615489159282350885),
+   (213, true, 25212603, 313, 71051011200),
+   (223, true, 65327147412770421025, 404888833, 437591122821989436578479057920),
+   (237, false, 5349865323, 5023, 195374469310020),
+   (262, false, 33276482, 1233, 2289682528120),
+   (271, true, 100949664286641361, 17200847, 19487539350324469321096080),
+   (309, true, 4286746803, 3169, 193635413384868),
+   (326, false, 4531329602, 3729, 8703313028648),
+   (359, true, 6605583524617081, 10721, 536867090106645612556200),
+   (383, true, 707493235575025, 510503, 18630207299116484874480),
+   (413, false, 108154329275, 30209, 118736486528204460),
+   (421, true, 190531197037391784025, 189819882, 2621611517193799111787005901035),
+   (431, true, 196453266379179121, 21001553, 21966589508828885024417040),
+   (437, true, 47634995779, 7065, 9242519635091708),
+   (439, true, 114033766843477321, 7978481, 37333750875628495063712040),
+   (463, true, 1304479999119339025, 46954033, 927668063333341411768356720),
+   (493, true, 29455355156640625, 3026946, 4995497128995191609849375),
+   (501, true, 770017323, 1153, 10723023328248),
+   (526, true, 57009842, 329, 22083727056),
+   (589, true, 419174371, 617, 7251000889440),
+   (638, true, 53031338998, 2561, 12174263223045000),
+   (679, true, 45757824389209, 36239, 309467873363677674360),
+   (685, true, 69445776113692225, 3760398, 18121852163356587076941575),
+   (742, false, 4725814023, 4334, 901360838974995),
+   (767, true, 2937767154575929, 1822825, 79207987299579603349092),
+   (1191, true, 2940955054904162209, 43476026, 3245407240927060474284690505)]
+
+set_option maxRecDepth 100000 in
+theorem on_curve : pts.all (fun (n, s, a, b, c) => onC n s a b c) = true := rfl
+set_option maxRecDepth 100000 in
+theorem indep : pts.all (fun (n, s, a, b, c) => nontriv n (img n (s, a, b, c))) = true := rfl
+set_option maxRecDepth 100000 in
+theorem count : pts.length = 31 := rfl
+
+end CongruentPoints74
+
+#print axioms CongruentPoints74.on_curve
+#print axioms CongruentPoints74.indep
+#print axioms CongruentPoints74.count

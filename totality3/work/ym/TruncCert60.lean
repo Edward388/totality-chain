@@ -1,0 +1,42 @@
+/-
+  ym/TruncCert60 — T45, G5: tail hypotheses at Kk = 60, ε = 2⁻¹⁷⁰ (t ≤ 8):
+  for 0 ≤ t ≤ 8 and every mm, cS(t, n, 61) ≤ cS(t, n, 61 + mm) ≤ cS(t, n, 61) + 2⁻¹⁷⁰. Lean 4 core only, no axioms.
+-/
+import ym.TruncNum60
+
+namespace TruncCert60
+
+open YMChain LinkIntegral SU2Char SU2CharExp
+
+variable {R : Type} (K : DetChain.CRing R) (O : ORing K) (F : OField.OF K O)
+
+theorem h171 (h : R) (hh : K.add h h = K.one) : K.add (pwR K h 171) (pwR K h 171) = pwR K h 170 := by
+  show K.add (K.mul (pwR K h 170) h) (K.mul (pwR K h 170) h) = pwR K h 170
+  have d : K.add (K.mul (pwR K h 170) h) (K.mul (pwR K h 170) h) = K.mul (pwR K h 170) (K.add h h) := by lib_ring
+  rw [d, hh, K.mul_comm, K.one_mul]
+
+theorem tail_hyp (h1 : O.le K.zero K.one) (h10 : K.one ≠ K.zero) (h : R) (hh : K.add h h = K.one) (h0 : O.le K.zero h)
+    (t : R) (ht0 : O.le K.zero t) (ht : O.le t (cN K 8)) (mm n : Nat) :
+    O.le (cS K O F t n (60 + 1)) (cS K O F t n (60 + mm + 1)) ∧
+      O.le (cS K O F t n (60 + mm + 1)) (K.add (cS K O F t n (60 + 1)) (pwR K h 170)) := by
+  have t32 : O.le (K.add (K.mul t t) (K.mul t t)) (cN K (8 * 8 + 8 * 8)) := by
+    have tt := O.le_trans _ _ _ (O.mul_le_mul_right _ _ t ht ht0)
+      (by rw [K.mul_comm]; exact O.mul_le_mul_right _ _ (cN K 8) ht (SU2CharExp.cN_nn K O h1 8))
+    refine O.le_trans _ _ _ (O.add_le_add _ _ _ _ tt tt) ?_
+    rw [SU2Char.cN_add, cN_mul]; exact O.le_refl _
+  have hK : ∀ Kk, 8 * 8 + 8 * 8 ≤ (Kk + 1) * (Kk + 1) →
+      O.le (K.add (K.mul t t) (K.mul t t)) (cN K ((Kk + 1) * (Kk + 1))) := fun Kk hk =>
+    O.le_trans _ _ _ t32 (cN_mono K O h1 _ _ hk)
+  have e1 : 60 + mm + 1 = 61 + mm := by lib_nat
+  have e2 : 60 + mm + 1 = 60 + (mm + 1) := by lib_nat
+  constructor
+  · rw [e1]; exact (TruncTail.tail K O F h1 h10 t ht0 n 61 (hK 61 (by decide)) mm).1
+  · have u := (TruncNum60.trunc60 K O F h1 h10 h hh h0 t ht0 ht n (mm + 1)).2
+    rw [h171 K h hh] at u
+    have l := (TruncTail.tail K O F h1 h10 t ht0 n 60 (hK 60 (by decide)) 1).1
+    rw [e2]
+    exact O.le_trans _ _ _ u (O.add_le_add _ _ _ _ l (O.le_refl _))
+
+end TruncCert60
+
+#print axioms TruncCert60.tail_hyp

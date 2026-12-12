@@ -1,0 +1,41 @@
+/-
+  lib/G61R3Lhs.lean — T46 shared library (G1421, L4 for r = 3): products of weighted self-convolutions as grid sums.
+
+  X_k = (k+1)(k+2) A_k (= 2 C(k+2,2) A_k), W(i,m) = (i+1)(i+2)(m−i+1)(m−i+2), Pr A m i = A_i A_(m−i):
+    cv_w       (X ⋆ X)_m = Σ_(i ≤ m) W(i,m) · Pr A m i
+    prod_gs    (X ⋆ X)_m · (X ⋆ X)_m' = gs (W(i,m) W(j,m')) (Pr A m) (Pr A m') m m'
+  Lean 4 core only, proofs by hand, no axioms.
+-/
+import lib.G61R2Lhs
+
+namespace LibG61R3Lhs
+open DetChain LibRing LibSum LibSemi LibGridSym
+
+variable {R : Type} (K : CRing R)
+
+def Xw (A : Nat → R) (k : Nat) : R := K.mul (castN K ((k + 1) * (k + 2))) (A k)
+def W (i m : Nat) : R := K.mul (castN K ((i + 1) * (i + 2))) (castN K ((m - i + 1) * (m - i + 2)))
+
+theorem cv_w (A : Nat → R) (m : Nat) :
+    LibNewton.cv K (Xw K A) (Xw K A) m = sum (toSemi K) (fun i => K.mul (W K i m) (LibG61R2Lhs.Pr K A m i)) (rng (m + 1)) := by
+  rw [LibMacMahon.cv_as_sum' K m]
+  exact sum_ext (toSemi K) _ _ (fun i => by
+    show K.mul (K.mul (castN K ((i + 1) * (i + 2))) (A i)) (K.mul (castN K ((m - i + 1) * (m - i + 2))) (A (m - i)))
+      = K.mul (K.mul (castN K ((i + 1) * (i + 2))) (castN K ((m - i + 1) * (m - i + 2)))) (K.mul (A i) (A (m - i)))
+    lib_ring) _
+
+theorem prod_gs (A : Nat → R) (m m' : Nat) :
+    K.mul (LibNewton.cv K (Xw K A) (Xw K A) m) (LibNewton.cv K (Xw K A) (Xw K A) m')
+      = gs K (fun i j => K.mul (W K i m) (W K j m')) (LibG61R2Lhs.Pr K A m) (LibG61R2Lhs.Pr K A m') m m' := by
+  rw [cv_w, cv_w]
+  refine Eq.trans (sum_mul_sum (toSemi K) _ _ _ _) ?_
+  unfold gs
+  exact sum_ext (toSemi K) _ _ (fun i => sum_ext (toSemi K) _ _ (fun j => by
+    show K.mul (K.mul (W K i m) (LibG61R2Lhs.Pr K A m i)) (K.mul (W K j m') (LibG61R2Lhs.Pr K A m' j))
+      = K.mul (K.mul (W K i m) (W K j m')) (K.mul (LibG61R2Lhs.Pr K A m i) (LibG61R2Lhs.Pr K A m' j))
+    lib_ring) _) _
+
+end LibG61R3Lhs
+
+#print axioms LibG61R3Lhs.cv_w
+#print axioms LibG61R3Lhs.prod_gs
