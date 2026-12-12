@@ -1,35 +1,43 @@
 # totality-chain
 
-Paper: [The Totality Theorem](https://yoonsulee.org) · Open problems and contributions: [totality-open](https://github.com/Edward388/totality-open)
+This repository contains every proof in the paper at [yoonsulee.org](https://yoonsulee.org), as Lean files (except the modules listed at the end). You can read any proof here on GitHub, and you can download the repository and have your own computer check every proof: `lake build` checks that each proof is correct, and the `#print axioms` lines at the end of each file show what each theorem depends on.
 
-This repository's commit set is the same version as section 94 (the Lean code appendix) of the paper: tag `v2026.12.11`.
+New proofs are added continuously. This repository is updated every time the paper is updated, and each version is tagged with its date, so you can always check the latest proofs or go back to any earlier version.
 
-Every listing in the paper is a committed file of this repository. Each folder below is one working copy of the chain, a Lake project of its own with its own `lakefile.toml`, `lean-toolchain` and `lake-manifest.json`, so the folders build independently.
+## Check it yourself
 
-| Folder | Lean files | Source commit |
-|---|---|---|
-| `totality/` | 3174 | `114b1fd4` |
-| `totality2/` | 9695 | `e8a7d661` |
-| `totality3/` | 1640 | `eecd9b9e` |
-| `totality4/` | 3643 | `94e5e157` |
-| `totality5/` | 2650 | `0718397f` |
-
-## Checking a folder
+Install Lean with [elan](https://github.com/leanprover/elan), then:
 
 ```sh
 git clone https://github.com/Edward388/totality-chain
-cd totality-chain/totality5      # or any other folder
-lake exe cache get              # fetch the Mathlib cache
-lake build                      # check every module listed in lakefile.toml
-lake env lean work/found/Pnp1045.lean   # any file: its #print axioms lines are at the end
+cd totality-chain/totality5     # or any folder of the table below
+lake build
 ```
 
-Each theorem file ends with `#print axioms` lines, which show the axioms each theorem uses. A principle such as excluded middle or choice is taken as a hypothesis of the theorem that needs it, not as an axiom.
+To check one file and see its axioms: `lake env lean work/found/Pnp1045.lean` (in that folder). To skip most of the build, run `scripts/get_cache.sh totality5` (any folder) from the repository root before `lake build`: it downloads the prebuilt files of this version, and `lake build` then rebuilds only what differs. Without it, `lake build` builds the folder from scratch in the time given in the table.
 
-## Not in this first version
+No file imports Mathlib; each folder needs Lean 4 core only. A principle such as excluded middle or choice is taken as a hypothesis of the theorem that needs it, not as an axiom.
+
+## Folders
+
+Each folder is a Lake project of its own (its own `lakefile.toml`, `lean-toolchain` and `lake-manifest.json`), so the folders build independently.
+
+| Folder | What it covers | Lean files | Source commit | Build from scratch |
+|–-|–-|–-|–-|–-|
+| `totality/` | Langlands reciprocity: Gauss sums, quadratic, cubic and quartic reciprocity, Hecke characters | 3174 | `114b1fd4` | being measured |
+| `totality2/` | Navier–Stokes, Birch and Swinnerton-Dyer, Hodge | 9695 | `01b84c4f` | being measured |
+| `totality3/` | Yang–Mills | 1640 | `8c17776e` | being measured |
+| `totality4/` | the shared library (natural numbers, integers, rings) used by the other folders | 3642 | `d785d3f7` | being measured |
+| `totality5/` | foundations of mathematics, P vs NP, motives | 2650 | `0718397f` | being measured |
+
+This version, tag `v2026.12.11`, is the same as the Lean appendix of the paper (section 94): its source commits are the ones in the table. `scripts/check_axioms.sh <folder> <file> ...` compiles files and fails if a `#print axioms` line reports an axiom; the CI workflow runs it on the files changed by each push.
+
+## Not yet included
 
 * Working folders: `work/open/`, `work/open_annex_draft/`, `work/retired/`, `work/imported/user/`, and test files (`*_test.lean`, `Test.lean`).
-* Modules that import generated modules (the generated files are produced by scripts that are being turned into in-repository generators); they will be added after the generators are cleaned up. In `totality3/` (56 modules):
+* Modules that import generated modules (the generated files are produced by scripts that are being turned into in-repository generators); they will be added after the generators are cleaned up.
+
+  In `totality3/` (56 modules):
 
   - `ym.BTail2` (needs `ym.FJ2`)
   - `ym.BTail4` (needs `ym.FJ5`)
