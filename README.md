@@ -24,7 +24,7 @@ lake build
 | `totality2/` | about 4.5 h (2–4 threads, 192 GB) | being measured |
 | `totality3/` | about 7 h (2 threads, 360 GB) | being measured |
 | `totality4/` | more than 11 h (2 threads, 360 GB; first full build still running) | being measured |
-| `totality5/` | about 46 min (4 threads, 192 GB) | being measured |
+| `totality5/` | about 46 min (4 threads, 192 GB) | 4 s (nothing rebuilt; tested from a fresh clone, 2026-12-13) |
 
 Building from scratch needs a lot of memory for a few large certificate files (the amounts in parentheses above); with fewer threads (`LEAN_NUM_THREADS`) less memory is needed. To check one file and see its axioms: `lake env lean work/found/Pnp1045.lean` (in that folder).
 
