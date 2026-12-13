@@ -10,11 +10,23 @@ Install Lean with [elan](https://github.com/leanprover/elan), then:
 
 ```sh
 git clone https://github.com/Edward388/totality-chain
-cd totality-chain/totality5     # or any folder of the table below
+cd totality-chain
+scripts/get_cache.sh totality5   # optional: prebuilt files of this version (any folder; no argument = all)
+cd totality5                     # or any folder of the table below
 lake build
 ```
 
-To check one file and see its axioms: `lake env lean work/found/Pnp1045.lean` (in that folder). To skip most of the build, run `scripts/get_cache.sh totality5` (any folder) from the repository root before `lake build`: it downloads the prebuilt files named in `CACHE.txt` (a GitHub release; the `src` lines give the source commit each cache was built from), and `lake build` then rebuilds only what differs. A folder with no cache line in `CACHE.txt` has no cache yet (totality3 and totality4 are still being built) and `lake build` builds it from scratch in the time given in the table.
+`scripts/get_cache.sh` downloads the prebuilt `.lake/build` of each named folder from the GitHub release of this version's tag (file `VERSION`; the release asset `cache.txt` lists the parts, their SHA-256 and the source commit each folder's cache was built from), checks every part and unpacks it; `lake build` then finds everything built. A cache is used only when it was built from the same source commit as the folder's code in this version (the `rev` lines of `VERSION`, the Source commit column below); otherwise `get_cache.sh` says so and the folder is built with `lake build`. A new version's cache is built on Kamiak after each update; until it is uploaded, `get_cache.sh` says that the folder's cache is still being prepared. Build times on Kamiak (Washington State University's cluster):
+
+| Folder | From scratch | With the cache |
+|---|---|---|
+| `totality/` | about 9 h (4 threads, 192 GB) | being measured |
+| `totality2/` | about 4.5 h (2–4 threads, 192 GB) | being measured |
+| `totality3/` | about 7 h (2 threads, 360 GB) | being measured |
+| `totality4/` | more than 11 h (2 threads, 360 GB; first full build still running) | being measured |
+| `totality5/` | about 46 min (4 threads, 192 GB) | being measured |
+
+Building from scratch needs a lot of memory for a few large certificate files (the amounts in parentheses above); with fewer threads (`LEAN_NUM_THREADS`) less memory is needed. To check one file and see its axioms: `lake env lean work/found/Pnp1045.lean` (in that folder).
 
 No file imports Mathlib; each folder needs Lean 4 core only. A principle such as excluded middle or choice is taken as a hypothesis of the theorem that needs it, not as an axiom.
 
@@ -22,13 +34,13 @@ No file imports Mathlib; each folder needs Lean 4 core only. A principle such as
 
 Each folder is a Lake project of its own (its own `lakefile.toml`, `lean-toolchain` and `lake-manifest.json`), so the folders build independently.
 
-| Folder | What it covers | Lean files | Source commit | Build from scratch |
-|–-|–-|–-|–-|–-|
-| `totality/` | Langlands reciprocity: Gauss sums, quadratic, cubic and quartic reciprocity, Hecke characters | 3207 | `7a4fa333` | being measured |
-| `totality2/` | Navier–Stokes, Birch and Swinnerton-Dyer, Hodge | 9803 | `3a394162` | being measured |
-| `totality3/` | Yang–Mills | 1700 | `93366bd1` | being measured |
-| `totality4/` | the shared library (natural numbers, integers, rings) used by the other folders | 3730 | `0d89c47c` | being measured |
-| `totality5/` | foundations of mathematics, P vs NP, motives | 2768 | `9b49c69e` | being measured |
+| Folder | What it covers | Lean files | Source commit |
+|---|---|---|---|
+| `totality/` | Langlands reciprocity: Gauss sums, quadratic, cubic and quartic reciprocity, Hecke characters | 3207 | `7a4fa333` |
+| `totality2/` | Navier–Stokes, Birch and Swinnerton-Dyer, Hodge | 9803 | `3a394162` |
+| `totality3/` | Yang–Mills | 1700 | `93366bd1` |
+| `totality4/` | the shared library (natural numbers, integers, rings) used by the other folders | 3730 | `0d89c47c` |
+| `totality5/` | foundations of mathematics, P vs NP, motives | 2768 | `9b49c69e` |
 
 This version, tag `v2026.12.12`, is the same as the Lean appendix of the paper ([Section 94](https://yoonsulee.org/ref/sec-lean-all.html)): its source commits are the ones in the table. `scripts/check_axioms.sh <folder> <file> ...` compiles files and fails if a `#print axioms` line reports an axiom; the CI workflow runs it on the files changed by each push.
 

@@ -1,16 +1,24 @@
 #!/bin/sh
 # Fetch the prebuilt build directory (.lake/build: .olean, .ilean and Lake trace files) of each folder for this
-# version from the GitHub release of the tag in VERSION (asset cache.txt lists the parts and their SHA-256),
-# check every part and unpack it into the folder.
+# version from the GitHub release of the tag in VERSION (asset cache.txt lists the parts, their SHA-256 and the
+# source commit each folder's cache was built from), check every part and unpack it into the folder.
+# A cache is used only when it was built from the same source commit as the folder's code in this version
+# (the "rev" lines of VERSION, or the Source commit column of README.md); otherwise the folder is built with lake build.
 # usage: scripts/get_cache.sh [folder ...]   (default: every folder of the repository)
-# Afterwards `lake build` in a folder rebuilds only the modules whose source differs from the cached build.
 set -e
 cd "$(dirname "$0")/.."
-tag=$(cat VERSION 2>/dev/null || true)
+tag=$(head -1 VERSION 2>/dev/null || true)
 [ -n "$tag" ] || { echo "no VERSION file: no cache for this checkout; lake build builds every folder from scratch"; exit 0; }
 base="https://github.com/Edward388/totality-chain/releases/download/$tag"
 folders="$*"
 [ -n "$folders" ] || folders=$(for d in */; do [ -f "$d/lakefile.toml" ] && printf '%s ' "${d%/}"; done)
+coderev() {  # source commit of folder $1 in this version
+  r=$(awk -v f="$1" '$1=="rev" && $2==f {print $3}' VERSION)
+  [ -n "$r" ] || r=$(grep "^| \`$1/\` |" README.md 2>/dev/null | awk -F'`' '{print $(NF-1)}')
+  echo "$r"
+}
+same() { case "$1" in "") return 1;; esac; case "$2" in "") return 1;; esac
+         case "$1" in "$2"*) return 0;; esac; case "$2" in "$1"*) return 0;; esac; return 1; }
 man=$(mktemp)
 if ! curl -fsSL --retry 3 -o "$man" "$base/cache.txt"; then
   rm -f "$man"
@@ -21,7 +29,12 @@ sha() { if command -v sha256sum >/dev/null; then sha256sum "$1" | cut -d' ' -f1;
 for f in $folders; do
   parts=$(awk -v f="$f" '$1=="part" && $2==f {print $3}' "$man")
   if [ -z "$parts" ]; then echo "$f: the cache of $tag is still being prepared; lake build in $f builds it from scratch"; continue; fi
-  src=$(awk -v f="$f" '$1=="src" && $2==f {print $3}' "$man")
+  src=$(awk -v f="$f" '$1=="src" && $2==f {print $3}' "$man"); code=$(coderev "$f")
+  if ! same "$src" "$code"; then
+    echo "$f: the cache in this release was built from commit $src, not from this version's code ($code);"
+    echo "$f: the cache matches the code from the next tag on; for now build $f with lake build"
+    continue
+  fi
   tmp=$(mktemp -d)
   for p in $parts; do
     echo "$f: $p"
@@ -31,7 +44,6 @@ for f in $folders; do
   done
   (cd "$tmp" && cat $parts) | tar -xJf - -C "$f"
   rm -rf "$tmp"
-  if [ "$src" = "$tag" ]; then echo "$f: cache unpacked into $f/.lake/build (built from $tag itself: lake build has nothing to rebuild)"
-  else echo "$f: cache unpacked into $f/.lake/build (built from source $src: lake build rebuilds the modules changed since)"; fi
+  echo "$f: cache (built from $src, the code of this version) unpacked into $f/.lake/build; lake build has nothing to rebuild"
 done
 rm -f "$man"
