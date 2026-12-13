@@ -21,10 +21,12 @@ lake build
 | Folder | From scratch | With the cache |
 |---|---|---|
 | `totality/` | about 9 h (4 threads, 192 GB) | being measured |
-| `totality2/` | about 4.5 h (2–4 threads, 192 GB) | being measured |
-| `totality3/` | about 7 h (2 threads, 360 GB) | being measured |
-| `totality4/` | more than 11 h (2 threads, 360 GB; first full build still running) | being measured |
+| `totality2/` | about 4.5 h (2–4 threads, 192 GB) | none for this tag (see below) |
+| `totality3/` | about 7 h (2 threads, 360 GB) | none for this tag (see below) |
+| `totality4/` | more than 11 h (2 threads, 360 GB) | none for this tag (see below) |
 | `totality5/` | about 46 min (4 threads, 192 GB) | 4 s (nothing rebuilt; tested from a fresh clone, 2026-12-13) |
+
+**In this tag (`v2026.12.12`) the code of `totality2/`, `totality3/` and `totality4/` does not build** (`totality2`: `ns.LocalCont` misses an import, `lib.VandPrep`, lakefile roots; `totality3`: `lib.GeomCauchy`; `totality4`: `lib.PowList`). These were fixed after the tag; use these three folders from the next tag on, which also gets their caches. `totality/` and `totality5/` build in this tag, with caches.
 
 Building from scratch needs a lot of memory for a few large certificate files (the amounts in parentheses above); with fewer threads (`LEAN_NUM_THREADS`) less memory is needed. To check one file and see its axioms: `lake env lean work/found/Pnp1045.lean` (in that folder).
 

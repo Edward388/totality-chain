@@ -4,6 +4,7 @@
 # source commit each folder's cache was built from), check every part and unpack it into the folder.
 # A cache is used only when it was built from the same source commit as the folder's code in this version
 # (the "rev" lines of VERSION, or the Source commit column of README.md); otherwise the folder is built with lake build.
+# A line "nobuild F reason" in cache.txt means the code of F in this tag does not build: get_cache.sh prints the reason.
 # usage: scripts/get_cache.sh [folder ...]   (default: every folder of the repository)
 set -e
 cd "$(dirname "$0")/.."
@@ -27,6 +28,8 @@ if ! curl -fsSL --retry 3 -o "$man" "$base/cache.txt"; then
 fi
 sha() { if command -v sha256sum >/dev/null; then sha256sum "$1" | cut -d' ' -f1; else shasum -a 256 "$1" | cut -d' ' -f1; fi; }
 for f in $folders; do
+  nb=$(awk -v f="$f" '$1=="nobuild" && $2==f {$1=""; $2=""; sub(/^  /, ""); print}' "$man")
+  if [ -n "$nb" ]; then echo "$f: $tag: $nb"; echo "$f: no cache for this tag; check $f with the next tag"; continue; fi
   parts=$(awk -v f="$f" '$1=="part" && $2==f {print $3}' "$man")
   if [ -z "$parts" ]; then echo "$f: the cache of $tag is still being prepared; lake build in $f builds it from scratch"; continue; fi
   src=$(awk -v f="$f" '$1=="src" && $2==f {print $3}' "$man"); code=$(coderev "$f")
