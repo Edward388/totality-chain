@@ -1,5 +1,5 @@
-# On every push and pull request: for each folder with changed Lean files, fetch the cache of this version,
-# rebuild only what changed (lake build), and check that each changed file compiles and that its
+# On every push and pull request: for each folder with changed Lean files, build the folder (lake build)
+# and check that each changed file compiles and that its
 # #print axioms lines report no axioms.
 name: check
 on:
@@ -20,9 +20,9 @@ jobs:
           if ! git cat-file -e "$base^{commit}" 2>/dev/null; then base=$(git rev-list --max-parents=0 HEAD | tail -1); fi
           git diff --name-only --diff-filter=AM "$base" HEAD -- '*.lean' > changed.txt || true
           cat changed.txt
-          # a whole-version update (a new paper version, hundreds of files) is checked by the clean build of the
-          # cache release instead; CI checks ordinary pushes and pull requests
-          if [ "$(wc -l < changed.txt)" -gt 300 ]; then echo "folders=" >> "$GITHUB_OUTPUT"; echo "version update: checked by the release build"; exit 0; fi
+          # a whole-version update (a new paper version, hundreds of files) is not checked here (a from-scratch
+          # build takes hours); CI checks ordinary pushes and pull requests
+          if [ "$(wc -l < changed.txt)" -gt 300 ]; then echo "folders=" >> "$GITHUB_OUTPUT"; echo "version update: not checked by CI"; exit 0; fi
           echo "folders=$(cut -d/ -f1 changed.txt | grep -E '^totality[0-9]?$' | sort -u | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
       - name: install Lean
         if: steps.ch.outputs.folders != ''
@@ -33,7 +33,6 @@ jobs:
         if: steps.ch.outputs.folders != ''
         run: |
           for f in ${{ steps.ch.outputs.folders }}; do
-            scripts/get_cache.sh "$f"
             (cd "$f" && lake build)
             files=$(grep "^$f/" changed.txt | sed "s|^$f/||")
             scripts/check_axioms.sh "$f" $files

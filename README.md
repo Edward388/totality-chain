@@ -11,20 +11,19 @@ Install Lean with [elan](https://github.com/leanprover/elan), then:
 ```sh
 git clone https://github.com/Edward388/totality-chain
 cd totality-chain
-scripts/get_cache.sh totality5   # optional: prebuilt files of this version (any folder; no argument = all)
-cd totality5                     # or any folder of the table below
+cd totality5    # or any folder of the table below
 lake build
 ```
 
-`scripts/get_cache.sh` downloads the prebuilt `.lake/build` of each named folder from the GitHub release of this version's tag (file `VERSION`; the release asset `cache.txt` lists the parts, their SHA-256 and the source commit each folder's cache was built from), checks every part and unpacks it; `lake build` then finds everything built. A cache is used only when it was built from the same source commit as the folder's code in this version (the `rev` lines of `VERSION`, the Source commit column below); otherwise `get_cache.sh` says so and the folder is built with `lake build`. A new version's cache is built on Kamiak after each update; until it is uploaded, `get_cache.sh` says that the folder's cache is still being prepared. Build times on Kamiak (Washington State University's cluster):
+`lake build` builds the folder from scratch. No prebuilt build files are provided. Approximate from-scratch build times on Kamiak (Washington State University's cluster):
 
-| Folder | From scratch | With the cache |
-|---|---|---|
-| `totality/` | about 9 h (4 threads, 192 GB) | being measured |
-| `totality2/` | about 4.5 h (2–4 threads, 192 GB) | being measured |
-| `totality3/` | about 7 h (2 threads, 360 GB) | being measured |
-| `totality4/` | more than 11 h (2 threads, 360 GB; first full build still running) | being measured |
-| `totality5/` | about 46 min (4 threads, 192 GB) | 4 s (nothing rebuilt; tested from a fresh clone, 2026-12-13) |
+| Folder | From scratch |
+|---|---|
+| `totality/` | about 9 h (4 threads, 192 GB) |
+| `totality2/` | about 4.5 h (2–4 threads, 192 GB) |
+| `totality3/` | about 7 h (2 threads, 360 GB) |
+| `totality4/` | more than 11 h (2 threads, 360 GB; full build not timed to the end) |
+| `totality5/` | about 46 min (4 threads, 192 GB) |
 
 Building from scratch needs a lot of memory for a few large certificate files (the amounts in parentheses above); with fewer threads (`LEAN_NUM_THREADS`) less memory is needed. To check one file and see its axioms: `lake env lean work/found/Pnp1045.lean` (in that folder).
 
