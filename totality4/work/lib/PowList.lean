@@ -10,6 +10,7 @@
   Lean 4 core only, proofs by hand, no axioms.
 -/
 import lib.EtaQuotL
+import lib.CvPowLC
 
 namespace LibPowList
 open DetChain LibRing LibConvAnti LibConvList LibConvBridge LibEtaQuotL LibConvEuler

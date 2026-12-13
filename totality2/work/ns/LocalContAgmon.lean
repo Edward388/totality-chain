@@ -15,7 +15,7 @@ import ns.LocalCont
 import ns.AgmonOpt
 
 namespace LocalContAgmon
-open DetChain LibRing LibCS LibGron LibOF SerrinDiscrete SerrinSum SerrinRun SerrinAgmon DissBudget SelfBudget
+open DetChain LibRing LibCS LibGron LibOF SerrinDiscrete SerrinSum SerrinRun SerrinAgmon DissBudgetS SelfBudget
   LocalCont
 
 variable {R : Type} (K : CRing R)

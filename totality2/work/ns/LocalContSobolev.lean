@@ -13,7 +13,7 @@ import ns.LocalContAgmon
 import ns.Agmon
 
 namespace LocalContSobolev
-open DetChain LibRing LibCS LibGron LibOF SerrinDiscrete SerrinSum SerrinRun SerrinAgmon DissBudget SelfBudget
+open DetChain LibRing LibCS LibGron LibOF SerrinDiscrete SerrinSum SerrinRun SerrinAgmon DissBudgetS SelfBudget
   LocalCont LocalContAgmon
 
 variable {R : Type} (K : CRing R)

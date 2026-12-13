@@ -1,0 +1,154 @@
+/-
+  T330 piece 1432. found/Pnp1432 -- checking one block with window-checked records (route (a)-2, step
+  (viii), PNP_MAP note 91 progress 88): Pnp1363 with the loaders of Pnp1360 replaced by the records of
+  Pnp1431 (each record: window record check, then load). The records start at position value P (8
+  fields of width W each) and the readout records of Pnp1362 follow them at P + 8 W T (2 fields of
+  width W each). The simulated configuration cfg has register r equal to the decode of record r
+  (hreg; rec_sound of Pnp1429 says when this decode is the window configuration). blkW_run: from a
+  ready state at P with the simulated registers, counters and T empty, the block check either leaves
+  to Nn or reaches the end label of the readouts, and then all records accepted (allA), every readout
+  of the simulated values passed okOC, the simulated registers and their counters, T and u are empty,
+  the window part of the work area is ready for the next record, and every register above the
+  counters, outside the work area R .. R + 91 and other than u is as at the start).
+
+  WReady; blkW_run.
+    * WReady; blkW_run.
+  Written with ASCII forms only. CIC dependence: none.
+-/
+import found.Pnp1431
+import found.Pnp1363
+
+namespace Found.Pnp1432
+
+open Found.Pnp20 (Cfg)
+open Found.Pnp774 (IIns inthI binV)
+open Found.Pnp799 (IRuns iruns_seq)
+open Found.Pnp779 (onesL)
+open Found.Pnp1237 (irunW)
+open Found.Pnp1289 (hcd')
+open Found.Pnp1304 (Ab Be)
+open Found.Pnp1305 (Cnt SOk nb_lt nb_gt)
+open Found.Pnp1342 (SimAt sim_run)
+open Found.Pnp1361 (okOC)
+open Found.Pnp1362 (oC OIC OutAllC out_allC)
+open Found.Pnp1363 (hi3 tlo)
+open Found.Pnp1430 (decN Ready)
+open Found.Pnp1431 (RecsAt allA recs_run regs_lt)
+open Found.Pnp70 (bsel)
+
+/-- The window part of the work area, ready for the next record. -/
+structure WReady (R W s : Nat) (jv : List Bool) (x : Nat -> List Bool) : Prop where
+  v5 : x (R + 24 + 5) = onesL W
+  v6 : x (R + 24 + 6) = jv
+  v12 : x (R + 24 + 12) = onesL s
+  lo : forall c, Nat.ble 1 c = true -> Nat.ble (c + 1) 16 = true -> Nat.beq c 5 = false -> Nat.beq c 6 = false ->
+    Nat.beq c 12 = false -> x (R + 24 + c) = []
+  mid : forall c, Nat.ble 16 c = true -> Nat.ble (c + 1) 63 = true -> x (R + 24 + c) = []
+  g63 : x (R + 24 + 63) = onesL W
+  g64 : x (R + 24 + 64) = []
+  g65 : x (R + 24 + 65) = []
+  g66 : x (R + 24 + 66) = []
+  g67 : x (R + 24 + 67) = []
+
+theorem blkW_run (xs : List (List Bool)) (q : List IIns) (o : Nat -> Nat) (D2 k R T Nn m s W P S t u wB E e1 b : Nat)
+    (C0 C1 Ps K0 P1 P2 Hh : Nat -> List Bool) (psO psG : Nat -> List Bool) (jv : List Bool) (Pg : List IIns) (cfg : Cfg)
+    (hL : RecsAt q o k R T Nn T C0 C1 Ps K0 P1 P2 Hh) (hSim : SimAt q (o T) S t u T wB E e1 Pg)
+    (hO : OutAllC q e1 D2 k R T Nn psO psG) (hok : forall n ins, inthI Pg n = some ins -> SOk T ins)
+    (hR : 3 * T + 1 <= R) (hS : 3 * T + 1 <= S) (ht : 3 * T + 1 <= t) (hu : 3 * T + 1 <= u)
+    (hSt : Nat.beq S t = false) (hSu : Nat.beq S u = false) (htu : Nat.beq t u = false)
+    (hSR : S < R \/ R + 92 <= S) (htR : t < R \/ R + 92 <= t) (huR : u < R \/ R + 92 <= u)
+    (x : Nat -> List Bool) (rd : Ready R W m s jv x P)
+    (hE : forall i, i < T -> x i = [] /\ x (Ab T i) = [] /\ x (Be T i) = [])
+    (hreg : forall r, r < T -> cfg.regs r = decN xs k (P + 8 * W * r) W (C0 r) (C1 r) (Ps r) jv)
+    (hT : x T = []) (hxS : x S = onesL b) (hxt : x t = []) (hxu : x u = onesL cfg.pc) :
+    Exists fun N => Exists fun y =>
+      (IRuns xs q N (o 0) x (e1 + D2 * T) y /\ allA xs k s W jv P C0 C1 Ps K0 P1 P2 Hh T = true /\
+        (forall r, r < T -> okOC xs k (oC (P + 8 * W * T) W r) W W (psO r) (psG r) jv ((irunW m xs Pg b cfg).regs r) = true /\
+          y r = [] /\ y (Ab T r) = [] /\ y (Be T r) = []) /\
+        y T = [] /\ y u = [] /\ WReady R W s jv y /\
+        forall i, (i < R \/ R + 92 <= i) -> 3 * T + 1 <= i -> Nat.beq i u = false -> y i = x i) \/
+      IRuns xs q N (o 0) x Nn y := by
+  have TR : T < R := Nat.lt_of_lt_of_le (Nat.lt_succ_of_le (Nat.le_trans (Nat.le_add_right T (T + T))
+    (Nat.le_of_eq (by lib_nat)))) hR
+  obtain ⟨N1, y1, R1, O1⟩ := recs_run xs q o k R T Nn C0 C1 Ps K0 P1 P2 Hh hR s W m P jv x rd hE T (Nat.le_refl T) hL
+  cases ha : allA xs k s W jv P C0 C1 Ps K0 P1 P2 Hh T with
+  | false =>
+    rw [ha] at R1
+    exact ⟨N1, y1, Or.inr R1⟩
+  | true =>
+    rw [ha] at R1
+    obtain ⟨rdy, dec, _, fr⟩ := O1 ha
+    have hT1 : y1 T = [] := (fr T (Or.inl TR) (fun i hi => tlo T i hi)).trans hT
+    have hS1 : y1 S = onesL b := (fr S hSR (fun i hi => hi3 T S hS i hi)).trans hxS
+    have ht1 : y1 t = [] := (fr t htR (fun i hi => hi3 T t ht i hi)).trans hxt
+    have hu1 : y1 u = onesL cfg.pc := (fr u huR (fun i hi => hi3 T u hu i hi)).trans hxu
+    have hlo : forall r, r < T -> y1 r = cfg.regs r := fun r hr => (dec r hr).1.trans (hreg r hr).symm
+    have hcnt : forall r, r < T -> Cnt m (cfg.regs r) (y1 (Ab T r)) (y1 (Be T r)) := fun r hr => by
+      have c := (dec r hr).2
+      rw [(dec r hr).1, <- hreg r hr] at c; exact c
+    obtain ⟨N2, y2, _, R2, s1, s2, s3, s4, s5⟩ := sim_run xs q (o T) S t u T wB E e1 Pg hSim hok hS ht hu
+      hSt hSu htu m b cfg y1 hlo hcnt hT1 hS1 ht1 hu1
+    have uR : forall j, j < 92 -> Nat.beq (R + j) u = false := fun j hj => by
+      cases huR with
+      | inl v => exact nb_gt _ _ (Nat.lt_of_lt_of_le v (Nat.le_add_right R j))
+      | inr v => exact nb_lt _ _ (Nat.lt_of_lt_of_le (Nat.add_lt_add_left hj R) v)
+    have hRj : forall j, j < 92 -> y2 (R + j) = y1 (R + j) := fun j hj =>
+      s5 (R + j) (Nat.le_trans hR (Nat.le_add_right R j)) (uR j hj)
+    have l92 : forall j, j <= 23 -> j < 92 := fun j hj => Nat.lt_of_le_of_lt hj (Nat.le_of_ble_eq_true rfl)
+    have O0 : OIC xs k R T m W W (P + 8 * W * T) psO psG jv (irunW m xs Pg b cfg).regs y2 0 y2 := by
+      refine ⟨fun r' h => absurd h (Nat.not_lt_zero _), fun r' _ hr' => ⟨s1 r' hr', s2 r' hr'⟩, fun j hj => ?_,
+        ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, fun _ _ _ => rfl⟩
+      · rw [hRj j (l92 j (Nat.le_trans hj (Nat.le_of_ble_eq_true rfl)))]; exact rdy.z j hj
+      · rw [hRj 13 (Nat.le_of_ble_eq_true rfl)]; exact rdy.w13
+      · rw [hRj 14 (Nat.le_of_ble_eq_true rfl)]; exact rdy.z14
+      · rw [hRj 15 (Nat.le_of_ble_eq_true rfl)]; exact rdy.z15
+      · rw [hRj 17 (Nat.le_of_ble_eq_true rfl)]; exact rdy.z17
+      · rw [hRj 18 (Nat.le_of_ble_eq_true rfl)]; exact rdy.w18
+      · rw [hRj 16 (Nat.le_of_ble_eq_true rfl), rdy.pos]
+        show P + 8 * W * T = P + 8 * W * T + 0 * (2 * W); rw [Nat.zero_mul, Nat.add_zero]
+      · rw [hRj 19 (Nat.le_of_ble_eq_true rfl)]; exact rdy.z19
+      · rw [hRj 20 (Nat.le_of_ble_eq_true rfl)]; exact rdy.z20
+      · rw [hRj 21 (Nat.le_of_ble_eq_true rfl)]; exact rdy.z21
+      · rw [hRj 22 (Nat.le_of_ble_eq_true rfl)]; exact rdy.z22
+      · rw [hRj 23 (Nat.le_of_ble_eq_true rfl)]; exact rdy.j23
+    obtain ⟨N3, y3, _, r3⟩ := out_allC xs q e1 D2 k R T Nn m W W (P + 8 * W * T) psO psG jv (irunW m xs Pg b cfg).regs y2
+      hO hR y2 O0
+    have R12 := iruns_seq xs q N1 N2 _ _ _ _ _ _ R1 R2
+    cases r3 with
+    | inr F => exact ⟨_, y3, Or.inr (iruns_seq xs q _ N3 _ _ _ _ _ _ R12 F)⟩
+    | inl OR =>
+      obtain ⟨R3, Q1, _, _, _, _, _, _, _, _, _, _, _, _, _, Q11⟩ := OR
+      have V3 : forall c, c < 68 -> y3 (R + 24 + c) = y1 (R + 24 + c) := fun c hc => by
+        have hb : 3 * T + 1 <= R + 24 + c := Nat.le_trans hR (Nat.le_trans (Nat.le_add_right R 24) (Nat.le_add_right _ c))
+        rw [Q11 _ (fun j hj => nb_gt _ _ (Nat.lt_of_lt_of_le (Nat.add_lt_add_left (Nat.lt_of_le_of_lt hj
+            (Nat.le_of_ble_eq_true rfl : 23 < 24)) R) (Nat.le_add_right _ c))) (fun r' hr' => hi3 T _ hb r' hr')]
+        have e : R + 24 + c = R + (24 + c) := Nat.add_assoc R 24 c
+        rw [e]; exact hRj (24 + c) (Nat.add_lt_add_left hc 24)
+      have l68 : forall c, Nat.ble (c + 1) 63 = true -> c < 68 := fun c h =>
+        Nat.lt_trans (Nat.le_of_ble_eq_true h) (Nat.le_of_ble_eq_true rfl)
+      refine ⟨N1 + N2 + N3, y3, Or.inl ⟨iruns_seq xs q _ N3 _ _ _ _ _ _ R12 R3, rfl, Q1, ?_, ?_, ?_, ?_⟩⟩
+      · rw [Q11 T (fun j _ => Found.Pnp1339.below R T j TR) (fun r' hr' => tlo T r' hr')]; exact s3
+      · rw [Q11 u (fun j hj => hcd' _ _ (uR j (l92 j hj))) (fun r' hr' => hi3 T u hu r' hr')]; exact s4
+      · exact {
+          v5 := (V3 5 (Nat.le_of_ble_eq_true rfl)).trans rdy.v5
+          v6 := (V3 6 (Nat.le_of_ble_eq_true rfl)).trans rdy.v6
+          v12 := (V3 12 (Nat.le_of_ble_eq_true rfl)).trans rdy.v12
+          lo := fun c a b' d e f => (V3 c (Nat.lt_trans (Nat.le_of_ble_eq_true b') (Nat.le_of_ble_eq_true rfl))).trans
+            (rdy.lo c a b' d e f)
+          mid := fun c a b' => (V3 c (l68 c b')).trans (rdy.mid c a b')
+          g63 := (V3 63 (Nat.le_of_ble_eq_true rfl)).trans rdy.g63
+          g64 := (V3 64 (Nat.le_of_ble_eq_true rfl)).trans rdy.g64
+          g65 := (V3 65 (Nat.le_of_ble_eq_true rfl)).trans rdy.g65
+          g66 := (V3 66 (Nat.le_of_ble_eq_true rfl)).trans rdy.g66
+          g67 := (V3 67 (Nat.le_of_ble_eq_true rfl)).trans rdy.g67 }
+      · intro i hi h3 hiu
+        have iR : forall j, j <= 23 -> Nat.beq i (R + j) = false := fun j hj => by
+          cases hi with
+          | inl v => exact nb_lt _ _ (Nat.lt_of_lt_of_le v (Nat.le_add_right R j))
+          | inr v => exact nb_gt _ _ (Nat.lt_of_lt_of_le (Nat.add_lt_add_left (l92 j hj) R) v)
+        rw [Q11 i iR (fun r' hr' => hi3 T i h3 r' hr'), s5 i h3 hiu]
+        exact fr i hi (fun r' hr' => hi3 T i h3 r' hr')
+
+end Found.Pnp1432
+
+#print axioms Found.Pnp1432.blkW_run

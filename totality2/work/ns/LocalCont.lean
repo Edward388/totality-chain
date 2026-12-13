@@ -13,7 +13,7 @@
 import ns.SelfBudget
 
 namespace LocalCont
-open DetChain LibRing LibCS LibGron LibOF SerrinDiscrete SerrinSum SerrinRun SerrinAgmon DissBudget SelfBudget
+open DetChain LibRing LibCS LibGron LibOF SerrinDiscrete SerrinSum SerrinRun SerrinAgmon DissBudgetS SelfBudget
 
 variable {R : Type} (K : CRing R) (P : Pos K)
 

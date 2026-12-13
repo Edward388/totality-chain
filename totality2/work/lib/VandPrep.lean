@@ -89,15 +89,14 @@ theorem poly_roots (hK : NoZD K) (c : Nat → R) (xs : List R) (hd : Dist xs)
     (hr : ∀ x, x ∈ xs → ev K (cl c (xs.length + 1)) x = K.zero) (t : R) :
     ev K (cl c (xs.length + 1)) t = K.mul (c xs.length) (prodX K t xs) := by
   obtain ⟨b', eb, hb⟩ := bas_snoc K xs
-  let n := xs.length
-  let D' := addP K (cl c n) (mulC K (K.neg (c n)) b')
-  have hD : ∀ s, ev K D' s = K.add (ev K (cl c (n + 1)) s) (K.neg (K.mul (c n) (prodX K s xs))) := by
+  let D' := addP K (cl c xs.length) (mulC K (K.neg (c xs.length)) b')
+  have hD : ∀ s, ev K D' s = K.add (ev K (cl c (xs.length + 1)) s) (K.neg (K.mul (c xs.length) (prodX K s xs))) := by
     intro s
-    have e1 : ev K (cl c (n + 1)) s = K.add (ev K (cl c n) s) (K.mul (c n) (pw K s n)) := by
+    have e1 : ev K (cl c (xs.length + 1)) s = K.add (ev K (cl c xs.length) s) (K.mul (c xs.length) (pw K s xs.length)) := by
       rw [cl_succ, ev_snoc, len_cl]
-    have e2 : prodX K s xs = K.add (ev K b' s) (K.mul K.one (pw K s n)) := by
+    have e2 : prodX K s xs = K.add (ev K b' s) (K.mul K.one (pw K s xs.length)) := by
       rw [← ev_bas K s xs, eb, ev_snoc, hb]
-    show ev K (addP K (cl c n) (mulC K (K.neg (c n)) b')) s = _
+    show ev K (addP K (cl c xs.length) (mulC K (K.neg (c xs.length)) b')) s = _
     rw [ev_addP, ev_mulC, e1, e2]; lib_ring
   have hlen : D'.length ≤ xs.length :=
     len_addP_le K _ _ _ (by rw [len_cl]; exact Nat.le_refl _) (by rw [len_mulC, hb]; exact Nat.le_refl _)
@@ -106,7 +105,7 @@ theorem poly_roots (hK : NoZD K) (c : Nat → R) (xs : List R) (hd : Dist xs)
   have hA := allZ_of_roots K hK xs D' hd hlen hz
   have e := ev_allZ K D' hA t
   rw [hD] at e
-  have : ev K (cl c (n + 1)) t = K.add (K.add (ev K (cl c (n + 1)) t) (K.neg (K.mul (c n) (prodX K t xs)))) (K.mul (c n) (prodX K t xs)) := by lib_ring
+  have : ev K (cl c (xs.length + 1)) t = K.add (K.add (ev K (cl c (xs.length + 1)) t) (K.neg (K.mul (c xs.length) (prodX K t xs)))) (K.mul (c xs.length) (prodX K t xs)) := by lib_ring
   rw [this, e]; lib_ring
 
 end LibVandPrep
