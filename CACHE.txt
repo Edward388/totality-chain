@@ -1,0 +1,10 @@
+tag cache-2026.12.13
+# prebuilt .lake/build per folder; built from these source commits (lake build rebuilds what differs from the checked-out version)
+src totality 114b1fd4
+src totality2 1de17174
+src totality5 0718397f
+part totality totality.build.tar.xz.part00 ba9501823de0a205e2842a09153bd7306e58d3c396e5b473c25a34b929ec9a6e
+part totality totality.build.tar.xz.part01 adbb7647a7f0cfcb1d87267a11df41a49ae8f909d24cc088eb608c04309a8ef2
+part totality totality.build.tar.xz.part02 4878013d3b3e387727fdee6c3a9b1fd8e5a5b6da5b92e9fdaece716a3b3d4894
+part totality2 totality2.build.tar.xz.part00 edb1a5fc27fdd3193b6d88cc2568902ec1ee4895fe078de261d263ce59b8b3b1
+part totality5 totality5.build.tar.xz.part00 20ba10e3b6b39fea97ee021776cf5d083fc78e97db9ca01d8c4cba06d7377ece

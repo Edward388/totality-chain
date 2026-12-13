@@ -14,7 +14,7 @@ cd totality-chain/totality5     # or any folder of the table below
 lake build
 ```
 
-To check one file and see its axioms: `lake env lean work/found/Pnp1045.lean` (in that folder). To skip most of the build, run `scripts/get_cache.sh totality5` (any folder) from the repository root before `lake build`: it downloads the prebuilt files of this version, and `lake build` then rebuilds only what differs. Without it, `lake build` builds the folder from scratch in the time given in the table.
+To check one file and see its axioms: `lake env lean work/found/Pnp1045.lean` (in that folder). To skip most of the build, run `scripts/get_cache.sh totality5` (any folder) from the repository root before `lake build`: it downloads the prebuilt files named in `CACHE.txt` (a GitHub release; the `src` lines give the source commit each cache was built from), and `lake build` then rebuilds only what differs. A folder with no cache line in `CACHE.txt` has no cache yet (totality3 and totality4 are still being built) and `lake build` builds it from scratch in the time given in the table.
 
 No file imports Mathlib; each folder needs Lean 4 core only. A principle such as excluded middle or choice is taken as a hypothesis of the theorem that needs it, not as an axiom.
 
