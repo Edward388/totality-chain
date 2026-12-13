@@ -44,17 +44,17 @@ theorem some_false (g : Nat -> Bool) (K : Nat) (hn : (forall r, r < K -> g r = t
     | true => exact absurd e hf
 
 theorem reg_spec (xs xsim : List (List Bool)) (q : List IIns) (o2 o3 o kL kP f Z O0 F T1 eF eT X : Nat)
-    (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done : Nat)
+    (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done : Nat)
     (h : RegStageAt q o2 o3 o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad
-      yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done)
+      yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done)
     (w : Nat) (lg : Nat -> Ev) (ef : Nat -> Eff) (T K : Nat)
-    (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku w lg ef T) :
+    (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku0 ku1 ku2 kuN w lg ef T) :
     StageSpec xs q o2 o3 bad (fun x => UPre w T 0 x /\ x 25 = trs K) (UPre w T K)
       (forall r, r < K -> (passE xsim (fun _ => []) lg ef r T).2 = true) :=
   ⟨fun x hx hf => rstage_acc xs xsim q o2 o3 o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr'
-      PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done h w lg ef T K hkL hP x hx.1 hx.2 hf,
+      PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done h w lg ef T K hkL hP x hx.1 hx.2 hf,
     fun x hx hn => rstage_rej xs xsim q o2 o3 o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr'
-      PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done h w lg ef T K hkL hP x hx.1 hx.2
+      PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done h w lg ef T K hkL hP x hx.1 hx.2
       (some_false (fun r => (passE xsim (fun _ => []) lg ef r T).2) K hn)⟩
 
 end Found.Pnp976

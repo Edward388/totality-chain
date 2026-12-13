@@ -51,14 +51,14 @@ variable (xs : List (List Bool)) (q : List IIns) (o K Done k i k2 j c t W a E X 
 include h hjc htc hjt hij hic hit hWi hWj hWc hWt haW hac haj hai hat hKi hKj hKc hKt hKW hk hk2 in
 theorem body_gF (x0 : Nat -> List Bool) (s : Nat) (x : Nat -> List Bool) (hs : s < T)
     (hI : RInv i t W a w s x /\ RFr i j c t W K x0 x) (hG : InP lg P w s) :
-    Exists fun N => Exists fun y => IRuns xs q N (o + 1) x E y /\ (RInv i t W a w (s + 1) y /\ RFr i j c t W K x0 y) /\
+    Exists fun N => Exists fun y => IRuns xs q N (o + 1) x (D + 14) y /\ (RInv i t W a w (s + 1) y /\ RFr i j c t W K x0 y) /\
       y K = x K := by
   obtain ⟨p1, ins, p2, mm, hP, hl, hm, hpc⟩ := hG
   obtain ⟨⟨hx, ht, hW, ha⟩, hF⟩ := hI
   obtain ⟨b1, b2⟩ := bits_in xs k w lg T s hk hs hpc
   rw [hl] at b1 b2
   rw [hl] at hm
-  obtain ⟨N, y, R1, yi, yt, yW, ya, yk⟩ := rb_ok xs q (o + 1) k i k2 j c t W a E X A B Pp Pq Pj Pr R D E Bad h.bd
+  obtain ⟨N, y, R1, yi, yt, yW, ya, yk⟩ := rb_ok xs q (o + 1) k i k2 j c t W a E X A B Pp Pq Pj Pr R D (D + 14) Bad h.bd
     hjc htc hjt hij hic hit hWi hWj hWc hWt haW hac haj hai hat sP p1 ins p2 w mm (s * (w + 2)) x
     (by rw [← hP]; exact hk2) hm hx ht ha hW b1 b2
   refine ⟨N, y, R1, ⟨⟨?_, yt, yW, ya⟩, fun r ri rj rc rt rW rK => (yk r ri rj rc rt rW).trans (hF r ri rj rc rt rW rK)⟩,
@@ -69,7 +69,7 @@ include h hjc htc hjt hij hic hit hWi hWj hWc hWt haW hac haj hai hat hKi hKj hK
 theorem range_accF (x0 x : Nat -> List Bool) (hI : RInv i t W a w 0 x) (hF : RFr i j c t W K x0 x) (hK : x K = trs T)
     (hG : forall s, s < T -> InP lg P w s) :
     Exists fun N => Exists fun y => IRuns xs q N o x Done y /\ RInv i t W a w T y /\ RFr i j c t W K x0 y :=
-  recloop_acc xs q o K Done E T (fun s y => RInv i t W a w s y /\ RFr i j c t W K x0 y) (fun s => InP lg P w s)
+  recloop_acc xs q o K Done (D + 14) T (fun s y => RInv i t W a w s y /\ RFr i j c t W K x0 y) (fun s => InP lg P w s)
     (fun s y y' hy hk' => ⟨rinv_k i t W a w K hKi hKt hKW hKa s y y' hy.1 hk', rfr_k i j c t W K x0 y y' hy.2 hk'⟩)
     (fun s y hs hI hG => body_gF xs q o K Done k i k2 j c t W a E X A B Pp Pq Pj Pr R D Bad h
       hjc htc hjt hij hic hit hWi hWj hWc hWt haW hac haj hai hat hKi hKj hKc hKt hKW w lg T hk P sP hk2 x0 s y hs hI hG)

@@ -28,11 +28,11 @@ open Found.Pnp931 (PcOk)
 open Found.Pnp933 (UPre RegBodyAt reg_acc reg_rej)
 
 structure RegStageAt (q : List IIns) (o2 o3 o kL kP f Z O0 F T1 eF eT X : Nat)
-    (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done : Nat) :
+    (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done : Nat) :
     Prop where
   lp : RecLoop q o2 25 o3 (Done + 1)
   bd : RegBodyAt q (o2 + 1) o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad
-    yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done
+    yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done
 
 theorem upre_k (w T t : Nat) (x x' : Nat -> List Bool) (hi : UPre w T t x)
     (hx : forall i, Nat.beq i 25 = false -> x' i = x i) : UPre w T t x' := by
@@ -50,11 +50,11 @@ theorem upre_k (w T t : Nat) (x x' : Nat -> List Bool) (hi : UPre w T t x)
 
 section
 variable (xs xsim : List (List Bool)) (q : List IIns) (o2 o3 o kL kP f Z O0 F T1 eF eT X : Nat)
-  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done : Nat)
+  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done : Nat)
   (h : RegStageAt q o2 o3 o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad
-    yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done)
+    yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done)
   (w : Nat) (lg : Nat -> Ev) (ef : Nat -> Eff) (T K : Nat)
-  (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku w lg ef T)
+  (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku0 ku1 ku2 kuN w lg ef T)
 
 include h hkL hP in
 theorem rstage_acc (x : Nat -> List Bool) (hU : UPre w T 0 x) (hk : x 25 = trs K)
@@ -64,7 +64,7 @@ theorem rstage_acc (x : Nat -> List Bool) (hU : UPre w T 0 x) (hk : x 25 = trs K
     (fun t => (passE xsim (fun _ => []) lg ef t T).2 = true)
     (fun t x x' hi hx => upre_k w T t x x' hi hx)
     (fun t x _ hi hG => match reg_acc xs xsim q (o2 + 1) o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr
-        A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done h.bd w lg ef T hkL hP
+        A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done h.bd w lg ef T hkL hP
         t x hi hG with
       | ⟨N, y, R, u, kh⟩ => ⟨N, y, R, u, kh 25 (Nat.lt_succ_self 24)⟩)
     h.lp K 0 x (Nat.zero_add K) hU hk (fun t _ ht => hf t ht)
@@ -78,11 +78,11 @@ theorem rstage_rej (x : Nat -> List Bool) (hU : UPre w T 0 x) (hk : x 25 = trs K
     (fun t => (passE xsim (fun _ => []) lg ef t T).2 = true)
     (fun t x x' hi hx => upre_k w T t x x' hi hx)
     (fun t x _ hi hG => match reg_acc xs xsim q (o2 + 1) o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr
-        A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done h.bd w lg ef T hkL hP
+        A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done h.bd w lg ef T hkL hP
         t x hi hG with
       | ⟨N, y, R, u, kh⟩ => ⟨N, y, R, u, kh 25 (Nat.lt_succ_self 24)⟩)
     (fun t x _ hi hn => reg_rej xs xsim q (o2 + 1) o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr
-        A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done h.bd w lg ef T hkL hP
+        A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done h.bd w lg ef T hkL hP
         t x hi (by
           cases e : (passE xsim (fun _ => []) lg ef t T).2 with
           | false => rfl

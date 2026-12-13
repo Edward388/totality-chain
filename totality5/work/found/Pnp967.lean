@@ -6,7 +6,8 @@
   instruction).
 
   RInv s x: the record position at s (w + 2), t and W empty, a holding w ones. RStageAt: the loop
-  at o over the counter K with the body at o + 1 and its exit E jumping back. With |P| <= w:
+  at o over the counter K with the body at o + 1 and its exit D + 14 jumping back (E is the end
+  read of the walk, a separate position; an earlier form used E for both, which no program meets). With |P| <= w:
   range_acc: if InP holds for every record below T, the stage reaches Done with RInv T;
   range_rej: if InP fails for some record below T, it reaches Bad.
     * RInv, RStageAt; inth_some, bits_in, bits_out, all_or_first, rinv_k, body_g, body_b, range_acc,
@@ -39,8 +40,8 @@ def RInv (i t W a w : Nat) (s : Nat) (x : Nat -> List Bool) : Prop :=
   binV (x i) = s * (w + 2) /\ x t = [] /\ x W = [] /\ x a = trs w
 
 structure RStageAt (q : List IIns) (o K Done k i k2 j c t W a E X A B Pp Pq Pj Pr R D Bad : Nat) : Prop where
-  lp : RecLoop q o K Done E
-  bd : RBodyAt q (o + 1) k i k2 j c t W a E X A B Pp Pq Pj Pr R D E Bad
+  lp : RecLoop q o K Done (D + 14)
+  bd : RBodyAt q (o + 1) k i k2 j c t W a E X A B Pp Pq Pj Pr R D (D + 14) Bad
 
 theorem inth_some : forall (P : List IIns) (pc : Nat), pc < P.length -> Exists fun ins => inthI P pc = some ins
   | [], _, h => absurd h (Nat.not_lt_zero _)
@@ -119,13 +120,13 @@ theorem rinv_k (i t W a w K : Nat) (hKi : Nat.beq K i = false) (hKt : Nat.beq K 
 
 include h hjc htc hjt hij hic hit hWi hWj hWc hWt haW hac haj hai hat hKi hKj hKc hKt hKW hk hk2 in
 theorem body_g (s : Nat) (x : Nat -> List Bool) (hs : s < T) (hI : RInv i t W a w s x) (hG : InP lg P w s) :
-    Exists fun N => Exists fun y => IRuns xs q N (o + 1) x E y /\ RInv i t W a w (s + 1) y /\ y K = x K := by
+    Exists fun N => Exists fun y => IRuns xs q N (o + 1) x (D + 14) y /\ RInv i t W a w (s + 1) y /\ y K = x K := by
   obtain ⟨p1, ins, p2, mm, hP, hl, hm, hpc⟩ := hG
   obtain ⟨hx, ht, hW, ha⟩ := hI
   obtain ⟨b1, b2⟩ := bits_in xs k w lg T s hk hs hpc
   rw [hl] at b1 b2
   rw [hl] at hm
-  obtain ⟨N, y, R1, yi, yt, yW, ya, yk⟩ := rb_ok xs q (o + 1) k i k2 j c t W a E X A B Pp Pq Pj Pr R D E Bad h.bd
+  obtain ⟨N, y, R1, yi, yt, yW, ya, yk⟩ := rb_ok xs q (o + 1) k i k2 j c t W a E X A B Pp Pq Pj Pr R D (D + 14) Bad h.bd
     hjc htc hjt hij hic hit hWi hWj hWc hWt haW hac haj hai hat sP p1 ins p2 w mm (s * (w + 2)) x
     (by rw [← hP]; exact hk2) hm hx ht ha hW b1 b2
   refine ⟨N, y, R1, ⟨?_, yt, yW, ya⟩, yk K hKi hKj hKc hKt hKW⟩
@@ -135,7 +136,7 @@ include h hjc htc hjt hij hic hit hWi hWj hWc hWt haW hac haj hk hk2 in
 theorem body_b (hPw : P.length <= w) (s : Nat) (x : Nat -> List Bool) (hs : s < T) (hI : RInv i t W a w s x)
     (hn : InP lg P w s -> False) : Exists fun N => Exists fun y => IRuns xs q N (o + 1) x Bad y := by
   obtain ⟨hx, ht, hW, ha⟩ := hI
-  exact rb_bad xs q (o + 1) k i k2 j c t W a E X A B Pp Pq Pj Pr R D E Bad h.bd
+  exact rb_bad xs q (o + 1) k i k2 j c t W a E X A B Pp Pq Pj Pr R D (D + 14) Bad h.bd
     hjc htc hjt hij hic hit hWi hWj hWc hWt haW hac haj sP P w (s * (w + 2)) x hk2 hx ht ha hW
     (bits_out xs k w lg T s P hk hs hPw hn)
 
@@ -143,7 +144,7 @@ include h hjc htc hjt hij hic hit hWi hWj hWc hWt haW hac haj hai hat hKi hKj hK
 theorem range_acc (x : Nat -> List Bool) (hI : RInv i t W a w 0 x) (hK : x K = trs T)
     (hG : forall s, s < T -> InP lg P w s) :
     Exists fun N => Exists fun y => IRuns xs q N o x Done y /\ RInv i t W a w T y :=
-  recloop_acc xs q o K Done E T (RInv i t W a w) (fun s => InP lg P w s) (rinv_k i t W a w K hKi hKt hKW hKa)
+  recloop_acc xs q o K Done (D + 14) T (RInv i t W a w) (fun s => InP lg P w s) (rinv_k i t W a w K hKi hKt hKW hKa)
     (fun s x hs hI hG => body_g xs q o K Done k i k2 j c t W a E X A B Pp Pq Pj Pr R D Bad h
       hjc htc hjt hij hic hit hWi hWj hWc hWt haW hac haj hai hat hKi hKj hKc hKt hKW w lg T hk P sP hk2 s x hs hI hG)
     h.lp T 0 x (Nat.zero_add T) hI hK (fun s _ hs => hG s hs)
@@ -157,7 +158,7 @@ theorem range_rej (hPw : P.length <= w) (x : Nat -> List Bool) (hI : RInv i t W 
   | inl hall => exact absurd (hall s0 hs0) hn0
   | inr hf =>
     obtain ⟨t0, ht0, hn, hpre⟩ := hf
-    exact recloop_rej xs q o K Done E Bad T (RInv i t W a w) (fun s => InP lg P w s)
+    exact recloop_rej xs q o K Done (D + 14) Bad T (RInv i t W a w) (fun s => InP lg P w s)
       (rinv_k i t W a w K hKi hKt hKW hKa)
       (fun s x hs hI hG => body_g xs q o K Done k i k2 j c t W a E X A B Pp Pq Pj Pr R D Bad h
         hjc htc hjt hij hic hit hWi hWj hWc hWt haW hac haj hai hat hKi hKj hKc hKt hKW w lg T hk P sP hk2 s x hs hI hG)

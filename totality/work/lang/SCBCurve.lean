@@ -57,7 +57,7 @@ theorem act_scal (n : Nat) (P κ : Nat → Nat → R) (c : R) (v : Nat → R) (k
 theorem algOp_scal (C : CorrData R) (hS : ScalClosed K C) (c : R) (f : (Nat → R) → Nat → R) (hf : AlgOp K C f) :
     AlgOp K C (fun v k => K.mul c (f v k)) := by
   obtain ⟨κ, hκ, e⟩ := hf
-  exact ⟨fun a b => K.mul c (κ a b), hS c κ hκ, fun v k => by rw [act_scal, e]⟩
+  exact ⟨fun a b => K.mul c (κ a b), hS c κ hκ, fun v k hk => by rw [act_scal, e v k hk]⟩
 
 end
 
@@ -77,8 +77,8 @@ theorem b_curve (hD : DiagAx K (curveC K g dH P Alg)) (hS : ScalClosed K (curveC
   cases i with
   | zero =>
     obtain ⟨κ, hκ, eκ⟩ := algOp_scal K _ hS c _ hE
-    refine ⟨κ, hκ, fun v hv k => ?_⟩
-    rw [eκ]
+    refine ⟨κ, hκ, fun v hv k hk => ?_⟩
+    rw [eκ _ k hk]
     show K.mul c (epsC K g (lCurve K g dH v) k) = v k
     cases k with
     | zero =>
@@ -95,7 +95,7 @@ theorem b_curve (hD : DiagAx K (curveC K g dH P Alg)) (hS : ScalClosed K (curveC
     cases i with
     | zero =>
       obtain ⟨κ, hκ, eκ⟩ := hD
-      exact ⟨κ, hκ, fun v _ k => eκ _ k⟩
+      exact ⟨κ, hκ, fun v _ k hk => eκ _ k hk⟩
     | succ i => exact absurd hi (Nat.not_succ_le_zero i ∘ Nat.le_of_succ_le_succ)
 
 end

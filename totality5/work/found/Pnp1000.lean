@@ -53,9 +53,9 @@ theorem hkL (xs : List (List Bool)) (k w T : Nat) (s : List Bool) (hs : nthS xs 
   rw [← e]
   exact hs
 
-theorem pcok (xs xsim : List (List Bool)) (k2 ku w : Nat) (s : List Bool) (P : List IIns) (sP : List Bool)
-    (hk2 : nthS xs k2 = some (encP P sP)) (T : Nat) (hRd : forall p1 ins p2, P = p1 ++ ins :: p2 -> RdAgree xs xsim ku ins)
-    (hI : forall u, u < T -> InP (decL w s) P w u) : PcOk xs xsim k2 ku w (decL w s) (efP P (decL w s)) T := by
+theorem pcok (xs xsim : List (List Bool)) (k2 ku0 ku1 ku2 kuN w : Nat) (s : List Bool) (P : List IIns) (sP : List Bool)
+    (hk2 : nthS xs k2 = some (encP P sP)) (T : Nat) (hRd : forall p1 ins p2, P = p1 ++ ins :: p2 -> RdAgree xs xsim ku0 ku1 ku2 kuN ins)
+    (hI : forall u, u < T -> InP (decL w s) P w u) : PcOk xs xsim k2 ku0 ku1 ku2 kuN w (decL w s) (efP P (decL w s)) T := by
   intro t ht
   obtain ⟨p1, ins, p2, _, eP, epc, _, hlt⟩ := hI t ht
   refine ⟨hlt, p1, ins, p2, sP, by rw [← eP]; exact hk2, epc, ?_, hRd p1 ins p2 eP⟩
@@ -75,17 +75,17 @@ theorem univ_spec (xs : List (List Bool)) (q : List IIns) (o Dn k Bad G k2 Dc E 
     (hRG : RGlueAt q Done) (o3 K : Nat)
     (w T' : Nat) (s : List Bool) (hs : nthS xs k = some s) (P : List IIns) (sP : List Bool)
     (hk2 : nthS xs k2 = some (encP P sP)) (hPw : P.length <= w) (x0 : Nat -> List Bool) (hx0 : StartOk w (T' + 1) x0)
-    (hK : x0 40 = trs K)     (xsim : List (List Bool)) (ku : Nat) (oR fR ZR O0R FR T1R eFR eTR XR E0R X0R AR BR PpR PqR PjR PrR A'R B'R Pd'R Pp'R Pj'R Pr'R PdFR PdTR okR yFR nFR yTR nTR yPR nPR ePR zPR wPR yRR nRR eRR zRR wRR DoneR : Nat)
+    (hK : x0 40 = trs K)     (xsim : List (List Bool)) (ku0 ku1 ku2 kuN : Nat) (oR fR ZR O0R FR T1R eFR eTR XR E0R X0R AR BR PpR PqR PjR PrR A'R B'R Pd'R Pp'R Pj'R Pr'R PdFR PdTR okR yFR nFR yTR nTR yPR nPR ePR zPR wPR yRR nRR dc0R dc1R dc2R dcNR dE0R d00R d10R dE1R d01R d11R dE2R d02R d12R dENR d0NR d1NR DoneR : Nat)
     (hReg : RegStageAt q (Done + 9) o3 oR k k2 fR ZR O0R FR T1R eFR eTR XR E0R X0R AR BR PpR PqR PjR PrR A'R B'R Pd'R Pp'R
-      Pj'R Pr'R PdFR PdTR okR Bad yFR nFR yTR nTR yPR nPR ePR zPR wPR yRR nRR ku eRR zRR wRR DoneR)
-    (hRd : forall p1 ins p2, P = p1 ++ ins :: p2 -> RdAgree xs xsim ku ins) :
+      Pj'R Pr'R PdFR PdTR okR Bad yFR nFR yTR nTR yPR nPR ePR zPR wPR yRR nRR ku0 ku1 ku2 kuN dc0R dc1R dc2R dcNR dE0R d00R d10R dE1R d01R d11R dE2R d02R d12R dENR d0NR d1NR DoneR)
+    (hRd : forall p1 ins p2, P = p1 ++ ins :: p2 -> RdAgree xs xsim ku0 ku1 ku2 kuN ins) :
     StageSpec xs q o o3 Bad (fun x => LInv 30 31 32 2 33 34 w x0 0 x /\ x 34 = trs (T' + 1)) (UPre w (T' + 1) K)
       ((((FmtC xs k w (T' + 1) s /\ forall u, u < T' + 1 -> InP (decL w s) P w u) /\ (decL w s T').pc = H) /\
         ((decL w s 0).pc = 0 /\ Valid (decL w s) P w (T' + 1))) /\
         forall r, r < K -> (passE xsim (fun _ => []) (decL w s) (efP P (decL w s)) r (T' + 1)).2 = true) :=
   Found.Pnp999.full_reg_specD xs q o Dn k Bad G k2 Dc E X A B Pp Pq Pj Pr R D H Acc Dl hF hG hR hLa hD h0 Done f Z O0 F T1 eF eT X1 yes E1 E0 X0 A1 B1 Pp1 Pq1 Pj1 Pr1 A' B' Pd' Pp' Pj' Pr' PdF PdT X2 gaP gbP gcP gaR gbR gcR gaJ gbJ gcJ P1F P1T E2 hL hRG o3 K w T' s hs P sP hk2 hPw x0 hx0 hK _ _ (fun c => reg_spec xs xsim q (Done + 9) o3 oR k k2 fR ZR O0R FR T1R eFR eTR XR E0R X0R AR BR PpR PqR PjR PrR
-    A'R B'R Pd'R Pp'R Pj'R Pr'R PdFR PdTR okR Bad yFR nFR yTR nTR yPR nPR ePR zPR wPR yRR nRR ku eRR zRR wRR DoneR hReg
-    w (decL w s) (efP P (decL w s)) (T' + 1) K (hkL xs k w (T' + 1) s hs c.1.1.1) (pcok xs xsim k2 ku w s P sP hk2 (T' + 1) hRd c.1.1.2))
+    A'R B'R Pd'R Pp'R Pj'R Pr'R PdFR PdTR okR Bad yFR nFR yTR nTR yPR nPR ePR zPR wPR yRR nRR ku0 ku1 ku2 kuN dc0R dc1R dc2R dcNR dE0R d00R d10R dE1R d01R d11R dE2R d02R d12R dENR d0NR d1NR DoneR hReg
+    w (decL w s) (efP P (decL w s)) (T' + 1) K (hkL xs k w (T' + 1) s hs c.1.1.1) (pcok xs xsim k2 ku0 ku1 ku2 kuN w s P sP hk2 (T' + 1) hRd c.1.1.2))
 
 end Found.Pnp1000
 

@@ -40,7 +40,7 @@ def UPre (w T t : Nat) (x : Nat -> List Bool) : Prop :=
     x 14 = [] /\ (forall m, m < 5 -> x (cs20 m) = []) /\ x 13 = trs t /\ x 19 = trs T /\ x 0 = []
 
 structure RegBodyAt (q : List IIns) (P0 o kL kP f Z O0 F T1 eF eT X : Nat)
-    (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done : Nat) :
+    (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done : Nat) :
     Prop where
   c6 : ClrAt q P0 6 (P0 + 1)
   c17 : ClrAt q (P0 + 1) 17 (P0 + 2)
@@ -48,7 +48,7 @@ structure RegBodyAt (q : List IIns) (P0 o kL kP f Z O0 F T1 eF eT X : Nat)
   dp : DupAt q (P0 + 3) 19 18 0
   lo : o = P0 + 10
   bd : BodyAt q (o + 1) kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad
-    yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR
+    yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N
   lp : RecLoop q o 18 Done (ok + 15)
   ps : inthI q Done = some (.base (.push 13 true))
 
@@ -60,11 +60,11 @@ theorem fresh_hi (r : Nat) (h : 24 < r) : Fresh cs20 r 5 := fun m hm => ne_beq r
 
 section
 variable (xs xsim : List (List Bool)) (q : List IIns) (P0 o kL kP f Z O0 F T1 eF eT X : Nat)
-  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done : Nat)
+  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done : Nat)
   (h : RegBodyAt q P0 o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad
-    yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done)
+    yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done)
   (w : Nat) (lg : Nat -> Ev) (ef : Nat -> Eff) (T : Nat)
-  (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku w lg ef T)
+  (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku0 ku1 ku2 kuN w lg ef T)
 
 include h in
 theorem reg_setup (t : Nat) (x : Nat -> List Bool) (hU : UPre w T t x) :
@@ -138,18 +138,18 @@ theorem reg_acc (t : Nat) (x : Nat -> List Bool) (hU : UPre w T t x)
     Exists fun N => Exists fun y => IRuns xs q N P0 x (Done + 1) y /\ UPre w T (t + 1) y /\
       forall r, 24 < r -> y r = x r := by
   obtain ⟨N1, y1, R1, u1, s1, k1, b19, b0, kh⟩ := reg_setup xs q P0 o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr
-    A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done h w T t x hU
+    A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done h w T t x hU
   obtain ⟨N2, y2, R2, u2, _, ⟨c19, c0, ch⟩⟩ := upass_acc xs xsim q o Done kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr
-    A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR h.bd h.lp w lg ef T t
+    A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N h.bd h.lp w lg ef T t
     (fun _ => []) hkL hP (FmR T y1) (fmR_keep T y1) y1 u1 s1 ⟨b19, b0, fun _ _ => rfl⟩ k1 hf
   have R3 := irun1_push xs q Done 13 true h.ps y2
   obtain ⟨_, a1, a2, a3, a4, a5, a7, a8, a11, a12, a14, az, a13⟩ := u2
-  have ku : forall r, Nat.beq r 13 = false -> forall v, y2 r = v -> upd y2 13 (true :: y2 13) r = v :=
+  have kuh : forall r, Nat.beq r 13 = false -> forall v, y2 r = v -> upd y2 13 (true :: y2 13) r = v :=
     fun r hr v hv => by rw [upd_other y2 13 r _ hr]; exact hv
   refine ⟨_, _, iruns_seq xs q _ 1 P0 Done (Done + 1) x y2 _ (iruns_seq xs q N1 N2 P0 o Done x y1 y2 R1 R2) R3,
-    ⟨ku 1 rfl _ a1, ku 2 rfl _ a2, ku 3 rfl _ a3, ku 4 rfl _ a4, ku 5 rfl _ a5, ku 7 rfl _ a7, ku 8 rfl _ a8,
-      ku 11 rfl _ a11, ku 12 rfl _ a12, ku 14 rfl _ a14, fun m hm => ?_, ?_, ku 19 rfl _ c19, ku 0 rfl _ c0⟩, ?_⟩
-  · exact ku (cs20 m) (Found.Pnp831.beq_symm _ _ (f20 13 rfl 5 m hm)) _ (az m hm)
+    ⟨kuh 1 rfl _ a1, kuh 2 rfl _ a2, kuh 3 rfl _ a3, kuh 4 rfl _ a4, kuh 5 rfl _ a5, kuh 7 rfl _ a7, kuh 8 rfl _ a8,
+      kuh 11 rfl _ a11, kuh 12 rfl _ a12, kuh 14 rfl _ a14, fun m hm => ?_, ?_, kuh 19 rfl _ c19, kuh 0 rfl _ c0⟩, ?_⟩
+  · exact kuh (cs20 m) (Found.Pnp831.beq_symm _ _ (f20 13 rfl 5 m hm)) _ (az m hm)
   · rw [upd_same, a13]; rfl
   · intro r hr
     have ne : Nat.beq r 13 = false := ne_beq r 13 (fun e => by
@@ -163,9 +163,9 @@ theorem reg_rej (t : Nat) (x : Nat -> List Bool) (hU : UPre w T t x)
     (hf : (passE xsim (fun _ => []) lg ef t T).2 = false) :
     Exists fun N => Exists fun y => IRuns xs q N P0 x bad y := by
   obtain ⟨N1, y1, R1, u1, s1, k1, b19, b0, _⟩ := reg_setup xs q P0 o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr
-    A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done h w T t x hU
+    A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done h w T t x hU
   obtain ⟨N2, y2, R2⟩ := upass_rej xs xsim q o Done kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr
-    A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR h.bd h.lp w lg ef T t
+    A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N h.bd h.lp w lg ef T t
     (fun _ => []) hkL hP (FmR T y1) (fmR_keep T y1) y1 u1 s1 ⟨b19, b0, fun _ _ => rfl⟩ k1 hf
   exact ⟨_, y2, iruns_seq xs q N1 N2 P0 o bad x y1 y2 R1 R2⟩
 

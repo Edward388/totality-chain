@@ -152,15 +152,15 @@ theorem b_proj (hC : AlgClosed K (projC K n P Alg)) (hD : DiagAx K (projC K n P 
     have hf : AlgOp K (projC K n P Alg) (fun v => Lpow (projC K n P Alg) a (epsP K n (Lpow (projC K n P Alg) a v))) :=
       algOp_comp K _ hC _ _ (algOp_comp K _ hC _ _ (algOp_Lpow K _ hC hD hL a) hE) (algOp_Lpow K _ hC hD hL a)
     obtain ⟨κ, hκ, eκ⟩ := hf
-    refine ⟨κ, hκ, fun v hv k => ?_⟩
-    rw [hsub, eκ]
+    refine ⟨κ, hκ, fun v hv k hk => ?_⟩
+    rw [hsub, eκ _ k hk]
     rw [he] at hv hr
     exact unit_val K n P Alg a r hr v hv k
   | inr ho =>
     obtain ⟨κ, hκ, eκ⟩ := hD
-    refine ⟨κ, hκ, fun v hv k => ?_⟩
+    refine ⟨κ, hκ, fun v hv k hk => ?_⟩
     have hz : ∀ k, v k = K.zero := fun k => hv k (fun e => two_ne k a (e.trans ho))
-    rw [eκ, lpow_zero K n P Alg v hz, hz]
+    rw [eκ _ k hk, lpow_zero K n P Alg v hz, hz]
 
 end
 

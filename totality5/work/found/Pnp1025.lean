@@ -3,20 +3,22 @@
   the time count (viii): at each exit of the kind branch one INC (at most 9 + 6 ones of the
   position register, Pnp819) and the push, pop or read step (Pnp1021, Pnp1022, Pnp1024) run; a jump
   takes one step; so the dispatch of Pnp922 takes at most
-  9 + 6 ones (x i) + costF (flds ins) + cRE S0 S0 d0 + 2 steps when the register field of ins
+  9 + 6 ones (x i) + costF (flds ins) + cRE S0 S0 d0 + 5 steps when the register field of ins
   and the spare registers are at most S0).
 
   eF: the register field of an instruction. inc_oneB: one INC with its cost. cRE_mono: the test
-  bound grows with the field. fin, one_le: the sums. effkind_runB: effkind_run with the bound.
-    * eF; inc_oneB, cRE_mono, e7, fin, one_le, effkind_runB.
+  bound grows with the field. fin, fin5, one_le: the sums. effkind_runB: effkind_run with the bound.
+    * eF; inc_oneB, cRE_mono, e7, fin, fin5, one_le, effkind_runB.
   Written with ASCII forms only. CIC dependence: none.
 -/
 import found.Pnp922
+import found.Pnp1107
 import found.Pnp1024
 
 namespace Found.Pnp1025
 
 
+open Found.Pnp1103 (dsel)
 open Found.Pnp20 (selR)
 open Found.Pnp774 (IIns inthI binV strAt)
 open Found.Pnp786 (tl)
@@ -65,25 +67,31 @@ theorem cRE_mono (S0 e e' d : Nat) (h : e <= e') : cRE S0 e d <= cRE S0 e' d := 
 theorem e7 (N1 c A B : Nat) : N1 + (c + A + B) = N1 + A + c + B := by lib_nat
 
 theorem fin (N1 N2 o o' c c' r r' : Nat) (h1 : N1 + 6 * o' <= 9 + 6 * o) (h2 : N2 <= c + 6 * o' + (r + 2))
-    (hc : c <= c') (hr : r <= r') : N1 + N2 <= 9 + 6 * o + c' + (r' + 2) := by
+    (hc : c <= c') (hr : r <= r') : N1 + N2 <= 9 + 6 * o + c' + (r' + 5) := by
   refine Nat.le_trans (Nat.add_le_add_left h2 N1) ?_
   rw [e7]
-  exact Nat.add_le_add (Nat.add_le_add h1 hc) (Nat.add_le_add_right hr 2)
+  exact Nat.add_le_add (Nat.add_le_add h1 hc) (Nat.add_le_add hr (Nat.le_of_ble_eq_true rfl))
+
+theorem fin5 (N1 N2 o o' c c' r r' : Nat) (h1 : N1 + 6 * o' <= 9 + 6 * o) (h2 : N2 <= c + 6 * o' + (r + 5))
+    (hc : c <= c') (hr : r <= r') : N1 + N2 <= 9 + 6 * o + c' + (r' + 5) := by
+  refine Nat.le_trans (Nat.add_le_add_left h2 N1) ?_
+  rw [e7]
+  exact Nat.add_le_add (Nat.add_le_add h1 hc) (Nat.add_le_add_right hr 5)
 
 theorem one_le (a b c : Nat) : 1 <= 9 + a + b + c :=
   Nat.le_trans (Nat.le_add_right 1 8) (Nat.le_trans (Nat.le_add_right 9 a)
     (Nat.le_trans (Nat.le_add_right _ b) (Nat.le_add_right _ c)))
 
 theorem effkind_runB (xs : List (List Bool)) (q : List IIns) (k i t : Nat) (cs : Nat -> Nat)
-    (R tmp tm s1 s2 S O Pp Pj Pr PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR : Nat)
-    (h : EffKindAt q k i t cs R tmp tm s1 s2 S O Pp Pj Pr PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR)
+    (R tmp tm s1 s2 S O Pp Pj Pr PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N : Nat)
+    (h : EffKindAt q k i t cs R tmp tm s1 s2 S O Pp Pj Pr PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N)
     (P : PR i t cs R tmp tm s1 s2 S O) (P5 : PR5 i t cs R tmp tm s1 s2 S O) (ins : IIns) (cd rest s : List Bool)
     (ov : Option Bool) (d0 : Nat)
     (hk : nthS xs k = some ((cd ++ true :: hdrB ins) ++ unAs (flds ins) rest)) (x : Nat -> List Bool)
     (hx : binV (x i) = cd.length + (hdrB ins).length) (ht : x t = []) (hz : forall m, m < 5 -> x (cs m) = [])
     (hR : x R = trs d0) (htp : x tmp = []) (hm : x tm = []) (hS : x S = s) (hO : x O = encOut ov) (S0 : Nat)
     (he : eF ins <= S0) (h1' : (x s1).length <= S0) (h2' : (x s2).length <= S0) :
-    Exists fun N => Exists fun y => N <= 9 + 6 * ones (x i) + costF (flds ins) + (cRE S0 S0 d0 + 2) /\ IRuns xs q N (tagX Pp Pj Pr PdF PdT ins) x (resX xs ku ok bad ov s d0 ins) y /\
+    Exists fun N => Exists fun y => N <= 9 + 6 * ones (x i) + costF (flds ins) + (cRE S0 S0 d0 + 5) /\ IRuns xs q N (tagX Pp Pj Pr PdF PdT ins) x (resX xs ku0 ku1 ku2 kuN ok bad ov s d0 ins) y /\
       y S = effStep d0 s (effOf (some ins)) /\ y R = trs d0 /\
       forall r, KeepW i t cs tmp tm s1 s2 S O r -> Nat.beq r R = false -> y r = x r := by
   have hl : (cd ++ true :: hdrB ins).length = binV (x i) + 1 := by
@@ -201,13 +209,13 @@ theorem effkind_runB (xs : List (List Bool)) (q : List IIns) (k i t : Nat) (cs :
     | true =>
       have ed : e = d0 := Nat.eq_of_beq_eq_true eb
       have hd0 : d0 <= S0 := by rw [← ed]; exact he
-      obtain ⟨N2, y, bN2, R2, yS, _, yR, _, _, _, yk⟩ := Found.Pnp1024.rdstep_yesB xs q (Pr + 7) k i t cs R tmp tm s1 s2 yR nR ku S O eR zR wR ok bad
+      obtain ⟨N2, y, bN2, R2, yS, _, yR, _, _, _, yk⟩ := Found.Pnp1107.rdstep3_yesB xs q (Pr + 7) k i t cs R tmp tm s1 s2 yR nR S O ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N ok bad
         h.sR P5 [kf, e, a2, a3, a4] rfl d0 ed _ rest s ov hk y1 (hpre y1 i1) t1 z5 yR0 ytp ytm yS0 yO0 S0 hd0
         (by rw [tr y1 k1 s1 (beq_symm _ _ P.I.i1) (beq_symm _ _ P.I.t1)]; exact h1')
           (by rw [tr y1 k1 s2 (beq_symm _ _ P.I.i2) (beq_symm _ _ P.I.t2)]; exact h2')
-      refine ⟨N1 + N2, y, fin _ _ _ _ _ _ _ _ bN1 bN2 (Nat.le_refl _) (cRE_mono S0 _ _ d0 hd0), ?_, by rw [yS]; rfl, yR, ?_⟩
+      refine ⟨N1 + N2, y, fin5 _ _ _ _ _ _ _ _ bN1 bN2 (Nat.le_refl _) (cRE_mono S0 _ _ d0 hd0), ?_, by rw [yS]; rfl, yR, ?_⟩
       · show IRuns xs q _ Pr x (match Nat.beq e d0 with
-          | true => chkV ok bad ov (strAt xs ku (binV s))
+          | true => chkV ok bad ov (strAt xs (dsel ku0 ku1 ku2 kuN kf) (binV s))
           | false => ok) y
         rw [eb]; exact iruns_seq xs q N1 N2 Pr (Pr + 7) _ x y1 y R1 R2
       · intro r' W rR
@@ -216,13 +224,13 @@ theorem effkind_runB (xs : List (List Bool)) (q : List IIns) (k i t : Nat) (cs :
         exact k1 r' ri rt
     | false =>
       have ne : e = d0 -> False := fun he => by rw [he, Found.Pnp10.beq_refl] at eb; cases eb
-      obtain ⟨N2, y, bN2, R2, yS, yR, _, _, _, yk⟩ := Found.Pnp1024.rdstep_noB xs q (Pr + 7) k i t cs R tmp tm s1 s2 yR nR ku S O eR zR wR ok bad
+      obtain ⟨N2, y, bN2, R2, yS, yR, _, _, _, yk⟩ := Found.Pnp1107.rdstep3_noB xs q (Pr + 7) k i t cs R tmp tm s1 s2 yR nR S O ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N ok bad
         h.sR P5 [kf, e, a2, a3, a4] rfl d0 ne _ rest s hk y1 (hpre y1 i1) t1 z5 yR0 ytp ytm yS0 S0 he
         (by rw [tr y1 k1 s1 (beq_symm _ _ P.I.i1) (beq_symm _ _ P.I.t1)]; exact h1')
           (by rw [tr y1 k1 s2 (beq_symm _ _ P.I.i2) (beq_symm _ _ P.I.t2)]; exact h2')
       refine ⟨N1 + N2, y, fin _ _ _ _ _ _ _ _ bN1 bN2 (Nat.le_refl _) (cRE_mono S0 _ _ d0 he), ?_, by rw [yS]; rfl, yR, ?_⟩
       · show IRuns xs q _ Pr x (match Nat.beq e d0 with
-          | true => chkV ok bad ov (strAt xs ku (binV s))
+          | true => chkV ok bad ov (strAt xs (dsel ku0 ku1 ku2 kuN kf) (binV s))
           | false => ok) y
         rw [eb]; exact iruns_seq xs q N1 N2 Pr (Pr + 7) _ x y1 y R1 R2
       · intro r' W rR
@@ -236,5 +244,6 @@ end Found.Pnp1025
 #print axioms Found.Pnp1025.cRE_mono
 #print axioms Found.Pnp1025.e7
 #print axioms Found.Pnp1025.fin
+#print axioms Found.Pnp1025.fin5
 #print axioms Found.Pnp1025.one_le
 #print axioms Found.Pnp1025.effkind_runB

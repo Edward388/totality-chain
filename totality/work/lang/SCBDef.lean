@@ -9,12 +9,14 @@
       AlgClosed   algebraic Künneth matrices are closed under sums and composition κ' P κ (S4h)
       DiagAx      the diagonal is algebraic and acts as the identity (S4e/S4h)
       LAx         the Lefschetz operator is the action of an algebraic correspondence (graph of ∪[H], S4f)
-  The operators acting like an algebraic correspondence (AlgOp) contain the identity and L and are closed under
+  Coordinates are compared below n only (k < n): a vector v : ℕ → R carries arbitrary values past the basis,
+  which no action can reproduce, so the identities are asked on the basis indices (act_ext_lt: the action only
+  reads the coordinates below n). The operators acting like an algebraic correspondence (AlgOp) contain the identity and L and are closed under
   sums and composition (algOp_id, algOp_L, algOp_add, algOp_comp), so every L^s is algebraic (algOp_Lpow).
       LefB C : ∀ i ≤ d, some algebraic correspondence inverts L^(d−i) on H^i                     (B(X))
   and the case i = d holds through the diagonal (lefB_top).
     CorrData, addM, AlgClosed, DiagAx, LAx, AlgOp, Lpow, LefB,
-    act_ext, act_add, algOp_ext, algOp_id, algOp_L, algOp_add, algOp_comp, algOp_Lpow, sub_self', lefB_top
+    act_ext, sum_ext_lt, act_ext_lt, act_add, algOp_ext, algOp_id, algOp_L, algOp_add, algOp_comp, algOp_Lpow, sub_self', lefB_top
   Lean 4 core plus lang/SCKun; proofs by hand, no axioms.
 -/
 import lang.SCKun
@@ -43,14 +45,14 @@ def AlgClosed (C : CorrData R) : Prop :=
   (∀ A B, C.Alg A → C.Alg B → C.Alg (addM K A B)) ∧ (∀ A B, C.Alg A → C.Alg B → C.Alg (mm K C.n (mm K C.n A C.P) B))
 
 /-- the diagonal is algebraic and acts as the identity. -/
-def DiagAx (C : CorrData R) : Prop := Exists fun κ => C.Alg κ ∧ ∀ v k, act K C.n C.P κ v k = v k
+def DiagAx (C : CorrData R) : Prop := Exists fun κ => C.Alg κ ∧ ∀ v k, k < C.n → act K C.n C.P κ v k = v k
 
 /-- L is the action of an algebraic correspondence. -/
-def LAx (C : CorrData R) : Prop := Exists fun κ => C.Alg κ ∧ ∀ v k, act K C.n C.P κ v k = C.L v k
+def LAx (C : CorrData R) : Prop := Exists fun κ => C.Alg κ ∧ ∀ v k, k < C.n → act K C.n C.P κ v k = C.L v k
 
 /-- f acts like an algebraic correspondence. -/
 def AlgOp (C : CorrData R) (f : (Nat → R) → Nat → R) : Prop :=
-  Exists fun κ => C.Alg κ ∧ ∀ v k, act K C.n C.P κ v k = f v k
+  Exists fun κ => C.Alg κ ∧ ∀ v k, k < C.n → act K C.n C.P κ v k = f v k
 
 /-- L^s. -/
 def Lpow (C : CorrData R) : Nat → (Nat → R) → Nat → R
@@ -59,13 +61,27 @@ def Lpow (C : CorrData R) : Nat → (Nat → R) → Nat → R
 
 /-- **the standard conjecture B(X)**: for i ≤ d some algebraic correspondence inverts L^(d−i) on H^i. -/
 def LefB (C : CorrData R) : Prop :=
-  ∀ i, i ≤ C.d → Exists fun κ => C.Alg κ ∧ ∀ v, C.Deg i v → ∀ k, act K C.n C.P κ (Lpow C (C.d - i) v) k = v k
+  ∀ i, i ≤ C.d → Exists fun κ => C.Alg κ ∧ ∀ v, C.Deg i v → ∀ k, k < C.n → act K C.n C.P κ (Lpow C (C.d - i) v) k = v k
 
 theorem act_ext (n : Nat) (P κ : Nat → Nat → R) (v w : Nat → R) (h : ∀ k, v k = w k) (k : Nat) :
     act K n P κ v k = act K n P κ w k := by
   show vm K n (vm K n v P) κ k = vm K n (vm K n w P) κ k
   have e : ∀ l, vm K n v P l = vm K n w P l := fun l =>
     sum_ext K _ _ (fun j => by show K.mul (v j) (P j l) = K.mul (w j) (P j l); rw [h j]) (rng n)
+  exact sum_ext K _ _ (fun l => by show K.mul (vm K n v P l) (κ l k) = K.mul (vm K n w P l) (κ l k); rw [e l]) (rng n)
+
+theorem sum_ext_lt (f g : Nat → R) : ∀ n, (∀ i, i < n → f i = g i) → sum K f (rng n) = sum K g (rng n)
+  | 0, _ => rfl
+  | n + 1, h => by
+    rw [sum_rng_succ, sum_rng_succ, sum_ext_lt f g n (fun i hi => h i (Nat.lt_succ_of_lt hi)), h n (Nat.lt_succ_self n)]
+
+/-- **the action only reads the coordinates below n.** -/
+theorem act_ext_lt (n : Nat) (P κ : Nat → Nat → R) (v w : Nat → R) (h : ∀ j, j < n → v j = w j) (k : Nat) :
+    act K n P κ v k = act K n P κ w k := by
+  show vm K n (vm K n v P) κ k = vm K n (vm K n w P) κ k
+  have e : ∀ l, vm K n v P l = vm K n w P l := fun l =>
+    sum_ext_lt K (fun j => K.mul (v j) (P j l)) (fun j => K.mul (w j) (P j l)) n
+      (fun j hj => by show K.mul (v j) (P j l) = K.mul (w j) (P j l); rw [h j hj])
   exact sum_ext K _ _ (fun l => by show K.mul (vm K n v P l) (κ l k) = K.mul (vm K n w P l) (κ l k); rw [e l]) (rng n)
 
 theorem act_add (n : Nat) (P A B : Nat → Nat → R) (v : Nat → R) (k : Nat) :
@@ -75,10 +91,10 @@ theorem act_add (n : Nat) (P A B : Nat → Nat → R) (v : Nat → R) (k : Nat) 
   rw [← sum_add]
   exact sum_ext K _ _ (fun l => K.distrib _ _ _) (rng n)
 
-theorem algOp_ext (C : CorrData R) (f g : (Nat → R) → Nat → R) (h : ∀ v k, f v k = g v k) (hf : AlgOp K C f) :
-    AlgOp K C g := by
+theorem algOp_ext (C : CorrData R) (f g : (Nat → R) → Nat → R) (h : ∀ v k, k < C.n → f v k = g v k)
+    (hf : AlgOp K C f) : AlgOp K C g := by
   obtain ⟨κ, hκ, e⟩ := hf
-  exact ⟨κ, hκ, fun v k => (e v k).trans (h v k)⟩
+  exact ⟨κ, hκ, fun v k hk => (e v k hk).trans (h v k hk)⟩
 
 theorem algOp_id (C : CorrData R) (hD : DiagAx K C) : AlgOp K C (fun v => v) := hD
 
@@ -88,18 +104,18 @@ theorem algOp_add (C : CorrData R) (hC : AlgClosed K C) (f g : (Nat → R) → N
     AlgOp K C (fun v k => K.add (f v k) (g v k)) := by
   obtain ⟨A, hA, eA⟩ := hf
   obtain ⟨B, hB, eB⟩ := hg
-  refine ⟨addM K A B, hC.1 A B hA hB, fun v k => ?_⟩
-  rw [act_add, eA, eB]
+  refine ⟨addM K A B, hC.1 A B hA hB, fun v k hk => ?_⟩
+  rw [act_add, eA v k hk, eB v k hk]
 
-/-- **composition**: if f and g act like algebraic correspondences, so does g ∘ f (needs that g only depends on
-  the values of its argument, which holds for the actions). -/
+/-- **composition**: if f and g act like algebraic correspondences, so does g ∘ f (the action of B only reads
+  the coordinates below n, act_ext_lt). -/
 theorem algOp_comp (C : CorrData R) (hC : AlgClosed K C) (f g : (Nat → R) → Nat → R) (hf : AlgOp K C f) (hg : AlgOp K C g) :
     AlgOp K C (fun v => g (f v)) := by
   obtain ⟨A, hA, eA⟩ := hf
   obtain ⟨B, hB, eB⟩ := hg
-  refine ⟨mm K C.n (mm K C.n A C.P) B, hC.2 A B hA hB, fun v k => ?_⟩
+  refine ⟨mm K C.n (mm K C.n A C.P) B, hC.2 A B hA hB, fun v k hk => ?_⟩
   rw [act_comp]
-  exact (act_ext K C.n C.P B _ _ (eA v) k).trans (eB (f v) k)
+  exact (act_ext_lt K C.n C.P B _ _ (eA v) k).trans (eB (f v) k hk)
 
 /-- **every power of L is algebraic.** -/
 theorem algOp_Lpow (C : CorrData R) (hC : AlgClosed K C) (hD : DiagAx K C) (hL : LAx K C) :
@@ -113,11 +129,11 @@ theorem sub_self' : ∀ n : Nat, n - n = 0
 
 /-- **B in the middle degree i = d**: L^0 = id is inverted by the diagonal. -/
 theorem lefB_top (C : CorrData R) (hD : DiagAx K C) :
-    Exists fun κ => C.Alg κ ∧ ∀ v, C.Deg C.d v → ∀ k, act K C.n C.P κ (Lpow C (C.d - C.d) v) k = v k := by
+    Exists fun κ => C.Alg κ ∧ ∀ v, C.Deg C.d v → ∀ k, k < C.n → act K C.n C.P κ (Lpow C (C.d - C.d) v) k = v k := by
   obtain ⟨κ, hκ, e⟩ := hD
-  refine ⟨κ, hκ, fun v _ k => ?_⟩
+  refine ⟨κ, hκ, fun v _ k hk => ?_⟩
   rw [sub_self' C.d]
-  exact e v k
+  exact e v k hk
 
 end
 
@@ -132,6 +148,8 @@ end SCBDef
 #print axioms SCBDef.Lpow
 #print axioms SCBDef.LefB
 #print axioms SCBDef.act_ext
+#print axioms SCBDef.sum_ext_lt
+#print axioms SCBDef.act_ext_lt
 #print axioms SCBDef.act_add
 #print axioms SCBDef.algOp_ext
 #print axioms SCBDef.algOp_id

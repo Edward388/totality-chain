@@ -5,7 +5,7 @@
 
   EffKindAt places the cases at the exits. resX gives the exit reached: ok for a push or a jump,
   for a pop of e the pop check exit chkL when e = d0 and ok otherwise, for a read with index e the
-  read check exit chkV (on string ku) when e = d0 and ok otherwise. From the exit of the kind of
+  read check exit chkV (on string dsel ku0 ku1 ku2 kuN kf, kf the string number of the read, Pnp1107) when e = d0 and ok otherwise. From the exit of the kind of
   ins, with the position on the last header bit, the run reaches resX with
   S = effStep d0 s (effOf (some ins)), R kept and every register outside the work registers kept
   (effkind_run).
@@ -13,11 +13,13 @@
   Written with ASCII forms only. CIC dependence: none.
 -/
 import found.Pnp921
+import found.Pnp1107
 import found.Pnp877
 import found.Pnp913
 
 namespace Found.Pnp922
 
+open Found.Pnp1103 (dsel)
 open Found.Pnp20 (selR)
 open Found.Pnp774 (IIns inthI binV strAt)
 open Found.Pnp786 (tl)
@@ -37,10 +39,10 @@ open Found.Pnp895 (chkL)
 open Found.Pnp897 (chkV)
 open Found.Pnp918 (PushStepAt pushstep_run)
 open Found.Pnp919 (PopStepAt PR popstep_yes popstep_no)
-open Found.Pnp921 (RdStepAt PR5 rdstep_yes rdstep_no)
+open Found.Pnp921 (PR5)
 
 structure EffKindAt (q : List IIns) (k i t : Nat) (cs : Nat -> Nat) (R tmp tm s1 s2 S O Pp Pj Pr PdF PdT ok bad : Nat)
-    (yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR : Nat) : Prop where
+    (yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N : Nat) : Prop where
   iF : IIncChain q PdF i t 1
   sF : PushStepAt q (PdF + 7) k i t (cs 0) R tmp tm s1 s2 yF nF S ok false
   iT : IIncChain q PdT i t 1
@@ -49,16 +51,16 @@ structure EffKindAt (q : List IIns) (k i t : Nat) (cs : Nat -> Nat) (R tmp tm s1
   sP : PopStepAt q (Pp + 7) k i t cs R tmp tm s1 s2 yP nP S O eP zP wP ok bad
   jJ : inthI q Pj = some (.base (.jmp ok))
   iR : IIncChain q Pr i t 1
-  sR : RdStepAt q (Pr + 7) k i t cs R tmp tm s1 s2 yR nR ku S O eR zR wR ok bad
+  sR : Found.Pnp1107.RdStep3At q (Pr + 7) k i t cs R tmp tm s1 s2 yR nR S O ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N ok bad
 
-def resX (xs : List (List Bool)) (ku ok bad : Nat) (ov : Option Bool) (s : List Bool) (d0 : Nat) : IIns -> Nat
+def resX (xs : List (List Bool)) (ku0 ku1 ku2 kuN ok bad : Nat) (ov : Option Bool) (s : List Bool) (d0 : Nat) : IIns -> Nat
   | .base (.push _ _) => ok
   | .base (.pop e _ _ _) => match Nat.beq e d0 with
     | true => chkL ok bad ov s
     | false => ok
   | .base (.jmp _) => ok
-  | .rdx _ e _ _ _ => match Nat.beq e d0 with
-    | true => chkV ok bad ov (strAt xs ku (binV s))
+  | .rdx kf e _ _ _ => match Nat.beq e d0 with
+    | true => chkV ok bad ov (strAt xs (dsel ku0 ku1 ku2 kuN kf) (binV s))
     | false => ok
 
 /-- r is none of the work registers of the pass step. -/
@@ -70,14 +72,14 @@ theorem fresh_dn (cs : Nat -> Nat) (r n : Nat) (h : Fresh cs r 5) (hn : n <= 5) 
   fun m hm => h m (Nat.lt_of_lt_of_le hm hn)
 
 theorem effkind_run (xs : List (List Bool)) (q : List IIns) (k i t : Nat) (cs : Nat -> Nat)
-    (R tmp tm s1 s2 S O Pp Pj Pr PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR : Nat)
-    (h : EffKindAt q k i t cs R tmp tm s1 s2 S O Pp Pj Pr PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR)
+    (R tmp tm s1 s2 S O Pp Pj Pr PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N : Nat)
+    (h : EffKindAt q k i t cs R tmp tm s1 s2 S O Pp Pj Pr PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N)
     (P : PR i t cs R tmp tm s1 s2 S O) (P5 : PR5 i t cs R tmp tm s1 s2 S O) (ins : IIns) (cd rest s : List Bool)
     (ov : Option Bool) (d0 : Nat)
     (hk : nthS xs k = some ((cd ++ true :: hdrB ins) ++ unAs (flds ins) rest)) (x : Nat -> List Bool)
     (hx : binV (x i) = cd.length + (hdrB ins).length) (ht : x t = []) (hz : forall m, m < 5 -> x (cs m) = [])
     (hR : x R = trs d0) (htp : x tmp = []) (hm : x tm = []) (hS : x S = s) (hO : x O = encOut ov) :
-    Exists fun N => Exists fun y => IRuns xs q N (tagX Pp Pj Pr PdF PdT ins) x (resX xs ku ok bad ov s d0 ins) y /\
+    Exists fun N => Exists fun y => IRuns xs q N (tagX Pp Pj Pr PdF PdT ins) x (resX xs ku0 ku1 ku2 kuN ok bad ov s d0 ins) y /\
       y S = effStep d0 s (effOf (some ins)) /\ y R = trs d0 /\
       forall r, KeepW i t cs tmp tm s1 s2 S O r -> Nat.beq r R = false -> y r = x r := by
   have hl : (cd ++ true :: hdrB ins).length = binV (x i) + 1 := by
@@ -185,11 +187,13 @@ theorem effkind_run (xs : List (List Bool)) (q : List IIns) (k i t : Nat) (cs : 
     cases eb : Nat.beq e d0 with
     | true =>
       have ed : e = d0 := Nat.eq_of_beq_eq_true eb
-      obtain ⟨N2, y, R2, yS, _, yR, _, _, _, yk⟩ := rdstep_yes xs q (Pr + 7) k i t cs R tmp tm s1 s2 yR nR ku S O eR zR wR ok bad
+      obtain ⟨N2, y, _, R2, yS, _, yR, _, _, _, yk⟩ := Found.Pnp1107.rdstep3_yesB xs q (Pr + 7) k i t cs R tmp tm s1 s2 yR nR S O ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N ok bad
         h.sR P5 [kf, e, a2, a3, a4] rfl d0 ed _ rest s ov hk y1 (hpre y1 i1) t1 z5 yR0 ytp ytm yS0 yO0
+        (d0 + ((y1 s1).length + (y1 s2).length)) (Nat.le_add_right _ _)
+        (Nat.le_trans (Nat.le_add_right _ _) (Nat.le_add_left _ _)) (Nat.le_trans (Nat.le_add_left _ _) (Nat.le_add_left _ _))
       refine ⟨N1 + N2, y, ?_, by rw [yS]; rfl, yR, ?_⟩
       · show IRuns xs q _ Pr x (match Nat.beq e d0 with
-          | true => chkV ok bad ov (strAt xs ku (binV s))
+          | true => chkV ok bad ov (strAt xs (dsel ku0 ku1 ku2 kuN kf) (binV s))
           | false => ok) y
         rw [eb]; exact iruns_seq xs q N1 N2 Pr (Pr + 7) _ x y1 y R1 R2
       · intro r' W rR
@@ -198,11 +202,13 @@ theorem effkind_run (xs : List (List Bool)) (q : List IIns) (k i t : Nat) (cs : 
         exact k1 r' ri rt
     | false =>
       have ne : e = d0 -> False := fun he => by rw [he, Found.Pnp10.beq_refl] at eb; cases eb
-      obtain ⟨N2, y, R2, yS, yR, _, _, _, yk⟩ := rdstep_no xs q (Pr + 7) k i t cs R tmp tm s1 s2 yR nR ku S O eR zR wR ok bad
+      obtain ⟨N2, y, _, R2, yS, yR, _, _, _, yk⟩ := Found.Pnp1107.rdstep3_noB xs q (Pr + 7) k i t cs R tmp tm s1 s2 yR nR S O ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N ok bad
         h.sR P5 [kf, e, a2, a3, a4] rfl d0 ne _ rest s hk y1 (hpre y1 i1) t1 z5 yR0 ytp ytm yS0
+        (e + ((y1 s1).length + (y1 s2).length)) (Nat.le_add_right _ _)
+        (Nat.le_trans (Nat.le_add_right _ _) (Nat.le_add_left _ _)) (Nat.le_trans (Nat.le_add_left _ _) (Nat.le_add_left _ _))
       refine ⟨N1 + N2, y, ?_, by rw [yS]; rfl, yR, ?_⟩
       · show IRuns xs q _ Pr x (match Nat.beq e d0 with
-          | true => chkV ok bad ov (strAt xs ku (binV s))
+          | true => chkV ok bad ov (strAt xs (dsel ku0 ku1 ku2 kuN kf) (binV s))
           | false => ok) y
         rw [eb]; exact iruns_seq xs q N1 N2 Pr (Pr + 7) _ x y1 y R1 R2
       · intro r' W rR

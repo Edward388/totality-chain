@@ -8,7 +8,8 @@
       (v ⊗ w) · (A ⊗ B) = (v · A) ⊗ (w · B)                                                     (vm_tensor)
       act (P_X ⊗ P_Y) (κ_X ⊗ κ_Y) (v ⊗ w) = act P_X κ_X v ⊗ act P_Y κ_Y w                      (act_tensor)
   and for Künneth matrices κ_L, κ_Δ of L and the diagonal on each factor, κ_L ⊗ κ_Δ + κ_Δ ⊗ κ_L acts on v ⊗ w as
-  L v ⊗ w + v ⊗ L w, the Lefschetz operator of the product polarization (act_lsum). Signs follow the convention of
+  L v ⊗ w + v ⊗ L w, the Lefschetz operator of the product polarization (act_lsum; the factor identities are
+  asked below n_X and m + 1, and the conclusion holds at basis indices of the product). Signs follow the convention of
   lang/SCKun (standard bases, even-degree pairing).
     step, dec, beq_self, beq_lt, dec_inner, dec_base, dec_pair, sum_inner, sum_pair, tv, km, mul4,
     vm_tensor, act_tensor, act_lsum
@@ -121,16 +122,17 @@ theorem act_tensor (nX m : Nat) (PX PY κX κY : Nat → Nat → R) (v w : Nat �
 
 /-- **the Lefschetz operator of the product**: κ_L ⊗ κ_Δ + κ_Δ ⊗ κ_L acts as L v ⊗ w + v ⊗ L w. -/
 theorem act_lsum (nX m : Nat) (PX PY κL1 κD1 κD2 κL2 : Nat → Nat → R) (L1 L2 : (Nat → R) → Nat → R)
-    (hL1 : ∀ v k, act K nX PX κL1 v k = L1 v k) (hD1 : ∀ v k, act K nX PX κD1 v k = v k)
-    (hD2 : ∀ w k, act K (m + 1) PY κD2 w k = w k) (hL2 : ∀ w k, act K (m + 1) PY κL2 w k = L2 w k)
-    (v w : Nat → R) (k : Nat) :
+    (hL1 : ∀ v k, k < nX → act K nX PX κL1 v k = L1 v k) (hD1 : ∀ v k, k < nX → act K nX PX κD1 v k = v k)
+    (hD2 : ∀ w k, k < m + 1 → act K (m + 1) PY κD2 w k = w k)
+    (hL2 : ∀ w k, k < m + 1 → act K (m + 1) PY κL2 w k = L2 w k)
+    (v w : Nat → R) (k : Nat) (hk1 : (dec m k).1 < nX) (hk2 : (dec m k).2 < m + 1) :
     act K (nX * (m + 1)) (km K m PX PY) (SCBDef.addM K (km K m κL1 κD2) (km K m κD1 κL2)) (tv K m v w) k
       = K.add (tv K m (L1 v) w k) (tv K m v (L2 w) k) := by
   rw [SCBDef.act_add, act_tensor, act_tensor]
   show K.add (K.mul (act K nX PX κL1 v (dec m k).1) (act K (m + 1) PY κD2 w (dec m k).2))
       (K.mul (act K nX PX κD1 v (dec m k).1) (act K (m + 1) PY κL2 w (dec m k).2))
     = K.add (K.mul (L1 v (dec m k).1) (w (dec m k).2)) (K.mul (v (dec m k).1) (L2 w (dec m k).2))
-  rw [hL1, hD2, hD1, hL2]
+  rw [hL1 v _ hk1, hD2 w _ hk2, hD1 v _ hk1, hL2 w _ hk2]
 
 end
 

@@ -48,11 +48,11 @@ theorem upreB_k (w T Sx t : Nat) (x x' : Nat -> List Bool) (hi : UPreB w T Sx t 
 
 section
 variable (xs xsim : List (List Bool)) (q : List IIns) (o2 o3 o kL kP f Z O0 F T1 eF eT X : Nat)
-  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done : Nat)
+  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done : Nat)
   (h : RegStageAt q o2 o3 o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad
-    yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR Done)
+    yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N Done)
   (w : Nat) (lg : Nat -> Ev) (ef : Nat -> Eff) (T K : Nat)
-  (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku w lg ef T)
+  (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku0 ku1 ku2 kuN w lg ef T)
   (S0 J cb Sx : Nat)
   (hE : forall p1 ins p2 sP, nthS xs kP = some (encP (p1 ++ ins :: p2) sP) -> Found.Pnp1025.eF ins <= S0)
   (hJ : T * (w + 2) < Found.Pnp9.pow2 J) (hSx : T * (cb + 2) + 1 + T <= Sx)

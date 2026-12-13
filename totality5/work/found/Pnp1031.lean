@@ -55,12 +55,12 @@ theorem tot_mono (S0 a b : Nat) (h : a <= b) : a + 15 * (S0 + a + 1) <= b + 15 *
 
 section
 variable (xs xsim : List (List Bool)) (q : List IIns) (o Done kL kP f Z O0 F T1 eF eT X : Nat)
-  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR : Nat)
+  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N : Nat)
   (hB : BodyAt q (o + 1) kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad
-    yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR)
+    yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N)
   (hL : RecLoop q o 18 Done (ok + 15))
   (w : Nat) (lg : Nat -> Ev) (ef : Nat -> Eff) (T d0 : Nat) (x0 : Nat -> List Bool)
-  (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku w lg ef T)
+  (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku0 ku1 ku2 kuN w lg ef T)
   (Fm : (Nat -> List Bool) -> Prop) (S0 J cb : Nat)
   (hE : forall p1 ins p2 sP, nthS xs kP = some (encP (p1 ++ ins :: p2) sP) -> Found.Pnp1025.eF ins <= S0)
   (hJ : T * (w + 2) < Found.Pnp9.pow2 J)
@@ -85,7 +85,7 @@ theorem hg_ofB (t : Nat) (x : Nat -> List Bool) (ht : t < T) (hi : UInvB w d0 t 
   obtain ⟨m, hw⟩ := Found.Pnp765.le_ex _ _ (Nat.le_of_lt hpc)
   obtain ⟨a6, a1, a2, a3, a4, a5, a7, a8, a11, a12, a14, az, a13⟩ := hi.1.1
   obtain ⟨N, y, bN, R, y6, y17, y13, y1, y2, y4, y5, cz, yk⟩ := Found.Pnp1028.body_okB xs q (o + 1) kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp
-    Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR hB w m lg T t hkL ht hw
+    Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N hB w m lg T t hkL ht hw
     hpc p1 p2 ins sP hk hp1 d0 (x 17) x a6 a1 a2 a7 a4 a5 a3 a8 a11 a12 az a13 a14 rfl xsim ef he ha
     (by rw [hi.2.1]; exact hG) S0 (hE p1 ins p2 sP hk) (fun j hj => by rw [hi.1.2 j hj]; exact Nat.zero_le _)
   have c : forall j, j < 15 -> y (nthN clL j) = [] := cz
@@ -128,7 +128,7 @@ theorem hb_ofB (t : Nat) (x : Nat -> List Bool) (ht : t < T) (hi : UInvB w d0 t 
     | true => exact absurd e hn
   have z0 : forall j, j < 15 -> (x (nthN clL j)).length <= S0 := fun j hj => by rw [hi.1.2 j hj]; exact Nat.zero_le _
   obtain ⟨N, y, bN, R⟩ := Found.Pnp1028.body_badB xs q (o + 1) kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B'
-    Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR hB w m lg T t hkL ht hw hpc p1 p2 ins sP
+    Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N hB w m lg T t hkL ht hw hpc p1 p2 ins sP
     hk' hp1 d0 (x 17) x a6 a1 a2 a7 a4 a5 a3 a8 a11 a12 az a13 a14 rfl xsim ef he ha hc S0 (hE p1 ins p2 sP hk')
     (z0 3 (Nat.le_of_ble_eq_true rfl)) (z0 8 (Nat.le_of_ble_eq_true rfl)) (z0 9 (Nat.le_of_ble_eq_true rfl))
   refine ⟨N, y, Nat.le_trans bN (Nat.le_trans (cCore_mono S0 m _ _ J p1 ins d0 (ones6 w T J hJ a6 ht))
@@ -150,7 +150,7 @@ theorem upass_accB (x : Nat -> List Bool) (hi : UInvB w d0 0 x) (hS : x 17 = x0 
     (fun t x => UInvB w d0 t x /\ x 17 = repE x0 ef d0 t /\ Fm x)
     (fun t => stepE xsim lg ef d0 t (repE x0 ef d0 t) = true)
     (fun t x x' hi hx => inv_k w ef d0 x0 Fm t x x' hi hFm hx)
-    (fun t x ht hi hG => hg_ofB xs xsim q o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR hB w lg ef T d0 x0 hkL hP Fm S0 J cb hE hJ hcb hFm t x ht hi hG)
+    (fun t x ht hi hG => hg_ofB xs xsim q o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N hB w lg ef T d0 x0 hkL hP Fm S0 J cb hE hJ hcb hFm t x ht hi hG)
     hL T 0 x (Nat.zero_add T) ⟨hi, hS, hF⟩ hk (fun t _ ht => (passE_flag xsim x0 lg ef d0 T).1 hf t ht)
   exact ⟨N, y, b, R, i.1, i.2.1, i.2.2⟩
 
@@ -169,9 +169,9 @@ theorem upass_rejB (x : Nat -> List Bool) (hi : UInvB w d0 0 x) (hS : x 17 = x0 
     (fun t x => UInvB w d0 t x /\ x 17 = repE x0 ef d0 t /\ Fm x)
     (fun t => stepE xsim lg ef d0 t (repE x0 ef d0 t) = true)
     (fun t x x' hi hx => inv_k w ef d0 x0 Fm t x x' hi hFm hx)
-    (fun t x ht hi hG => hg_ofB xs xsim q o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR hB w lg ef T d0 x0 hkL hP Fm S0 J cb hE hJ hcb hFm t x ht hi hG)
+    (fun t x ht hi hG => hg_ofB xs xsim q o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N hB w lg ef T d0 x0 hkL hP Fm S0 J cb hE hJ hcb hFm t x ht hi hG)
     (fun t x ht hi hn => hb_ofB xs xsim q o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT
-      ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR hB w lg ef T d0 x0 hkL hP Fm S0 J cb hE hJ hcb t x ht hi hn)
+      ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N hB w lg ef T d0 x0 hkL hP Fm S0 J cb hE hJ hcb t x ht hi hn)
     hL t0 h0 (fun hh => by rw [h1] at hh; cases hh) T 0 x (Nat.zero_add T) (Nat.zero_le t0) ⟨hi, hS, hF⟩ hk
     (fun t _ ht => h2 t ht)
 

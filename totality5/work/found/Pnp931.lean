@@ -40,10 +40,10 @@ def UInv (w d0 t : Nat) (x : Nat -> List Bool) : Prop :=
     x 8 = [] /\ x 11 = [] /\ x 12 = [] /\ x 14 = [] /\ (forall m, m < 5 -> x (cs20 m) = []) /\ x 13 = trs d0
 
 /-- Every record below T has its instruction in the program string. -/
-def PcOk (xs xsim : List (List Bool)) (kP ku w : Nat) (lg : Nat -> Ev) (ef : Nat -> Eff) (T : Nat) : Prop :=
+def PcOk (xs xsim : List (List Bool)) (kP ku0 ku1 ku2 kuN w : Nat) (lg : Nat -> Ev) (ef : Nat -> Eff) (T : Nat) : Prop :=
   forall t, t < T -> (lg t).pc < w /\ Exists fun p1 : List IIns => Exists fun ins : IIns => Exists fun p2 : List IIns =>
     Exists fun sP : List Bool => nthS xs kP = some (encP (p1 ++ ins :: p2) sP) /\ (lg t).pc = p1.length /\
-      ef t = effOf (some ins) /\ RdAgree xs xsim ku ins
+      ef t = effOf (some ins) /\ RdAgree xs xsim ku0 ku1 ku2 kuN ins
 
 theorem uinv_k (w d0 t : Nat) (x x' : Nat -> List Bool) (hi : UInv w d0 t x)
     (hx : forall i, Nat.beq i 18 = false -> x' i = x i) : UInv w d0 t x' := by
@@ -61,12 +61,12 @@ theorem uinv_k (w d0 t : Nat) (x x' : Nat -> List Bool) (hi : UInv w d0 t x)
 
 section
 variable (xs xsim : List (List Bool)) (q : List IIns) (o Done kL kP f Z O0 F T1 eF eT X : Nat)
-  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR : Nat)
+  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N : Nat)
   (hB : BodyAt q (o + 1) kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad
-    yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR)
+    yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N)
   (hL : RecLoop q o 18 Done (ok + 15))
   (w : Nat) (lg : Nat -> Ev) (ef : Nat -> Eff) (T d0 : Nat) (x0 : Nat -> List Bool)
-  (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku w lg ef T)
+  (hkL : nthS xs kL = some (encLog w lg T)) (hP : PcOk xs xsim kP ku0 ku1 ku2 kuN w lg ef T)
   (Fm : (Nat -> List Bool) -> Prop)
   (hFm : forall x x', Fm x -> (forall r, Avoid r [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] ->
     Fresh cs20 r 5 -> x' r = x r) -> Fm x')
@@ -81,7 +81,7 @@ theorem hg_of (t : Nat) (x : Nat -> List Bool) (ht : t < T) (hi : UInv w d0 t x 
   obtain ⟨m, hw⟩ := Found.Pnp765.le_ex _ _ (Nat.le_of_lt hpc)
   obtain ⟨a6, a1, a2, a3, a4, a5, a7, a8, a11, a12, a14, az, a13⟩ := hi.1
   obtain ⟨N, y, R, y6, y17, y13, y1, y2, y4, y5, cz, yk⟩ := body_ok xs q (o + 1) kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp
-    Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR hB w m lg T t hkL ht hw
+    Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N hB w m lg T t hkL ht hw
     hpc p1 p2 ins sP hk hp1 d0 (x 17) x a6 a1 a2 a7 a4 a5 a3 a8 a11 a12 az a13 a14 rfl xsim ef he ha
     (by rw [hi.2.1]; exact hG)
   have c : forall j, j < 15 -> y (nthN clL j) = [] := cz
@@ -118,7 +118,7 @@ theorem upass_acc (x : Nat -> List Bool) (hi : UInv w d0 0 x) (hS : x 17 = x0 d0
       (fun t => stepE xsim lg ef d0 t (repE x0 ef d0 t) = true)
       (fun t x x' hi hx => ⟨uinv_k w d0 t x x' hi.1 hx, (hx 17 rfl).trans hi.2.1, hFm x x' hi.2.2 (fun r a _ => hx r a.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1)⟩)
       (fun t x ht hi hG => hg_of xs xsim q o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr'
-        PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR hB w lg ef T d0 x0 hkL hP Fm hFm t x ht hi hG)
+        PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N hB w lg ef T d0 x0 hkL hP Fm hFm t x ht hi hG)
       hL T 0 x (Nat.zero_add T) ⟨hi, hS, hF⟩ hk
       (fun t _ ht => (passE_flag xsim x0 lg ef d0 T).1 hf t ht) with
   | ⟨N, y, R, hi⟩ => ⟨N, y, R, hi.1, hi.2.1, hi.2.2⟩
@@ -138,7 +138,7 @@ theorem upass_rej (x : Nat -> List Bool) (hi : UInv w d0 0 x) (hS : x 17 = x0 d0
     (fun t => stepE xsim lg ef d0 t (repE x0 ef d0 t) = true)
     (fun t x x' hi hx => ⟨uinv_k w d0 t x x' hi.1 hx, (hx 17 rfl).trans hi.2.1, hFm x x' hi.2.2 (fun r a _ => hx r a.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1)⟩)
     (fun t x ht hi hG => hg_of xs xsim q o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr'
-      PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR hB w lg ef T d0 x0 hkL hP Fm hFm t x ht hi hG)
+      PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N hB w lg ef T d0 x0 hkL hP Fm hFm t x ht hi hG)
     (fun t x ht hi hn => by
       obtain ⟨hpc, p1, ins, p2, sP, hk', hp1, he, ha⟩ := hP t ht
       obtain ⟨m, hw⟩ := Found.Pnp765.le_ex _ _ (Nat.le_of_lt hpc)
@@ -149,7 +149,7 @@ theorem upass_rej (x : Nat -> List Bool) (hi : UInv w d0 0 x) (hS : x 17 = x0 d0
         | false => rfl
         | true => exact absurd e hn
       exact body_bad xs q (o + 1) kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad
-        yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR hB w m lg T t hkL ht hw hpc p1 p2 ins sP hk' hp1 d0 (x 17) x
+        yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N hB w m lg T t hkL ht hw hpc p1 p2 ins sP hk' hp1 d0 (x 17) x
         a6 a1 a2 a7 a4 a5 a3 a8 a11 a12 az a13 a14 rfl xsim ef he ha hc)
     hL t0 h0 (fun hh => by rw [h1] at hh; cases hh) T 0 x (Nat.zero_add T) (Nat.zero_le t0) ⟨hi, hS, hF⟩ hk
     (fun t _ ht => h2 t ht)

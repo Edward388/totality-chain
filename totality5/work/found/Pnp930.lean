@@ -42,18 +42,18 @@ open Found.Pnp928 (ndB clrL_run)
 def clL : List Nat := [3, 7, 8, 9, 10, 11, 12, 14, 15, 16, 20, 21, 22, 23, 24]
 
 structure BodyAt (q : List IIns) (o kL kP f Z O0 F T1 eF eT X : Nat)
-    (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR : Nat) :
+    (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N : Nat) :
     Prop where
   rd : ReadRAt q o kL 1 2 3 4 5 6 7 f Z O0 F T1 8 eF eT X
   pc : PassCoreAt q X kP 9 10 7 3 11 12 E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT cs20
-    13 14 15 16 17 8 ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR
+    13 14 15 16 17 8 ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N
   cl : ClrsAt q ok (nthN clL) 15
 
 section
 variable (xs : List (List Bool)) (q : List IIns) (o kL kP f Z O0 F T1 eF eT X : Nat)
-  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR : Nat)
+  (E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N : Nat)
   (h : BodyAt q o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad
-    yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR)
+    yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N)
   (w m : Nat) (lg : Nat -> Ev) (T s : Nat) (hkL : nthS xs kL = some (encLog w lg T)) (hs : s < T)
   (hw : w = (lg s).pc + m) (hpc : (lg s).pc < w)
   (p1 p2 : List IIns) (ins : IIns) (sP : List Bool) (hkP : nthS xs kP = some (encP (p1 ++ ins :: p2) sP))
@@ -64,7 +64,7 @@ variable (xs : List (List Bool)) (q : List IIns) (o kL kP f Z O0 F T1 eF eT X : 
 
 include h hkL hs hw hpc hkP hp1 hx h1 h2 h7 h4 h5 h3 h8 h11 h12 hz h13 h14 h17 in
 theorem body_core :
-    Exists fun N => Exists fun y => IRuns xs q N o x (resX xs ku ok bad (lg s).out sv d0 ins) y /\
+    Exists fun N => Exists fun y => IRuns xs q N o x (resX xs ku0 ku1 ku2 kuN ok bad (lg s).out sv d0 ins) y /\
       binV (y 6) = (s + 1) * (w + 2) /\ y 17 = effStep d0 sv (effOf (some ins)) /\ y 13 = trs d0 /\
       y 1 = [] /\ y 2 = trs w /\ y 4 = [] /\ y 5 = [] /\
       forall r, Avoid r [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17] -> Fresh cs20 r 5 -> y r = x r := by
@@ -98,7 +98,7 @@ theorem body_core :
     exact hz m hm
   have AV := um_avoid
   obtain ⟨N2, y, R2, yS, yR, yk⟩ := passcore_run xs q X kP 9 10 7 3 11 12 E0 X0 A B Pp Pq Pj Pr A' B' Pd' Pp' Pj' Pr'
-    PdF PdT cs20 13 14 15 16 17 8 ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR h.pc um_regs um_pr um_pr5
+    PdF PdT cs20 13 14 15 16 17 8 ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N h.pc um_regs um_pr um_pr5
     AV.1 AV.2.1 AV.2.2.1 AV.2.2.2.1 AV.2.2.2.2 p1 p2 ins sP sv (lg s).out d0 hkP y1 t1 a1
     (by rw [kk 11 rfl rfl rfl rfl rfl rfl rfl rfl]; exact h11) (by rw [kk 12 rfl rfl rfl rfl rfl rfl rfl rfl]; exact h12)
     csz (by rw [kk 13 rfl rfl rfl rfl rfl rfl rfl rfl]; exact h13) (by rw [kk 14 rfl rfl rfl rfl rfl rfl rfl rfl]; exact h14)
@@ -130,15 +130,15 @@ theorem body_core :
 
 include h hkL hs hw hpc hkP hp1 hx h1 h2 h7 h4 h5 h3 h8 h11 h12 hz h13 h14 h17 in
 theorem body_ok (xsim : List (List Bool)) (ef : Nat -> Eff) (he : ef s = effOf (some ins))
-    (ha : RdAgree xs xsim ku ins) (hc : stepE xsim lg ef d0 s sv = true) :
+    (ha : RdAgree xs xsim ku0 ku1 ku2 kuN ins) (hc : stepE xsim lg ef d0 s sv = true) :
     Exists fun N => Exists fun y => IRuns xs q N o x (ok + 15) y /\
       binV (y 6) = (s + 1) * (w + 2) /\ y 17 = effStep d0 sv (ef s) /\ y 13 = trs d0 /\
       y 1 = [] /\ y 2 = trs w /\ y 4 = [] /\ y 5 = [] /\ (forall m, m < 15 -> y (nthN clL m) = []) /\
       forall r, Avoid r [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17] -> Fresh cs20 r 5 -> y r = x r := by
   obtain ⟨N1, y1, R1, i1, S1, r1, c1, W1, s41, s51, k1⟩ := body_core xs q o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj
-    Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR h w m lg T s hkL hs hw hpc
+    Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N h w m lg T s hkL hs hw hpc
     p1 p2 ins sP hkP hp1 d0 sv x hx h1 h2 h7 h4 h5 h3 h8 h11 h12 hz h13 h14 h17
-  rw [res_ok xs xsim ku ok bad lg ef d0 s sv ins he ha hc] at R1
+  rw [res_ok xs xsim ku0 ku1 ku2 kuN ok bad lg ef d0 s sv ins he ha hc] at R1
   obtain ⟨N2, y, R2, cz, k2⟩ := clrL_run xs q ok clL h.cl rfl y1
   have kk : forall r, Avoid r clL -> y r = y1 r := k2
   have av : forall r, Nat.ble (r + 1) 20 = true -> Avoid r [3, 7, 8, 9, 10, 11, 12, 14, 15, 16] -> Avoid r clL :=
@@ -165,12 +165,12 @@ theorem body_ok (xsim : List (List Bool)) (ef : Nat -> Eff) (he : ef s = effOf (
 
 include h hkL hs hw hpc hkP hp1 hx h1 h2 h7 h4 h5 h3 h8 h11 h12 hz h13 h14 h17 in
 theorem body_bad (xsim : List (List Bool)) (ef : Nat -> Eff) (he : ef s = effOf (some ins))
-    (ha : RdAgree xs xsim ku ins) (hc : stepE xsim lg ef d0 s sv = false) :
+    (ha : RdAgree xs xsim ku0 ku1 ku2 kuN ins) (hc : stepE xsim lg ef d0 s sv = false) :
     Exists fun N => Exists fun y => IRuns xs q N o x bad y := by
   obtain ⟨N1, y1, R1, _⟩ := body_core xs q o kL kP f Z O0 F T1 eF eT X E0 X0 A B Pp Pq Pj
-    Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku eR zR wR h w m lg T s hkL hs hw hpc
+    Pr A' B' Pd' Pp' Pj' Pr' PdF PdT ok bad yF nF yT nT yP nP eP zP wP yR nR ku0 ku1 ku2 kuN dc0 dc1 dc2 dcN dE0 d00 d10 dE1 d01 d11 dE2 d02 d12 dEN d0N d1N h w m lg T s hkL hs hw hpc
     p1 p2 ins sP hkP hp1 d0 sv x hx h1 h2 h7 h4 h5 h3 h8 h11 h12 hz h13 h14 h17
-  rw [res_bad xs xsim ku ok bad lg ef d0 s sv ins he ha hc] at R1
+  rw [res_bad xs xsim ku0 ku1 ku2 kuN ok bad lg ef d0 s sv ins he ha hc] at R1
   exact ⟨N1, y1, R1⟩
 
 end
