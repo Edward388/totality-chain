@@ -35,13 +35,13 @@ Each folder is a Lake project of its own (its own `lakefile.toml`, `lean-toolcha
 
 | Folder | What it covers | Lean files | Source commit |
 |---|---|---|---|
-| `totality/` | Langlands reciprocity: Gauss sums, quadratic, cubic and quartic reciprocity, Hecke characters | 3207 | `631f2e26` |
-| `totality2/` | Navier–Stokes, Birch and Swinnerton-Dyer, Hodge | 9803 | `eb4b0220` |
-| `totality3/` | Yang–Mills | 1700 | `028f84d2` |
-| `totality4/` | the shared library (natural numbers, integers, rings) used by the other folders | 3733 | `2f96c6e9` |
-| `totality5/` | foundations of mathematics, P vs NP, motives | 3069 | `9ef7f43b` |
+| `totality/` | Langlands reciprocity: Gauss sums, quadratic, cubic and quartic reciprocity, Hecke characters | 3227 | `74ed9280` |
+| `totality2/` | Navier–Stokes, Birch and Swinnerton-Dyer, Hodge | 9844 | `2755f305` |
+| `totality3/` | Yang–Mills | 1727 | `d5ff02fe` |
+| `totality4/` | the shared library (natural numbers, integers, rings) used by the other folders | 3776 | `a46c3b2f` |
+| `totality5/` | foundations of mathematics, P vs NP, motives | 3137 | `fa234419` |
 
-This version, tag `v2026.12.13`, is the same as the Lean appendix of the paper ([Section 94](https://yoonsulee.org/ref/sec-lean-all.html)): its source commits are the ones in the table. `scripts/check_axioms.sh <folder> <file> ...` compiles files and fails if a `#print axioms` line reports an axiom; the CI workflow runs it on the files changed by each push.
+This version, tag `v2026.12.14`, is the same as the Lean appendix of the paper ([Section 94](https://yoonsulee.org/ref/sec-lean-all.html)): its source commits are the ones in the table. `scripts/check_axioms.sh <folder> <file> ...` compiles files and fails if a `#print axioms` line reports an axiom; the CI workflow runs it on the files changed by each push.
 
 ## Not yet included
 
