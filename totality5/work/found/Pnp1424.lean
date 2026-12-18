@@ -52,9 +52,11 @@ def WinZE (q : List IIns) (o B Y Nn : Nat) : Prop :=
   Exists fun b1 => Exists fun b2 => Exists fun b3 => Exists fun e1 => Exists fun e2 => Exists fun e3 =>
   Exists fun e4 => Exists fun f1 => Exists fun f2 => Exists fun f3 => Exists fun f4 => Exists fun f5 =>
   Exists fun f6 => Exists fun g1 => Exists fun g2 => Exists fun h1 => Exists fun h2 => Exists fun h3 =>
-  Exists fun h4 =>
+  Exists fun h4 => Exists fun d1 => Exists fun d2 => Exists fun d3 =>
+  Exists fun m0 => Exists fun b1' => Exists fun b2' => Exists fun b3' => Exists fun b4' => Exists fun b5' =>
+  Exists fun b6' => Exists fun b7' =>
   Found.Pnp1408.Sk0Z q o B a1 a2 a3 a4 a5 a6 a7 a8 a9 o1 Nn /\
-  Found.Pnp1409.Sk1Z q o1 (B + 14) c1 c2 c3 c4 c5 c6 c7 c8 c9 o2 Nn /\
+  Found.Pnp1667.Sk1ZT q o1 (B + 14) d1 d2 d3 c1 c2 c3 c4 c5 c6 c7 c8 c9 m0 b1' b2' b3' b4' b5' b6' b7' o2 Nn /\
   Found.Pnp1407.CntZAt q o2 (B + 28) b1 b2 b3 e1 e2 e3 e4 f1 f2 f3 f4 f5 f6 g1 g2 h1 h2 h3 h4 Y Nn
 
 structure WinRecAt (q : List IIns) (o k R e1 e2 Y Nn : Nat) (ps0 ps1 ps2 c0 c1 h : List Bool) : Prop where
@@ -213,9 +215,9 @@ theorem winrec_run (xs : List (List Bool)) (q : List IIns) (o k R e1 e2 Y Nn : N
           F1 c c63 (fun j hj => rng_nth a b c ha hb wl j hw hj)]
         exact hB c c16' (Nat.ble_eq_true_of_le c63)
       obtain ⟨w1, w2, w3, w4, w5, w6, w7, w8, w9, w10, w11, x1, x2, x3, x4, x5, x6, x7, x8, x9, z1, z2, z3, z4, z5, z6,
-        z7, z8, z9, z10, z11, z12, z13, z14, z15, z16, z17, z18, z19, G0, G1, G2⟩ := he.wz
-      obtain ⟨N4, y4, _, R4, wF⟩ := Found.Pnp1411.winz_run xs q e2 (R + 16) w1 w2 Y Nn w3 w4 w5 w6 w7 w8 w9 w10 w11
-        x1 x2 x3 x4 x5 x6 x7 x8 x9 z1 z2 z3 z4 z5 z6 z7 z8 z9 z10 z11 z12 z13 z14 z15 z16 z17 z18 z19 G0 G1 G2
+        z7, z8, z9, z10, z11, z12, z13, z14, z15, z16, z17, z18, z19, zd1, zd2, zd3, zm0, zb1, zb2, zb3, zb4, zb5, zb6, zb7, G0, G1, G2⟩ := he.wz
+      obtain ⟨N4, y4, R4, wF⟩ := Found.Pnp1411.winz_run xs q e2 (R + 16) w1 w2 Y Nn w3 w4 w5 w6 w7 w8 w9 w10 w11
+        x1 x2 x3 x4 x5 x6 x7 x8 x9 z1 z2 z3 z4 z5 z6 z7 z8 z9 z10 z11 z12 z13 z14 z15 z16 z17 z18 z19 zd1 zd2 zd3 zm0 zb1 zb2 zb3 zb4 zb5 zb6 zb7 G0 G1 G2
         (rdL xs k (binV (rA c0 p)) W []) (fW xs k l W 4) (rdL xs k (binV (rA c1 p)) W []) (fW xs k l W 5)
         (rdL xs k (binV (rA ps0 p)) s []) (rdL xs k (binV (rA ps1 p)) W []) (rdL xs k (binV (rA h f0)) W [])
         (rdL xs k (binV (rA h f1)) W []) (fW xs k l W 0) (fW xs k l W 2) (fW xs k l W 1) (fW xs k l W 3)

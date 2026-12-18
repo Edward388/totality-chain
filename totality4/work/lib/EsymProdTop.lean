@@ -1,5 +1,5 @@
 /-
-  lib/EsymProdTop.lean — T46 shared library: the top coefficient of the tensor-product root list of lib/EsymProd,
+  lib/EsymProdTop.lean — T46 shared library: the top coefficient of the tensor-product root list of lib/EsymProdL,
   and the trace of Sym^m tensor Sym^n.
     pr_append    product of an append is the product of the products
     pr_map       product of a scaled list is c^{length} times the product
@@ -8,11 +8,11 @@
     esym1_tensor e_1 of the Sym^m tensor Sym^n root list = t_{m+1} t_{n+1}    (the left side of st_cg)
   Lean 4 core only, proofs by hand, no axioms.
 -/
-import lib.EsymProd
+import lib.EsymProdL
 import lib.TlatGenFun
 
 namespace LibEsymProdTop
-open DetChain LibRing LibNewton LibEsymProd LibTlatSymEsym LibTlatUpClosed
+open DetChain LibRing LibNewton LibEsymProdL LibTlatSymEsym LibTlatUpClosed
 
 section
 variable {V : Type} (K : CRing V)

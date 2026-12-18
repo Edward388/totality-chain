@@ -9,7 +9,7 @@
 import lib.EsymSym2Det
 
 namespace LibEsymSym2Std
-open DetChain LibRing LibNewton LibEsymProd LibTlatSymEsym LibTlatRSRoots
+open DetChain LibRing LibNewton LibEsymProdL LibTlatSymEsym LibTlatRSRoots
 
 section
 variable {V : Type} (K : CRing V)

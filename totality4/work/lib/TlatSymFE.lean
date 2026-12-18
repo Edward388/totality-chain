@@ -9,7 +9,7 @@
   e_5 = d^10 e_1 of lib/TlatSym5.
   Lean 4 core only, proofs by hand, no axioms.
 -/
-import lib.EsymRev
+import lib.EsymRevL
 
 namespace LibTlatSymFE
 open DetChain LibRing LibNewton LibTlatSymEsym LibEsymDual LibTlatUpPowMix
@@ -57,7 +57,7 @@ theorem sym_fe_top (al be : V) (m : Nat) :
     K.mul (esym K (rts K be al m 0) (m + 1)) (LibTlatUpPow.pw K (K.mul al be) (LibTlatSymDual.tri m))
       = LibTlatUpPow.pw K (LibTlatUpPow.pw K (K.mul al be) m) (m + 1) := by
   rw [sym_fe K al be m (m + 1) 0 rfl,
-    show esym K (rts K al be m 0) 0 = K.one from LibEsymRev.esym_nil_zero K (rts K al be m 0)]
+    show esym K (rts K al be m 0) 0 = K.one from LibEsymRevL.esym_nil_zero K (rts K al be m 0)]
   show K.mul (LibTlatUpPow.pw K (LibTlatUpPow.pw K (K.mul al be) m) (m + 1)) K.one = _
   lib_ring
 end

@@ -1,5 +1,5 @@
 /-
-  lib/EsymProdRS.lean — T46 shared library: in degree 2 the tensor-product root list of lib/EsymProd is exactly the
+  lib/EsymProdRS.lean — T46 shared library: in degree 2 the tensor-product root list of lib/EsymProdL is exactly the
   Rankin-Selberg list of lib/TlatRSRoots, so the coefficients proved there are the coefficients of the general
   construction.
     prod_rts1   prodList (rts al1 be1 1 0) (rts al2 be2 1 0) = rsl al1 be1 al2 be2
@@ -12,7 +12,7 @@
 import lib.EsymProdFE
 
 namespace LibEsymProdRS
-open DetChain LibRing LibNewton LibEsymProd LibTlatSymEsym LibTlatRSRoots
+open DetChain LibRing LibNewton LibEsymProdL LibTlatSymEsym LibTlatRSRoots
 
 section
 variable {V : Type} (K : CRing V)

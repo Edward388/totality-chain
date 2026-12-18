@@ -1,0 +1,192 @@
+/-
+  T330 piece 1597. found/Pnp1597 -- the strict readout loop with pre-checks (route (a)-2, PNP_MAP note 91
+  progress 237): Pnp1596 for the strict readouts of the goal block (OutAtCS, Pnp1500; invariant OICS,
+  Pnp1530). A passed pre-check leaves every register as it was, so OICS is untouched. OutAllCSo: for each
+  r < T, CoE (Pnp1594) from o + D r to a label e, then OutAtCS from e to o + D (r + 1). out_allCSo: from
+  OICS 0 the loop reaches o + D T with OICS T and coRd (Pnp1596) true for every r < T, or leaves to Nn.
+
+  co_oicS, OutAllCSo, out_stepCSo, out_allCSo.
+  Written with ASCII forms only. CIC dependence: none.
+-/
+import found.Pnp1596
+import found.Pnp1530
+
+namespace Found.Pnp1597
+
+open Found.Pnp774 (IIns binV)
+open Found.Pnp799 (IRuns iruns_seq)
+open Found.Pnp70 (bsel)
+open Found.Pnp779 (onesL)
+open Found.Pnp1289 (rdL)
+open Found.Pnp1294 (rA)
+open Found.Pnp1339 (fldA below)
+open Found.Pnp1304 (Ab Be)
+open Found.Pnp1305 (Cnt nb_lt nb_gt)
+open Found.Pnp1341 (sep below2)
+open Found.Pnp1498 (okOS)
+open Found.Pnp1500 (OutAtCS out_runCS)
+open Found.Pnp1362 (oC e_oC)
+open Found.Pnp1530 (OICS)
+open Found.Pnp1588 (coB)
+open Found.Pnp1594 (CoE le_ex)
+
+/-- The pre-check of readout record r keeps the readout state. -/
+theorem co_oicS (xs : List (List Bool)) (q : List IIns) (o k R B T Nn e m w W p0 s : Nat)
+    (psCF psF : Nat -> List Bool) (jv : List Bool) (c x0 : Nat -> List Bool) (ps0 qa1 psC : List Bool)
+    (hco : CoE q o k R B Nn e ps0 qa1 psC) (hR : 3 * T + 1 <= R) (hRB : R + 92 <= B)
+    (s12 : x0 (R + 24 + 12) = onesL s) (s5 : x0 (R + 24 + 5) = onesL W) (s6 : x0 (R + 24 + 6) = jv)
+    (hB0 : forall i, B <= i -> i < B + 26 -> x0 i = [])
+    (r : Nat) (x : Nat -> List Bool) (hI : OICS xs k R T m w W p0 psCF psF jv c x0 r x) :
+    Exists fun N => Exists fun y =>
+      IRuns xs q N o x (bsel (coB xs k s W ps0 qa1 (fldA xs k (oC p0 w r) w 0) (fldA xs k (oC p0 w r) w 1) jv
+        (rdL xs k (binV (rA psC jv)) W [])) e Nn) y /\
+      (coB xs k s W ps0 qa1 (fldA xs k (oC p0 w r) w 0) (fldA xs k (oC p0 w r) w 1) jv
+        (rdL xs k (binV (rA psC jv)) W []) = true -> forall i, y i = x i) := by
+  obtain ⟨_, _, _, I4, I5, I6, I7, _, I9, _, _, _, _, _, I11⟩ := hI
+  obtain ⟨b1, b2, b3, e1, c1, c2, e2, a1, f1, a2, f2, a3, f3, Y', Y2, E3, d1, d2, d3, o4, e5, E4, h1, g1, h2, g2, h3,
+    u1, u2, u3, mm, r1, r0, r2, r3, n1, r4, n2, r5, r6, n3, h1', g1', h2', g2', h3', u1', u2', u3', mm', ps1, ps2,
+    qa0, qa2, qb0, qb2, he1, he2, he3, he4, he5, hE4⟩ := hco
+  have kx : forall X, R + 24 <= X -> x X = x0 X := fun X hX =>
+    I11 X (Found.Pnp1596.hi_out T R X hR hX).1 (Found.Pnp1596.hi_out T R X hR hX).2
+  have l24 : forall c, R + 24 <= R + 24 + c := fun c => Nat.le_add_right (R + 24) c
+  have lB : forall i, B <= i -> R + 24 <= i := fun i h =>
+    Nat.le_trans (Nat.le_trans (Nat.add_le_add_left (Nat.le_of_ble_eq_true (rfl : Nat.ble 24 92 = true)) R) hRB) h
+  have xB : forall i, B <= i -> i < B + 26 -> x i = [] := fun i h1 h2 => (kx i (lB i h1)).trans (hB0 i h1 h2)
+  have lt92 : forall X, X < R + 92 -> X < B \/ B + 26 <= X := fun X h => Or.inl (Nat.lt_of_lt_of_le h hRB)
+  have w24 : forall c, Nat.ble (c + 1) 68 = true -> R + 24 + c < R + 92 := fun c hc =>
+    Nat.add_lt_add_left (Nat.le_of_ble_eq_true hc) (R + 24)
+  have hGB : R + 13 + 5 <= B \/ B + 26 <= R + 13 :=
+    Or.inl (Nat.le_trans (Nat.add_le_add_left (Nat.le_of_ble_eq_true (rfl : Nat.ble 18 92 = true)) R) hRB)
+  have nb := Found.Pnp1325.nb
+  obtain ⟨N, y, Rr, fin⟩ := Found.Pnp1591.co_run xs q o k (R + 13) B (R + 24 + 12) (R + 24 + 5) (R + 24 + 6) Nn
+    b1 b2 b3 e1 c1 c2 e2 a1 f1 a2 f2 a3 f3 Y' Y2 E3 ps0 ps1 ps2 d1 d2 d3 o4 e5 E4 h1 g1 h2 g2 h3 u1 u2 u3 mm
+    qa0 qa1 qa2 r1 r0 r2 r3 n1 r4 n2 r5 r6 n3 h1' g1' h2' g2' h3' u1' u2' u3' mm' psC qb0 qb2 he1 he2 he3 he4 he5 hGB
+    (lt92 _ (w24 12 rfl)) (lt92 _ (w24 5 rfl)) (lt92 _ (w24 6 rfl))
+    (nb (R + 24) 5 12 rfl) (nb (R + 24) 6 12 rfl) (nb (R + 24) 6 5 rfl)
+    (fun j hj => Found.Pnp1592.gb R _ j hj (Found.Pnp1592.le24 R 12))
+    (fun j hj => Found.Pnp1592.gb R _ j hj (Found.Pnp1592.le24 R 5))
+    (fun j hj => Found.Pnp1592.gb R _ j hj (Found.Pnp1592.le24 R 6))
+    s W w (x (R + 16)) jv x I4 I5 I6 rfl I7
+    ((kx _ (l24 12)).trans s12) ((kx _ (l24 5)).trans s5) ((kx _ (l24 6)).trans s6) xB
+  rw [I9] at Rr fin
+  rw [hE4] at Rr
+  refine ⟨N, y, Rr, fun hc => ?_⟩
+  obtain ⟨zB, gG, fr⟩ := fin hc
+  exact Found.Pnp1596.co_same R B x y xB zB gG fr
+
+/-- The readouts of all registers, each after its pre-check. -/
+def OutAllCSo (q : List IIns) (o D k R B T Nn : Nat) (psCF psF Q0 Q1 Cl : Nat -> List Bool) : Prop :=
+  forall r, r < T -> Exists fun e => CoE q (o + D * r) k R B Nn e (Q0 r) (Q1 r) (Cl r) /\
+    Exists fun a1 => Exists fun a2 => Exists fun a3 => Exists fun a4 => Exists fun a5 =>
+    Exists fun a6 => Exists fun a7 => Exists fun a8 => Exists fun a9 => Exists fun a10 => Exists fun a11 =>
+    Exists fun a12 => Exists fun a13 => Exists fun a14 =>
+    OutAtCS q e k R r T a1 a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 a13 a14 (o + D * (r + 1)) Nn (psCF r) (psF r)
+
+/-- One readout with its pre-check keeps the invariant. -/
+theorem out_stepCSo (xs : List (List Bool)) (q : List IIns) (o D k R B T Nn m w W p0 s : Nat)
+    (psCF psF Q0 Q1 Cl : Nat -> List Bool) (jv : List Bool) (c x0 : Nat -> List Bool)
+    (he : OutAllCSo q o D k R B T Nn psCF psF Q0 Q1 Cl) (hR : 3 * T + 1 <= R) (hRB : R + 92 <= B)
+    (s12 : x0 (R + 24 + 12) = onesL s) (s5 : x0 (R + 24 + 5) = onesL W) (s6 : x0 (R + 24 + 6) = jv)
+    (hB0 : forall i, B <= i -> i < B + 26 -> x0 i = [])
+    (r : Nat) (x : Nat -> List Bool) (hr : r < T) (hI : OICS xs k R T m w W p0 psCF psF jv c x0 r x) :
+    Exists fun N => Exists fun y =>
+      (IRuns xs q N (o + D * r) x (o + D * (r + 1)) y /\ OICS xs k R T m w W p0 psCF psF jv c x0 (r + 1) y /\
+          Found.Pnp1596.coRd xs k s w W p0 Q0 Q1 Cl jv r = true) \/
+        IRuns xs q N (o + D * r) x Nn y := by
+  obtain ⟨e, hco, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, hout⟩ := he r hr
+  obtain ⟨N1, y1, R1, S1⟩ := co_oicS xs q (o + D * r) k R B T Nn e m w W p0 s psCF psF jv c x0 (Q0 r) (Q1 r) (Cl r)
+    hco hR hRB s12 s5 s6 hB0 r x hI
+  cases hv : Found.Pnp1596.coRd xs k s w W p0 Q0 Q1 Cl jv r with
+  | false =>
+    unfold Found.Pnp1596.coRd at hv
+    rw [hv] at R1
+    exact ⟨N1, y1, Or.inr R1⟩
+  | true =>
+    have hv' := hv
+    unfold Found.Pnp1596.coRd at hv'
+    rw [hv'] at R1
+    have R1x : IRuns xs q N1 (o + D * r) x e x := Found.Pnp1596.iruns_same xs q N1 _ _ x y1 R1 (S1 hv')
+    obtain ⟨I1, I2, I3, I4, I5, I6, I7, I8, I9, J1, J2, J3, J4, J5, I11⟩ := hI
+    obtain ⟨x0r, x0c⟩ := I2 r (Nat.le_refl r) hr
+    obtain ⟨N, y, _, RN, okN⟩ := out_runCS xs q e k R r T a1 a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 a13 a14
+      (o + D * (r + 1)) Nn (psCF r) (psF r) hout hr hR w W m (x (R + 16)) jv (c r) x
+      (I3 0 (Nat.zero_le _)) (I3 1 (Nat.le_of_ble_eq_true rfl)) (I3 2 (Nat.le_of_ble_eq_true rfl))
+      (I3 3 (Nat.le_of_ble_eq_true rfl)) (I3 4 (Nat.le_of_ble_eq_true rfl)) (I3 5 (Nat.le_of_ble_eq_true rfl))
+      (I3 6 (Nat.le_of_ble_eq_true rfl)) (I3 7 (Nat.le_of_ble_eq_true rfl)) (I3 8 (Nat.le_of_ble_eq_true rfl))
+      (I3 9 (Nat.le_of_ble_eq_true rfl)) (I3 10 (Nat.le_of_ble_eq_true rfl)) (I3 11 (Nat.le_refl 11))
+      I4 I5 I6 rfl I7 I8 J1 J2 J3 J4 J5 x0r x0c
+    rw [I9] at RN okN
+    cases hok : okOS xs k (oC p0 w r) w W (psCF r) (psF r) jv (c r) with
+    | false =>
+      rw [hok] at RN
+      exact ⟨_, y, Or.inr (iruns_seq xs q _ _ _ _ _ _ _ _ R1x RN)⟩
+    | true =>
+      rw [hok] at RN
+      obtain ⟨y11, yr, ya, yb, yp, y13, y18, y14, y15, y17, w19, w20, w21, w22, w23, kN⟩ := okN hok
+      have keep : forall a, a < R -> Nat.beq a r = false -> Nat.beq a (Ab T r) = false -> Nat.beq a (Be T r) = false ->
+          y a = x a := fun a h h1 h2 h3 => kN a (fun j _ => below R a j h) h1 h2 h3
+      refine ⟨_, y, Or.inl ⟨iruns_seq xs q _ _ _ _ _ _ _ _ R1x RN,
+        ⟨?_, ?_, y11, y13, y14, y15, y17, y18, ?_, w19, w20, w21, w22, w23, ?_⟩, rfl⟩⟩
+      · intro r' hr'
+        cases Nat.lt_or_ge r' r with
+        | inl hlt =>
+          have hT : r' < T := Nat.lt_trans hlt hr
+          obtain ⟨s1, s2, s3⟩ := sep T r r' hr hT (Or.inl hlt)
+          obtain ⟨rR', aR', bR'⟩ := below2 T R r' hT hR
+          obtain ⟨c0, c1, c2, c3⟩ := I1 r' hlt
+          refine ⟨c0, by rw [keep r' rR' s1.1 s1.2.1 s1.2.2]; exact c1, ?_, ?_⟩
+          · rw [keep _ aR' s2.1 s2.2.1 s2.2.2]; exact c2
+          · rw [keep _ bR' s3.1 s3.2.1 s3.2.2]; exact c3
+        | inr hge =>
+          have he' : r' = r := Nat.le_antisymm (Nat.le_of_lt_succ hr') hge
+          rw [he']
+          exact ⟨hok, yr, ya, yb⟩
+      · intro r' h1 h2
+        have hlt : r < r' := h1
+        obtain ⟨s1, s2, s3⟩ := sep T r r' hr h2 (Or.inr hlt)
+        obtain ⟨rR', aR', bR'⟩ := below2 T R r' h2 hR
+        obtain ⟨c1, c2⟩ := I2 r' (Nat.le_of_lt hlt) h2
+        refine ⟨by rw [keep r' rR' s1.1 s1.2.1 s1.2.2]; exact c1, ?_⟩
+        rw [keep _ aR' s2.1 s2.2.1 s2.2.2, keep _ bR' s3.1 s3.2.1 s3.2.2]; exact c2
+      · rw [yp, e_oC]
+      · intro i hi hT
+        obtain ⟨t1, t2, t3⟩ := hT r hr
+        rw [kN i hi t1 t2 t3]; exact I11 i hi hT
+
+/-- The readouts of all registers, each after its pre-check. -/
+theorem out_allCSo (xs : List (List Bool)) (q : List IIns) (o D k R B T Nn m w W p0 s : Nat)
+    (psCF psF Q0 Q1 Cl : Nat -> List Bool) (jv : List Bool) (c x0 : Nat -> List Bool)
+    (he : OutAllCSo q o D k R B T Nn psCF psF Q0 Q1 Cl) (hR : 3 * T + 1 <= R) (hRB : R + 92 <= B)
+    (s12 : x0 (R + 24 + 12) = onesL s) (s5 : x0 (R + 24 + 5) = onesL W) (s6 : x0 (R + 24 + 6) = jv)
+    (hB0 : forall i, B <= i -> i < B + 26 -> x0 i = [])
+    (x : Nat -> List Bool) (h0 : OICS xs k R T m w W p0 psCF psF jv c x0 0 x) :
+    forall n, n <= T -> Exists fun N => Exists fun y =>
+      (IRuns xs q N o x (o + D * n) y /\ OICS xs k R T m w W p0 psCF psF jv c x0 n y /\
+          forall r, r < n -> Found.Pnp1596.coRd xs k s w W p0 Q0 Q1 Cl jv r = true) \/
+        IRuns xs q N o x Nn y
+  | 0, _ => ⟨0, x, Or.inl ⟨⟨rfl, fun _ => rfl⟩, h0, fun _ h => absurd h (Nat.not_lt_zero _)⟩⟩
+  | n + 1, hn => by
+    obtain ⟨N1, y1, H⟩ := out_allCSo xs q o D k R B T Nn m w W p0 s psCF psF Q0 Q1 Cl jv c x0 he hR hRB s12 s5 s6 hB0
+      x h0 n (Nat.le_of_succ_le hn)
+    cases H with
+    | inr h => exact ⟨N1, y1, Or.inr h⟩
+    | inl h =>
+      obtain ⟨R1, I1, C1⟩ := h
+      obtain ⟨N2, y2, H2⟩ := out_stepCSo xs q o D k R B T Nn m w W p0 s psCF psF Q0 Q1 Cl jv c x0 he hR hRB
+        s12 s5 s6 hB0 n y1 hn I1
+      cases H2 with
+      | inr h2 => exact ⟨_, y2, Or.inr (iruns_seq xs q _ _ _ _ _ _ _ _ R1 h2)⟩
+      | inl h2 =>
+        obtain ⟨R2, I2, c2⟩ := h2
+        refine ⟨_, y2, Or.inl ⟨iruns_seq xs q _ _ _ _ _ _ _ _ R1 R2, I2, fun r hr => ?_⟩⟩
+        cases Nat.lt_or_ge r n with
+        | inl u => exact C1 r u
+        | inr u =>
+          have e : r = n := Nat.le_antisymm (Nat.le_of_lt_succ hr) u
+          rw [e]; exact c2
+
+end Found.Pnp1597
+
+#print axioms Found.Pnp1597.co_oicS
+#print axioms Found.Pnp1597.out_stepCSo
+#print axioms Found.Pnp1597.out_allCSo

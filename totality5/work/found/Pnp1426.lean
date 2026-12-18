@@ -4,7 +4,9 @@
   pwzB l m holds as soon as binV m = 2^|l| (the shape follows from the value). skZ0_comp / skZ1_comp:
   with the flag on, the high parts differing by the selector bit (same length) and the skip field of the
   honest shape, the skip checks accept (with the flag off they accept anyway). cntZ_comp: the four
-  value conditions of the window give cntZ. winZ_comp joins them).
+  value conditions of the window give cntZ. winZ_comp joins them, the second skip part passed by its
+  check (or_skz), by a zero second count (or_zero, Pnp1664) or by the check for a source two segments
+  below (skA, Pnp1665)).
 
   pwz_val, skZ0_comp, skZ1_comp, cntZ_comp, winZ_comp.
     * pwz_val, cntZ_comp, winZ_comp.
@@ -74,10 +76,20 @@ theorem cntZ_comp (low n1 n2 g g3 lb : List Bool) (h1 : binV n1 + binV n2 = binV
   rw [a1, a2, a3, a4]; rfl
 
 theorem winZ_comp (F0 D0 F1 D1 low hi hi0 hi1 k0 k1 n1 n2 g g3 lb : List Bool)
-    (s0 : skZ0 F0 D0 hi0 hi low k0 = true) (s1 : skZ1 F1 D1 hi hi1 low k1 = true) (c : cntZ low n1 n2 g g3 lb = true) :
+    (s0 : skZ0 F0 D0 hi0 hi low k0 = true) (s1 : (allF n2 || skZ1 F1 D1 hi hi1 low k1 || Found.Pnp1665.skA F1 hi hi1 low k1) = true)
+    (c : cntZ low n1 n2 g g3 lb = true) :
     winZ F0 D0 F1 D1 low hi hi0 hi1 k0 k1 n1 n2 g g3 lb = true := by
-  show (skZ0 F0 D0 hi0 hi low k0 && skZ1 F1 D1 hi hi1 low k1 && cntZ low n1 n2 g g3 lb) = true
+  show (skZ0 F0 D0 hi0 hi low k0 && (allF n2 || skZ1 F1 D1 hi hi1 low k1 || Found.Pnp1665.skA F1 hi hi1 low k1) &&
+    cntZ low n1 n2 g g3 lb) = true
   rw [s0, s1, c]; rfl
+
+/-- The second skip part passes when its check passes. -/
+theorem or_skz (a b : Bool) (h : b = true) : (a || b) = true := by
+  rw [h]; cases a <;> rfl
+
+/-- The second skip part passes when the second count is zero. -/
+theorem or_zero (a b : Bool) (h : a = true) : (a || b) = true := by
+  rw [h]; rfl
 
 end Found.Pnp1426
 
@@ -87,3 +99,5 @@ end Found.Pnp1426
 #print axioms Found.Pnp1426.orT
 #print axioms Found.Pnp1426.cntZ_comp
 #print axioms Found.Pnp1426.winZ_comp
+#print axioms Found.Pnp1426.or_skz
+#print axioms Found.Pnp1426.or_zero

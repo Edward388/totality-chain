@@ -1,6 +1,6 @@
 /-
   lib/EsymRevAux.lean — T46 shared library: list tools for the reversal of the Sym^m root list, all stated for the
-  append-defined reversal lib/EsymRev.rv and for scaling maps, so that no core List lemma is used.
+  append-defined reversal lib/EsymRevL.rv and for scaling maps, so that no core List lemma is used.
     rv_append    rv (L ++ M) = rv M ++ rv L
     rv_map       rv (L.map (c ·)) = (rv L).map (c ·)
     map_mul_mul  (L.map (b ·)).map (a ·) = L.map ((a b) ·)
@@ -12,7 +12,7 @@
 import lib.TlatSymFE
 
 namespace LibEsymRevAux
-open DetChain LibRing LibEsymRev LibTlatSymEsym LibTlatUpPowMix
+open DetChain LibRing LibEsymRevL LibTlatSymEsym LibTlatUpPowMix
 
 section
 variable {V : Type} (K : CRing V)

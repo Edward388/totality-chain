@@ -12,7 +12,7 @@
 import lib.TlatRSRoots
 
 namespace LibTlatRSFE
-open DetChain LibRing LibNewton LibEsymDual LibEsymRev LibTlatRSRoots
+open DetChain LibRing LibNewton LibEsymDual LibEsymRevL LibTlatRSRoots
 
 section
 variable {V : Type} (K : CRing V)

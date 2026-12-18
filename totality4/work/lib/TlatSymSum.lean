@@ -12,7 +12,7 @@ import lib.EsymApp
 import lib.TlatSymScale
 
 namespace LibTlatSymSum
-open DetChain LibRing LibNewton LibEsymRev LibTlatSymEsym
+open DetChain LibRing LibNewton LibEsymRevL LibTlatSymEsym
 
 section
 variable {V : Type} (K : CRing V)

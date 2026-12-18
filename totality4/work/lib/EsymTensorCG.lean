@@ -1,5 +1,5 @@
 /-
-  lib/EsymTensorCG.lean — T46 shared library: the trace of the tensor-product root list (lib/EsymProd) decomposed
+  lib/EsymTensorCG.lean — T46 shared library: the trace of the tensor-product root list (lib/EsymProdL) decomposed
   by the Clebsch-Gordan sum of lib/TlatSymCG, so the list picture and the recursion picture meet in one statement.
     pw_one_eq  c^1 = c
     st_step1   st(a, d, m, 1) = t_{m+1}(a, d)
@@ -10,7 +10,7 @@
 import lib.EsymProdRS
 
 namespace LibEsymTensorCG
-open DetChain LibRing LibNewton LibEsymProd LibTlatSymEsym LibTlatUpClosed LibTlatVseq LibTlatSymTrace
+open DetChain LibRing LibNewton LibEsymProdL LibTlatSymEsym LibTlatUpClosed LibTlatVseq LibTlatSymTrace
 
 section
 variable {V : Type} (K : CRing V)
@@ -31,7 +31,7 @@ theorem tensor_cg (al be : V) (n r : Nat) :
           (tseq K (K.add al be) (K.mul al be) (r + 2 * (n - j) + 1))) n := by
   have h := LibTlatSymCG.st_cg K (K.add al be) (K.mul al be) r 1 n
   rw [st_step1 K (K.add al be) (K.mul al be) (n + r), st_step1 K (K.add al be) (K.mul al be) n] at h
-  rw [LibEsymProd.esym1_prod K (rts K al be (n + r) 0) (rts K al be n 0),
+  rw [LibEsymProdL.esym1_prod K (rts K al be (n + r) 0) (rts K al be n 0),
     LibEsymProdTop.esym1_rts K al be (n + r), LibEsymProdTop.esym1_rts K al be n, h]
   refine LibTlatSymCG.ssum_congr K n _ _ (fun j => ?_)
   rw [st_step1 K (K.add al be) (K.mul al be) (r + 2 * (n - j)), pw_one_eq K (K.mul al be)]

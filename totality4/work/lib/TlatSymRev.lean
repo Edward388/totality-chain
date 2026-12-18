@@ -10,7 +10,7 @@
 import lib.EsymRevAux
 
 namespace LibTlatSymRev
-open DetChain LibRing LibNewton LibEsymRev LibEsymRevAux LibTlatSymEsym
+open DetChain LibRing LibNewton LibEsymRevL LibEsymRevAux LibTlatSymEsym
 
 section
 variable {V : Type} (K : CRing V)

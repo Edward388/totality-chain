@@ -1,6 +1,6 @@
 /-
   lib/EsymProdFE.lean — T46 shared library: pairing (lib/EsymDual.paired) passes to tensor products, so the
-  functional equation holds for the root list of a tensor product (lib/EsymProd.prodList).
+  functional equation holds for the root list of a tensor product (lib/EsymProdL.prodList).
     paired_append  pairing is preserved by appending
     paired_map     scaling both lists by paired scalars keeps them paired
     paired_prod    paired c L L' and paired e M M' give paired (c e) (prodList L M) (prodList L' M')
@@ -11,7 +11,7 @@
 import lib.EsymProdTop
 
 namespace LibEsymProdFE
-open DetChain LibRing LibNewton LibEsymDual LibEsymProd LibTlatSymEsym
+open DetChain LibRing LibNewton LibEsymDual LibEsymProdL LibTlatSymEsym
 
 section
 variable {V : Type} (K : CRing V)

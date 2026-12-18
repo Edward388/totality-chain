@@ -1,6 +1,6 @@
 /-
   lib/EsymTensorTop.lean — T46 shared library: size and top coefficient of the Sym^m tensor Sym^n root list, and
-  the functional equation of that factor, from lib/EsymProd, lib/EsymProdTop and lib/EsymProdFE.
+  the functional equation of that factor, from lib/EsymProdL, lib/EsymProdTop and lib/EsymProdFE.
     tensor_len   the list has (m+1)(n+1) entries
     tensor_pr    its product is (d^{tri m})^{n+1} (d^{tri n})^{m+1}
     tensor_top   so the top coefficient e_{(m+1)(n+1)} is that product
@@ -10,7 +10,7 @@
 import lib.EsymTensorCG
 
 namespace LibEsymTensorTop
-open DetChain LibRing LibNewton LibEsymProd LibTlatSymEsym
+open DetChain LibRing LibNewton LibEsymProdL LibTlatSymEsym
 
 section
 variable {V : Type} (K : CRing V)
