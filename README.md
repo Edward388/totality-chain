@@ -15,7 +15,7 @@ cd totality5    # or any folder of the table below
 lake build
 ```
 
-`lake build` builds the folder from scratch. No prebuilt build files are provided. Approximate from-scratch build times on Kamiak (Washington State University's cluster):
+`lake build` builds the folder from scratch. No prebuilt build files are provided. Approximate from-scratch build times on Kamiak - High-Performance Computing (HPC) Cluster:
 
 | Folder | From scratch |
 |---|---|
