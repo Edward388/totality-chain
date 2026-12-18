@@ -35,11 +35,11 @@ Each folder is a Lake project of its own (its own `lakefile.toml`, `lean-toolcha
 
 | Folder | What it covers | Lean files | Source commit |
 |---|---|---|---|
-| `totality/` | Langlands reciprocity: Gauss sums, quadratic, cubic and quartic reciprocity, Hecke characters | 3303 | `da871f0e` |
+| `totality/` | Langlands reciprocity (Gauss sums, quadratic, cubic and quartic reciprocity, Hecke characters), standard conjectures, motives | 3303 | `da871f0e` |
 | `totality2/` | Navier–Stokes, Birch and Swinnerton-Dyer, Hodge | 9968 | `1ec0c2c1` |
 | `totality3/` | Yang–Mills | 1797 | `8389438b` |
 | `totality4/` | the shared library (natural numbers, integers, rings) used by the other folders | 3942 | `eb50ebe2` |
-| `totality5/` | foundations of mathematics, P vs NP, motives | 3394 | `c6d0b6fa` |
+| `totality5/` | foundations of mathematics, P vs NP and one-way functions; earlier files kept here: motives (`Mot1`–`Mot111`), Langlands (`work/lang/`), Yang–Mills (`work/ym/`) | 3394 | `c6d0b6fa` |
 
 This version, tag `v2026.12.17`, is the same as the Lean appendix of the paper ([Section 94](https://yoonsulee.org/ref/sec-lean-all.html)): its source commits are the ones in the table. `scripts/check_axioms.sh <folder> <file> ...` compiles files and fails if a `#print axioms` line reports an axiom; the CI workflow runs it on the files changed by each push.
 
