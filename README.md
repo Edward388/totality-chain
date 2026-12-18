@@ -1,4 +1,4 @@
-# totality-chain
+# Totality-chain
 
 This repository contains every proof in the paper at [yoonsulee.org](https://yoonsulee.org), as Lean files (except the modules listed at the end). You can read any proof here on GitHub, and you can download the repository and have your own computer check every proof: `lake build` checks that each proof is correct, and the `#print axioms` lines at the end of each file show what each theorem depends on.
 
