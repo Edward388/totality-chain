@@ -13,12 +13,14 @@
   Written with ASCII forms only. CIC dependence: none.
 -/
 import found.Pnp1888
+import found.Pnp2082
 import found.Pnp1890
 import found.Pnp1891
 import found.Pnp1892
 
 namespace Found.Pnp1893
-open Found.Pnp1281 (coneL)
+
+open Found.Pnp2081 (cX)
 open Found.Pnp1726 (nthN)
 open Found.Pnp1731 (predL)
 open Found.Pnp1385 (bitsW)
@@ -84,8 +86,8 @@ theorem zhe_item (m : Nat)
     (c : Cfg)
     (d : V2)
     (J : Nat -> Bool)
-    (pr : Nat -> List Nat) (jt : Nat) (hpr : forall j i, i ∈ pr j -> i < j) (hjt : J jt = false) (h0 : J 0 = true)
-    (i : Nat) (hi : i < (predL (coneL pr J jt)).length)
+    (pr : Nat -> List Nat) (jt : Nat) (hpr : forall j i, i ∈ pr j -> i < j) (h0 : J 0 = true)
+    (i : Nat) (hi : i < (predL (cX pr J jt)).length)
     (jf : Nat -> Nat)
     (hc : forall r, r < T -> c.regs r = [])
     (psO psG Q0 Q1 Cl : Nat -> List Bool)
@@ -93,35 +95,35 @@ theorem zhe_item (m : Nat)
     (hon : HonI xs k s (2 * (h + 1)) T m b ps psPd (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps psK P1 P2 P1
       psO psG Q0 Q1 Cl Pg Q cf)
     (hza : forall r, r < T -> allF (rdL xs k (binV (rA (Ps r) [])) (2 * (h + 1)) []) = true)
-    (hsk : forall u, u <= (nthN (predL (coneL pr J jt)) i) + 1 -> skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) u = skT m xs0 Pg b (pw 2 s) c K u)
+    (hsk : forall u, u <= (nthN (predL (cX pr J jt)) i) + 1 -> skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) u = skT m xs0 Pg b (pw 2 s) c K u)
     (hall : forall j r e w', r < K -> e < 2 ->
       Found.Pnp1286.LCk (Found.Pnp1287.tp (pw 2 s) (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) r e (j + 1)) (j + 1)
         (Cof xs k (2 * (h + 1)) (2 * (h + 1)) Wps (j + 1) r e).1 (Cof xs k (2 * (h + 1)) (2 * (h + 1)) Wps (j + 1) r e).2 w')
-    (hq : fN xs k Q (2 * (h + 1)) 0 = bitsW (2 * (h + 1)) ((nthN (predL (coneL pr J jt)) i) + 1)) (hlt : (nthN (predL (coneL pr J jt)) i) + 1 < pw 2 (2 * (h + 1)))
-    (hjf : forall i, i < (predL (coneL pr J jt)).length -> jf i = nthN (predL (coneL pr J jt)) i)
-    (hp1 : (nthN (predL (coneL pr J jt)) i) ∈ pr ((nthN (predL (coneL pr J jt)) i) + 1))
-    (hCl : forall dd, dd < 2 * K -> Exists fun bb => Exists fun uu => rdL xs k (binV (rA (Wps dd) (bitsW (2 * (h + 1)) ((nthN (predL (coneL pr J jt)) i) + 1)))) (2 * (h + 1)) [] = bb :: uu /\ (bb = true -> binV uu ∈ pr ((nthN (predL (coneL pr J jt)) i) + 1)))
-    (hT : forall v, v <= (nthN (predL (coneL pr J jt)) i) + 1 -> Found.Pnp1877.TFH xs xs0 h k s T K (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps Wps c m b ps psPd Pg (fun u => (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) (u + 1)) v)
+    (hq : fN xs k Q (2 * (h + 1)) 0 = bitsW (2 * (h + 1)) ((nthN (predL (cX pr J jt)) i) + 1)) (hlt : (nthN (predL (cX pr J jt)) i) + 1 < pw 2 (2 * (h + 1)))
+    (hjf : forall i, i < (predL (cX pr J jt)).length -> jf i = nthN (predL (cX pr J jt)) i)
+    (hp1 : (nthN (predL (cX pr J jt)) i) ∈ pr ((nthN (predL (cX pr J jt)) i) + 1))
+    (hCl : forall dd, dd < 2 * K -> Exists fun bb => Exists fun uu => rdL xs k (binV (rA (Wps dd) (bitsW (2 * (h + 1)) ((nthN (predL (cX pr J jt)) i) + 1)))) (2 * (h + 1)) [] = bb :: uu /\ (bb = true -> binV uu ∈ pr ((nthN (predL (cX pr J jt)) i) + 1)))
+    (hT : forall v, v <= (nthN (predL (cX pr J jt)) i) + 1 -> Found.Pnp1877.TFH xs xs0 h k s T K (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps Wps c m b ps psPd Pg (fun u => (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) (u + 1)) v)
     (hP : Found.Pnp1516.ClosedP Pg) (hcw : c.pc <= Pg.length) :
-    EqvK T (Found.Pnp1607.cfQ xs k (h + 1) s K psK K Ps ps (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1)) d J K Wps T (predL (coneL pr J jt)).length
+    EqvK T (Found.Pnp1607.cfQ xs k (h + 1) s K psK K Ps ps (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1)) d J K Wps T (predL (cX pr J jt)).length
         (fun i => jf i) c Q)
-      (tops (pw 2 s) (St m xs0 Pg b c ((nthN (predL (coneL pr J jt)) i) + 1))) := by
-  have hv : (nthN (predL (coneL pr J jt)) i) + 1 ∈ (coneL pr J jt) := by
-    rw [(Found.Pnp1732.nth_cone pr J jt hpr hjt h0 i hi).1]
-    exact Found.Pnp1732.nth_mem (coneL pr J jt) i (Found.Pnp1732.nth_cone pr J jt hpr hjt h0 i hi).2
-  have hj : binV (fN xs k Q (2 * (h + 1)) 0) = (nthN (predL (coneL pr J jt)) i) + 1 := by rw [hq]; exact Found.Pnp1385.binV_bitsW (2 * (h + 1)) _ hlt
-  have hsubP := Found.Pnp1891.prP_sub xs k (2 * (h + 1)) K Wps pr (nthN (predL (coneL pr J jt)) i) hp1 hCl
-  have hsubH := Found.Pnp1891.prH_sub xs k (2 * (h + 1)) K s Wps pr (nthN (predL (coneL pr J jt)) i) (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) (Found.Pnp1254.skT m xs0 Pg b (pw 2 s) c K) hall hsk hp1 hCl
-  have hfix := Found.Pnp1890.fix_tfh xs xs0 h k s T K (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps Wps c m b ps psPd Pg _ ((nthN (predL (coneL pr J jt)) i) + 1) Q
+      (tops (pw 2 s) (St m xs0 Pg b c ((nthN (predL (cX pr J jt)) i) + 1))) := by
+  have hv : (nthN (predL (cX pr J jt)) i) + 1 ∈ (cX pr J jt) := by
+    rw [(Found.Pnp2082.nth_cX pr J jt hpr h0 i hi).1]
+    exact Found.Pnp1732.nth_mem (cX pr J jt) i (Found.Pnp2082.nth_cX pr J jt hpr h0 i hi).2
+  have hj : binV (fN xs k Q (2 * (h + 1)) 0) = (nthN (predL (cX pr J jt)) i) + 1 := by rw [hq]; exact Found.Pnp1385.binV_bitsW (2 * (h + 1)) _ hlt
+  have hsubP := Found.Pnp1891.prP_sub xs k (2 * (h + 1)) K Wps pr (nthN (predL (cX pr J jt)) i) hp1 hCl
+  have hsubH := Found.Pnp1891.prH_sub xs k (2 * (h + 1)) K s Wps pr (nthN (predL (cX pr J jt)) i) (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) (Found.Pnp1254.skT m xs0 Pg b (pw 2 s) c K) hall hsk hp1 hCl
+  have hfix := Found.Pnp1890.fix_tfh xs xs0 h k s T K (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps Wps c m b ps psPd Pg _ ((nthN (predL (cX pr J jt)) i) + 1) Q
     (hT _ (Nat.le_refl _)) (Nat.succ_le_succ (Nat.zero_le _)) hq
-  have hpc := Found.Pnp1890.pc_tfh xs xs0 h k s T K (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps Wps c m b ps psPd Pg _ (nthN (predL (coneL pr J jt)) i) (hT _ (Nat.le_succ _)) hP hcw
+  have hpc := Found.Pnp1890.pc_tfh xs xs0 h k s T K (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps Wps c m b ps psPd Pg _ (nthN (predL (cX pr J jt)) i) (hT _ (Nat.le_succ _)) hP hcw
   have hpcT := hpc.1
   have hin := hpc.2
-  have hrd : forall u, u ∈ (Found.Pnp741.prH (pw 2 s) K (Found.Pnp1254.skT m xs0 Pg b (pw 2 s) c K) ((nthN (predL (coneL pr J jt)) i) + 1)) ->
+  have hrd : forall u, u ∈ (Found.Pnp741.prH (pw 2 s) K (Found.Pnp1254.skT m xs0 Pg b (pw 2 s) c K) ((nthN (predL (cX pr J jt)) i) + 1)) ->
       Found.Pnp1742.ValRd K (Found.Pnp1479.tv xs k (2 * (h + 1)) K Ps (Found.Pnp1502.pcTab xs k (2 * (h + 1)) ps) (fun u => (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) (u + 1)) u).1
         (Found.Pnp1255.valT m xs0 Pg b (pw 2 s) c K u) :=
     fun u hu => (hT u (Nat.le_of_lt (hpr _ u (hsubH u hu)))).1.2
-  exact Found.Pnp1888.cfQ_eqvR m xs0 Pg b xs k psK s (h + 1) K T hTK hW hsz hb P1 P2 Ps Wps ps psPd hl1 hl2 hv1 hv2 Q (nthN (predL (coneL pr J jt)) i) c d J (predL (coneL pr J jt)).length jf hc m b psO psG Q0 Q1 Cl Pg cf hon hj (Found.Pnp1892.cov_jf pr J jt hpr hjt h0 jf _ hjf _ ((nthN (predL (coneL pr J jt)) i) + 1) hv hsubP) hfix hza hsk hall (Found.Pnp1892.covH_jf pr J jt hpr hjt h0 jf _ hjf _ ((nthN (predL (coneL pr J jt)) i) + 1) hv hsubH) hrd hpcT hin
+  exact Found.Pnp1888.cfQ_eqvR m xs0 Pg b xs k psK s (h + 1) K T hTK hW hsz hb P1 P2 Ps Wps ps psPd hl1 hl2 hv1 hv2 Q (nthN (predL (cX pr J jt)) i) c d J (predL (cX pr J jt)).length jf hc m b psO psG Q0 Q1 Cl Pg cf hon hj (Found.Pnp1892.cov_jf pr J jt hpr h0 jf _ hjf _ ((nthN (predL (cX pr J jt)) i) + 1) hv hsubP) hfix hza hsk hall (Found.Pnp1892.covH_jf pr J jt hpr h0 jf _ hjf _ ((nthN (predL (cX pr J jt)) i) + 1) hv hsubH) hrd hpcT hin
 
 end Found.Pnp1893
 

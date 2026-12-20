@@ -7,7 +7,7 @@ import ym.RingZ
 import ym.A2
 
 set_option linter.unusedSectionVars false
-set_option maxHeartbeats 4000000
+set_option maxHeartbeats 0
 
 namespace GenA4
 
@@ -6080,15 +6080,12 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
               cases w with
               | zero =>
                 show O.le K.zero (K.neg (K.add (K.mul K.zero (K.add (K.add (K.add (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))) (Zs K x (9))) (Zs K x (11)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (Zs K x (8))) (Zs K x (10))) (Zs K x (5))))))
-                have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (8))))) := A1.Dn K O x hD (3) (4) (3) (4) (5) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (7))))) := A1.Dn K O x hD (4) (2) (4) (5) (6) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (9))))) := A1.Dn K O x hD (4) (4) (4) (5) (6) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                have t3 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (1)) (hx (4))
-                have t4 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (2)) (hx (7))
-                have t5 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (3)) (hx (4))
-                have t6 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (5)) (hx (6))
-                have t7 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (5)) (hx (8))
-                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) (by lib_ring)
+                have t0 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (1)) (hx (4))
+                have t1 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (3)) (hx (4))
+                have t2 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (4)) (hx (5))
+                have t3 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (4)) (hx (7))
+                have t4 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (4)) (hx (9))
+                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) (by lib_ring)
               | succ w =>
                 cases w with
                 | zero =>
@@ -6126,42 +6123,56 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
       cases w with
       | zero =>
         show O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (K.add (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7)))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (K.add (Zs K x (4)) (Zs K x (6)))))))
-        have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (5))))) := A1.Dn K O x hD (3) (1) (3) (4) (5) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-        have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (7))) (K.neg (K.mul (Zs K x (6)) (Zs K x (6)))))) := by
+        have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (9))) (K.neg (K.mul (Zs K x (4)) (Zs K x (6)))))) := by
+          have h := A2.mk K O x hT (5) (0) (2)
+          try rw [show (0) + (2) + 1 + (5) = 8 by lib_nat] at h
+          try rw [show (0) + (2) + 1 = 3 by lib_nat] at h
+          try rw [show (0) + (5) = 5 by lib_nat] at h
+          exact A2.nn_of_nonpos_neg K O _ h
+        have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (10))))) := A1.Dn K O x hD (0) (9) (0) (1) (2) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+        have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (11))) (K.neg (K.mul (Zs K x (10)) (Zs K x (2)))))) := by
+          have h := A2.mk K O x hT (1) (0) (8)
+          try rw [show (0) + (8) + 1 + (1) = 10 by lib_nat] at h
+          try rw [show (0) + (8) + 1 = 9 by lib_nat] at h
+          try rw [show (0) + (1) = 1 by lib_nat] at h
+          exact A2.nn_of_nonpos_neg K O _ h
+        have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (5))))) := A1.Dn K O x hD (3) (1) (3) (4) (5) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+        have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (7))) (K.neg (K.mul (Zs K x (6)) (Zs K x (6)))))) := by
           have h := A2.mk K O x hT (1) (4) (0)
           try rw [show (4) + (0) + 1 + (1) = 6 by lib_nat] at h
           try rw [show (4) + (0) + 1 = 5 by lib_nat] at h
           try rw [show (4) + (1) = 5 by lib_nat] at h
           exact A2.nn_of_nonpos_neg K O _ h
-        have t2 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (3)) (hx (5))
-        exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) (by lib_ring)
+        exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) (by lib_ring)
       | succ w =>
         cases w with
         | zero =>
           show O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (K.add (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (Zs K x (8)))) (K.neg (K.mul (K.add (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))) (K.add (Zs K x (4)) (Zs K x (6)))))))
-          have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (10))) (K.neg (K.mul (Zs K x (3)) (Zs K x (8)))))) := by
-            have h := A2.mk K O x hT (7) (0) (1)
-            try rw [show (0) + (1) + 1 + (7) = 9 by lib_nat] at h
-            try rw [show (0) + (1) + 1 = 2 by lib_nat] at h
-            try rw [show (0) + (7) = 7 by lib_nat] at h
+          have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (8))) (K.neg (K.mul (Zs K x (2)) (Zs K x (7)))))) := by
+            have h := A2.mk K O x hT (6) (0) (0)
+            try rw [show (0) + (0) + 1 + (6) = 7 by lib_nat] at h
+            try rw [show (0) + (0) + 1 = 1 by lib_nat] at h
+            try rw [show (0) + (6) = 6 by lib_nat] at h
             exact A2.nn_of_nonpos_neg K O _ h
-          have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (8))) (K.neg (K.mul (Zs K x (4)) (Zs K x (5)))))) := by
-            have h := A2.mk K O x hT (4) (0) (2)
-            try rw [show (0) + (2) + 1 + (4) = 7 by lib_nat] at h
-            try rw [show (0) + (2) + 1 = 3 by lib_nat] at h
-            try rw [show (0) + (4) = 4 by lib_nat] at h
+          have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (10))) (K.neg (K.mul (Zs K x (5)) (Zs K x (6)))))) := by
+            have h := A2.mk K O x hT (5) (0) (3)
+            try rw [show (0) + (3) + 1 + (5) = 9 by lib_nat] at h
+            try rw [show (0) + (3) + 1 = 4 by lib_nat] at h
+            try rw [show (0) + (5) = 5 by lib_nat] at h
             exact A2.nn_of_nonpos_neg K O _ h
           have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (9))))) := A1.Dn K O x hD (0) (8) (0) (1) (2) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
           have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (5))))) := A1.Dn K O x hD (2) (2) (2) (3) (4) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-          have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (9))) (K.neg (K.mul (Zs K x (6)) (Zs K x (7)))))) := by
+          have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (7))))) := A1.Dn K O x hD (2) (4) (2) (3) (4) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+          have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (6))))) := A1.Dn K O x hD (3) (2) (3) (4) (5) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+          have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (9))) (K.neg (K.mul (Zs K x (6)) (Zs K x (7)))))) := by
             have h := A2.mk K O x hT (3) (3) (1)
             try rw [show (3) + (1) + 1 + (3) = 8 by lib_nat] at h
             try rw [show (3) + (1) + 1 = 5 by lib_nat] at h
             try rw [show (3) + (3) = 6 by lib_nat] at h
             exact A2.nn_of_nonpos_neg K O _ h
-          have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (8))))) := A1.Dn K O x hD (3) (4) (3) (4) (5) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-          have t6 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (1)) (hx (8))
-          exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) (by lib_ring)
+          have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (8))))) := A1.Dn K O x hD (3) (4) (3) (4) (5) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+          have t8 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (1)) (hx (8))
+          exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) (by lib_ring)
         | succ w =>
           cases w with
           | zero =>
@@ -6296,46 +6307,84 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                     try rw [show (0) + (7) + 1 = 8 by lib_nat] at h
                     try rw [show (0) + (1) = 1 by lib_nat] at h
                     exact A2.nn_of_nonpos_neg K O _ h
-                  have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (11))))) := A1.Dn K O x hD (0) (10) (0) (1) (2) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (9))))) := A1.Dn K O x hD (2) (6) (2) (3) (4) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (8))))) := A1.Dn K O x hD (3) (4) (3) (4) (5) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (10))))) := A1.Dn K O x hD (3) (6) (3) (4) (5) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (12))) (K.neg (K.mul (Zs K x (7)) (Zs K x (10)))))) := by
+                  have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (14))) (K.neg (K.mul (Zs K x (10)) (Zs K x (5)))))) := by
+                    have h := A2.mk K O x hT (4) (0) (8)
+                    try rw [show (0) + (8) + 1 + (4) = 13 by lib_nat] at h
+                    try rw [show (0) + (8) + 1 = 9 by lib_nat] at h
+                    try rw [show (0) + (4) = 4 by lib_nat] at h
+                    exact A2.nn_of_nonpos_neg K O _ h
+                  have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (11))))) := A1.Dn K O x hD (0) (10) (0) (1) (2) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (15))))) := A1.Dn K O x hD (0) (14) (0) (1) (2) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (16))) (K.neg (K.mul (Zs K x (15)) (Zs K x (2)))))) := by
+                    have h := A2.mk K O x hT (1) (0) (13)
+                    try rw [show (0) + (13) + 1 + (1) = 15 by lib_nat] at h
+                    try rw [show (0) + (13) + 1 = 14 by lib_nat] at h
+                    try rw [show (0) + (1) = 1 by lib_nat] at h
+                    exact A2.nn_of_nonpos_neg K O _ h
+                  have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (9))))) := A1.Dn K O x hD (2) (6) (2) (3) (4) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (8))))) := A1.Dn K O x hD (3) (4) (3) (4) (5) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (10))))) := A1.Dn K O x hD (3) (6) (3) (4) (5) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (12))) (K.neg (K.mul (Zs K x (7)) (Zs K x (10)))))) := by
                     have h := A2.mk K O x hT (5) (4) (1)
                     try rw [show (4) + (1) + 1 + (5) = 11 by lib_nat] at h
                     try rw [show (4) + (1) + 1 = 6 by lib_nat] at h
                     try rw [show (4) + (5) = 9 by lib_nat] at h
                     exact A2.nn_of_nonpos_neg K O _ h
-                  have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (10))))) := A1.Dn K O x hD (5) (4) (5) (6) (7) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t11 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (1)) (hx (6))
-                  have t12 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (11))) := O.mul_nonneg _ _ (hx (1)) (hx (10))
-                  have t13 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (4)) (hx (9))
-                  exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) (by lib_ring)
+                  have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (10))))) := A1.Dn K O x hD (5) (4) (5) (6) (7) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t14 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (1)) (hx (6))
+                  have t15 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (11))) := O.mul_nonneg _ _ (hx (1)) (hx (10))
+                  exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) (by lib_ring)
                 | succ w =>
                   cases w with
                   | zero =>
                     show O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (K.add (K.add (K.add (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (9))) (Zs K x (11))) (Zs K x (13)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))) (Zs K x (10))) (Zs K x (12))) (K.add (Zs K x (4)) (Zs K x (6)))))))
-                    have t0 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (2)) (hx (4))
-                    have t1 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (2)) (hx (6))
-                    have t2 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (11))) := O.mul_nonneg _ _ (hx (2)) (hx (10))
-                    have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (5))))) := A1.Dn K O x hD (3) (1) (3) (4) (5) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))))) := A1.Dn K O x hD (3) (3) (3) (4) (5) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (11))))) := A1.Dn K O x hD (3) (7) (3) (4) (5) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (9))) (K.neg (K.mul (Zs K x (6)) (Zs K x (8)))))) := by
-                      have h := A2.mk K O x hT (3) (4) (0)
-                      try rw [show (4) + (0) + 1 + (3) = 8 by lib_nat] at h
-                      try rw [show (4) + (0) + 1 = 5 by lib_nat] at h
-                      try rw [show (4) + (3) = 7 by lib_nat] at h
+                    have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (7))) (K.neg (K.mul (Zs K x (3)) (Zs K x (5)))))) := by
+                      have h := A2.mk K O x hT (4) (0) (1)
+                      try rw [show (0) + (1) + 1 + (4) = 6 by lib_nat] at h
+                      try rw [show (0) + (1) + 1 = 2 by lib_nat] at h
+                      try rw [show (0) + (4) = 4 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (13))) (K.neg (K.mul (Zs K x (6)) (Zs K x (12)))))) := by
+                    have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (9))) (K.neg (K.mul (Zs K x (4)) (Zs K x (6)))))) := by
+                      have h := A2.mk K O x hT (5) (0) (2)
+                      try rw [show (0) + (2) + 1 + (5) = 8 by lib_nat] at h
+                      try rw [show (0) + (2) + 1 = 3 by lib_nat] at h
+                      try rw [show (0) + (5) = 5 by lib_nat] at h
+                      exact A2.nn_of_nonpos_neg K O _ h
+                    have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (11))) (K.neg (K.mul (Zs K x (4)) (Zs K x (8)))))) := by
+                      have h := A2.mk K O x hT (7) (0) (2)
+                      try rw [show (0) + (2) + 1 + (7) = 10 by lib_nat] at h
+                      try rw [show (0) + (2) + 1 = 3 by lib_nat] at h
+                      try rw [show (0) + (7) = 7 by lib_nat] at h
+                      exact A2.nn_of_nonpos_neg K O _ h
+                    have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (8))))) := A1.Dn K O x hD (0) (7) (0) (1) (2) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (13))) (K.neg (K.mul (Zs K x (11)) (Zs K x (3)))))) := by
+                      have h := A2.mk K O x hT (2) (0) (9)
+                      try rw [show (0) + (9) + 1 + (2) = 12 by lib_nat] at h
+                      try rw [show (0) + (9) + 1 = 10 by lib_nat] at h
+                      try rw [show (0) + (2) = 2 by lib_nat] at h
+                      exact A2.nn_of_nonpos_neg K O _ h
+                    have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (12))))) := A1.Dn K O x hD (0) (11) (0) (1) (2) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (5))))) := A1.Dn K O x hD (3) (1) (3) (4) (5) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (11))))) := A1.Dn K O x hD (3) (7) (3) (4) (5) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (13))) (K.neg (K.mul (Zs K x (6)) (Zs K x (12)))))) := by
                       have h := A2.mk K O x hT (7) (4) (0)
                       try rw [show (4) + (0) + 1 + (7) = 12 by lib_nat] at h
                       try rw [show (4) + (0) + 1 = 5 by lib_nat] at h
                       try rw [show (4) + (7) = 11 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t8 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (5)) (hx (5))
-                    have t9 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (5)) (hx (9))
-                    exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) (by lib_ring)
+                    have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (11))) (K.neg (K.mul (Zs K x (8)) (Zs K x (8)))))) := by
+                      have h := A2.mk K O x hT (3) (4) (2)
+                      try rw [show (4) + (2) + 1 + (3) = 10 by lib_nat] at h
+                      try rw [show (4) + (2) + 1 = 7 by lib_nat] at h
+                      try rw [show (4) + (3) = 7 by lib_nat] at h
+                      exact A2.nn_of_nonpos_neg K O _ h
+                    have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (7))))) := A1.Dn K O x hD (5) (1) (5) (6) (7) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (9))))) := A1.Dn K O x hD (5) (3) (5) (6) (7) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (8))))) := A1.Dn K O x hD (6) (1) (6) (7) (8) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t13 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (1)) (hx (7))
+                    have t14 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (12))) := O.mul_nonneg _ _ (hx (1)) (hx (11))
+                    have t15 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (11))) := O.mul_nonneg _ _ (hx (4)) (hx (10))
+                    exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) (by lib_ring)
                   | succ w =>
                     cases w with
                     | zero =>
@@ -6345,49 +6394,49 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                       have t2 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (3)) (hx (4))
                       have t3 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (11))) := O.mul_nonneg _ _ (hx (3)) (hx (10))
                       have t4 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (13))) := O.mul_nonneg _ _ (hx (3)) (hx (12))
-                      have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (10))) (K.neg (K.mul (Zs K x (6)) (Zs K x (9)))))) := by
-                        have h := A2.mk K O x hT (4) (4) (0)
-                        try rw [show (4) + (0) + 1 + (4) = 9 by lib_nat] at h
-                        try rw [show (4) + (0) + 1 = 5 by lib_nat] at h
-                        try rw [show (4) + (4) = 8 by lib_nat] at h
-                        exact A2.nn_of_nonpos_neg K O _ h
-                      have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (12))) (K.neg (K.mul (Zs K x (6)) (Zs K x (11)))))) := by
-                        have h := A2.mk K O x hT (6) (4) (0)
-                        try rw [show (4) + (0) + 1 + (6) = 11 by lib_nat] at h
-                        try rw [show (4) + (0) + 1 = 5 by lib_nat] at h
-                        try rw [show (4) + (6) = 10 by lib_nat] at h
-                        exact A2.nn_of_nonpos_neg K O _ h
-                      have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (14))) (K.neg (K.mul (Zs K x (6)) (Zs K x (13)))))) := by
+                      have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (14))) (K.neg (K.mul (Zs K x (6)) (Zs K x (13)))))) := by
                         have h := A2.mk K O x hT (8) (4) (0)
                         try rw [show (4) + (0) + 1 + (8) = 13 by lib_nat] at h
                         try rw [show (4) + (0) + 1 = 5 by lib_nat] at h
                         try rw [show (4) + (8) = 12 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
+                      have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (12))) (K.neg (K.mul (Zs K x (7)) (Zs K x (10)))))) := by
+                        have h := A2.mk K O x hT (5) (4) (1)
+                        try rw [show (4) + (1) + 1 + (5) = 11 by lib_nat] at h
+                        try rw [show (4) + (1) + 1 = 6 by lib_nat] at h
+                        try rw [show (4) + (5) = 9 by lib_nat] at h
+                        exact A2.nn_of_nonpos_neg K O _ h
+                      have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (10))))) := A1.Dn K O x hD (5) (4) (5) (6) (7) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t8 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (5)) (hx (6))
                       exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) (by lib_ring)
                     | succ w =>
                       rw [show 0 + 1 + (w + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = w + 10 by lib_nat]
                       show O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (K.add (K.add (K.add (K.add (Zs K x (w + 7)) (Zs K x (w + 9))) (Zs K x (w + 11))) (Zs K x (w + 13))) (Zs K x (w + 15)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (w + 6)) (Zs K x (w + 8))) (Zs K x (w + 10))) (Zs K x (w + 12))) (Zs K x (w + 14))) (K.add (Zs K x (4)) (Zs K x (6)))))))
-                      have t0 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 9))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 8))
-                      have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 8)) (Zs K x (w + 10))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 9))))) := A1.Dn K O x hD (3) (w + 5) (3) (4) (5) (w + 8) (w + 9) (w + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t2 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (w + 6))) := O.mul_nonneg _ _ (hx (3)) (hx (w + 5))
+                      have t0 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (w + 6))) := O.mul_nonneg _ _ (hx (3)) (hx (w + 5))
+                      have t1 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (w + 8))) := O.mul_nonneg _ _ (hx (3)) (hx (w + 7))
+                      have t2 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (w + 10))) := O.mul_nonneg _ _ (hx (3)) (hx (w + 9))
                       have t3 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (w + 12))) := O.mul_nonneg _ _ (hx (3)) (hx (w + 11))
                       have t4 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (w + 14))) := O.mul_nonneg _ _ (hx (3)) (hx (w + 13))
-                      have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 11))) (K.neg (K.mul (Zs K x (6)) (Zs K x (w + 10)))))) := by
-                        have h := A2.mk K O x hT (w + 5) (4) (0)
-                        try rw [show (4) + (0) + 1 + (w + 5) = w + 10 by lib_nat] at h
+                      have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 15))) (K.neg (K.mul (Zs K x (6)) (Zs K x (w + 14)))))) := by
+                        have h := A2.mk K O x hT (w + 9) (4) (0)
+                        try rw [show (4) + (0) + 1 + (w + 9) = w + 14 by lib_nat] at h
                         try rw [show (4) + (0) + 1 = 5 by lib_nat] at h
-                        try rw [show (4) + (w + 5) = w + 9 by lib_nat] at h
+                        try rw [show (4) + (w + 9) = w + 13 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 15))) (K.neg (K.mul (Zs K x (7)) (Zs K x (w + 13)))))) := by
-                        have h := A2.mk K O x hT (w + 8) (4) (1)
-                        try rw [show (4) + (1) + 1 + (w + 8) = w + 14 by lib_nat] at h
+                      have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 9))) (K.neg (K.mul (Zs K x (7)) (Zs K x (w + 7)))))) := by
+                        have h := A2.mk K O x hT (w + 2) (4) (1)
+                        try rw [show (4) + (1) + 1 + (w + 2) = w + 8 by lib_nat] at h
                         try rw [show (4) + (1) + 1 = 6 by lib_nat] at h
-                        try rw [show (4) + (w + 8) = w + 12 by lib_nat] at h
+                        try rw [show (4) + (w + 2) = w + 6 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 6)) (Zs K x (w + 8))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 7))))) := A1.Dn K O x hD (5) (w + 1) (5) (6) (7) (w + 6) (w + 7) (w + 8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 13))))) := A1.Dn K O x hD (5) (w + 7) (5) (6) (7) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t9 : O.le K.zero (K.mul (Zs K x (7)) (Zs K x (w + 7))) := O.mul_nonneg _ _ (hx (6)) (hx (w + 6))
+                      have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 13))) (K.neg (K.mul (Zs K x (7)) (Zs K x (w + 11)))))) := by
+                        have h := A2.mk K O x hT (w + 6) (4) (1)
+                        try rw [show (4) + (1) + 1 + (w + 6) = w + 12 by lib_nat] at h
+                        try rw [show (4) + (1) + 1 = 6 by lib_nat] at h
+                        try rw [show (4) + (w + 6) = w + 10 by lib_nat] at h
+                        exact A2.nn_of_nonpos_neg K O _ h
+                      have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 6)) (Zs K x (w + 8))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 7))))) := A1.Dn K O x hD (5) (w + 1) (5) (6) (7) (w + 6) (w + 7) (w + 8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 10)) (Zs K x (w + 12))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 11))))) := A1.Dn K O x hD (5) (w + 5) (5) (6) (7) (w + 10) (w + 11) (w + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) (by lib_ring)
     | succ i =>
       cases i with
@@ -6443,30 +6492,42 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
             | zero =>
               show O.le K.zero (K.neg (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (K.add (K.add (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (Zs K x (8))) (Zs K x (10)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (5))) (Zs K x (7))) (Zs K x (9))) (K.add (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7)))))))
               have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (4))))) := A1.Dn K O x hD (0) (3) (0) (1) (2) (3) (4) (5) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (8))))) := A1.Dn K O x hD (0) (7) (0) (1) (2) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (9))))) := A1.Dn K O x hD (1) (7) (1) (2) (3) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (4))))) := A1.Dn K O x hD (2) (1) (2) (3) (4) (3) (4) (5) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))))) := A1.Dn K O x hD (2) (3) (2) (3) (4) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (11))) (K.neg (K.mul (Zs K x (7)) (Zs K x (7)))))) := by
+              have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (11))) (K.neg (K.mul (Zs K x (4)) (Zs K x (8)))))) := by
+                have h := A2.mk K O x hT (7) (0) (2)
+                try rw [show (0) + (2) + 1 + (7) = 10 by lib_nat] at h
+                try rw [show (0) + (2) + 1 = 3 by lib_nat] at h
+                try rw [show (0) + (7) = 7 by lib_nat] at h
+                exact A2.nn_of_nonpos_neg K O _ h
+              have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (8))))) := A1.Dn K O x hD (0) (7) (0) (1) (2) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+              have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (12))))) := A1.Dn K O x hD (0) (11) (0) (1) (2) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+              have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (13))) (K.neg (K.mul (Zs K x (12)) (Zs K x (2)))))) := by
+                have h := A2.mk K O x hT (1) (0) (10)
+                try rw [show (0) + (10) + 1 + (1) = 12 by lib_nat] at h
+                try rw [show (0) + (10) + 1 = 11 by lib_nat] at h
+                try rw [show (0) + (1) = 1 by lib_nat] at h
+                exact A2.nn_of_nonpos_neg K O _ h
+              have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (9))))) := A1.Dn K O x hD (1) (7) (1) (2) (3) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+              have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (4))))) := A1.Dn K O x hD (2) (1) (2) (3) (4) (3) (4) (5) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+              have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))))) := A1.Dn K O x hD (2) (3) (2) (3) (4) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+              have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (11))) (K.neg (K.mul (Zs K x (7)) (Zs K x (7)))))) := by
                 have h := A2.mk K O x hT (4) (2) (3)
                 try rw [show (2) + (3) + 1 + (4) = 10 by lib_nat] at h
                 try rw [show (2) + (3) + 1 = 6 by lib_nat] at h
                 try rw [show (2) + (4) = 6 by lib_nat] at h
                 exact A2.nn_of_nonpos_neg K O _ h
-              have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (8))))) := A1.Dn K O x hD (2) (5) (2) (3) (4) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (10))))) := A1.Dn K O x hD (2) (7) (2) (3) (4) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (6))))) := A1.Dn K O x hD (4) (1) (4) (5) (6) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))))) := A1.Dn K O x hD (4) (3) (4) (5) (6) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (10))) (K.neg (K.mul (Zs K x (7)) (Zs K x (9)))))) := by
+              have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (8))))) := A1.Dn K O x hD (2) (5) (2) (3) (4) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+              have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (10))))) := A1.Dn K O x hD (2) (7) (2) (3) (4) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+              have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (6))))) := A1.Dn K O x hD (4) (1) (4) (5) (6) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+              have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))))) := A1.Dn K O x hD (4) (3) (4) (5) (6) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+              have t13 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (10))) (K.neg (K.mul (Zs K x (7)) (Zs K x (9)))))) := by
                 have h := A2.mk K O x hT (3) (5) (0)
                 try rw [show (5) + (0) + 1 + (3) = 9 by lib_nat] at h
                 try rw [show (5) + (0) + 1 = 6 by lib_nat] at h
                 try rw [show (5) + (3) = 8 by lib_nat] at h
                 exact A2.nn_of_nonpos_neg K O _ h
-              have t11 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (1)) (hx (3))
-              have t12 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (1)) (hx (7))
-              have t13 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (3)) (hx (7))
-              exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) (by lib_ring)
+              have t14 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (1)) (hx (3))
+              have t15 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (1)) (hx (7))
+              exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) (by lib_ring)
             | succ w =>
               cases w with
               | zero =>
@@ -6511,18 +6572,18 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                     try rw [show (0) + (1) + 1 = 2 by lib_nat] at h
                     try rw [show (0) + (4) = 4 by lib_nat] at h
                     exact A2.nn_of_nonpos_neg K O _ h
-                  have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (8))))) := A1.Dn K O x hD (0) (7) (0) (1) (2) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (11))) (K.neg (K.mul (Zs K x (9)) (Zs K x (3)))))) := by
+                  have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (13))) (K.neg (K.mul (Zs K x (7)) (Zs K x (7)))))) := by
+                    have h := A2.mk K O x hT (6) (0) (5)
+                    try rw [show (0) + (5) + 1 + (6) = 12 by lib_nat] at h
+                    try rw [show (0) + (5) + 1 = 6 by lib_nat] at h
+                    try rw [show (0) + (6) = 6 by lib_nat] at h
+                    exact A2.nn_of_nonpos_neg K O _ h
+                  have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (8))))) := A1.Dn K O x hD (0) (7) (0) (1) (2) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (11))) (K.neg (K.mul (Zs K x (9)) (Zs K x (3)))))) := by
                     have h := A2.mk K O x hT (2) (0) (7)
                     try rw [show (0) + (7) + 1 + (2) = 10 by lib_nat] at h
                     try rw [show (0) + (7) + 1 = 8 by lib_nat] at h
                     try rw [show (0) + (2) = 2 by lib_nat] at h
-                    exact A2.nn_of_nonpos_neg K O _ h
-                  have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (13))) (K.neg (K.mul (Zs K x (10)) (Zs K x (4)))))) := by
-                    have h := A2.mk K O x hT (3) (0) (8)
-                    try rw [show (0) + (8) + 1 + (3) = 12 by lib_nat] at h
-                    try rw [show (0) + (8) + 1 = 9 by lib_nat] at h
-                    try rw [show (0) + (3) = 3 by lib_nat] at h
                     exact A2.nn_of_nonpos_neg K O _ h
                   have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (12))))) := A1.Dn K O x hD (0) (11) (0) (1) (2) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (5))))) := A1.Dn K O x hD (1) (3) (1) (2) (3) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
@@ -6530,26 +6591,20 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                   have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (4))))) := A1.Dn K O x hD (2) (1) (2) (3) (4) (3) (4) (5) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))))) := A1.Dn K O x hD (2) (3) (2) (3) (4) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (10))))) := A1.Dn K O x hD (2) (7) (2) (3) (4) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (10))) (K.neg (K.mul (Zs K x (7)) (Zs K x (7)))))) := by
-                    have h := A2.mk K O x hT (3) (3) (2)
-                    try rw [show (3) + (2) + 1 + (3) = 9 by lib_nat] at h
-                    try rw [show (3) + (2) + 1 = 6 by lib_nat] at h
-                    try rw [show (3) + (3) = 6 by lib_nat] at h
-                    exact A2.nn_of_nonpos_neg K O _ h
-                  have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (6))))) := A1.Dn K O x hD (4) (1) (4) (5) (6) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))))) := A1.Dn K O x hD (4) (3) (4) (5) (6) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t13 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (13))) (K.neg (K.mul (Zs K x (8)) (Zs K x (10)))))) := by
+                  have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (6))))) := A1.Dn K O x hD (4) (1) (4) (5) (6) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))))) := A1.Dn K O x hD (4) (3) (4) (5) (6) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (13))) (K.neg (K.mul (Zs K x (8)) (Zs K x (10)))))) := by
                     have h := A2.mk K O x hT (5) (4) (2)
                     try rw [show (4) + (2) + 1 + (5) = 12 by lib_nat] at h
                     try rw [show (4) + (2) + 1 = 7 by lib_nat] at h
                     try rw [show (4) + (5) = 9 by lib_nat] at h
                     exact A2.nn_of_nonpos_neg K O _ h
-                  have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (12))))) := A1.Dn K O x hD (4) (7) (4) (5) (6) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (10))))) := A1.Dn K O x hD (6) (3) (6) (7) (8) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t16 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (0)) (hx (4))
-                  have t17 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (12))) := O.mul_nonneg _ _ (hx (1)) (hx (11))
-                  have t18 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (2)) (hx (6))
-                  exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) t18) (by lib_ring)
+                  have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (12))))) := A1.Dn K O x hD (4) (7) (4) (5) (6) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (10))))) := A1.Dn K O x hD (6) (3) (6) (7) (8) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t15 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (0)) (hx (4))
+                  have t16 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (12))) := O.mul_nonneg _ _ (hx (1)) (hx (11))
+                  have t17 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (2)) (hx (6))
+                  exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) (by lib_ring)
                 | succ w =>
                   cases w with
                   | zero =>
@@ -6564,25 +6619,25 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                     have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (10))))) := A1.Dn K O x hD (1) (8) (1) (2) (3) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                     have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (9))))) := A1.Dn K O x hD (2) (6) (2) (3) (4) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                     have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (11))))) := A1.Dn K O x hD (2) (8) (2) (3) (4) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (14))) (K.neg (K.mul (Zs K x (8)) (Zs K x (11)))))) := by
+                    have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (11))) (K.neg (K.mul (Zs K x (7)) (Zs K x (8)))))) := by
+                      have h := A2.mk K O x hT (4) (3) (2)
+                      try rw [show (3) + (2) + 1 + (4) = 10 by lib_nat] at h
+                      try rw [show (3) + (2) + 1 = 6 by lib_nat] at h
+                      try rw [show (3) + (4) = 7 by lib_nat] at h
+                      exact A2.nn_of_nonpos_neg K O _ h
+                    have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (14))) (K.neg (K.mul (Zs K x (8)) (Zs K x (11)))))) := by
                       have h := A2.mk K O x hT (6) (4) (2)
                       try rw [show (4) + (2) + 1 + (6) = 13 by lib_nat] at h
                       try rw [show (4) + (2) + 1 = 7 by lib_nat] at h
                       try rw [show (4) + (6) = 10 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (9))))) := A1.Dn K O x hD (4) (4) (4) (5) (6) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (13))))) := A1.Dn K O x hD (4) (8) (4) (5) (6) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (9))) (K.neg (K.mul (Zs K x (7)) (Zs K x (8)))))) := by
-                      have h := A2.mk K O x hT (2) (5) (0)
-                      try rw [show (5) + (0) + 1 + (2) = 8 by lib_nat] at h
-                      try rw [show (5) + (0) + 1 = 6 by lib_nat] at h
-                      try rw [show (5) + (2) = 7 by lib_nat] at h
-                      exact A2.nn_of_nonpos_neg K O _ h
+                    have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (9))))) := A1.Dn K O x hD (4) (4) (4) (5) (6) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (13))))) := A1.Dn K O x hD (4) (8) (4) (5) (6) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                     have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (11))))) := A1.Dn K O x hD (6) (4) (6) (7) (8) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                     have t10 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (1)) (hx (8))
                     have t11 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (2)) (hx (3))
                     have t12 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (3)) (hx (8))
-                    have t13 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (5)) (hx (8))
+                    have t13 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (11))) := O.mul_nonneg _ _ (hx (3)) (hx (10))
                     exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) (by lib_ring)
                   | succ w =>
                     cases w with
@@ -6646,120 +6701,88 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                         have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (15))))) := A1.Dn K O x hD (2) (12) (2) (3) (4) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                         have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (9))))) := A1.Dn K O x hD (4) (4) (4) (5) (6) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                         have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (13))))) := A1.Dn K O x hD (4) (8) (4) (5) (6) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (9))) (K.neg (K.mul (Zs K x (7)) (Zs K x (8)))))) := by
-                          have h := A2.mk K O x hT (2) (5) (0)
-                          try rw [show (5) + (0) + 1 + (2) = 8 by lib_nat] at h
-                          try rw [show (5) + (0) + 1 = 6 by lib_nat] at h
-                          try rw [show (5) + (2) = 7 by lib_nat] at h
-                          exact A2.nn_of_nonpos_neg K O _ h
-                        have t13 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (15))) (K.neg (K.mul (Zs K x (14)) (Zs K x (7)))))) := by
+                        have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (15))) (K.neg (K.mul (Zs K x (14)) (Zs K x (7)))))) := by
                           have h := A2.mk K O x hT (1) (5) (7)
                           try rw [show (5) + (7) + 1 + (1) = 14 by lib_nat] at h
                           try rw [show (5) + (7) + 1 = 13 by lib_nat] at h
                           try rw [show (5) + (1) = 6 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
-                        have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (11))))) := A1.Dn K O x hD (6) (4) (6) (7) (8) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t15 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (1)) (hx (6))
-                        have t16 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (14))) := O.mul_nonneg _ _ (hx (2)) (hx (13))
-                        have t17 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (5)) (hx (8))
-                        exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) (by lib_ring)
+                        have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (11))))) := A1.Dn K O x hD (6) (4) (6) (7) (8) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t14 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (1)) (hx (6))
+                        have t15 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (14))) := O.mul_nonneg _ _ (hx (2)) (hx (13))
+                        have t16 : O.le K.zero (K.mul (Zs K x (7)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (6)) (hx (7))
+                        exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
                       | succ w =>
                         rw [show 0 + 1 + 1 + (w + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = w + 11 by lib_nat]
                         show O.le K.zero (K.neg (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (K.add (K.add (K.add (K.add (Zs K x (w + 8)) (Zs K x (w + 10))) (Zs K x (w + 12))) (Zs K x (w + 14))) (Zs K x (w + 16)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (w + 7)) (Zs K x (w + 9))) (Zs K x (w + 11))) (Zs K x (w + 13))) (Zs K x (w + 15))) (K.add (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7)))))))
-                        have t0 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 7))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 6))
-                        have t1 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 7))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 6))
-                        have t2 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 9))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 8))
-                        have t3 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 9))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 8))
-                        have t4 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 11))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 10))
-                        have t5 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 11))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 10))
-                        have t6 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 13))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 12))
-                        have t7 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 13))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 12))
-                        have t8 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 15))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 14))
-                        have t9 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 15))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 14))
-                        have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 12))) (K.neg (K.mul (Zs K x (5)) (Zs K x (w + 11)))))) := by
-                          have h := A2.mk K O x hT (w + 7) (3) (0)
-                          try rw [show (3) + (0) + 1 + (w + 7) = w + 11 by lib_nat] at h
-                          try rw [show (3) + (0) + 1 = 4 by lib_nat] at h
-                          try rw [show (3) + (w + 7) = w + 10 by lib_nat] at h
-                          exact A2.nn_of_nonpos_neg K O _ h
-                        have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 10))) (K.neg (K.mul (Zs K x (7)) (Zs K x (w + 7)))))) := by
-                          have h := A2.mk K O x hT (w + 3) (3) (2)
-                          try rw [show (3) + (2) + 1 + (w + 3) = w + 9 by lib_nat] at h
+                        have t0 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (w + 8))) := O.mul_nonneg _ _ (hx (1)) (hx (w + 7))
+                        have t1 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (w + 12))) := O.mul_nonneg _ _ (hx (1)) (hx (w + 11))
+                        have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 7)) (Zs K x (w + 9))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (w + 8))))) := A1.Dn K O x hD (2) (w + 5) (2) (3) (4) (w + 7) (w + 8) (w + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (w + 12))))) := A1.Dn K O x hD (2) (w + 9) (2) (3) (4) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t4 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 15))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 14))
+                        have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 16))) (K.neg (K.mul (Zs K x (7)) (Zs K x (w + 13)))))) := by
+                          have h := A2.mk K O x hT (w + 9) (3) (2)
+                          try rw [show (3) + (2) + 1 + (w + 9) = w + 15 by lib_nat] at h
                           try rw [show (3) + (2) + 1 = 6 by lib_nat] at h
-                          try rw [show (3) + (w + 3) = w + 6 by lib_nat] at h
+                          try rw [show (3) + (w + 9) = w + 12 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
-                        have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 10))) (K.neg (K.mul (Zs K x (7)) (Zs K x (w + 7)))))) := by
-                          have h := A2.mk K O x hT (w + 3) (3) (2)
-                          try rw [show (3) + (2) + 1 + (w + 3) = w + 9 by lib_nat] at h
-                          try rw [show (3) + (2) + 1 = 6 by lib_nat] at h
-                          try rw [show (3) + (w + 3) = w + 6 by lib_nat] at h
-                          exact A2.nn_of_nonpos_neg K O _ h
-                        have t13 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 14))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 10)))))) := by
-                          have h := A2.mk K O x hT (w + 6) (3) (3)
-                          try rw [show (3) + (3) + 1 + (w + 6) = w + 13 by lib_nat] at h
-                          try rw [show (3) + (3) + 1 = 7 by lib_nat] at h
-                          try rw [show (3) + (w + 6) = w + 9 by lib_nat] at h
-                          exact A2.nn_of_nonpos_neg K O _ h
-                        have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 16))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 12)))))) := by
-                          have h := A2.mk K O x hT (w + 8) (3) (3)
-                          try rw [show (3) + (3) + 1 + (w + 8) = w + 15 by lib_nat] at h
-                          try rw [show (3) + (3) + 1 = 7 by lib_nat] at h
-                          try rw [show (3) + (w + 8) = w + 11 by lib_nat] at h
-                          exact A2.nn_of_nonpos_neg K O _ h
-                        have t15 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 17))) (K.neg (K.mul (Zs K x (7)) (Zs K x (w + 15)))))) := by
-                          have h := A2.mk K O x hT (w + 10) (4) (1)
-                          try rw [show (4) + (1) + 1 + (w + 10) = w + 16 by lib_nat] at h
-                          try rw [show (4) + (1) + 1 = 6 by lib_nat] at h
-                          try rw [show (4) + (w + 10) = w + 14 by lib_nat] at h
-                          exact A2.nn_of_nonpos_neg K O _ h
-                        have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 7)) (Zs K x (w + 9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 8))))) := A1.Dn K O x hD (4) (w + 3) (4) (5) (6) (w + 7) (w + 8) (w + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t17 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 7)) (Zs K x (w + 9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 8))))) := A1.Dn K O x hD (4) (w + 3) (4) (5) (6) (w + 7) (w + 8) (w + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t18 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 12))))) := A1.Dn K O x hD (4) (w + 7) (4) (5) (6) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t19 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 14))))) := A1.Dn K O x hD (4) (w + 9) (4) (5) (6) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t20 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 15)) (Zs K x (w + 17))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 16))))) := A1.Dn K O x hD (4) (w + 11) (4) (5) (6) (w + 15) (w + 16) (w + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t21 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (w + 10))) (K.neg (K.mul (Zs K x (7)) (Zs K x (w + 9)))))) := by
-                          have h := A2.mk K O x hT (w + 3) (5) (0)
-                          try rw [show (5) + (0) + 1 + (w + 3) = w + 9 by lib_nat] at h
+                        have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 10))))) := A1.Dn K O x hD (4) (w + 5) (4) (5) (6) (w + 9) (w + 10) (w + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 14))))) := A1.Dn K O x hD (4) (w + 9) (4) (5) (6) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t8 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (w + 7))) := O.mul_nonneg _ _ (hx (4)) (hx (w + 6))
+                        have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (w + 12))) (K.neg (K.mul (Zs K x (7)) (Zs K x (w + 11)))))) := by
+                          have h := A2.mk K O x hT (w + 5) (5) (0)
+                          try rw [show (5) + (0) + 1 + (w + 5) = w + 11 by lib_nat] at h
                           try rw [show (5) + (0) + 1 = 6 by lib_nat] at h
-                          try rw [show (5) + (w + 3) = w + 8 by lib_nat] at h
+                          try rw [show (5) + (w + 5) = w + 10 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
-                        have t22 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (w + 16))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 14)))))) := by
-                          have h := A2.mk K O x hT (w + 8) (5) (1)
-                          try rw [show (5) + (1) + 1 + (w + 8) = w + 15 by lib_nat] at h
-                          try rw [show (5) + (1) + 1 = 7 by lib_nat] at h
-                          try rw [show (5) + (w + 8) = w + 13 by lib_nat] at h
+                        have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (w + 16))) (K.neg (K.mul (Zs K x (7)) (Zs K x (w + 15)))))) := by
+                          have h := A2.mk K O x hT (w + 9) (5) (0)
+                          try rw [show (5) + (0) + 1 + (w + 9) = w + 15 by lib_nat] at h
+                          try rw [show (5) + (0) + 1 = 6 by lib_nat] at h
+                          try rw [show (5) + (w + 9) = w + 14 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
-                        have t23 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 10))))) := A1.Dn K O x hD (6) (w + 3) (6) (7) (8) (w + 9) (w + 10) (w + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t24 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 12))))) := A1.Dn K O x hD (6) (w + 5) (6) (7) (8) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t25 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 14))))) := A1.Dn K O x hD (6) (w + 7) (6) (7) (8) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        exact nn_scale K O h1 h10 2 (Nat.le_of_ble_eq_true rfl) _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) t18) t19) t20) t21) t22) t23) t24) t25) (by lib_ring)
+                        have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 7)) (Zs K x (w + 9))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 8))))) := A1.Dn K O x hD (6) (w + 1) (6) (7) (8) (w + 7) (w + 8) (w + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t12 : O.le K.zero (K.mul (Zs K x (8)) (Zs K x (w + 8))) := O.mul_nonneg _ _ (hx (7)) (hx (w + 7))
+                        exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) (by lib_ring)
       | succ i =>
         cases i with
         | zero =>
           cases w with
           | zero =>
             show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))) (K.add (K.add (K.add (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (5))) (Zs K x (7))) (Zs K x (9)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (Zs K x (8))) (K.add (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (Zs K x (8)))))))
-            have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (3))))) := A1.Dn K O x hD (1) (1) (1) (2) (3) (2) (3) (4) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-            have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (5))))) := A1.Dn K O x hD (1) (3) (1) (2) (3) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-            have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (7))))) := A1.Dn K O x hD (1) (5) (1) (2) (3) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-            have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (5))))) := A1.Dn K O x hD (3) (1) (3) (4) (5) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-            have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (10))) (K.neg (K.mul (Zs K x (6)) (Zs K x (8)))))) := by
+            have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (9))) (K.neg (K.mul (Zs K x (2)) (Zs K x (8)))))) := by
+              have h := A2.mk K O x hT (7) (0) (0)
+              try rw [show (0) + (0) + 1 + (7) = 8 by lib_nat] at h
+              try rw [show (0) + (0) + 1 = 1 by lib_nat] at h
+              try rw [show (0) + (7) = 7 by lib_nat] at h
+              exact A2.nn_of_nonpos_neg K O _ h
+            have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (10))))) := A1.Dn K O x hD (0) (9) (0) (1) (2) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+            have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (11))) (K.neg (K.mul (Zs K x (10)) (Zs K x (2)))))) := by
+              have h := A2.mk K O x hT (1) (0) (8)
+              try rw [show (0) + (8) + 1 + (1) = 10 by lib_nat] at h
+              try rw [show (0) + (8) + 1 = 9 by lib_nat] at h
+              try rw [show (0) + (1) = 1 by lib_nat] at h
+              exact A2.nn_of_nonpos_neg K O _ h
+            have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (3))))) := A1.Dn K O x hD (1) (1) (1) (2) (3) (2) (3) (4) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+            have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (5))))) := A1.Dn K O x hD (1) (3) (1) (2) (3) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+            have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (7))))) := A1.Dn K O x hD (1) (5) (1) (2) (3) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+            have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (5))))) := A1.Dn K O x hD (3) (1) (3) (4) (5) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+            have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (10))) (K.neg (K.mul (Zs K x (6)) (Zs K x (8)))))) := by
               have h := A2.mk K O x hT (4) (3) (1)
               try rw [show (3) + (1) + 1 + (4) = 9 by lib_nat] at h
               try rw [show (3) + (1) + 1 = 5 by lib_nat] at h
               try rw [show (3) + (4) = 7 by lib_nat] at h
               exact A2.nn_of_nonpos_neg K O _ h
-            have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))))) := A1.Dn K O x hD (3) (3) (3) (4) (5) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-            have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (9))))) := A1.Dn K O x hD (3) (5) (3) (4) (5) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-            have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (7))))) := A1.Dn K O x hD (5) (1) (5) (6) (7) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-            have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (9))) (K.neg (K.mul (Zs K x (8)) (Zs K x (8)))))) := by
+            have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))))) := A1.Dn K O x hD (3) (3) (3) (4) (5) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+            have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (9))))) := A1.Dn K O x hD (3) (5) (3) (4) (5) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+            have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (7))))) := A1.Dn K O x hD (5) (1) (5) (6) (7) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+            have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (9))) (K.neg (K.mul (Zs K x (8)) (Zs K x (8)))))) := by
               have h := A2.mk K O x hT (1) (6) (0)
               try rw [show (6) + (0) + 1 + (1) = 8 by lib_nat] at h
               try rw [show (6) + (0) + 1 = 7 by lib_nat] at h
               try rw [show (6) + (1) = 7 by lib_nat] at h
               exact A2.nn_of_nonpos_neg K O _ h
-            have t9 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (1)) (hx (7))
-            exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) (by lib_ring)
+            exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) (by lib_ring)
           | succ w =>
             cases w with
             | zero =>
@@ -6796,33 +6819,27 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                 have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (5))))) := A1.Dn K O x hD (1) (3) (1) (2) (3) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                 have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (7))))) := A1.Dn K O x hD (1) (5) (1) (2) (3) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                 have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (9))))) := A1.Dn K O x hD (1) (7) (1) (2) (3) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (9))) (K.neg (K.mul (Zs K x (4)) (Zs K x (8)))))) := by
-                  have h := A2.mk K O x hT (5) (2) (0)
-                  try rw [show (2) + (0) + 1 + (5) = 8 by lib_nat] at h
-                  try rw [show (2) + (0) + 1 = 3 by lib_nat] at h
-                  try rw [show (2) + (5) = 7 by lib_nat] at h
-                  exact A2.nn_of_nonpos_neg K O _ h
-                have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (5))))) := A1.Dn K O x hD (3) (1) (3) (4) (5) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))))) := A1.Dn K O x hD (3) (3) (3) (4) (5) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (12))) (K.neg (K.mul (Zs K x (8)) (Zs K x (8)))))) := by
+                have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (5))))) := A1.Dn K O x hD (3) (1) (3) (4) (5) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))))) := A1.Dn K O x hD (3) (3) (3) (4) (5) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (12))) (K.neg (K.mul (Zs K x (8)) (Zs K x (8)))))) := by
                   have h := A2.mk K O x hT (4) (3) (3)
                   try rw [show (3) + (3) + 1 + (4) = 11 by lib_nat] at h
                   try rw [show (3) + (3) + 1 = 7 by lib_nat] at h
                   try rw [show (3) + (4) = 7 by lib_nat] at h
                   exact A2.nn_of_nonpos_neg K O _ h
-                have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (11))))) := A1.Dn K O x hD (3) (7) (3) (4) (5) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (7))))) := A1.Dn K O x hD (5) (1) (5) (6) (7) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (9))))) := A1.Dn K O x hD (5) (3) (5) (6) (7) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (11))) (K.neg (K.mul (Zs K x (8)) (Zs K x (10)))))) := by
+                have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (11))))) := A1.Dn K O x hD (3) (7) (3) (4) (5) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (7))))) := A1.Dn K O x hD (5) (1) (5) (6) (7) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (9))))) := A1.Dn K O x hD (5) (3) (5) (6) (7) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t13 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (11))) (K.neg (K.mul (Zs K x (8)) (Zs K x (10)))))) := by
                   have h := A2.mk K O x hT (3) (6) (0)
                   try rw [show (6) + (0) + 1 + (3) = 10 by lib_nat] at h
                   try rw [show (6) + (0) + 1 = 7 by lib_nat] at h
                   try rw [show (6) + (3) = 9 by lib_nat] at h
                   exact A2.nn_of_nonpos_neg K O _ h
-                have t15 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (0)) (hx (8))
-                have t16 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (2)) (hx (4))
-                have t17 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (2)) (hx (8))
-                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) (by lib_ring)
+                have t14 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (0)) (hx (8))
+                have t15 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (2)) (hx (4))
+                have t16 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (3)) (hx (7))
+                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
               | succ w =>
                 cases w with
                 | zero =>
@@ -6995,64 +7012,60 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                             try rw [show (3) + (5) = 8 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
                           have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (15)) (Zs K x (17))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (16))))) := A1.Dn K O x hD (3) (12) (3) (4) (5) (15) (16) (17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (10))))) := A1.Dn K O x hD (5) (4) (5) (6) (7) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (14))))) := A1.Dn K O x hD (5) (8) (5) (6) (7) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (16))) (K.neg (K.mul (Zs K x (15)) (Zs K x (8)))))) := by
+                          have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (12))) (K.neg (K.mul (Zs K x (8)) (Zs K x (9)))))) := by
+                            have h := A2.mk K O x hT (4) (4) (2)
+                            try rw [show (4) + (2) + 1 + (4) = 11 by lib_nat] at h
+                            try rw [show (4) + (2) + 1 = 7 by lib_nat] at h
+                            try rw [show (4) + (4) = 8 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (10))))) := A1.Dn K O x hD (5) (4) (5) (6) (7) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (14))))) := A1.Dn K O x hD (5) (8) (5) (6) (7) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (16))) (K.neg (K.mul (Zs K x (15)) (Zs K x (8)))))) := by
                             have h := A2.mk K O x hT (1) (6) (7)
                             try rw [show (6) + (7) + 1 + (1) = 15 by lib_nat] at h
                             try rw [show (6) + (7) + 1 = 14 by lib_nat] at h
                             try rw [show (6) + (1) = 7 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (12))))) := A1.Dn K O x hD (7) (4) (7) (8) (9) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t13 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (14))) := O.mul_nonneg _ _ (hx (0)) (hx (13))
-                          have t14 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (2)) (hx (7))
-                          have t15 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (2)) (hx (9))
-                          have t16 : O.le K.zero (K.mul (Zs K x (8)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (7)) (hx (8))
-                          exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
+                          have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (12))))) := A1.Dn K O x hD (7) (4) (7) (8) (9) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t14 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (14))) := O.mul_nonneg _ _ (hx (0)) (hx (13))
+                          have t15 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (2)) (hx (7))
+                          have t16 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (2)) (hx (9))
+                          have t17 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (12))) := O.mul_nonneg _ _ (hx (4)) (hx (11))
+                          exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) (by lib_ring)
                         | succ w =>
                           rw [show 0 + 1 + 1 + 1 + (w + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = w + 12 by lib_nat]
                           show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))) (K.add (K.add (K.add (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (w + 13))) (Zs K x (w + 15))) (Zs K x (w + 17)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (w + 8)) (Zs K x (w + 10))) (Zs K x (w + 12))) (Zs K x (w + 14))) (Zs K x (w + 16))) (K.add (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (Zs K x (8)))))))
-                          have t0 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (w + 9))) := O.mul_nonneg _ _ (hx (0)) (hx (w + 8))
-                          have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 8)) (Zs K x (w + 10))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (w + 9))))) := A1.Dn K O x hD (1) (w + 7) (1) (2) (3) (w + 8) (w + 9) (w + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t2 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (w + 12))) := O.mul_nonneg _ _ (hx (1)) (hx (w + 11))
-                          have t3 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (w + 14))) := O.mul_nonneg _ _ (hx (1)) (hx (w + 13))
-                          have t4 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (w + 16))) := O.mul_nonneg _ _ (hx (1)) (hx (w + 15))
-                          have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (w + 13))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 8)))))) := by
-                            have h := A2.mk K O x hT (w + 5) (2) (4)
-                            try rw [show (2) + (4) + 1 + (w + 5) = w + 12 by lib_nat] at h
-                            try rw [show (2) + (4) + 1 = 7 by lib_nat] at h
-                            try rw [show (2) + (w + 5) = w + 7 by lib_nat] at h
+                          have t0 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (w + 11))) := O.mul_nonneg _ _ (hx (0)) (hx (w + 10))
+                          have t1 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (w + 15))) := O.mul_nonneg _ _ (hx (0)) (hx (w + 14))
+                          have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 10)) (Zs K x (w + 12))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (w + 11))))) := A1.Dn K O x hD (1) (w + 9) (1) (2) (3) (w + 10) (w + 11) (w + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 14)) (Zs K x (w + 16))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (w + 15))))) := A1.Dn K O x hD (1) (w + 13) (1) (2) (3) (w + 14) (w + 15) (w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t4 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (w + 8))) := O.mul_nonneg _ _ (hx (1)) (hx (w + 7))
+                          have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (w + 17))) (K.neg (K.mul (Zs K x (4)) (Zs K x (w + 16)))))) := by
+                            have h := A2.mk K O x hT (w + 13) (2) (0)
+                            try rw [show (2) + (0) + 1 + (w + 13) = w + 16 by lib_nat] at h
+                            try rw [show (2) + (0) + 1 = 3 by lib_nat] at h
+                            try rw [show (2) + (w + 13) = w + 15 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (w + 17))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 12)))))) := by
-                            have h := A2.mk K O x hT (w + 9) (2) (4)
-                            try rw [show (2) + (4) + 1 + (w + 9) = w + 16 by lib_nat] at h
-                            try rw [show (2) + (4) + 1 = 7 by lib_nat] at h
-                            try rw [show (2) + (w + 9) = w + 11 by lib_nat] at h
+                          have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 8)) (Zs K x (w + 10))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 9))))) := A1.Dn K O x hD (3) (w + 5) (3) (4) (5) (w + 8) (w + 9) (w + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 13))))) := A1.Dn K O x hD (3) (w + 9) (3) (4) (5) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 17))) (K.neg (K.mul (Zs K x (9)) (Zs K x (w + 13)))))) := by
+                            have h := A2.mk K O x hT (w + 8) (4) (3)
+                            try rw [show (4) + (3) + 1 + (w + 8) = w + 16 by lib_nat] at h
+                            try rw [show (4) + (3) + 1 = 8 by lib_nat] at h
+                            try rw [show (4) + (w + 8) = w + 12 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 10)) (Zs K x (w + 12))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 11))))) := A1.Dn K O x hD (3) (w + 7) (3) (4) (5) (w + 10) (w + 11) (w + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 14)) (Zs K x (w + 16))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 15))))) := A1.Dn K O x hD (3) (w + 11) (3) (4) (5) (w + 14) (w + 15) (w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t9 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (w + 8))) := O.mul_nonneg _ _ (hx (3)) (hx (w + 7))
-                          have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 17))) (K.neg (K.mul (Zs K x (6)) (Zs K x (w + 16)))))) := by
-                            have h := A2.mk K O x hT (w + 11) (4) (0)
-                            try rw [show (4) + (0) + 1 + (w + 11) = w + 16 by lib_nat] at h
-                            try rw [show (4) + (0) + 1 = 5 by lib_nat] at h
-                            try rw [show (4) + (w + 11) = w + 15 by lib_nat] at h
-                            exact A2.nn_of_nonpos_neg K O _ h
-                          have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 8)) (Zs K x (w + 10))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 9))))) := A1.Dn K O x hD (5) (w + 3) (5) (6) (7) (w + 8) (w + 9) (w + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 13))))) := A1.Dn K O x hD (5) (w + 7) (5) (6) (7) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t13 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (w + 11))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 10)))))) := by
-                            have h := A2.mk K O x hT (w + 3) (6) (0)
-                            try rw [show (6) + (0) + 1 + (w + 3) = w + 10 by lib_nat] at h
+                          have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 10)) (Zs K x (w + 12))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 11))))) := A1.Dn K O x hD (5) (w + 5) (5) (6) (7) (w + 10) (w + 11) (w + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 14)) (Zs K x (w + 16))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 15))))) := A1.Dn K O x hD (5) (w + 9) (5) (6) (7) (w + 14) (w + 15) (w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t11 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (w + 8))) := O.mul_nonneg _ _ (hx (5)) (hx (w + 7))
+                          have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (w + 17))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 16)))))) := by
+                            have h := A2.mk K O x hT (w + 9) (6) (0)
+                            try rw [show (6) + (0) + 1 + (w + 9) = w + 16 by lib_nat] at h
                             try rw [show (6) + (0) + 1 = 7 by lib_nat] at h
-                            try rw [show (6) + (w + 3) = w + 9 by lib_nat] at h
+                            try rw [show (6) + (w + 9) = w + 15 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (w + 17))) (K.neg (K.mul (Zs K x (9)) (Zs K x (w + 15)))))) := by
-                            have h := A2.mk K O x hT (w + 8) (6) (1)
-                            try rw [show (6) + (1) + 1 + (w + 8) = w + 16 by lib_nat] at h
-                            try rw [show (6) + (1) + 1 = 8 by lib_nat] at h
-                            try rw [show (6) + (w + 8) = w + 14 by lib_nat] at h
-                            exact A2.nn_of_nonpos_neg K O _ h
-                          have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 14)) (Zs K x (w + 16))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (w + 15))))) := A1.Dn K O x hD (7) (w + 7) (7) (8) (9) (w + 14) (w + 15) (w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 8)) (Zs K x (w + 10))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (w + 9))))) := A1.Dn K O x hD (7) (w + 1) (7) (8) (9) (w + 8) (w + 9) (w + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (w + 13))))) := A1.Dn K O x hD (7) (w + 5) (7) (8) (9) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t15 : O.le K.zero (K.mul (Zs K x (9)) (Zs K x (w + 9))) := O.mul_nonneg _ _ (hx (8)) (hx (w + 8))
                           exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) (by lib_ring)
         | succ i =>
           cases i with
@@ -7166,34 +7179,28 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                       try rw [show (0) + (8) + 1 = 9 by lib_nat] at h
                       try rw [show (0) + (4) = 4 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (11))))) := A1.Dn K O x hD (0) (10) (0) (1) (2) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (12))) (K.neg (K.mul (Zs K x (11)) (Zs K x (2)))))) := by
-                      have h := A2.mk K O x hT (1) (0) (9)
-                      try rw [show (0) + (9) + 1 + (1) = 11 by lib_nat] at h
-                      try rw [show (0) + (9) + 1 = 10 by lib_nat] at h
-                      try rw [show (0) + (1) = 1 by lib_nat] at h
-                      exact A2.nn_of_nonpos_neg K O _ h
-                    have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (13))))) := A1.Dn K O x hD (0) (12) (0) (1) (2) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (5))))) := A1.Dn K O x hD (2) (2) (2) (3) (4) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (7))))) := A1.Dn K O x hD (2) (4) (2) (3) (4) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (11))))) := A1.Dn K O x hD (2) (8) (2) (3) (4) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (6))))) := A1.Dn K O x hD (3) (2) (3) (4) (5) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (14))) (K.neg (K.mul (Zs K x (9)) (Zs K x (10)))))) := by
+                    have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (13))))) := A1.Dn K O x hD (0) (12) (0) (1) (2) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (5))))) := A1.Dn K O x hD (2) (2) (2) (3) (4) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (7))))) := A1.Dn K O x hD (2) (4) (2) (3) (4) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (11))))) := A1.Dn K O x hD (2) (8) (2) (3) (4) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (6))))) := A1.Dn K O x hD (3) (2) (3) (4) (5) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (14))) (K.neg (K.mul (Zs K x (9)) (Zs K x (10)))))) := by
                       have h := A2.mk K O x hT (5) (4) (3)
                       try rw [show (4) + (3) + 1 + (5) = 13 by lib_nat] at h
                       try rw [show (4) + (3) + 1 = 8 by lib_nat] at h
                       try rw [show (4) + (5) = 9 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (13))))) := A1.Dn K O x hD (4) (8) (4) (5) (6) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (11))))) := A1.Dn K O x hD (6) (4) (6) (7) (8) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (8)) (Zs K x (13))) (K.neg (K.mul (Zs K x (9)) (Zs K x (12)))))) := by
+                    have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (13))))) := A1.Dn K O x hD (4) (8) (4) (5) (6) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (11))))) := A1.Dn K O x hD (6) (4) (6) (7) (8) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (8)) (Zs K x (13))) (K.neg (K.mul (Zs K x (9)) (Zs K x (12)))))) := by
                       have h := A2.mk K O x hT (4) (7) (0)
                       try rw [show (7) + (0) + 1 + (4) = 12 by lib_nat] at h
                       try rw [show (7) + (0) + 1 = 8 by lib_nat] at h
                       try rw [show (7) + (4) = 11 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t15 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (1)) (hx (4))
-                    exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) (by lib_ring)
+                    have t13 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (0)) (hx (9))
+                    have t14 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (1)) (hx (4))
+                    exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) (by lib_ring)
                   | succ w =>
                     cases w with
                     | zero =>
@@ -7206,7 +7213,12 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                         exact A2.nn_of_nonpos_neg K O _ h
                       have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (6))))) := A1.Dn K O x hD (0) (5) (0) (1) (2) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (8))))) := A1.Dn K O x hD (0) (7) (0) (1) (2) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (10))))) := A1.Dn K O x hD (0) (9) (0) (1) (2) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (13))) (K.neg (K.mul (Zs K x (9)) (Zs K x (5)))))) := by
+                        have h := A2.mk K O x hT (4) (0) (7)
+                        try rw [show (0) + (7) + 1 + (4) = 12 by lib_nat] at h
+                        try rw [show (0) + (7) + 1 = 8 by lib_nat] at h
+                        try rw [show (0) + (4) = 4 by lib_nat] at h
+                        exact A2.nn_of_nonpos_neg K O _ h
                       have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (12))))) := A1.Dn K O x hD (0) (11) (0) (1) (2) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (8))) (K.neg (K.mul (Zs K x (3)) (Zs K x (7)))))) := by
                         have h := A2.mk K O x hT (5) (1) (0)
@@ -7214,38 +7226,30 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                         try rw [show (1) + (0) + 1 = 2 by lib_nat] at h
                         try rw [show (1) + (5) = 6 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (12))) (K.neg (K.mul (Zs K x (5)) (Zs K x (9)))))) := by
-                        have h := A2.mk K O x hT (7) (1) (2)
-                        try rw [show (1) + (2) + 1 + (7) = 11 by lib_nat] at h
-                        try rw [show (1) + (2) + 1 = 4 by lib_nat] at h
-                        try rw [show (1) + (7) = 8 by lib_nat] at h
-                        exact A2.nn_of_nonpos_neg K O _ h
-                      have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (9))))) := A1.Dn K O x hD (1) (7) (1) (2) (3) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (11))))) := A1.Dn K O x hD (1) (9) (1) (2) (3) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (15))) (K.neg (K.mul (Zs K x (9)) (Zs K x (9)))))) := by
+                      have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (15))) (K.neg (K.mul (Zs K x (9)) (Zs K x (9)))))) := by
                         have h := A2.mk K O x hT (6) (2) (5)
                         try rw [show (2) + (5) + 1 + (6) = 14 by lib_nat] at h
                         try rw [show (2) + (5) + 1 = 8 by lib_nat] at h
                         try rw [show (2) + (6) = 8 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (10))))) := A1.Dn K O x hD (2) (7) (2) (3) (4) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (10))))) := A1.Dn K O x hD (2) (7) (2) (3) (4) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (14))))) := A1.Dn K O x hD (2) (11) (2) (3) (4) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (6))))) := A1.Dn K O x hD (4) (1) (4) (5) (6) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))))) := A1.Dn K O x hD (4) (3) (4) (5) (6) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (12))))) := A1.Dn K O x hD (4) (7) (4) (5) (6) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (8))))) := A1.Dn K O x hD (6) (1) (6) (7) (8) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t17 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (10))))) := A1.Dn K O x hD (6) (3) (6) (7) (8) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t18 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (15))) (K.neg (K.mul (Zs K x (10)) (Zs K x (12)))))) := by
+                      have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (10))))) := A1.Dn K O x hD (2) (7) (2) (3) (4) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (14))))) := A1.Dn K O x hD (2) (11) (2) (3) (4) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (6))))) := A1.Dn K O x hD (4) (1) (4) (5) (6) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))))) := A1.Dn K O x hD (4) (3) (4) (5) (6) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (12))))) := A1.Dn K O x hD (4) (7) (4) (5) (6) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (8))))) := A1.Dn K O x hD (6) (1) (6) (7) (8) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (10))))) := A1.Dn K O x hD (6) (3) (6) (7) (8) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (15))) (K.neg (K.mul (Zs K x (10)) (Zs K x (12)))))) := by
                         have h := A2.mk K O x hT (5) (6) (2)
                         try rw [show (6) + (2) + 1 + (5) = 14 by lib_nat] at h
                         try rw [show (6) + (2) + 1 = 9 by lib_nat] at h
                         try rw [show (6) + (5) = 11 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t19 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (14))))) := A1.Dn K O x hD (6) (7) (6) (7) (8) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t20 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (12))))) := A1.Dn K O x hD (8) (3) (8) (9) (10) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t21 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (3)) (hx (9))
-                      exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) t18) t19) t20) t21) (by lib_ring)
+                      have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (14))))) := A1.Dn K O x hD (6) (7) (6) (7) (8) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (12))))) := A1.Dn K O x hD (8) (3) (8) (9) (10) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t17 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (13))) := O.mul_nonneg _ _ (hx (0)) (hx (12))
+                      have t18 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (1)) (hx (7))
+                      exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) t18) (by lib_ring)
                     | succ w =>
                       cases w with
                       | zero =>
@@ -7303,21 +7307,21 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                             try rw [show (1) + (5) = 6 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
                           have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (9))))) := A1.Dn K O x hD (1) (7) (1) (2) (3) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (13))) (K.neg (K.mul (Zs K x (7)) (Zs K x (9)))))) := by
-                            have h := A2.mk K O x hT (6) (2) (3)
-                            try rw [show (2) + (3) + 1 + (6) = 12 by lib_nat] at h
-                            try rw [show (2) + (3) + 1 = 6 by lib_nat] at h
-                            try rw [show (2) + (6) = 8 by lib_nat] at h
-                            exact A2.nn_of_nonpos_neg K O _ h
-                          have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (8))))) := A1.Dn K O x hD (2) (5) (2) (3) (4) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (17))) (K.neg (K.mul (Zs K x (10)) (Zs K x (10)))))) := by
+                          have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (8))))) := A1.Dn K O x hD (2) (5) (2) (3) (4) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (17))) (K.neg (K.mul (Zs K x (10)) (Zs K x (10)))))) := by
                             have h := A2.mk K O x hT (7) (2) (6)
                             try rw [show (2) + (6) + 1 + (7) = 16 by lib_nat] at h
                             try rw [show (2) + (6) + 1 = 9 by lib_nat] at h
                             try rw [show (2) + (7) = 9 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (12))))) := A1.Dn K O x hD (2) (9) (2) (3) (4) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (15)) (Zs K x (17))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (16))))) := A1.Dn K O x hD (2) (13) (2) (3) (4) (15) (16) (17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (12))))) := A1.Dn K O x hD (2) (9) (2) (3) (4) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (15)) (Zs K x (17))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (16))))) := A1.Dn K O x hD (2) (13) (2) (3) (4) (15) (16) (17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (12))) (K.neg (K.mul (Zs K x (7)) (Zs K x (9)))))) := by
+                            have h := A2.mk K O x hT (5) (3) (2)
+                            try rw [show (3) + (2) + 1 + (5) = 11 by lib_nat] at h
+                            try rw [show (3) + (2) + 1 = 6 by lib_nat] at h
+                            try rw [show (3) + (5) = 8 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
                           have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (10))))) := A1.Dn K O x hD (4) (5) (4) (5) (6) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (14))))) := A1.Dn K O x hD (4) (9) (4) (5) (6) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (8))))) := A1.Dn K O x hD (6) (1) (6) (7) (8) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
@@ -7332,7 +7336,7 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                           have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (10))))) := A1.Dn K O x hD (8) (1) (8) (9) (10) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           have t17 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (14))))) := A1.Dn K O x hD (8) (5) (8) (9) (10) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           have t18 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (2)) (hx (8))
-                          have t19 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (13))) := O.mul_nonneg _ _ (hx (2)) (hx (12))
+                          have t19 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (12))) := O.mul_nonneg _ _ (hx (3)) (hx (11))
                           exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) t18) t19) (by lib_ring)
                         | succ w =>
                           cases w with
@@ -7388,38 +7392,38 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                           | succ w =>
                             rw [show 0 + 1 + 1 + 1 + 1 + (w + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = w + 13 by lib_nat]
                             show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (Zs K x (8))) (K.add (K.add (K.add (K.add (Zs K x (w + 10)) (Zs K x (w + 12))) (Zs K x (w + 14))) (Zs K x (w + 16))) (Zs K x (w + 18)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (w + 13))) (Zs K x (w + 15))) (Zs K x (w + 17))) (K.add (K.add (K.add (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (5))) (Zs K x (7))) (Zs K x (9)))))))
-                            have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (w + 10))))) := A1.Dn K O x hD (0) (w + 9) (0) (1) (2) (w + 9) (w + 10) (w + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (w + 14))))) := A1.Dn K O x hD (0) (w + 13) (0) (1) (2) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t2 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (w + 17))) := O.mul_nonneg _ _ (hx (0)) (hx (w + 16))
-                            have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (w + 18))) (K.neg (K.mul (Zs K x (10)) (Zs K x (w + 10)))))) := by
-                              have h := A2.mk K O x hT (w + 8) (1) (7)
-                              try rw [show (1) + (7) + 1 + (w + 8) = w + 17 by lib_nat] at h
-                              try rw [show (1) + (7) + 1 = 9 by lib_nat] at h
-                              try rw [show (1) + (w + 8) = w + 9 by lib_nat] at h
+                            have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (w + 12))))) := A1.Dn K O x hD (0) (w + 11) (0) (1) (2) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 15)) (Zs K x (w + 17))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (w + 16))))) := A1.Dn K O x hD (0) (w + 15) (0) (1) (2) (w + 15) (w + 16) (w + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t2 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (w + 9))) := O.mul_nonneg _ _ (hx (0)) (hx (w + 8))
+                            have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (w + 18))) (K.neg (K.mul (Zs K x (3)) (Zs K x (w + 17)))))) := by
+                              have h := A2.mk K O x hT (w + 15) (1) (0)
+                              try rw [show (1) + (0) + 1 + (w + 15) = w + 17 by lib_nat] at h
+                              try rw [show (1) + (0) + 1 = 2 by lib_nat] at h
+                              try rw [show (1) + (w + 15) = w + 16 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (w + 12))))) := A1.Dn K O x hD (2) (w + 9) (2) (3) (4) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 15)) (Zs K x (w + 17))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (w + 16))))) := A1.Dn K O x hD (2) (w + 13) (2) (3) (4) (w + 15) (w + 16) (w + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t6 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 9))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 8))
-                            have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (10)) (Zs K x (w + 14)))))) := by
-                              have h := A2.mk K O x hT (w + 9) (4) (4)
-                              try rw [show (4) + (4) + 1 + (w + 9) = w + 18 by lib_nat] at h
-                              try rw [show (4) + (4) + 1 = 9 by lib_nat] at h
-                              try rw [show (4) + (w + 9) = w + 13 by lib_nat] at h
+                            have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (w + 10))))) := A1.Dn K O x hD (2) (w + 7) (2) (3) (4) (w + 9) (w + 10) (w + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (w + 14))))) := A1.Dn K O x hD (2) (w + 11) (2) (3) (4) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 18))) (K.neg (K.mul (Zs K x (10)) (Zs K x (w + 12)))))) := by
+                              have h := A2.mk K O x hT (w + 8) (3) (5)
+                              try rw [show (3) + (5) + 1 + (w + 8) = w + 17 by lib_nat] at h
+                              try rw [show (3) + (5) + 1 = 9 by lib_nat] at h
+                              try rw [show (3) + (w + 8) = w + 11 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 10))))) := A1.Dn K O x hD (4) (w + 5) (4) (5) (6) (w + 9) (w + 10) (w + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 14))))) := A1.Dn K O x hD (4) (w + 9) (4) (5) (6) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 17)) (Zs K x (w + 19))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 18))))) := A1.Dn K O x hD (4) (w + 13) (4) (5) (6) (w + 17) (w + 18) (w + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 12))))) := A1.Dn K O x hD (6) (w + 5) (6) (7) (8) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 15)) (Zs K x (w + 17))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 16))))) := A1.Dn K O x hD (6) (w + 9) (6) (7) (8) (w + 15) (w + 16) (w + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t13 : O.le K.zero (K.mul (Zs K x (7)) (Zs K x (w + 9))) := O.mul_nonneg _ _ (hx (6)) (hx (w + 8))
-                            have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (8)) (Zs K x (w + 18))) (K.neg (K.mul (Zs K x (9)) (Zs K x (w + 17)))))) := by
-                              have h := A2.mk K O x hT (w + 9) (7) (0)
-                              try rw [show (7) + (0) + 1 + (w + 9) = w + 17 by lib_nat] at h
-                              try rw [show (7) + (0) + 1 = 8 by lib_nat] at h
-                              try rw [show (7) + (w + 9) = w + 16 by lib_nat] at h
+                            have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 12))))) := A1.Dn K O x hD (4) (w + 7) (4) (5) (6) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 15)) (Zs K x (w + 17))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 16))))) := A1.Dn K O x hD (4) (w + 11) (4) (5) (6) (w + 15) (w + 16) (w + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t9 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (w + 9))) := O.mul_nonneg _ _ (hx (4)) (hx (w + 8))
+                            have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (10)) (Zs K x (w + 16)))))) := by
+                              have h := A2.mk K O x hT (w + 9) (6) (2)
+                              try rw [show (6) + (2) + 1 + (w + 9) = w + 18 by lib_nat] at h
+                              try rw [show (6) + (2) + 1 = 9 by lib_nat] at h
+                              try rw [show (6) + (w + 9) = w + 15 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (w + 10))))) := A1.Dn K O x hD (8) (w + 1) (8) (9) (10) (w + 9) (w + 10) (w + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (w + 14))))) := A1.Dn K O x hD (8) (w + 5) (8) (9) (10) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 10))))) := A1.Dn K O x hD (6) (w + 3) (6) (7) (8) (w + 9) (w + 10) (w + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 14))))) := A1.Dn K O x hD (6) (w + 7) (6) (7) (8) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 17)) (Zs K x (w + 19))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 18))))) := A1.Dn K O x hD (6) (w + 11) (6) (7) (8) (w + 17) (w + 18) (w + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (w + 12))))) := A1.Dn K O x hD (8) (w + 3) (8) (9) (10) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 15)) (Zs K x (w + 17))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (w + 16))))) := A1.Dn K O x hD (8) (w + 7) (8) (9) (10) (w + 15) (w + 16) (w + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t16 : O.le K.zero (K.mul (Zs K x (9)) (Zs K x (w + 9))) := O.mul_nonneg _ _ (hx (8)) (hx (w + 8))
                             exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
           | succ i =>
             cases i with
@@ -7696,42 +7700,43 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                               try rw [show (0) + (7) + 1 = 8 by lib_nat] at h
                               try rw [show (0) + (6) = 6 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (17))) (K.neg (K.mul (Zs K x (16)) (Zs K x (2)))))) := by
-                              have h := A2.mk K O x hT (1) (0) (14)
-                              try rw [show (0) + (14) + 1 + (1) = 16 by lib_nat] at h
-                              try rw [show (0) + (14) + 1 = 15 by lib_nat] at h
-                              try rw [show (0) + (1) = 1 by lib_nat] at h
+                            have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (9))))) := A1.Dn K O x hD (1) (7) (1) (2) (3) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (13))))) := A1.Dn K O x hD (1) (11) (1) (2) (3) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (16)) (Zs K x (18))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (17))))) := A1.Dn K O x hD (1) (15) (1) (2) (3) (16) (17) (18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (18))) (K.neg (K.mul (Zs K x (17)) (Zs K x (3)))))) := by
+                              have h := A2.mk K O x hT (1) (1) (14)
+                              try rw [show (1) + (14) + 1 + (1) = 17 by lib_nat] at h
+                              try rw [show (1) + (14) + 1 = 16 by lib_nat] at h
+                              try rw [show (1) + (1) = 2 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (9))))) := A1.Dn K O x hD (1) (7) (1) (2) (3) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (13))))) := A1.Dn K O x hD (1) (11) (1) (2) (3) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (17))) (K.neg (K.mul (Zs K x (10)) (Zs K x (10)))))) := by
+                            have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (17))) (K.neg (K.mul (Zs K x (10)) (Zs K x (10)))))) := by
                               have h := A2.mk K O x hT (7) (2) (6)
                               try rw [show (2) + (6) + 1 + (7) = 16 by lib_nat] at h
                               try rw [show (2) + (6) + 1 = 9 by lib_nat] at h
                               try rw [show (2) + (7) = 9 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (11))))) := A1.Dn K O x hD (3) (7) (3) (4) (5) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (15))))) := A1.Dn K O x hD (3) (11) (3) (4) (5) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (9))))) := A1.Dn K O x hD (5) (3) (5) (6) (7) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (18))) (K.neg (K.mul (Zs K x (11)) (Zs K x (13)))))) := by
+                            have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (11))))) := A1.Dn K O x hD (3) (7) (3) (4) (5) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (15))))) := A1.Dn K O x hD (3) (11) (3) (4) (5) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (9))))) := A1.Dn K O x hD (5) (3) (5) (6) (7) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (18))) (K.neg (K.mul (Zs K x (11)) (Zs K x (13)))))) := by
                               have h := A2.mk K O x hT (7) (5) (4)
                               try rw [show (5) + (4) + 1 + (7) = 17 by lib_nat] at h
                               try rw [show (5) + (4) + 1 = 10 by lib_nat] at h
                               try rw [show (5) + (7) = 12 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (13))))) := A1.Dn K O x hD (5) (7) (5) (6) (7) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (16)) (Zs K x (18))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (17))))) := A1.Dn K O x hD (5) (11) (5) (6) (7) (16) (17) (18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (9))))) := A1.Dn K O x hD (7) (1) (7) (8) (9) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (11))))) := A1.Dn K O x hD (7) (3) (7) (8) (9) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (15))))) := A1.Dn K O x hD (7) (7) (7) (8) (9) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t15 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (17))) (K.neg (K.mul (Zs K x (10)) (Zs K x (16)))))) := by
+                            have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (13))))) := A1.Dn K O x hD (5) (7) (5) (6) (7) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (16)) (Zs K x (18))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (17))))) := A1.Dn K O x hD (5) (11) (5) (6) (7) (16) (17) (18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (9))))) := A1.Dn K O x hD (7) (1) (7) (8) (9) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (11))))) := A1.Dn K O x hD (7) (3) (7) (8) (9) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (15))))) := A1.Dn K O x hD (7) (7) (7) (8) (9) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t16 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (17))) (K.neg (K.mul (Zs K x (10)) (Zs K x (16)))))) := by
                               have h := A2.mk K O x hT (7) (8) (0)
                               try rw [show (8) + (0) + 1 + (7) = 16 by lib_nat] at h
                               try rw [show (8) + (0) + 1 = 9 by lib_nat] at h
                               try rw [show (8) + (7) = 15 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (10))) (K.neg (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (13))))) := A1.Dn K O x hD (9) (3) (9) (10) (11) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
+                            have t17 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (10))) (K.neg (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (13))))) := A1.Dn K O x hD (9) (3) (9) (10) (11) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) (by lib_ring)
                           | succ w =>
                             cases w with
                             | zero =>
@@ -7807,15 +7812,20 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                                 exact A2.nn_of_nonpos_neg K O _ h
                               have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (w + 13))))) := A1.Dn K O x hD (1) (w + 11) (1) (2) (3) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                               have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 16)) (Zs K x (w + 18))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (w + 17))))) := A1.Dn K O x hD (1) (w + 15) (1) (2) (3) (w + 16) (w + 17) (w + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 20))) (K.neg (K.mul (Zs K x (11)) (Zs K x (w + 13)))))) := by
-                                have h := A2.mk K O x hT (w + 9) (3) (6)
-                                try rw [show (3) + (6) + 1 + (w + 9) = w + 19 by lib_nat] at h
-                                try rw [show (3) + (6) + 1 = 10 by lib_nat] at h
-                                try rw [show (3) + (w + 9) = w + 12 by lib_nat] at h
+                              have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (4)) (Zs K x (w + 18)))))) := by
+                                have h := A2.mk K O x hT (w + 15) (2) (0)
+                                try rw [show (2) + (0) + 1 + (w + 15) = w + 18 by lib_nat] at h
+                                try rw [show (2) + (0) + 1 = 3 by lib_nat] at h
+                                try rw [show (2) + (w + 15) = w + 17 by lib_nat] at h
                                 exact A2.nn_of_nonpos_neg K O _ h
                               have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 10)) (Zs K x (w + 12))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 11))))) := A1.Dn K O x hD (3) (w + 7) (3) (4) (5) (w + 10) (w + 11) (w + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                               have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 14)) (Zs K x (w + 16))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 15))))) := A1.Dn K O x hD (3) (w + 11) (3) (4) (5) (w + 14) (w + 15) (w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 18)) (Zs K x (w + 20))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 19))))) := A1.Dn K O x hD (3) (w + 15) (3) (4) (5) (w + 18) (w + 19) (w + 20) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (11)) (Zs K x (w + 13)))))) := by
+                                have h := A2.mk K O x hT (w + 8) (4) (5)
+                                try rw [show (4) + (5) + 1 + (w + 8) = w + 18 by lib_nat] at h
+                                try rw [show (4) + (5) + 1 = 10 by lib_nat] at h
+                                try rw [show (4) + (w + 8) = w + 12 by lib_nat] at h
+                                exact A2.nn_of_nonpos_neg K O _ h
                               have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 13))))) := A1.Dn K O x hD (5) (w + 7) (5) (6) (7) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                               have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 16)) (Zs K x (w + 18))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 17))))) := A1.Dn K O x hD (5) (w + 11) (5) (6) (7) (w + 16) (w + 17) (w + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                               have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 18)))))) := by
@@ -7826,14 +7836,19 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                                 exact A2.nn_of_nonpos_neg K O _ h
                               have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 10)) (Zs K x (w + 12))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (w + 11))))) := A1.Dn K O x hD (7) (w + 3) (7) (8) (9) (w + 10) (w + 11) (w + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                               have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 14)) (Zs K x (w + 16))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (w + 15))))) := A1.Dn K O x hD (7) (w + 7) (7) (8) (9) (w + 14) (w + 15) (w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (11)) (Zs K x (w + 17)))))) := by
-                                have h := A2.mk K O x hT (w + 8) (8) (1)
-                                try rw [show (8) + (1) + 1 + (w + 8) = w + 18 by lib_nat] at h
-                                try rw [show (8) + (1) + 1 = 10 by lib_nat] at h
-                                try rw [show (8) + (w + 8) = w + 16 by lib_nat] at h
+                              have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (w + 17))) (K.neg (K.mul (Zs K x (10)) (Zs K x (w + 16)))))) := by
+                                have h := A2.mk K O x hT (w + 7) (8) (0)
+                                try rw [show (8) + (0) + 1 + (w + 7) = w + 16 by lib_nat] at h
+                                try rw [show (8) + (0) + 1 = 9 by lib_nat] at h
+                                try rw [show (8) + (w + 7) = w + 15 by lib_nat] at h
                                 exact A2.nn_of_nonpos_neg K O _ h
-                              have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (10))) (K.neg (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (w + 13))))) := A1.Dn K O x hD (9) (w + 3) (9) (10) (11) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 16)) (Zs K x (w + 18))) (Zs K x (10))) (K.neg (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (w + 17))))) := A1.Dn K O x hD (9) (w + 7) (9) (10) (11) (w + 16) (w + 17) (w + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t15 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (10)) (Zs K x (w + 18)))))) := by
+                                have h := A2.mk K O x hT (w + 9) (8) (0)
+                                try rw [show (8) + (0) + 1 + (w + 9) = w + 18 by lib_nat] at h
+                                try rw [show (8) + (0) + 1 = 9 by lib_nat] at h
+                                try rw [show (8) + (w + 9) = w + 17 by lib_nat] at h
+                                exact A2.nn_of_nonpos_neg K O _ h
+                              have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (10))) (K.neg (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (w + 13))))) := A1.Dn K O x hD (9) (w + 3) (9) (10) (11) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                               exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
             | succ i =>
               cases i with
@@ -8023,32 +8038,33 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                           have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (15)) (Zs K x (17))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (16))))) := A1.Dn K O x hD (2) (13) (2) (3) (4) (15) (16) (17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (10))))) := A1.Dn K O x hD (4) (5) (4) (5) (6) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (14))))) := A1.Dn K O x hD (4) (9) (4) (5) (6) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (12))) (K.neg (K.mul (Zs K x (7)) (Zs K x (11)))))) := by
-                            have h := A2.mk K O x hT (5) (5) (0)
-                            try rw [show (5) + (0) + 1 + (5) = 11 by lib_nat] at h
-                            try rw [show (5) + (0) + 1 = 6 by lib_nat] at h
-                            try rw [show (5) + (5) = 10 by lib_nat] at h
-                            exact A2.nn_of_nonpos_neg K O _ h
-                          have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (16))) (K.neg (K.mul (Zs K x (11)) (Zs K x (11)))))) := by
+                          have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (16))) (K.neg (K.mul (Zs K x (11)) (Zs K x (11)))))) := by
                             have h := A2.mk K O x hT (5) (5) (4)
                             try rw [show (5) + (4) + 1 + (5) = 15 by lib_nat] at h
                             try rw [show (5) + (4) + 1 = 10 by lib_nat] at h
                             try rw [show (5) + (5) = 10 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (8))))) := A1.Dn K O x hD (6) (1) (6) (7) (8) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (8))))) := A1.Dn K O x hD (6) (1) (6) (7) (8) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (13))) (K.neg (K.mul (Zs K x (8)) (Zs K x (12)))))) := by
+                            have h := A2.mk K O x hT (5) (6) (0)
+                            try rw [show (6) + (0) + 1 + (5) = 12 by lib_nat] at h
+                            try rw [show (6) + (0) + 1 = 7 by lib_nat] at h
+                            try rw [show (6) + (5) = 11 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
                           have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (10))))) := A1.Dn K O x hD (6) (3) (6) (7) (8) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (14))))) := A1.Dn K O x hD (6) (7) (6) (7) (8) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (10))))) := A1.Dn K O x hD (8) (1) (8) (9) (10) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (12))))) := A1.Dn K O x hD (8) (3) (8) (9) (10) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t15 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (17))) (K.neg (K.mul (Zs K x (12)) (Zs K x (14)))))) := by
+                          have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (12))))) := A1.Dn K O x hD (6) (5) (6) (7) (8) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (14))))) := A1.Dn K O x hD (6) (7) (6) (7) (8) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (10))))) := A1.Dn K O x hD (8) (1) (8) (9) (10) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (12))))) := A1.Dn K O x hD (8) (3) (8) (9) (10) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t16 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (17))) (K.neg (K.mul (Zs K x (12)) (Zs K x (14)))))) := by
                             have h := A2.mk K O x hT (5) (8) (2)
                             try rw [show (8) + (2) + 1 + (5) = 16 by lib_nat] at h
                             try rw [show (8) + (2) + 1 = 11 by lib_nat] at h
                             try rw [show (8) + (5) = 13 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (15)) (Zs K x (17))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (16))))) := A1.Dn K O x hD (8) (7) (8) (9) (10) (15) (16) (17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t17 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (11))) (K.neg (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (14))))) := A1.Dn K O x hD (10) (3) (10) (11) (12) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) (by lib_ring)
+                          have t17 : O.le K.zero (K.add (K.mul (K.add (Zs K x (15)) (Zs K x (17))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (16))))) := A1.Dn K O x hD (8) (7) (8) (9) (10) (15) (16) (17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t18 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (11))) (K.neg (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (14))))) := A1.Dn K O x hD (10) (3) (10) (11) (12) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) t18) (by lib_ring)
                         | succ w =>
                           cases w with
                           | zero =>
@@ -8162,41 +8178,42 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                                   try rw [show (1) + (7) + 1 = 9 by lib_nat] at h
                                   try rw [show (1) + (7) = 8 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
-                                have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (19))) (K.neg (K.mul (Zs K x (18)) (Zs K x (3)))))) := by
-                                  have h := A2.mk K O x hT (1) (1) (15)
-                                  try rw [show (1) + (15) + 1 + (1) = 18 by lib_nat] at h
-                                  try rw [show (1) + (15) + 1 = 17 by lib_nat] at h
-                                  try rw [show (1) + (1) = 2 by lib_nat] at h
+                                have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (11))))) := A1.Dn K O x hD (2) (8) (2) (3) (4) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (15))))) := A1.Dn K O x hD (2) (12) (2) (3) (4) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (18)) (Zs K x (20))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (19))))) := A1.Dn K O x hD (2) (16) (2) (3) (4) (18) (19) (20) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (20))) (K.neg (K.mul (Zs K x (19)) (Zs K x (4)))))) := by
+                                  have h := A2.mk K O x hT (1) (2) (15)
+                                  try rw [show (2) + (15) + 1 + (1) = 19 by lib_nat] at h
+                                  try rw [show (2) + (15) + 1 = 18 by lib_nat] at h
+                                  try rw [show (2) + (1) = 3 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
-                                have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (11))))) := A1.Dn K O x hD (2) (8) (2) (3) (4) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (15))))) := A1.Dn K O x hD (2) (12) (2) (3) (4) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (19))) (K.neg (K.mul (Zs K x (12)) (Zs K x (11)))))) := by
+                                have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (19))) (K.neg (K.mul (Zs K x (12)) (Zs K x (11)))))) := by
                                   have h := A2.mk K O x hT (7) (3) (7)
                                   try rw [show (3) + (7) + 1 + (7) = 18 by lib_nat] at h
                                   try rw [show (3) + (7) + 1 = 11 by lib_nat] at h
                                   try rw [show (3) + (7) = 10 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
-                                have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (13))))) := A1.Dn K O x hD (4) (8) (4) (5) (6) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (16)) (Zs K x (18))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (17))))) := A1.Dn K O x hD (4) (12) (4) (5) (6) (16) (17) (18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (11))))) := A1.Dn K O x hD (6) (4) (6) (7) (8) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (15))))) := A1.Dn K O x hD (6) (8) (6) (7) (8) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (20))) (K.neg (K.mul (Zs K x (15)) (Zs K x (12)))))) := by
+                                have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (13))))) := A1.Dn K O x hD (4) (8) (4) (5) (6) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (16)) (Zs K x (18))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (17))))) := A1.Dn K O x hD (4) (12) (4) (5) (6) (16) (17) (18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (11))))) := A1.Dn K O x hD (6) (4) (6) (7) (8) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (15))))) := A1.Dn K O x hD (6) (8) (6) (7) (8) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (20))) (K.neg (K.mul (Zs K x (15)) (Zs K x (12)))))) := by
                                   have h := A2.mk K O x hT (5) (6) (7)
                                   try rw [show (6) + (7) + 1 + (5) = 19 by lib_nat] at h
                                   try rw [show (6) + (7) + 1 = 14 by lib_nat] at h
                                   try rw [show (6) + (5) = 11 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
-                                have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (18)) (Zs K x (20))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (19))))) := A1.Dn K O x hD (6) (12) (6) (7) (8) (18) (19) (20) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (13))))) := A1.Dn K O x hD (8) (4) (8) (9) (10) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (16)) (Zs K x (18))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (17))))) := A1.Dn K O x hD (8) (8) (8) (9) (10) (16) (17) (18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (10)) (Zs K x (19))) (K.neg (K.mul (Zs K x (18)) (Zs K x (11)))))) := by
+                                have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (18)) (Zs K x (20))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (19))))) := A1.Dn K O x hD (6) (12) (6) (7) (8) (18) (19) (20) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (13))))) := A1.Dn K O x hD (8) (4) (8) (9) (10) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (16)) (Zs K x (18))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (17))))) := A1.Dn K O x hD (8) (8) (8) (9) (10) (16) (17) (18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t15 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (10)) (Zs K x (19))) (K.neg (K.mul (Zs K x (18)) (Zs K x (11)))))) := by
                                   have h := A2.mk K O x hT (1) (9) (7)
                                   try rw [show (9) + (7) + 1 + (1) = 18 by lib_nat] at h
                                   try rw [show (9) + (7) + 1 = 17 by lib_nat] at h
                                   try rw [show (9) + (1) = 10 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
-                                have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (11))) (K.neg (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (15))))) := A1.Dn K O x hD (10) (4) (10) (11) (12) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) (by lib_ring)
+                                have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (11))) (K.neg (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (15))))) := A1.Dn K O x hD (10) (4) (10) (11) (12) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
                               | succ w =>
                                 rw [show 0 + 1 + 1 + 1 + 1 + 1 + 1 + (w + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = w + 15 by lib_nat]
                                 show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (Zs K x (8))) (Zs K x (10))) (K.add (K.add (K.add (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (w + 16))) (Zs K x (w + 18))) (Zs K x (w + 20)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (w + 15))) (Zs K x (w + 17))) (Zs K x (w + 19))) (K.add (K.add (K.add (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))) (Zs K x (9))) (Zs K x (11)))))))
@@ -8231,84 +8248,89 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                                 have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 19)) (Zs K x (w + 21))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 20))))) := A1.Dn K O x hD (4) (w + 15) (4) (5) (6) (w + 19) (w + 20) (w + 21) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 14))))) := A1.Dn K O x hD (6) (w + 7) (6) (7) (8) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 17)) (Zs K x (w + 19))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 18))))) := A1.Dn K O x hD (6) (w + 11) (6) (7) (8) (w + 17) (w + 18) (w + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (w + 21))) (K.neg (K.mul (Zs K x (12)) (Zs K x (w + 18)))))) := by
-                                  have h := A2.mk K O x hT (w + 9) (8) (2)
-                                  try rw [show (8) + (2) + 1 + (w + 9) = w + 20 by lib_nat] at h
-                                  try rw [show (8) + (2) + 1 = 11 by lib_nat] at h
-                                  try rw [show (8) + (w + 9) = w + 17 by lib_nat] at h
+                                have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (w + 21))) (K.neg (K.mul (Zs K x (11)) (Zs K x (w + 19)))))) := by
+                                  have h := A2.mk K O x hT (w + 10) (8) (1)
+                                  try rw [show (8) + (1) + 1 + (w + 10) = w + 20 by lib_nat] at h
+                                  try rw [show (8) + (1) + 1 = 10 by lib_nat] at h
+                                  try rw [show (8) + (w + 10) = w + 18 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
                                 have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (w + 12))))) := A1.Dn K O x hD (8) (w + 3) (8) (9) (10) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 15)) (Zs K x (w + 17))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (w + 16))))) := A1.Dn K O x hD (8) (w + 7) (8) (9) (10) (w + 15) (w + 16) (w + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 19)) (Zs K x (w + 21))) (Zs K x (9))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (w + 20))))) := A1.Dn K O x hD (8) (w + 11) (8) (9) (10) (w + 19) (w + 20) (w + 21) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (11))) (K.neg (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (w + 14))))) := A1.Dn K O x hD (10) (w + 3) (10) (11) (12) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 17)) (Zs K x (w + 19))) (Zs K x (11))) (K.neg (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (w + 18))))) := A1.Dn K O x hD (10) (w + 7) (10) (11) (12) (w + 17) (w + 18) (w + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t15 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (10)) (Zs K x (w + 18))) (K.neg (K.mul (Zs K x (11)) (Zs K x (w + 17)))))) := by
+                                  have h := A2.mk K O x hT (w + 7) (9) (0)
+                                  try rw [show (9) + (0) + 1 + (w + 7) = w + 17 by lib_nat] at h
+                                  try rw [show (9) + (0) + 1 = 10 by lib_nat] at h
+                                  try rw [show (9) + (w + 7) = w + 16 by lib_nat] at h
+                                  exact A2.nn_of_nonpos_neg K O _ h
+                                have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (11))) (K.neg (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (w + 14))))) := A1.Dn K O x hD (10) (w + 3) (10) (11) (12) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
               | succ a =>
                 cases w with
                 | zero =>
                   rw [show a + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 0 + 1 = a + 8 by lib_nat]
                   show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 7))) (Zs K x (a + 9))) (Zs K x (a + 11))) (K.add (K.add (K.add (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 9))) (Zs K x (a + 11))) (Zs K x (a + 13)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 8))) (Zs K x (a + 10))) (Zs K x (a + 12))) (K.add (K.add (K.add (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 8))) (Zs K x (a + 10))) (Zs K x (a + 12)))))))
-                  have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 4)))))) := by
-                    have h := A2.mk K O x hT (1) (a + 2) (8)
-                    try rw [show (a + 2) + (8) + 1 + (1) = a + 12 by lib_nat] at h
-                    try rw [show (a + 2) + (8) + 1 = a + 11 by lib_nat] at h
-                    try rw [show (a + 2) + (1) = a + 3 by lib_nat] at h
+                  have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 5))))) := A1.Dn K O x hD (a + 3) (1) (a + 3) (a + 4) (a + 5) (a + 4) (a + 5) (a + 6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 12)))))) := by
+                    have h := A2.mk K O x hT (8) (a + 3) (1)
+                    try rw [show (a + 3) + (1) + 1 + (8) = a + 13 by lib_nat] at h
+                    try rw [show (a + 3) + (1) + 1 = a + 5 by lib_nat] at h
+                    try rw [show (a + 3) + (8) = a + 11 by lib_nat] at h
                     exact A2.nn_of_nonpos_neg K O _ h
-                  have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 5))))) := A1.Dn K O x hD (a + 3) (1) (a + 3) (a + 4) (a + 5) (a + 4) (a + 5) (a + 6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 7))))) := A1.Dn K O x hD (a + 3) (3) (a + 3) (a + 4) (a + 5) (a + 6) (a + 7) (a + 8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 3) (5) (a + 3) (a + 4) (a + 5) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 3) (7) (a + 3) (a + 4) (a + 5) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 7))))) := A1.Dn K O x hD (a + 5) (1) (a + 5) (a + 6) (a + 7) (a + 6) (a + 7) (a + 8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 6)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 12)))))) := by
-                    have h := A2.mk K O x hT (6) (a + 5) (1)
-                    try rw [show (a + 5) + (1) + 1 + (6) = a + 13 by lib_nat] at h
-                    try rw [show (a + 5) + (1) + 1 = a + 7 by lib_nat] at h
-                    try rw [show (a + 5) + (6) = a + 11 by lib_nat] at h
-                    exact A2.nn_of_nonpos_neg K O _ h
+                  have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 3) (9) (a + 3) (a + 4) (a + 5) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 7))))) := A1.Dn K O x hD (a + 5) (1) (a + 5) (a + 6) (a + 7) (a + 6) (a + 7) (a + 8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 5) (3) (a + 5) (a + 6) (a + 7) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 5) (5) (a + 5) (a + 6) (a + 7) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 5) (7) (a + 5) (a + 6) (a + 7) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 12)))))) := by
+                    have h := A2.mk K O x hT (5) (a + 6) (0)
+                    try rw [show (a + 6) + (0) + 1 + (5) = a + 12 by lib_nat] at h
+                    try rw [show (a + 6) + (0) + 1 = a + 7 by lib_nat] at h
+                    try rw [show (a + 6) + (5) = a + 11 by lib_nat] at h
+                    exact A2.nn_of_nonpos_neg K O _ h
                   have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 7) (1) (a + 7) (a + 8) (a + 9) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 7) (3) (a + 7) (a + 8) (a + 9) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t13 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 12)))))) := by
-                    have h := A2.mk K O x hT (2) (a + 9) (1)
-                    try rw [show (a + 9) + (1) + 1 + (2) = a + 13 by lib_nat] at h
-                    try rw [show (a + 9) + (1) + 1 = a + 11 by lib_nat] at h
-                    try rw [show (a + 9) + (2) = a + 11 by lib_nat] at h
+                  have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 9)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 10)) (Zs K x (a + 12)))))) := by
+                    have h := A2.mk K O x hT (3) (a + 8) (0)
+                    try rw [show (a + 8) + (0) + 1 + (3) = a + 12 by lib_nat] at h
+                    try rw [show (a + 8) + (0) + 1 = a + 9 by lib_nat] at h
+                    try rw [show (a + 8) + (3) = a + 11 by lib_nat] at h
                     exact A2.nn_of_nonpos_neg K O _ h
-                  have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 9) (3) (a + 9) (a + 10) (a + 11) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 12)))))) := by
+                    have h := A2.mk K O x hT (1) (a + 10) (0)
+                    try rw [show (a + 10) + (0) + 1 + (1) = a + 12 by lib_nat] at h
+                    try rw [show (a + 10) + (0) + 1 = a + 11 by lib_nat] at h
+                    try rw [show (a + 10) + (1) = a + 11 by lib_nat] at h
+                    exact A2.nn_of_nonpos_neg K O _ h
                   exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) (by lib_ring)
                 | succ w =>
                   cases w with
                   | zero =>
                     rw [show a + 1 + 1 + 1 + 1 + 1 + 1 + 1 + (0 + 1) + 1 = a + 9 by lib_nat]
                     show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 7))) (Zs K x (a + 9))) (Zs K x (a + 11))) (K.add (K.add (K.add (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 10))) (Zs K x (a + 12))) (Zs K x (a + 14)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 9))) (Zs K x (a + 11))) (Zs K x (a + 13))) (K.add (K.add (K.add (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 8))) (Zs K x (a + 10))) (Zs K x (a + 12)))))))
-                    have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 6))) (K.neg (K.mul (Zs K x (a + 4)) (Zs K x (a + 5)))))) := by
-                      have h := A2.mk K O x hT (2) (a + 2) (0)
-                      try rw [show (a + 2) + (0) + 1 + (2) = a + 5 by lib_nat] at h
+                    have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 4)) (Zs K x (a + 13)))))) := by
+                      have h := A2.mk K O x hT (10) (a + 2) (0)
+                      try rw [show (a + 2) + (0) + 1 + (10) = a + 13 by lib_nat] at h
                       try rw [show (a + 2) + (0) + 1 = a + 3 by lib_nat] at h
-                      try rw [show (a + 2) + (2) = a + 4 by lib_nat] at h
+                      try rw [show (a + 2) + (10) = a + 12 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 12))) (K.neg (K.mul (Zs K x (a + 4)) (Zs K x (a + 11)))))) := by
-                      have h := A2.mk K O x hT (8) (a + 2) (0)
-                      try rw [show (a + 2) + (0) + 1 + (8) = a + 11 by lib_nat] at h
-                      try rw [show (a + 2) + (0) + 1 = a + 3 by lib_nat] at h
-                      try rw [show (a + 2) + (8) = a + 10 by lib_nat] at h
-                      exact A2.nn_of_nonpos_neg K O _ h
-                    have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 10))) (K.neg (K.mul (Zs K x (a + 5)) (Zs K x (a + 8)))))) := by
-                      have h := A2.mk K O x hT (5) (a + 2) (1)
-                      try rw [show (a + 2) + (1) + 1 + (5) = a + 9 by lib_nat] at h
+                    have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 8))) (K.neg (K.mul (Zs K x (a + 5)) (Zs K x (a + 6)))))) := by
+                      have h := A2.mk K O x hT (3) (a + 2) (1)
+                      try rw [show (a + 2) + (1) + 1 + (3) = a + 7 by lib_nat] at h
                       try rw [show (a + 2) + (1) + 1 = a + 4 by lib_nat] at h
-                      try rw [show (a + 2) + (5) = a + 7 by lib_nat] at h
+                      try rw [show (a + 2) + (3) = a + 5 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 4)))))) := by
-                      have h := A2.mk K O x hT (1) (a + 2) (9)
-                      try rw [show (a + 2) + (9) + 1 + (1) = a + 13 by lib_nat] at h
-                      try rw [show (a + 2) + (9) + 1 = a + 12 by lib_nat] at h
-                      try rw [show (a + 2) + (1) = a + 3 by lib_nat] at h
+                    have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 12))) (K.neg (K.mul (Zs K x (a + 5)) (Zs K x (a + 10)))))) := by
+                      have h := A2.mk K O x hT (7) (a + 2) (1)
+                      try rw [show (a + 2) + (1) + 1 + (7) = a + 11 by lib_nat] at h
+                      try rw [show (a + 2) + (1) + 1 = a + 4 by lib_nat] at h
+                      try rw [show (a + 2) + (7) = a + 9 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 8))))) := A1.Dn K O x hD (a + 3) (4) (a + 3) (a + 4) (a + 5) (a + 7) (a + 8) (a + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 6))))) := A1.Dn K O x hD (a + 3) (2) (a + 3) (a + 4) (a + 5) (a + 5) (a + 6) (a + 7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 3) (6) (a + 3) (a + 4) (a + 5) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                     have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 6)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 13)))))) := by
                       have h := A2.mk K O x hT (7) (a + 5) (1)
                       try rw [show (a + 5) + (1) + 1 + (7) = a + 14 by lib_nat] at h
@@ -8329,94 +8351,99 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                     | zero =>
                       rw [show a + 1 + 1 + 1 + 1 + 1 + 1 + 1 + (0 + 1 + 1) + 1 = a + 10 by lib_nat]
                       show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 7))) (Zs K x (a + 9))) (Zs K x (a + 11))) (K.add (K.add (K.add (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))) (Zs K x (a + 13))) (Zs K x (a + 15)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 10))) (Zs K x (a + 12))) (Zs K x (a + 14))) (K.add (K.add (K.add (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 8))) (Zs K x (a + 10))) (Zs K x (a + 12)))))))
-                      have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 7))) (K.neg (K.mul (Zs K x (a + 4)) (Zs K x (a + 6)))))) := by
-                        have h := A2.mk K O x hT (3) (a + 2) (0)
-                        try rw [show (a + 2) + (0) + 1 + (3) = a + 6 by lib_nat] at h
+                      have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 11))) (K.neg (K.mul (Zs K x (a + 4)) (Zs K x (a + 10)))))) := by
+                        have h := A2.mk K O x hT (7) (a + 2) (0)
+                        try rw [show (a + 2) + (0) + 1 + (7) = a + 10 by lib_nat] at h
                         try rw [show (a + 2) + (0) + 1 = a + 3 by lib_nat] at h
-                        try rw [show (a + 2) + (3) = a + 5 by lib_nat] at h
+                        try rw [show (a + 2) + (7) = a + 9 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 11))) (K.neg (K.mul (Zs K x (a + 5)) (Zs K x (a + 9)))))) := by
-                        have h := A2.mk K O x hT (6) (a + 2) (1)
-                        try rw [show (a + 2) + (1) + 1 + (6) = a + 10 by lib_nat] at h
-                        try rw [show (a + 2) + (1) + 1 = a + 4 by lib_nat] at h
-                        try rw [show (a + 2) + (6) = a + 8 by lib_nat] at h
-                        exact A2.nn_of_nonpos_neg K O _ h
-                      have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 12)))))) := by
-                        have h := A2.mk K O x hT (9) (a + 2) (2)
-                        try rw [show (a + 2) + (2) + 1 + (9) = a + 14 by lib_nat] at h
-                        try rw [show (a + 2) + (2) + 1 = a + 5 by lib_nat] at h
+                      have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 4)) (Zs K x (a + 12)))))) := by
+                        have h := A2.mk K O x hT (9) (a + 2) (0)
+                        try rw [show (a + 2) + (0) + 1 + (9) = a + 12 by lib_nat] at h
+                        try rw [show (a + 2) + (0) + 1 = a + 3 by lib_nat] at h
                         try rw [show (a + 2) + (9) = a + 11 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 3) (5) (a + 3) (a + 4) (a + 5) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 3) (9) (a + 3) (a + 4) (a + 5) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 7))))) := A1.Dn K O x hD (a + 5) (1) (a + 5) (a + 6) (a + 7) (a + 6) (a + 7) (a + 8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 5) (3) (a + 5) (a + 6) (a + 7) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 6)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 10)) (Zs K x (a + 12)))))) := by
-                        have h := A2.mk K O x hT (6) (a + 5) (3)
-                        try rw [show (a + 5) + (3) + 1 + (6) = a + 15 by lib_nat] at h
-                        try rw [show (a + 5) + (3) + 1 = a + 9 by lib_nat] at h
-                        try rw [show (a + 5) + (6) = a + 11 by lib_nat] at h
+                      have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 9))) (K.neg (K.mul (Zs K x (a + 5)) (Zs K x (a + 7)))))) := by
+                        have h := A2.mk K O x hT (4) (a + 2) (1)
+                        try rw [show (a + 2) + (1) + 1 + (4) = a + 8 by lib_nat] at h
+                        try rw [show (a + 2) + (1) + 1 = a + 4 by lib_nat] at h
+                        try rw [show (a + 2) + (4) = a + 6 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
+                      have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 7))))) := A1.Dn K O x hD (a + 3) (3) (a + 3) (a + 4) (a + 5) (a + 6) (a + 7) (a + 8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 12)))))) := by
+                        have h := A2.mk K O x hT (8) (a + 3) (3)
+                        try rw [show (a + 3) + (3) + 1 + (8) = a + 15 by lib_nat] at h
+                        try rw [show (a + 3) + (3) + 1 = a + 7 by lib_nat] at h
+                        try rw [show (a + 3) + (8) = a + 11 by lib_nat] at h
+                        exact A2.nn_of_nonpos_neg K O _ h
+                      have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 3) (11) (a + 3) (a + 4) (a + 5) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 7))))) := A1.Dn K O x hD (a + 5) (1) (a + 5) (a + 6) (a + 7) (a + 6) (a + 7) (a + 8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 5) (3) (a + 5) (a + 6) (a + 7) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 5) (5) (a + 5) (a + 6) (a + 7) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 5) (9) (a + 5) (a + 6) (a + 7) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 5) (7) (a + 5) (a + 6) (a + 7) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 7) (1) (a + 7) (a + 8) (a + 9) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 7) (3) (a + 7) (a + 8) (a + 9) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 7) (5) (a + 7) (a + 8) (a + 9) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 13)))))) := by
-                        have h := A2.mk K O x hT (3) (a + 9) (2)
-                        try rw [show (a + 9) + (2) + 1 + (3) = a + 15 by lib_nat] at h
-                        try rw [show (a + 9) + (2) + 1 = a + 12 by lib_nat] at h
-                        try rw [show (a + 9) + (3) = a + 12 by lib_nat] at h
+                      have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 12)))))) := by
+                        have h := A2.mk K O x hT (4) (a + 7) (3)
+                        try rw [show (a + 7) + (3) + 1 + (4) = a + 15 by lib_nat] at h
+                        try rw [show (a + 7) + (3) + 1 = a + 11 by lib_nat] at h
+                        try rw [show (a + 7) + (4) = a + 11 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 9) (5) (a + 9) (a + 10) (a + 11) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 11) (1) (a + 11) (a + 12) (a + 13) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 7) (7) (a + 7) (a + 8) (a + 9) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 9) (3) (a + 9) (a + 10) (a + 11) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t16 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 14)))))) := by
+                        have h := A2.mk K O x hT (3) (a + 10) (0)
+                        try rw [show (a + 10) + (0) + 1 + (3) = a + 14 by lib_nat] at h
+                        try rw [show (a + 10) + (0) + 1 = a + 11 by lib_nat] at h
+                        try rw [show (a + 10) + (3) = a + 13 by lib_nat] at h
+                        exact A2.nn_of_nonpos_neg K O _ h
                       exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
                     | succ w =>
                       cases w with
                       | zero =>
                         rw [show a + 1 + 1 + 1 + 1 + 1 + 1 + 1 + (0 + 1 + 1 + 1) + 1 = a + 11 by lib_nat]
                         show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 7))) (Zs K x (a + 9))) (Zs K x (a + 11))) (K.add (K.add (K.add (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 12))) (Zs K x (a + 14))) (Zs K x (a + 16)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))) (Zs K x (a + 13))) (Zs K x (a + 15))) (K.add (K.add (K.add (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 8))) (Zs K x (a + 10))) (Zs K x (a + 12)))))))
-                        have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 10))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 7)))))) := by
+                        have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 4)) (Zs K x (a + 15)))))) := by
+                          have h := A2.mk K O x hT (12) (a + 2) (0)
+                          try rw [show (a + 2) + (0) + 1 + (12) = a + 15 by lib_nat] at h
+                          try rw [show (a + 2) + (0) + 1 = a + 3 by lib_nat] at h
+                          try rw [show (a + 2) + (12) = a + 14 by lib_nat] at h
+                          exact A2.nn_of_nonpos_neg K O _ h
+                        have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 10))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 7)))))) := by
                           have h := A2.mk K O x hT (4) (a + 2) (2)
                           try rw [show (a + 2) + (2) + 1 + (4) = a + 9 by lib_nat] at h
                           try rw [show (a + 2) + (2) + 1 = a + 5 by lib_nat] at h
                           try rw [show (a + 2) + (4) = a + 6 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
-                        have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 7)) (Zs K x (a + 10)))))) := by
-                          have h := A2.mk K O x hT (7) (a + 2) (3)
-                          try rw [show (a + 2) + (3) + 1 + (7) = a + 13 by lib_nat] at h
-                          try rw [show (a + 2) + (3) + 1 = a + 6 by lib_nat] at h
-                          try rw [show (a + 2) + (7) = a + 9 by lib_nat] at h
-                          exact A2.nn_of_nonpos_neg K O _ h
-                        have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 15)) (Zs K x (a + 4)))))) := by
-                          have h := A2.mk K O x hT (1) (a + 2) (11)
-                          try rw [show (a + 2) + (11) + 1 + (1) = a + 15 by lib_nat] at h
-                          try rw [show (a + 2) + (11) + 1 = a + 14 by lib_nat] at h
-                          try rw [show (a + 2) + (1) = a + 3 by lib_nat] at h
+                        have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 11)))))) := by
+                          have h := A2.mk K O x hT (8) (a + 2) (2)
+                          try rw [show (a + 2) + (2) + 1 + (8) = a + 13 by lib_nat] at h
+                          try rw [show (a + 2) + (2) + 1 = a + 5 by lib_nat] at h
+                          try rw [show (a + 2) + (8) = a + 10 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
                         have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 8))))) := A1.Dn K O x hD (a + 3) (4) (a + 3) (a + 4) (a + 5) (a + 7) (a + 8) (a + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                         have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 3) (8) (a + 3) (a + 4) (a + 5) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 5)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 13)))))) := by
+                        have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 5)) (Zs K x (a + 10))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 9)))))) := by
+                          have h := A2.mk K O x hT (4) (a + 4) (0)
+                          try rw [show (a + 4) + (0) + 1 + (4) = a + 9 by lib_nat] at h
+                          try rw [show (a + 4) + (0) + 1 = a + 5 by lib_nat] at h
+                          try rw [show (a + 4) + (4) = a + 8 by lib_nat] at h
+                          exact A2.nn_of_nonpos_neg K O _ h
+                        have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 5)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 13)))))) := by
                           have h := A2.mk K O x hT (8) (a + 4) (2)
                           try rw [show (a + 4) + (2) + 1 + (8) = a + 15 by lib_nat] at h
                           try rw [show (a + 4) + (2) + 1 = a + 7 by lib_nat] at h
                           try rw [show (a + 4) + (8) = a + 12 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
-                        have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 5) (4) (a + 5) (a + 6) (a + 7) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                         have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 5) (8) (a + 5) (a + 6) (a + 7) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 15)))))) := by
-                          have h := A2.mk K O x hT (8) (a + 6) (0)
-                          try rw [show (a + 6) + (0) + 1 + (8) = a + 15 by lib_nat] at h
-                          try rw [show (a + 6) + (0) + 1 = a + 7 by lib_nat] at h
-                          try rw [show (a + 6) + (8) = a + 14 by lib_nat] at h
+                        have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 13)))))) := by
+                          have h := A2.mk K O x hT (5) (a + 7) (3)
+                          try rw [show (a + 7) + (3) + 1 + (5) = a + 16 by lib_nat] at h
+                          try rw [show (a + 7) + (3) + 1 = a + 11 by lib_nat] at h
+                          try rw [show (a + 7) + (5) = a + 12 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
-                        have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 9)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 13)))))) := by
-                          have h := A2.mk K O x hT (4) (a + 8) (2)
-                          try rw [show (a + 8) + (2) + 1 + (4) = a + 15 by lib_nat] at h
-                          try rw [show (a + 8) + (2) + 1 = a + 11 by lib_nat] at h
-                          try rw [show (a + 8) + (4) = a + 12 by lib_nat] at h
-                          exact A2.nn_of_nonpos_neg K O _ h
+                        have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 7) (8) (a + 7) (a + 8) (a + 9) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                         have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 9) (4) (a + 9) (a + 10) (a + 11) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                         have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 15)))))) := by
                           have h := A2.mk K O x hT (4) (a + 10) (0)
@@ -8430,215 +8457,419 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                         | zero =>
                           rw [show a + 1 + 1 + 1 + 1 + 1 + 1 + 1 + (0 + 1 + 1 + 1 + 1) + 1 = a + 12 by lib_nat]
                           show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 7))) (Zs K x (a + 9))) (Zs K x (a + 11))) (K.add (K.add (K.add (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 13))) (Zs K x (a + 15))) (Zs K x (a + 17)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 12))) (Zs K x (a + 14))) (Zs K x (a + 16))) (K.add (K.add (K.add (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 8))) (Zs K x (a + 10))) (Zs K x (a + 12)))))))
-                          have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 11))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 8)))))) := by
+                          have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 4)) (Zs K x (a + 16)))))) := by
+                            have h := A2.mk K O x hT (13) (a + 2) (0)
+                            try rw [show (a + 2) + (0) + 1 + (13) = a + 16 by lib_nat] at h
+                            try rw [show (a + 2) + (0) + 1 = a + 3 by lib_nat] at h
+                            try rw [show (a + 2) + (13) = a + 15 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 11))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 8)))))) := by
                             have h := A2.mk K O x hT (5) (a + 2) (2)
                             try rw [show (a + 2) + (2) + 1 + (5) = a + 10 by lib_nat] at h
                             try rw [show (a + 2) + (2) + 1 = a + 5 by lib_nat] at h
                             try rw [show (a + 2) + (5) = a + 7 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 7)) (Zs K x (a + 11)))))) := by
-                            have h := A2.mk K O x hT (8) (a + 2) (3)
-                            try rw [show (a + 2) + (3) + 1 + (8) = a + 14 by lib_nat] at h
-                            try rw [show (a + 2) + (3) + 1 = a + 6 by lib_nat] at h
-                            try rw [show (a + 2) + (8) = a + 10 by lib_nat] at h
+                          have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 10)))))) := by
+                            have h := A2.mk K O x hT (7) (a + 2) (2)
+                            try rw [show (a + 2) + (2) + 1 + (7) = a + 12 by lib_nat] at h
+                            try rw [show (a + 2) + (2) + 1 = a + 5 by lib_nat] at h
+                            try rw [show (a + 2) + (7) = a + 9 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 3) (5) (a + 3) (a + 4) (a + 5) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 10)) (Zs K x (a + 12)))))) := by
-                            have h := A2.mk K O x hT (8) (a + 3) (5)
-                            try rw [show (a + 3) + (5) + 1 + (8) = a + 17 by lib_nat] at h
-                            try rw [show (a + 3) + (5) + 1 = a + 9 by lib_nat] at h
-                            try rw [show (a + 3) + (8) = a + 11 by lib_nat] at h
+                          have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 10)))))) := by
+                            have h := A2.mk K O x hT (7) (a + 2) (2)
+                            try rw [show (a + 2) + (2) + 1 + (7) = a + 12 by lib_nat] at h
+                            try rw [show (a + 2) + (2) + 1 = a + 5 by lib_nat] at h
+                            try rw [show (a + 2) + (7) = a + 9 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 3) (9) (a + 3) (a + 4) (a + 5) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 3) (13) (a + 3) (a + 4) (a + 5) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 5) (5) (a + 5) (a + 6) (a + 7) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 5) (9) (a + 5) (a + 6) (a + 7) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 16)))))) := by
-                            have h := A2.mk K O x hT (9) (a + 6) (0)
-                            try rw [show (a + 6) + (0) + 1 + (9) = a + 16 by lib_nat] at h
-                            try rw [show (a + 6) + (0) + 1 = a + 7 by lib_nat] at h
-                            try rw [show (a + 6) + (9) = a + 15 by lib_nat] at h
+                          have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 10)))))) := by
+                            have h := A2.mk K O x hT (7) (a + 2) (2)
+                            try rw [show (a + 2) + (2) + 1 + (7) = a + 12 by lib_nat] at h
+                            try rw [show (a + 2) + (2) + 1 = a + 5 by lib_nat] at h
+                            try rw [show (a + 2) + (7) = a + 9 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 7) (1) (a + 7) (a + 8) (a + 9) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 7) (3) (a + 7) (a + 8) (a + 9) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 7) (5) (a + 7) (a + 8) (a + 9) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 9)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 14)))))) := by
+                          have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 12)))))) := by
+                            have h := A2.mk K O x hT (9) (a + 2) (2)
+                            try rw [show (a + 2) + (2) + 1 + (9) = a + 14 by lib_nat] at h
+                            try rw [show (a + 2) + (2) + 1 = a + 5 by lib_nat] at h
+                            try rw [show (a + 2) + (9) = a + 11 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 12)))))) := by
+                            have h := A2.mk K O x hT (9) (a + 2) (4)
+                            try rw [show (a + 2) + (4) + 1 + (9) = a + 16 by lib_nat] at h
+                            try rw [show (a + 2) + (4) + 1 = a + 7 by lib_nat] at h
+                            try rw [show (a + 2) + (9) = a + 11 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 12)))))) := by
+                            have h := A2.mk K O x hT (9) (a + 2) (4)
+                            try rw [show (a + 2) + (4) + 1 + (9) = a + 16 by lib_nat] at h
+                            try rw [show (a + 2) + (4) + 1 = a + 7 by lib_nat] at h
+                            try rw [show (a + 2) + (9) = a + 11 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 12)))))) := by
+                            have h := A2.mk K O x hT (9) (a + 2) (4)
+                            try rw [show (a + 2) + (4) + 1 + (9) = a + 16 by lib_nat] at h
+                            try rw [show (a + 2) + (4) + 1 = a + 7 by lib_nat] at h
+                            try rw [show (a + 2) + (9) = a + 11 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 10))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 8)))))) := by
+                            have h := A2.mk K O x hT (4) (a + 3) (1)
+                            try rw [show (a + 3) + (1) + 1 + (4) = a + 9 by lib_nat] at h
+                            try rw [show (a + 3) + (1) + 1 = a + 5 by lib_nat] at h
+                            try rw [show (a + 3) + (4) = a + 7 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 10))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 8)))))) := by
+                            have h := A2.mk K O x hT (4) (a + 3) (1)
+                            try rw [show (a + 3) + (1) + 1 + (4) = a + 9 by lib_nat] at h
+                            try rw [show (a + 3) + (1) + 1 = a + 5 by lib_nat] at h
+                            try rw [show (a + 3) + (4) = a + 7 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 10))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 8)))))) := by
+                            have h := A2.mk K O x hT (4) (a + 3) (1)
+                            try rw [show (a + 3) + (1) + 1 + (4) = a + 9 by lib_nat] at h
+                            try rw [show (a + 3) + (1) + 1 = a + 5 by lib_nat] at h
+                            try rw [show (a + 3) + (4) = a + 7 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 3) (5) (a + 3) (a + 4) (a + 5) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 3) (5) (a + 3) (a + 4) (a + 5) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 3) (5) (a + 3) (a + 4) (a + 5) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 3) (5) (a + 3) (a + 4) (a + 5) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 3) (7) (a + 3) (a + 4) (a + 5) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t17 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 3) (7) (a + 3) (a + 4) (a + 5) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t18 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 3) (7) (a + 3) (a + 4) (a + 5) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t19 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 3) (9) (a + 3) (a + 4) (a + 5) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t20 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 3) (11) (a + 3) (a + 4) (a + 5) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t21 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 3) (11) (a + 3) (a + 4) (a + 5) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t22 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 3) (11) (a + 3) (a + 4) (a + 5) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t23 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 5)) (Zs K x (a + 11))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 10)))))) := by
+                            have h := A2.mk K O x hT (5) (a + 4) (0)
+                            try rw [show (a + 4) + (0) + 1 + (5) = a + 10 by lib_nat] at h
+                            try rw [show (a + 4) + (0) + 1 = a + 5 by lib_nat] at h
+                            try rw [show (a + 4) + (5) = a + 9 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t24 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 5)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 16)))))) := by
+                            have h := A2.mk K O x hT (11) (a + 4) (0)
+                            try rw [show (a + 4) + (0) + 1 + (11) = a + 16 by lib_nat] at h
+                            try rw [show (a + 4) + (0) + 1 = a + 5 by lib_nat] at h
+                            try rw [show (a + 4) + (11) = a + 15 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t25 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 5)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 16)))))) := by
+                            have h := A2.mk K O x hT (11) (a + 4) (0)
+                            try rw [show (a + 4) + (0) + 1 + (11) = a + 16 by lib_nat] at h
+                            try rw [show (a + 4) + (0) + 1 = a + 5 by lib_nat] at h
+                            try rw [show (a + 4) + (11) = a + 15 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t26 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 5)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 16)))))) := by
+                            have h := A2.mk K O x hT (11) (a + 4) (0)
+                            try rw [show (a + 4) + (0) + 1 + (11) = a + 16 by lib_nat] at h
+                            try rw [show (a + 4) + (0) + 1 = a + 5 by lib_nat] at h
+                            try rw [show (a + 4) + (11) = a + 15 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t27 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 5)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 10)) (Zs K x (a + 12)))))) := by
+                            have h := A2.mk K O x hT (7) (a + 4) (4)
+                            try rw [show (a + 4) + (4) + 1 + (7) = a + 16 by lib_nat] at h
+                            try rw [show (a + 4) + (4) + 1 = a + 9 by lib_nat] at h
+                            try rw [show (a + 4) + (7) = a + 11 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t28 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 5) (7) (a + 5) (a + 6) (a + 7) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t29 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 5) (7) (a + 5) (a + 6) (a + 7) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t30 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 5) (7) (a + 5) (a + 6) (a + 7) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t31 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 5) (9) (a + 5) (a + 6) (a + 7) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t32 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 12)))))) := by
+                            have h := A2.mk K O x hT (5) (a + 6) (4)
+                            try rw [show (a + 6) + (4) + 1 + (5) = a + 16 by lib_nat] at h
+                            try rw [show (a + 6) + (4) + 1 = a + 11 by lib_nat] at h
+                            try rw [show (a + 6) + (5) = a + 11 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t33 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 12)))))) := by
+                            have h := A2.mk K O x hT (5) (a + 6) (4)
+                            try rw [show (a + 6) + (4) + 1 + (5) = a + 16 by lib_nat] at h
+                            try rw [show (a + 6) + (4) + 1 = a + 11 by lib_nat] at h
+                            try rw [show (a + 6) + (5) = a + 11 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t34 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 12)))))) := by
+                            have h := A2.mk K O x hT (5) (a + 6) (4)
+                            try rw [show (a + 6) + (4) + 1 + (5) = a + 16 by lib_nat] at h
+                            try rw [show (a + 6) + (4) + 1 = a + 11 by lib_nat] at h
+                            try rw [show (a + 6) + (5) = a + 11 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t35 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 7) (1) (a + 7) (a + 8) (a + 9) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t36 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 7) (1) (a + 7) (a + 8) (a + 9) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t37 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 7) (1) (a + 7) (a + 8) (a + 9) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t38 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 7) (1) (a + 7) (a + 8) (a + 9) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t39 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 10)) (Zs K x (a + 16)))))) := by
+                            have h := A2.mk K O x hT (8) (a + 7) (1)
+                            try rw [show (a + 7) + (1) + 1 + (8) = a + 17 by lib_nat] at h
+                            try rw [show (a + 7) + (1) + 1 = a + 9 by lib_nat] at h
+                            try rw [show (a + 7) + (8) = a + 15 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t40 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 7) (3) (a + 7) (a + 8) (a + 9) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t41 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 7) (3) (a + 7) (a + 8) (a + 9) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t42 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 7) (3) (a + 7) (a + 8) (a + 9) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t43 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 7) (3) (a + 7) (a + 8) (a + 9) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t44 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 7) (5) (a + 7) (a + 8) (a + 9) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t45 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 7) (7) (a + 7) (a + 8) (a + 9) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t46 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 7) (7) (a + 7) (a + 8) (a + 9) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t47 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 7) (7) (a + 7) (a + 8) (a + 9) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t48 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 7) (9) (a + 7) (a + 8) (a + 9) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t49 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 9)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 14)))))) := by
                             have h := A2.mk K O x hT (5) (a + 8) (2)
                             try rw [show (a + 8) + (2) + 1 + (5) = a + 16 by lib_nat] at h
                             try rw [show (a + 8) + (2) + 1 = a + 11 by lib_nat] at h
                             try rw [show (a + 8) + (5) = a + 13 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 9) (5) (a + 9) (a + 10) (a + 11) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t15 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 12)))))) := by
-                            have h := A2.mk K O x hT (1) (a + 10) (0)
-                            try rw [show (a + 10) + (0) + 1 + (1) = a + 12 by lib_nat] at h
-                            try rw [show (a + 10) + (0) + 1 = a + 11 by lib_nat] at h
-                            try rw [show (a + 10) + (1) = a + 11 by lib_nat] at h
+                          have t50 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t51 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t52 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t53 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t54 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 16)))))) := by
+                            have h := A2.mk K O x hT (6) (a + 9) (1)
+                            try rw [show (a + 9) + (1) + 1 + (6) = a + 17 by lib_nat] at h
+                            try rw [show (a + 9) + (1) + 1 = a + 11 by lib_nat] at h
+                            try rw [show (a + 9) + (6) = a + 15 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t16 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 16)))))) := by
-                            have h := A2.mk K O x hT (5) (a + 10) (0)
-                            try rw [show (a + 10) + (0) + 1 + (5) = a + 16 by lib_nat] at h
-                            try rw [show (a + 10) + (0) + 1 = a + 11 by lib_nat] at h
-                            try rw [show (a + 10) + (5) = a + 15 by lib_nat] at h
+                          have t55 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 16)))))) := by
+                            have h := A2.mk K O x hT (6) (a + 9) (1)
+                            try rw [show (a + 9) + (1) + 1 + (6) = a + 17 by lib_nat] at h
+                            try rw [show (a + 9) + (1) + 1 = a + 11 by lib_nat] at h
+                            try rw [show (a + 9) + (6) = a + 15 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
+                          have t56 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 9) (3) (a + 9) (a + 10) (a + 11) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t57 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 9) (3) (a + 9) (a + 10) (a + 11) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t58 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 9) (3) (a + 9) (a + 10) (a + 11) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t59 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 9) (5) (a + 9) (a + 10) (a + 11) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t60 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 9) (7) (a + 9) (a + 10) (a + 11) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t61 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 9) (7) (a + 9) (a + 10) (a + 11) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t62 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 13)))))) := by
+                            have h := A2.mk K O x hT (2) (a + 10) (1)
+                            try rw [show (a + 10) + (1) + 1 + (2) = a + 14 by lib_nat] at h
+                            try rw [show (a + 10) + (1) + 1 = a + 12 by lib_nat] at h
+                            try rw [show (a + 10) + (2) = a + 12 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t63 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 15)))))) := by
+                            have h := A2.mk K O x hT (4) (a + 10) (1)
+                            try rw [show (a + 10) + (1) + 1 + (4) = a + 16 by lib_nat] at h
+                            try rw [show (a + 10) + (1) + 1 = a + 12 by lib_nat] at h
+                            try rw [show (a + 10) + (4) = a + 14 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t64 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 15)))))) := by
+                            have h := A2.mk K O x hT (4) (a + 10) (1)
+                            try rw [show (a + 10) + (1) + 1 + (4) = a + 16 by lib_nat] at h
+                            try rw [show (a + 10) + (1) + 1 = a + 12 by lib_nat] at h
+                            try rw [show (a + 10) + (4) = a + 14 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t65 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 11) (1) (a + 11) (a + 12) (a + 13) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t66 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 11) (3) (a + 11) (a + 12) (a + 13) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t67 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 11) (3) (a + 11) (a + 12) (a + 13) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          exact nn_scale K O h1 h10 4 (Nat.le_of_ble_eq_true rfl) _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) t18) t19) t20) t21) t22) t23) t24) t25) t26) t27) t28) t29) t30) t31) t32) t33) t34) t35) t36) t37) t38) t39) t40) t41) t42) t43) t44) t45) t46) t47) t48) t49) t50) t51) t52) t53) t54) t55) t56) t57) t58) t59) t60) t61) t62) t63) t64) t65) t66) t67) (by lib_ring)
                         | succ w =>
                           cases w with
                           | zero =>
                             rw [show a + 1 + 1 + 1 + 1 + 1 + 1 + 1 + (0 + 1 + 1 + 1 + 1 + 1) + 1 = a + 13 by lib_nat]
                             show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 7))) (Zs K x (a + 9))) (Zs K x (a + 11))) (K.add (K.add (K.add (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 14))) (Zs K x (a + 16))) (Zs K x (a + 18)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 13))) (Zs K x (a + 15))) (Zs K x (a + 17))) (K.add (K.add (K.add (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 8))) (Zs K x (a + 10))) (Zs K x (a + 12)))))))
-                            have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 12))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 9)))))) := by
+                            have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 10))) (K.neg (K.mul (Zs K x (a + 4)) (Zs K x (a + 9)))))) := by
+                              have h := A2.mk K O x hT (6) (a + 2) (0)
+                              try rw [show (a + 2) + (0) + 1 + (6) = a + 9 by lib_nat] at h
+                              try rw [show (a + 2) + (0) + 1 = a + 3 by lib_nat] at h
+                              try rw [show (a + 2) + (6) = a + 8 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 10))) (K.neg (K.mul (Zs K x (a + 4)) (Zs K x (a + 9)))))) := by
+                              have h := A2.mk K O x hT (6) (a + 2) (0)
+                              try rw [show (a + 2) + (0) + 1 + (6) = a + 9 by lib_nat] at h
+                              try rw [show (a + 2) + (0) + 1 = a + 3 by lib_nat] at h
+                              try rw [show (a + 2) + (6) = a + 8 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 12))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 9)))))) := by
                               have h := A2.mk K O x hT (6) (a + 2) (2)
                               try rw [show (a + 2) + (2) + 1 + (6) = a + 11 by lib_nat] at h
                               try rw [show (a + 2) + (2) + 1 = a + 5 by lib_nat] at h
                               try rw [show (a + 2) + (6) = a + 8 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 9)) (Zs K x (a + 10)))))) := by
-                              have h := A2.mk K O x hT (7) (a + 2) (5)
-                              try rw [show (a + 2) + (5) + 1 + (7) = a + 15 by lib_nat] at h
-                              try rw [show (a + 2) + (5) + 1 = a + 8 by lib_nat] at h
-                              try rw [show (a + 2) + (7) = a + 9 by lib_nat] at h
+                            have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 9)))))) := by
+                              have h := A2.mk K O x hT (6) (a + 2) (4)
+                              try rw [show (a + 2) + (4) + 1 + (6) = a + 13 by lib_nat] at h
+                              try rw [show (a + 2) + (4) + 1 = a + 7 by lib_nat] at h
+                              try rw [show (a + 2) + (6) = a + 8 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 3) (6) (a + 3) (a + 4) (a + 5) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 19))) (K.neg (K.mul (Zs K x (a + 10)) (Zs K x (a + 13)))))) := by
-                              have h := A2.mk K O x hT (9) (a + 3) (5)
-                              try rw [show (a + 3) + (5) + 1 + (9) = a + 18 by lib_nat] at h
-                              try rw [show (a + 3) + (5) + 1 = a + 9 by lib_nat] at h
-                              try rw [show (a + 3) + (9) = a + 12 by lib_nat] at h
+                            have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 9)))))) := by
+                              have h := A2.mk K O x hT (6) (a + 2) (4)
+                              try rw [show (a + 2) + (4) + 1 + (6) = a + 13 by lib_nat] at h
+                              try rw [show (a + 2) + (4) + 1 = a + 7 by lib_nat] at h
+                              try rw [show (a + 2) + (6) = a + 8 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 3) (10) (a + 3) (a + 4) (a + 5) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 17)) (Zs K x (a + 19))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 18))))) := A1.Dn K O x hD (a + 3) (14) (a + 3) (a + 4) (a + 5) (a + 17) (a + 18) (a + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 5) (6) (a + 5) (a + 6) (a + 7) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 5) (10) (a + 5) (a + 6) (a + 7) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 17)))))) := by
-                              have h := A2.mk K O x hT (10) (a + 6) (0)
-                              try rw [show (a + 6) + (0) + 1 + (10) = a + 17 by lib_nat] at h
+                            have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 11)))))) := by
+                              have h := A2.mk K O x hT (8) (a + 2) (4)
+                              try rw [show (a + 2) + (4) + 1 + (8) = a + 15 by lib_nat] at h
+                              try rw [show (a + 2) + (4) + 1 = a + 7 by lib_nat] at h
+                              try rw [show (a + 2) + (8) = a + 10 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 13)))))) := by
+                              have h := A2.mk K O x hT (10) (a + 2) (4)
+                              try rw [show (a + 2) + (4) + 1 + (10) = a + 17 by lib_nat] at h
+                              try rw [show (a + 2) + (4) + 1 = a + 7 by lib_nat] at h
+                              try rw [show (a + 2) + (10) = a + 12 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 13)))))) := by
+                              have h := A2.mk K O x hT (10) (a + 2) (4)
+                              try rw [show (a + 2) + (4) + 1 + (10) = a + 17 by lib_nat] at h
+                              try rw [show (a + 2) + (4) + 1 = a + 7 by lib_nat] at h
+                              try rw [show (a + 2) + (10) = a + 12 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 19))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 17)))))) := by
+                              have h := A2.mk K O x hT (13) (a + 3) (1)
+                              try rw [show (a + 3) + (1) + 1 + (13) = a + 18 by lib_nat] at h
+                              try rw [show (a + 3) + (1) + 1 = a + 5 by lib_nat] at h
+                              try rw [show (a + 3) + (13) = a + 16 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 3) (6) (a + 3) (a + 4) (a + 5) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 3) (8) (a + 3) (a + 4) (a + 5) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 3) (8) (a + 3) (a + 4) (a + 5) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 3) (10) (a + 3) (a + 4) (a + 5) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 3) (12) (a + 3) (a + 4) (a + 5) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 3) (12) (a + 3) (a + 4) (a + 5) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 17)) (Zs K x (a + 19))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 18))))) := A1.Dn K O x hD (a + 3) (14) (a + 3) (a + 4) (a + 5) (a + 17) (a + 18) (a + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t16 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 5)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 10)) (Zs K x (a + 13)))))) := by
+                              have h := A2.mk K O x hT (8) (a + 4) (4)
+                              try rw [show (a + 4) + (4) + 1 + (8) = a + 17 by lib_nat] at h
+                              try rw [show (a + 4) + (4) + 1 = a + 9 by lib_nat] at h
+                              try rw [show (a + 4) + (8) = a + 12 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t17 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 6)) (Zs K x (a + 19))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 17)))))) := by
+                              have h := A2.mk K O x hT (11) (a + 5) (1)
+                              try rw [show (a + 5) + (1) + 1 + (11) = a + 18 by lib_nat] at h
+                              try rw [show (a + 5) + (1) + 1 = a + 7 by lib_nat] at h
+                              try rw [show (a + 5) + (11) = a + 16 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t18 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 5) (4) (a + 5) (a + 6) (a + 7) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t19 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 5) (4) (a + 5) (a + 6) (a + 7) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t20 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 5) (6) (a + 5) (a + 6) (a + 7) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t21 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 5) (8) (a + 5) (a + 6) (a + 7) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t22 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 5) (8) (a + 5) (a + 6) (a + 7) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t23 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 5) (10) (a + 5) (a + 6) (a + 7) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t24 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 17)) (Zs K x (a + 19))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 18))))) := A1.Dn K O x hD (a + 5) (12) (a + 5) (a + 6) (a + 7) (a + 17) (a + 18) (a + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t25 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 12))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 11)))))) := by
+                              have h := A2.mk K O x hT (4) (a + 6) (0)
+                              try rw [show (a + 6) + (0) + 1 + (4) = a + 11 by lib_nat] at h
                               try rw [show (a + 6) + (0) + 1 = a + 7 by lib_nat] at h
-                              try rw [show (a + 6) + (10) = a + 16 by lib_nat] at h
+                              try rw [show (a + 6) + (4) = a + 10 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 7) (2) (a + 7) (a + 8) (a + 9) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 7) (6) (a + 7) (a + 8) (a + 9) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 9)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 14)))))) := by
-                              have h := A2.mk K O x hT (5) (a + 8) (3)
-                              try rw [show (a + 8) + (3) + 1 + (5) = a + 17 by lib_nat] at h
-                              try rw [show (a + 8) + (3) + 1 = a + 12 by lib_nat] at h
-                              try rw [show (a + 8) + (5) = a + 13 by lib_nat] at h
+                            have t26 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 12))) (K.neg (K.mul (Zs K x (a + 9)) (Zs K x (a + 10)))))) := by
+                              have h := A2.mk K O x hT (3) (a + 6) (1)
+                              try rw [show (a + 6) + (1) + 1 + (3) = a + 11 by lib_nat] at h
+                              try rw [show (a + 6) + (1) + 1 = a + 8 by lib_nat] at h
+                              try rw [show (a + 6) + (3) = a + 9 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 9) (6) (a + 9) (a + 10) (a + 11) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t13 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 17)))))) := by
-                              have h := A2.mk K O x hT (6) (a + 10) (0)
-                              try rw [show (a + 10) + (0) + 1 + (6) = a + 17 by lib_nat] at h
+                            have t27 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 13)))))) := by
+                              have h := A2.mk K O x hT (6) (a + 6) (4)
+                              try rw [show (a + 6) + (4) + 1 + (6) = a + 17 by lib_nat] at h
+                              try rw [show (a + 6) + (4) + 1 = a + 11 by lib_nat] at h
+                              try rw [show (a + 6) + (6) = a + 12 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t28 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 13)))))) := by
+                              have h := A2.mk K O x hT (6) (a + 6) (4)
+                              try rw [show (a + 6) + (4) + 1 + (6) = a + 17 by lib_nat] at h
+                              try rw [show (a + 6) + (4) + 1 = a + 11 by lib_nat] at h
+                              try rw [show (a + 6) + (6) = a + 12 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t29 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 7) (2) (a + 7) (a + 8) (a + 9) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t30 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 7) (6) (a + 7) (a + 8) (a + 9) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t31 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 7) (8) (a + 7) (a + 8) (a + 9) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t32 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 7) (8) (a + 7) (a + 8) (a + 9) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t33 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 9)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 10)) (Zs K x (a + 17)))))) := by
+                              have h := A2.mk K O x hT (8) (a + 8) (0)
+                              try rw [show (a + 8) + (0) + 1 + (8) = a + 17 by lib_nat] at h
+                              try rw [show (a + 8) + (0) + 1 = a + 9 by lib_nat] at h
+                              try rw [show (a + 8) + (8) = a + 16 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t34 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 9)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 15)))))) := by
+                              have h := A2.mk K O x hT (6) (a + 8) (2)
+                              try rw [show (a + 8) + (2) + 1 + (6) = a + 17 by lib_nat] at h
+                              try rw [show (a + 8) + (2) + 1 = a + 11 by lib_nat] at h
+                              try rw [show (a + 8) + (6) = a + 14 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t35 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 19))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 17)))))) := by
+                              have h := A2.mk K O x hT (7) (a + 9) (1)
+                              try rw [show (a + 9) + (1) + 1 + (7) = a + 18 by lib_nat] at h
+                              try rw [show (a + 9) + (1) + 1 = a + 11 by lib_nat] at h
+                              try rw [show (a + 9) + (7) = a + 16 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t36 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 9) (4) (a + 9) (a + 10) (a + 11) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t37 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 9) (4) (a + 9) (a + 10) (a + 11) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t38 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 9) (6) (a + 9) (a + 10) (a + 11) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t39 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 17)) (Zs K x (a + 19))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 18))))) := A1.Dn K O x hD (a + 9) (8) (a + 9) (a + 10) (a + 11) (a + 17) (a + 18) (a + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t40 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 13)))))) := by
+                              have h := A2.mk K O x hT (2) (a + 10) (0)
+                              try rw [show (a + 10) + (0) + 1 + (2) = a + 13 by lib_nat] at h
                               try rw [show (a + 10) + (0) + 1 = a + 11 by lib_nat] at h
-                              try rw [show (a + 10) + (6) = a + 16 by lib_nat] at h
+                              try rw [show (a + 10) + (2) = a + 12 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 11) (2) (a + 11) (a + 12) (a + 13) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) (by lib_ring)
+                            have t41 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 16)))))) := by
+                              have h := A2.mk K O x hT (5) (a + 10) (1)
+                              try rw [show (a + 10) + (1) + 1 + (5) = a + 17 by lib_nat] at h
+                              try rw [show (a + 10) + (1) + 1 = a + 12 by lib_nat] at h
+                              try rw [show (a + 10) + (5) = a + 15 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t42 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 16)))))) := by
+                              have h := A2.mk K O x hT (5) (a + 10) (1)
+                              try rw [show (a + 10) + (1) + 1 + (5) = a + 17 by lib_nat] at h
+                              try rw [show (a + 10) + (1) + 1 = a + 12 by lib_nat] at h
+                              try rw [show (a + 10) + (5) = a + 15 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t43 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 11) (4) (a + 11) (a + 12) (a + 13) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            have t44 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 11) (4) (a + 11) (a + 12) (a + 13) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                            exact nn_scale K O h1 h10 3 (Nat.le_of_ble_eq_true rfl) _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) t18) t19) t20) t21) t22) t23) t24) t25) t26) t27) t28) t29) t30) t31) t32) t33) t34) t35) t36) t37) t38) t39) t40) t41) t42) t43) t44) (by lib_ring)
                           | succ w =>
                             cases w with
                             | zero =>
                               rw [show a + 1 + 1 + 1 + 1 + 1 + 1 + 1 + (0 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = a + 14 by lib_nat]
                               show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 7))) (Zs K x (a + 9))) (Zs K x (a + 11))) (K.add (K.add (K.add (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 15))) (Zs K x (a + 17))) (Zs K x (a + 19)))) (K.neg (K.mul (K.add (K.add (K.add (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 14))) (Zs K x (a + 16))) (Zs K x (a + 18))) (K.add (K.add (K.add (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 8))) (Zs K x (a + 10))) (Zs K x (a + 12)))))))
-                              have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 11))) (K.neg (K.mul (Zs K x (a + 4)) (Zs K x (a + 10)))))) := by
-                                have h := A2.mk K O x hT (7) (a + 2) (0)
-                                try rw [show (a + 2) + (0) + 1 + (7) = a + 10 by lib_nat] at h
-                                try rw [show (a + 2) + (0) + 1 = a + 3 by lib_nat] at h
-                                try rw [show (a + 2) + (7) = a + 9 by lib_nat] at h
-                                exact A2.nn_of_nonpos_neg K O _ h
-                              have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 10)))))) := by
+                              have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 10)))))) := by
                                 have h := A2.mk K O x hT (7) (a + 2) (2)
                                 try rw [show (a + 2) + (2) + 1 + (7) = a + 12 by lib_nat] at h
                                 try rw [show (a + 2) + (2) + 1 = a + 5 by lib_nat] at h
                                 try rw [show (a + 2) + (7) = a + 9 by lib_nat] at h
                                 exact A2.nn_of_nonpos_neg K O _ h
-                              have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 10)))))) := by
-                                have h := A2.mk K O x hT (7) (a + 2) (4)
-                                try rw [show (a + 2) + (4) + 1 + (7) = a + 14 by lib_nat] at h
+                              have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 12)))))) := by
+                                have h := A2.mk K O x hT (9) (a + 2) (4)
+                                try rw [show (a + 2) + (4) + 1 + (9) = a + 16 by lib_nat] at h
                                 try rw [show (a + 2) + (4) + 1 = a + 7 by lib_nat] at h
-                                try rw [show (a + 2) + (7) = a + 9 by lib_nat] at h
-                                exact A2.nn_of_nonpos_neg K O _ h
-                              have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 9)) (Zs K x (a + 11)))))) := by
-                                have h := A2.mk K O x hT (8) (a + 2) (5)
-                                try rw [show (a + 2) + (5) + 1 + (8) = a + 16 by lib_nat] at h
-                                try rw [show (a + 2) + (5) + 1 = a + 8 by lib_nat] at h
-                                try rw [show (a + 2) + (8) = a + 10 by lib_nat] at h
-                                exact A2.nn_of_nonpos_neg K O _ h
-                              have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 19))) (K.neg (K.mul (Zs K x (a + 10)) (Zs K x (a + 12)))))) := by
-                                have h := A2.mk K O x hT (9) (a + 2) (6)
-                                try rw [show (a + 2) + (6) + 1 + (9) = a + 18 by lib_nat] at h
-                                try rw [show (a + 2) + (6) + 1 = a + 9 by lib_nat] at h
                                 try rw [show (a + 2) + (9) = a + 11 by lib_nat] at h
                                 exact A2.nn_of_nonpos_neg K O _ h
-                              have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 19))) (K.neg (K.mul (Zs K x (a + 18)) (Zs K x (a + 4)))))) := by
-                                have h := A2.mk K O x hT (1) (a + 2) (14)
-                                try rw [show (a + 2) + (14) + 1 + (1) = a + 18 by lib_nat] at h
-                                try rw [show (a + 2) + (14) + 1 = a + 17 by lib_nat] at h
-                                try rw [show (a + 2) + (1) = a + 3 by lib_nat] at h
+                              have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 3) (7) (a + 3) (a + 4) (a + 5) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 20))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 12)))))) := by
+                                have h := A2.mk K O x hT (8) (a + 3) (7)
+                                try rw [show (a + 3) + (7) + 1 + (8) = a + 19 by lib_nat] at h
+                                try rw [show (a + 3) + (7) + 1 = a + 11 by lib_nat] at h
+                                try rw [show (a + 3) + (8) = a + 11 by lib_nat] at h
                                 exact A2.nn_of_nonpos_neg K O _ h
-                              have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 3) (7) (a + 3) (a + 4) (a + 5) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 3) (9) (a + 3) (a + 4) (a + 5) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 3) (11) (a + 3) (a + 4) (a + 5) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 3) (13) (a + 3) (a + 4) (a + 5) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 5)) (Zs K x (a + 19))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 12)))))) := by
-                                have h := A2.mk K O x hT (7) (a + 4) (6)
-                                try rw [show (a + 4) + (6) + 1 + (7) = a + 18 by lib_nat] at h
-                                try rw [show (a + 4) + (6) + 1 = a + 11 by lib_nat] at h
-                                try rw [show (a + 4) + (7) = a + 11 by lib_nat] at h
-                                exact A2.nn_of_nonpos_neg K O _ h
-                              have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 5) (5) (a + 5) (a + 6) (a + 7) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t12 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 6)) (Zs K x (a + 20))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 14)))))) := by
-                                have h := A2.mk K O x hT (8) (a + 5) (5)
-                                try rw [show (a + 5) + (5) + 1 + (8) = a + 19 by lib_nat] at h
-                                try rw [show (a + 5) + (5) + 1 = a + 11 by lib_nat] at h
-                                try rw [show (a + 5) + (8) = a + 13 by lib_nat] at h
-                                exact A2.nn_of_nonpos_neg K O _ h
-                              have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 5) (7) (a + 5) (a + 6) (a + 7) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 5) (9) (a + 5) (a + 6) (a + 7) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 5) (11) (a + 5) (a + 6) (a + 7) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 18)) (Zs K x (a + 20))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 19))))) := A1.Dn K O x hD (a + 5) (13) (a + 5) (a + 6) (a + 7) (a + 18) (a + 19) (a + 20) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t17 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 19))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 18)))))) := by
-                                have h := A2.mk K O x hT (11) (a + 6) (0)
-                                try rw [show (a + 6) + (0) + 1 + (11) = a + 18 by lib_nat] at h
+                              have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 3) (11) (a + 3) (a + 4) (a + 5) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 18)) (Zs K x (a + 20))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 19))))) := A1.Dn K O x hD (a + 3) (15) (a + 3) (a + 4) (a + 5) (a + 18) (a + 19) (a + 20) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 5) (7) (a + 5) (a + 6) (a + 7) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 5) (11) (a + 5) (a + 6) (a + 7) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 11))) (K.neg (K.mul (Zs K x (a + 8)) (Zs K x (a + 10)))))) := by
+                                have h := A2.mk K O x hT (3) (a + 6) (0)
+                                try rw [show (a + 6) + (0) + 1 + (3) = a + 10 by lib_nat] at h
                                 try rw [show (a + 6) + (0) + 1 = a + 7 by lib_nat] at h
-                                try rw [show (a + 6) + (11) = a + 17 by lib_nat] at h
+                                try rw [show (a + 6) + (3) = a + 9 by lib_nat] at h
                                 exact A2.nn_of_nonpos_neg K O _ h
-                              have t18 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 7) (3) (a + 7) (a + 8) (a + 9) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t19 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 7) (5) (a + 7) (a + 8) (a + 9) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t20 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 7) (7) (a + 7) (a + 8) (a + 9) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t21 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 7) (9) (a + 7) (a + 8) (a + 9) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t22 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 9)) (Zs K x (a + 19))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 16)))))) := by
-                                have h := A2.mk K O x hT (7) (a + 8) (2)
-                                try rw [show (a + 8) + (2) + 1 + (7) = a + 18 by lib_nat] at h
-                                try rw [show (a + 8) + (2) + 1 = a + 11 by lib_nat] at h
-                                try rw [show (a + 8) + (7) = a + 15 by lib_nat] at h
+                              have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + 20))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 15)))))) := by
+                                have h := A2.mk K O x hT (7) (a + 7) (4)
+                                try rw [show (a + 7) + (4) + 1 + (7) = a + 19 by lib_nat] at h
+                                try rw [show (a + 7) + (4) + 1 = a + 12 by lib_nat] at h
+                                try rw [show (a + 7) + (7) = a + 14 by lib_nat] at h
                                 exact A2.nn_of_nonpos_neg K O _ h
-                              have t23 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t24 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t25 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 20))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 18)))))) := by
-                                have h := A2.mk K O x hT (8) (a + 9) (1)
-                                try rw [show (a + 9) + (1) + 1 + (8) = a + 19 by lib_nat] at h
-                                try rw [show (a + 9) + (1) + 1 = a + 11 by lib_nat] at h
-                                try rw [show (a + 9) + (8) = a + 17 by lib_nat] at h
+                              have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 7) (7) (a + 7) (a + 8) (a + 9) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 18)) (Zs K x (a + 20))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 19))))) := A1.Dn K O x hD (a + 7) (11) (a + 7) (a + 8) (a + 9) (a + 18) (a + 19) (a + 20) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 9) (1) (a + 9) (a + 10) (a + 11) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 9) (3) (a + 9) (a + 10) (a + 11) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 9) (7) (a + 9) (a + 10) (a + 11) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              have t15 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 19))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 18)))))) := by
+                                have h := A2.mk K O x hT (7) (a + 10) (0)
+                                try rw [show (a + 10) + (0) + 1 + (7) = a + 18 by lib_nat] at h
+                                try rw [show (a + 10) + (0) + 1 = a + 11 by lib_nat] at h
+                                try rw [show (a + 10) + (7) = a + 17 by lib_nat] at h
                                 exact A2.nn_of_nonpos_neg K O _ h
-                              have t26 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 9) (3) (a + 9) (a + 10) (a + 11) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t27 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 9) (5) (a + 9) (a + 10) (a + 11) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t28 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 9) (7) (a + 9) (a + 10) (a + 11) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t29 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 18)) (Zs K x (a + 20))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 19))))) := A1.Dn K O x hD (a + 9) (9) (a + 9) (a + 10) (a + 11) (a + 18) (a + 19) (a + 20) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t30 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 13)))))) := by
-                                have h := A2.mk K O x hT (2) (a + 10) (1)
-                                try rw [show (a + 10) + (1) + 1 + (2) = a + 14 by lib_nat] at h
-                                try rw [show (a + 10) + (1) + 1 = a + 12 by lib_nat] at h
-                                try rw [show (a + 10) + (2) = a + 12 by lib_nat] at h
-                                exact A2.nn_of_nonpos_neg K O _ h
-                              have t31 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 19))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 17)))))) := by
-                                have h := A2.mk K O x hT (6) (a + 10) (1)
-                                try rw [show (a + 10) + (1) + 1 + (6) = a + 18 by lib_nat] at h
-                                try rw [show (a + 10) + (1) + 1 = a + 12 by lib_nat] at h
-                                try rw [show (a + 10) + (6) = a + 16 by lib_nat] at h
-                                exact A2.nn_of_nonpos_neg K O _ h
-                              have t32 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 11) (1) (a + 11) (a + 12) (a + 13) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t33 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 11) (5) (a + 11) (a + 12) (a + 13) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              exact nn_scale K O h1 h10 2 (Nat.le_of_ble_eq_true rfl) _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) t17) t18) t19) t20) t21) t22) t23) t24) t25) t26) t27) t28) t29) t30) t31) t32) t33) (by lib_ring)
+                              have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 11) (3) (a + 11) (a + 12) (a + 13) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                              exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
                             | succ w =>
                               cases w with
                               | zero =>
@@ -8656,45 +8887,35 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                                   try rw [show (a + 2) + (6) + 1 = a + 9 by lib_nat] at h
                                   try rw [show (a + 2) + (8) = a + 10 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
-                                have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 3)) (Zs K x (a + 20))) (K.neg (K.mul (Zs K x (a + 19)) (Zs K x (a + 4)))))) := by
-                                  have h := A2.mk K O x hT (1) (a + 2) (15)
-                                  try rw [show (a + 2) + (15) + 1 + (1) = a + 19 by lib_nat] at h
-                                  try rw [show (a + 2) + (15) + 1 = a + 18 by lib_nat] at h
-                                  try rw [show (a + 2) + (1) = a + 3 by lib_nat] at h
+                                have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 3) (8) (a + 3) (a + 4) (a + 5) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 21))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 13)))))) := by
+                                  have h := A2.mk K O x hT (9) (a + 3) (7)
+                                  try rw [show (a + 3) + (7) + 1 + (9) = a + 20 by lib_nat] at h
+                                  try rw [show (a + 3) + (7) + 1 = a + 11 by lib_nat] at h
+                                  try rw [show (a + 3) + (9) = a + 12 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
-                                have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 3) (8) (a + 3) (a + 4) (a + 5) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 3) (12) (a + 3) (a + 4) (a + 5) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 5)) (Zs K x (a + 20))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 13)))))) := by
-                                  have h := A2.mk K O x hT (8) (a + 4) (6)
-                                  try rw [show (a + 4) + (6) + 1 + (8) = a + 19 by lib_nat] at h
-                                  try rw [show (a + 4) + (6) + 1 = a + 11 by lib_nat] at h
-                                  try rw [show (a + 4) + (8) = a + 12 by lib_nat] at h
-                                  exact A2.nn_of_nonpos_neg K O _ h
+                                have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 19)) (Zs K x (a + 21))) (Zs K x (a + 4))) (K.neg (K.mul (K.add (Zs K x (a + 3)) (Zs K x (a + 5))) (Zs K x (a + 20))))) := A1.Dn K O x hD (a + 3) (16) (a + 3) (a + 4) (a + 5) (a + 19) (a + 20) (a + 21) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 5) (8) (a + 5) (a + 6) (a + 7) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 17)) (Zs K x (a + 19))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 18))))) := A1.Dn K O x hD (a + 5) (12) (a + 5) (a + 6) (a + 7) (a + 17) (a + 18) (a + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 7) (4) (a + 7) (a + 8) (a + 9) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + 21))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 17)))))) := by
-                                  have h := A2.mk K O x hT (9) (a + 7) (3)
-                                  try rw [show (a + 7) + (3) + 1 + (9) = a + 20 by lib_nat] at h
-                                  try rw [show (a + 7) + (3) + 1 = a + 11 by lib_nat] at h
-                                  try rw [show (a + 7) + (9) = a + 16 by lib_nat] at h
+                                have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + 21))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + 16)))))) := by
+                                  have h := A2.mk K O x hT (8) (a + 7) (4)
+                                  try rw [show (a + 7) + (4) + 1 + (8) = a + 20 by lib_nat] at h
+                                  try rw [show (a + 7) + (4) + 1 = a + 12 by lib_nat] at h
+                                  try rw [show (a + 7) + (8) = a + 15 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
                                 have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 7) (8) (a + 7) (a + 8) (a + 9) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 19)) (Zs K x (a + 21))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 20))))) := A1.Dn K O x hD (a + 7) (12) (a + 7) (a + 8) (a + 9) (a + 19) (a + 20) (a + 21) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 9) (4) (a + 9) (a + 10) (a + 11) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 17)) (Zs K x (a + 19))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 18))))) := A1.Dn K O x hD (a + 9) (8) (a + 9) (a + 10) (a + 11) (a + 17) (a + 18) (a + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 15)))))) := by
-                                  have h := A2.mk K O x hT (4) (a + 10) (0)
-                                  try rw [show (a + 10) + (0) + 1 + (4) = a + 15 by lib_nat] at h
-                                  try rw [show (a + 10) + (0) + 1 = a + 11 by lib_nat] at h
-                                  try rw [show (a + 10) + (4) = a + 14 by lib_nat] at h
-                                  exact A2.nn_of_nonpos_neg K O _ h
-                                have t15 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 20))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 19)))))) := by
+                                have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + 20))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 19)))))) := by
                                   have h := A2.mk K O x hT (8) (a + 10) (0)
                                   try rw [show (a + 10) + (0) + 1 + (8) = a + 19 by lib_nat] at h
                                   try rw [show (a + 10) + (0) + 1 = a + 11 by lib_nat] at h
                                   try rw [show (a + 10) + (8) = a + 18 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
+                                have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 11) (4) (a + 11) (a + 12) (a + 13) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) (by lib_ring)
                               | succ w =>
                                 rw [show a + 1 + 1 + 1 + 1 + 1 + 1 + 1 + (w + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = a + w + 16 by lib_nat]
@@ -8730,22 +8951,22 @@ theorem sg6 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv4 K x)) 
                                 have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 20)) (Zs K x (a + w + 22))) (Zs K x (a + 6))) (K.neg (K.mul (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + w + 21))))) := A1.Dn K O x hD (a + 5) (w + 15) (a + 5) (a + 6) (a + 7) (a + w + 20) (a + w + 21) (a + w + 22) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 14)) (Zs K x (a + w + 16))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + w + 15))))) := A1.Dn K O x hD (a + 7) (w + 7) (a + 7) (a + 8) (a + 9) (a + w + 14) (a + w + 15) (a + w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 18)) (Zs K x (a + w + 20))) (Zs K x (a + 8))) (K.neg (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + w + 19))))) := A1.Dn K O x hD (a + 7) (w + 11) (a + 7) (a + 8) (a + 9) (a + w + 18) (a + w + 19) (a + w + 20) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 9)) (Zs K x (a + w + 21))) (K.neg (K.mul (Zs K x (a + 10)) (Zs K x (a + w + 20)))))) := by
-                                  have h := A2.mk K O x hT (w + 11) (a + 8) (0)
-                                  try rw [show (a + 8) + (0) + 1 + (w + 11) = a + w + 20 by lib_nat] at h
-                                  try rw [show (a + 8) + (0) + 1 = a + 9 by lib_nat] at h
-                                  try rw [show (a + 8) + (w + 11) = a + w + 19 by lib_nat] at h
+                                have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + w + 22))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + w + 20)))))) := by
+                                  have h := A2.mk K O x hT (w + 10) (a + 9) (1)
+                                  try rw [show (a + 9) + (1) + 1 + (w + 10) = a + w + 21 by lib_nat] at h
+                                  try rw [show (a + 9) + (1) + 1 = a + 11 by lib_nat] at h
+                                  try rw [show (a + 9) + (w + 10) = a + w + 19 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
                                 have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 12)) (Zs K x (a + w + 14))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + w + 13))))) := A1.Dn K O x hD (a + 9) (w + 3) (a + 9) (a + 10) (a + 11) (a + w + 12) (a + w + 13) (a + w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t13 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 16)) (Zs K x (a + w + 18))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + w + 17))))) := A1.Dn K O x hD (a + 9) (w + 7) (a + 9) (a + 10) (a + 11) (a + w + 16) (a + w + 17) (a + w + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t14 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + w + 21))) (K.neg (K.mul (Zs K x (a + 13)) (Zs K x (a + w + 19)))))) := by
-                                  have h := A2.mk K O x hT (w + 8) (a + 10) (1)
-                                  try rw [show (a + 10) + (1) + 1 + (w + 8) = a + w + 20 by lib_nat] at h
-                                  try rw [show (a + 10) + (1) + 1 = a + 12 by lib_nat] at h
-                                  try rw [show (a + 10) + (w + 8) = a + w + 18 by lib_nat] at h
+                                have t14 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 20)) (Zs K x (a + w + 22))) (Zs K x (a + 10))) (K.neg (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + w + 21))))) := A1.Dn K O x hD (a + 9) (w + 11) (a + 9) (a + 10) (a + 11) (a + w + 20) (a + w + 21) (a + w + 22) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t15 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 11)) (Zs K x (a + w + 19))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + w + 18)))))) := by
+                                  have h := A2.mk K O x hT (w + 7) (a + 10) (0)
+                                  try rw [show (a + 10) + (0) + 1 + (w + 7) = a + w + 18 by lib_nat] at h
+                                  try rw [show (a + 10) + (0) + 1 = a + 11 by lib_nat] at h
+                                  try rw [show (a + 10) + (w + 7) = a + w + 17 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
-                                have t15 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 14)) (Zs K x (a + w + 16))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + w + 15))))) := A1.Dn K O x hD (a + 11) (w + 3) (a + 11) (a + 12) (a + 13) (a + w + 14) (a + w + 15) (a + w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 18)) (Zs K x (a + w + 20))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + w + 19))))) := A1.Dn K O x hD (a + 11) (w + 7) (a + 11) (a + 12) (a + 13) (a + w + 18) (a + w + 19) (a + w + 20) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t16 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 14)) (Zs K x (a + w + 16))) (Zs K x (a + 12))) (K.neg (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + w + 15))))) := A1.Dn K O x hD (a + 11) (w + 3) (a + 11) (a + 12) (a + 13) (a + w + 14) (a + w + 15) (a + w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) t14) t15) t16) (by lib_ring)
 
 include hx hT hD h1 h10 in
@@ -12308,16 +12529,18 @@ theorem sg9 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv1 K (fun
                 cases w with
                 | zero =>
                   show O.le K.zero (K.neg (K.add (K.mul K.zero (Zs K x (12))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (5))))))
-                  have t0 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (4)) (hx (6))
-                  have t1 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (4)) (hx (8))
-                  exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ t0 t1) (by lib_ring)
+                  have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))))) := A1.Dn K O x hD (4) (3) (4) (5) (6) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t1 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (3)) (hx (7))
+                  have t2 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (5)) (hx (7))
+                  exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) (by lib_ring)
                 | succ w =>
                   cases w with
                   | zero =>
                     show O.le K.zero (K.neg (K.add (K.mul K.zero (Zs K x (13))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (5))))))
-                    have t0 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (4)) (hx (7))
-                    have t1 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (4)) (hx (9))
-                    exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ t0 t1) (by lib_ring)
+                    have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (9))))) := A1.Dn K O x hD (4) (4) (4) (5) (6) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t1 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (3)) (hx (8))
+                    have t2 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (5)) (hx (8))
+                    exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) (by lib_ring)
                   | succ w =>
                     rw [show 0 + (w + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = w + 9 by lib_nat]
                     show O.le K.zero (K.neg (K.add (K.mul K.zero (Zs K x (w + 14))) (K.neg (K.mul (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (5))))))
@@ -12379,11 +12602,11 @@ theorem sg9 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv1 K (fun
             cases w with
             | zero =>
               show O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (10))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (6))))))
-              have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (10))) (K.neg (K.mul (Zs K x (5)) (Zs K x (6)))))) := by
-                have h := A2.mk K O x hT (5) (0) (3)
-                try rw [show (0) + (3) + 1 + (5) = 9 by lib_nat] at h
-                try rw [show (0) + (3) + 1 = 4 by lib_nat] at h
-                try rw [show (0) + (5) = 5 by lib_nat] at h
+              have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (9))) (K.neg (K.mul (Zs K x (5)) (Zs K x (6)))))) := by
+                have h := A2.mk K O x hT (4) (1) (2)
+                try rw [show (1) + (2) + 1 + (4) = 8 by lib_nat] at h
+                try rw [show (1) + (2) + 1 = 4 by lib_nat] at h
+                try rw [show (1) + (4) = 5 by lib_nat] at h
                 exact A2.nn_of_nonpos_neg K O _ h
               have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (10))) (K.neg (K.mul (Zs K x (6)) (Zs K x (7)))))) := by
                 have h := A2.mk K O x hT (4) (2) (2)
@@ -12391,97 +12614,67 @@ theorem sg9 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv1 K (fun
                 try rw [show (2) + (2) + 1 = 5 by lib_nat] at h
                 try rw [show (2) + (4) = 6 by lib_nat] at h
                 exact A2.nn_of_nonpos_neg K O _ h
-              have t2 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (0)) (hx (9))
+              have t2 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (1)) (hx (8))
               exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) (by lib_ring)
             | succ w =>
               cases w with
               | zero =>
                 show O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (11))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (6))))))
-                have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (11))) (K.neg (K.mul (Zs K x (6)) (Zs K x (6)))))) := by
-                  have h := A2.mk K O x hT (5) (0) (4)
-                  try rw [show (0) + (4) + 1 + (5) = 10 by lib_nat] at h
-                  try rw [show (0) + (4) + 1 = 5 by lib_nat] at h
-                  try rw [show (0) + (5) = 5 by lib_nat] at h
-                  exact A2.nn_of_nonpos_neg K O _ h
-                have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (12))))) := A1.Dn K O x hD (0) (11) (0) (1) (2) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (13))) (K.neg (K.mul (Zs K x (12)) (Zs K x (2)))))) := by
-                  have h := A2.mk K O x hT (1) (0) (10)
-                  try rw [show (0) + (10) + 1 + (1) = 12 by lib_nat] at h
-                  try rw [show (0) + (10) + 1 = 11 by lib_nat] at h
-                  try rw [show (0) + (1) = 1 by lib_nat] at h
-                  exact A2.nn_of_nonpos_neg K O _ h
-                have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (11))) (K.neg (K.mul (Zs K x (6)) (Zs K x (8)))))) := by
+                have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (11))) (K.neg (K.mul (Zs K x (6)) (Zs K x (8)))))) := by
                   have h := A2.mk K O x hT (5) (2) (2)
                   try rw [show (2) + (2) + 1 + (5) = 10 by lib_nat] at h
                   try rw [show (2) + (2) + 1 = 5 by lib_nat] at h
                   try rw [show (2) + (5) = 7 by lib_nat] at h
                   exact A2.nn_of_nonpos_neg K O _ h
-                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) (by lib_ring)
+                have t1 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (5)) (hx (5))
+                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ t0 t1) (by lib_ring)
               | succ w =>
                 cases w with
                 | zero =>
                   show O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (12))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (6))))))
-                  have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (12))) (K.neg (K.mul (Zs K x (6)) (Zs K x (7)))))) := by
-                    have h := A2.mk K O x hT (6) (0) (4)
-                    try rw [show (0) + (4) + 1 + (6) = 11 by lib_nat] at h
-                    try rw [show (0) + (4) + 1 = 5 by lib_nat] at h
-                    try rw [show (0) + (6) = 6 by lib_nat] at h
-                    exact A2.nn_of_nonpos_neg K O _ h
-                  have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (13))))) := A1.Dn K O x hD (0) (12) (0) (1) (2) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (14))) (K.neg (K.mul (Zs K x (13)) (Zs K x (2)))))) := by
-                    have h := A2.mk K O x hT (1) (0) (11)
-                    try rw [show (0) + (11) + 1 + (1) = 13 by lib_nat] at h
-                    try rw [show (0) + (11) + 1 = 12 by lib_nat] at h
-                    try rw [show (0) + (1) = 1 by lib_nat] at h
-                    exact A2.nn_of_nonpos_neg K O _ h
-                  have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (12))) (K.neg (K.mul (Zs K x (6)) (Zs K x (9)))))) := by
+                  have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (12))) (K.neg (K.mul (Zs K x (6)) (Zs K x (9)))))) := by
                     have h := A2.mk K O x hT (6) (2) (2)
                     try rw [show (2) + (2) + 1 + (6) = 11 by lib_nat] at h
                     try rw [show (2) + (2) + 1 = 5 by lib_nat] at h
                     try rw [show (2) + (6) = 8 by lib_nat] at h
                     exact A2.nn_of_nonpos_neg K O _ h
-                  exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) (by lib_ring)
+                  have t1 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (5)) (hx (6))
+                  exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ t0 t1) (by lib_ring)
                 | succ w =>
                   cases w with
                   | zero =>
                     show O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (13))) (K.neg (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (6))))))
-                    have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (13))) (K.neg (K.mul (Zs K x (6)) (Zs K x (8)))))) := by
-                      have h := A2.mk K O x hT (7) (0) (4)
-                      try rw [show (0) + (4) + 1 + (7) = 12 by lib_nat] at h
-                      try rw [show (0) + (4) + 1 = 5 by lib_nat] at h
-                      try rw [show (0) + (7) = 7 by lib_nat] at h
-                      exact A2.nn_of_nonpos_neg K O _ h
-                    have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (14))))) := A1.Dn K O x hD (0) (13) (0) (1) (2) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (15))) (K.neg (K.mul (Zs K x (14)) (Zs K x (2)))))) := by
-                      have h := A2.mk K O x hT (1) (0) (12)
-                      try rw [show (0) + (12) + 1 + (1) = 14 by lib_nat] at h
-                      try rw [show (0) + (12) + 1 = 13 by lib_nat] at h
-                      try rw [show (0) + (1) = 1 by lib_nat] at h
-                      exact A2.nn_of_nonpos_neg K O _ h
-                    have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (13))) (K.neg (K.mul (Zs K x (6)) (Zs K x (10)))))) := by
+                    have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (13))) (K.neg (K.mul (Zs K x (6)) (Zs K x (10)))))) := by
                       have h := A2.mk K O x hT (7) (2) (2)
                       try rw [show (2) + (2) + 1 + (7) = 12 by lib_nat] at h
                       try rw [show (2) + (2) + 1 = 5 by lib_nat] at h
                       try rw [show (2) + (7) = 9 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) (by lib_ring)
+                    have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (10))) (K.neg (K.mul (Zs K x (6)) (Zs K x (8)))))) := by
+                      have h := A2.mk K O x hT (4) (3) (1)
+                      try rw [show (3) + (1) + 1 + (4) = 9 by lib_nat] at h
+                      try rw [show (3) + (1) + 1 = 5 by lib_nat] at h
+                      try rw [show (3) + (4) = 7 by lib_nat] at h
+                      exact A2.nn_of_nonpos_neg K O _ h
+                    have t2 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (3)) (hx (9))
+                    exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) (by lib_ring)
                   | succ w =>
                     cases w with
                     | zero =>
                       show O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (14))) (K.neg (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (6))))))
-                      have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (14))) (K.neg (K.mul (Zs K x (9)) (Zs K x (6)))))) := by
-                        have h := A2.mk K O x hT (5) (0) (7)
-                        try rw [show (0) + (7) + 1 + (5) = 13 by lib_nat] at h
-                        try rw [show (0) + (7) + 1 = 8 by lib_nat] at h
-                        try rw [show (0) + (5) = 5 by lib_nat] at h
-                        exact A2.nn_of_nonpos_neg K O _ h
-                      have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (14))) (K.neg (K.mul (Zs K x (11)) (Zs K x (6)))))) := by
+                      have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (14))) (K.neg (K.mul (Zs K x (11)) (Zs K x (6)))))) := by
                         have h := A2.mk K O x hT (3) (2) (7)
                         try rw [show (2) + (7) + 1 + (3) = 13 by lib_nat] at h
                         try rw [show (2) + (7) + 1 = 10 by lib_nat] at h
                         try rw [show (2) + (3) = 5 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t2 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (14))) := O.mul_nonneg _ _ (hx (0)) (hx (13))
+                      have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (11))) (K.neg (K.mul (Zs K x (6)) (Zs K x (9)))))) := by
+                        have h := A2.mk K O x hT (5) (3) (1)
+                        try rw [show (3) + (1) + 1 + (5) = 10 by lib_nat] at h
+                        try rw [show (3) + (1) + 1 = 5 by lib_nat] at h
+                        try rw [show (3) + (5) = 8 by lib_nat] at h
+                        exact A2.nn_of_nonpos_neg K O _ h
+                      have t2 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (11))) := O.mul_nonneg _ _ (hx (3)) (hx (10))
                       exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) (by lib_ring)
                     | succ w =>
                       rw [show 0 + 1 + (w + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = w + 10 by lib_nat]
@@ -14485,24 +14678,24 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
             cases w with
             | zero =>
               show O.le K.zero (K.neg (K.add (K.mul K.zero (K.add (K.add (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))) (Zs K x (9)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (Zs K x (8))) (Zs K x (4))))))
-              have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))))) := A1.Dn K O x hD (2) (3) (2) (3) (4) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (5))))) := A1.Dn K O x hD (3) (1) (3) (4) (5) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))))) := A1.Dn K O x hD (3) (3) (3) (4) (5) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (6))))) := A1.Dn K O x hD (4) (1) (4) (5) (6) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-              have t4 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (1)) (hx (3))
-              have t5 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (1)) (hx (5))
-              have t6 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (3)) (hx (5))
-              have t7 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (5)) (hx (5))
-              exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) (by lib_ring)
+              have t0 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (1)) (hx (3))
+              have t1 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (3)) (hx (3))
+              have t2 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (3)) (hx (5))
+              have t3 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (3)) (hx (7))
+              exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) (by lib_ring)
             | succ w =>
               cases w with
               | zero =>
                 show O.le K.zero (K.neg (K.add (K.mul K.zero (K.add (K.add (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))) (Zs K x (10)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))) (Zs K x (9))) (Zs K x (4))))))
-                have t0 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (2)) (hx (3))
-                have t1 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (3)) (hx (4))
-                have t2 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (3)) (hx (6))
-                have t3 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (3)) (hx (8))
-                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) (by lib_ring)
+                have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (7))))) := A1.Dn K O x hD (2) (4) (2) (3) (4) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (6))))) := A1.Dn K O x hD (3) (2) (3) (4) (5) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (8))))) := A1.Dn K O x hD (3) (4) (3) (4) (5) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (7))))) := A1.Dn K O x hD (4) (2) (4) (5) (6) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t4 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (1)) (hx (6))
+                have t5 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (2)) (hx (3))
+                have t6 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (3)) (hx (6))
+                have t7 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (5)) (hx (6))
+                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) (by lib_ring)
               | succ w =>
                 cases w with
                 | zero =>
@@ -14625,25 +14818,35 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
               cases w with
               | zero =>
                 show O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (K.add (K.add (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))) (Zs K x (10)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))) (Zs K x (9))) (K.add (Zs K x (3)) (Zs K x (5)))))))
-                have t0 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (1)) (hx (3))
-                have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (4))))) := A1.Dn K O x hD (2) (1) (2) (3) (4) (3) (4) (5) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                have t2 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (2)) (hx (4))
-                have t3 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (2)) (hx (6))
-                have t4 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (2)) (hx (8))
-                have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (10))) (K.neg (K.mul (Zs K x (5)) (Zs K x (9)))))) := by
-                  have h := A2.mk K O x hT (5) (3) (0)
-                  try rw [show (3) + (0) + 1 + (5) = 9 by lib_nat] at h
-                  try rw [show (3) + (0) + 1 = 4 by lib_nat] at h
-                  try rw [show (3) + (5) = 8 by lib_nat] at h
+                have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (5))) (K.neg (K.mul (Zs K x (2)) (Zs K x (4)))))) := by
+                  have h := A2.mk K O x hT (3) (0) (0)
+                  try rw [show (0) + (0) + 1 + (3) = 4 by lib_nat] at h
+                  try rw [show (0) + (0) + 1 = 1 by lib_nat] at h
+                  try rw [show (0) + (3) = 3 by lib_nat] at h
                   exact A2.nn_of_nonpos_neg K O _ h
-                have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (8))) (K.neg (K.mul (Zs K x (6)) (Zs K x (6)))))) := by
-                  have h := A2.mk K O x hT (2) (3) (1)
-                  try rw [show (3) + (1) + 1 + (2) = 7 by lib_nat] at h
+                have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (9))) (K.neg (K.mul (Zs K x (5)) (Zs K x (5)))))) := by
+                  have h := A2.mk K O x hT (4) (0) (3)
+                  try rw [show (0) + (3) + 1 + (4) = 8 by lib_nat] at h
+                  try rw [show (0) + (3) + 1 = 4 by lib_nat] at h
+                  try rw [show (0) + (4) = 4 by lib_nat] at h
+                  exact A2.nn_of_nonpos_neg K O _ h
+                have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (6))))) := A1.Dn K O x hD (0) (5) (0) (1) (2) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (8))))) := A1.Dn K O x hD (0) (7) (0) (1) (2) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (7))))) := A1.Dn K O x hD (1) (5) (1) (2) (3) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (7))))) := A1.Dn K O x hD (1) (5) (1) (2) (3) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (4))))) := A1.Dn K O x hD (2) (1) (2) (3) (4) (3) (4) (5) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))))) := A1.Dn K O x hD (2) (3) (2) (3) (4) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (8))))) := A1.Dn K O x hD (2) (5) (2) (3) (4) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (10))) (K.neg (K.mul (Zs K x (6)) (Zs K x (8)))))) := by
+                  have h := A2.mk K O x hT (4) (3) (1)
+                  try rw [show (3) + (1) + 1 + (4) = 9 by lib_nat] at h
                   try rw [show (3) + (1) + 1 = 5 by lib_nat] at h
-                  try rw [show (3) + (2) = 5 by lib_nat] at h
+                  try rw [show (3) + (4) = 7 by lib_nat] at h
                   exact A2.nn_of_nonpos_neg K O _ h
-                have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (6))))) := A1.Dn K O x hD (4) (1) (4) (5) (6) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) (by lib_ring)
+                have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))))) := A1.Dn K O x hD (4) (3) (4) (5) (6) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                have t11 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (2)) (hx (6))
+                have t12 : O.le K.zero (K.mul (Zs K x (4)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (3)) (hx (7))
+                exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) (by lib_ring)
               | succ w =>
                 cases w with
                 | zero =>
@@ -14680,24 +14883,19 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                   cases w with
                   | zero =>
                     show O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (K.add (K.add (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (10))) (Zs K x (12)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (9))) (Zs K x (11))) (K.add (Zs K x (3)) (Zs K x (5)))))))
-                    have t0 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (1)) (hx (5))
-                    have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))))) := A1.Dn K O x hD (2) (3) (2) (3) (4) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t2 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (2)) (hx (8))
+                    have t0 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (1)) (hx (7))
+                    have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (8))))) := A1.Dn K O x hD (2) (5) (2) (3) (4) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t2 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (2)) (hx (4))
                     have t3 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (11))) := O.mul_nonneg _ _ (hx (2)) (hx (10))
-                    have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (12))) (K.neg (K.mul (Zs K x (5)) (Zs K x (11)))))) := by
-                      have h := A2.mk K O x hT (7) (3) (0)
-                      try rw [show (3) + (0) + 1 + (7) = 11 by lib_nat] at h
-                      try rw [show (3) + (0) + 1 = 4 by lib_nat] at h
-                      try rw [show (3) + (7) = 10 by lib_nat] at h
-                      exact A2.nn_of_nonpos_neg K O _ h
-                    have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (10))) (K.neg (K.mul (Zs K x (6)) (Zs K x (8)))))) := by
-                      have h := A2.mk K O x hT (4) (3) (1)
-                      try rw [show (3) + (1) + 1 + (4) = 9 by lib_nat] at h
+                    have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (12))) (K.neg (K.mul (Zs K x (6)) (Zs K x (10)))))) := by
+                      have h := A2.mk K O x hT (6) (3) (1)
+                      try rw [show (3) + (1) + 1 + (6) = 11 by lib_nat] at h
                       try rw [show (3) + (1) + 1 = 5 by lib_nat] at h
-                      try rw [show (3) + (4) = 7 by lib_nat] at h
+                      try rw [show (3) + (6) = 9 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (8))))) := A1.Dn K O x hD (4) (3) (4) (5) (6) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t7 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (4)) (hx (4))
+                    have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (6))))) := A1.Dn K O x hD (4) (1) (4) (5) (6) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (10))))) := A1.Dn K O x hD (4) (5) (4) (5) (6) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t7 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (5)) (hx (5))
                     exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) (by lib_ring)
                   | succ w =>
                     cases w with
@@ -14707,42 +14905,47 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                       have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (7))))) := A1.Dn K O x hD (2) (4) (2) (3) (4) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t2 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (2)) (hx (9))
                       have t3 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (12))) := O.mul_nonneg _ _ (hx (2)) (hx (11))
-                      have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (13))) (K.neg (K.mul (Zs K x (5)) (Zs K x (12)))))) := by
+                      have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (9))) (K.neg (K.mul (Zs K x (5)) (Zs K x (8)))))) := by
+                        have h := A2.mk K O x hT (4) (3) (0)
+                        try rw [show (3) + (0) + 1 + (4) = 8 by lib_nat] at h
+                        try rw [show (3) + (0) + 1 = 4 by lib_nat] at h
+                        try rw [show (3) + (4) = 7 by lib_nat] at h
+                        exact A2.nn_of_nonpos_neg K O _ h
+                      have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (11))) (K.neg (K.mul (Zs K x (5)) (Zs K x (10)))))) := by
+                        have h := A2.mk K O x hT (6) (3) (0)
+                        try rw [show (3) + (0) + 1 + (6) = 10 by lib_nat] at h
+                        try rw [show (3) + (0) + 1 = 4 by lib_nat] at h
+                        try rw [show (3) + (6) = 9 by lib_nat] at h
+                        exact A2.nn_of_nonpos_neg K O _ h
+                      have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (13))) (K.neg (K.mul (Zs K x (5)) (Zs K x (12)))))) := by
                         have h := A2.mk K O x hT (8) (3) (0)
                         try rw [show (3) + (0) + 1 + (8) = 12 by lib_nat] at h
                         try rw [show (3) + (0) + 1 = 4 by lib_nat] at h
                         try rw [show (3) + (8) = 11 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (11))) (K.neg (K.mul (Zs K x (6)) (Zs K x (9)))))) := by
-                        have h := A2.mk K O x hT (5) (3) (1)
-                        try rw [show (3) + (1) + 1 + (5) = 10 by lib_nat] at h
-                        try rw [show (3) + (1) + 1 = 5 by lib_nat] at h
-                        try rw [show (3) + (5) = 8 by lib_nat] at h
-                        exact A2.nn_of_nonpos_neg K O _ h
-                      have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (9))))) := A1.Dn K O x hD (4) (4) (4) (5) (6) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t7 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (4)) (hx (5))
                       exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) (by lib_ring)
                     | succ w =>
                       rw [show 0 + 1 + (w + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = w + 10 by lib_nat]
                       show O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (K.add (K.add (K.add (Zs K x (w + 8)) (Zs K x (w + 10))) (Zs K x (w + 12))) (Zs K x (w + 14)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (w + 7)) (Zs K x (w + 9))) (Zs K x (w + 11))) (Zs K x (w + 13))) (K.add (Zs K x (3)) (Zs K x (5)))))))
-                      have t0 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (w + 8))) := O.mul_nonneg _ _ (hx (1)) (hx (w + 7))
-                      have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 7)) (Zs K x (w + 9))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (w + 8))))) := A1.Dn K O x hD (2) (w + 5) (2) (3) (4) (w + 7) (w + 8) (w + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t2 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 11))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 10))
-                      have t3 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 13))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 12))
+                      have t0 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (w + 12))) := O.mul_nonneg _ _ (hx (1)) (hx (w + 11))
+                      have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (w + 12))))) := A1.Dn K O x hD (2) (w + 9) (2) (3) (4) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t2 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 7))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 6))
+                      have t3 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (w + 9))) := O.mul_nonneg _ _ (hx (2)) (hx (w + 8))
                       have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 14))) (K.neg (K.mul (Zs K x (5)) (Zs K x (w + 13)))))) := by
                         have h := A2.mk K O x hT (w + 9) (3) (0)
                         try rw [show (3) + (0) + 1 + (w + 9) = w + 13 by lib_nat] at h
                         try rw [show (3) + (0) + 1 = 4 by lib_nat] at h
                         try rw [show (3) + (w + 9) = w + 12 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 12))) (K.neg (K.mul (Zs K x (6)) (Zs K x (w + 10)))))) := by
-                        have h := A2.mk K O x hT (w + 6) (3) (1)
-                        try rw [show (3) + (1) + 1 + (w + 6) = w + 11 by lib_nat] at h
+                      have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 10))) (K.neg (K.mul (Zs K x (6)) (Zs K x (w + 8)))))) := by
+                        have h := A2.mk K O x hT (w + 4) (3) (1)
+                        try rw [show (3) + (1) + 1 + (w + 4) = w + 9 by lib_nat] at h
                         try rw [show (3) + (1) + 1 = 5 by lib_nat] at h
-                        try rw [show (3) + (w + 6) = w + 9 by lib_nat] at h
+                        try rw [show (3) + (w + 4) = w + 7 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 10))))) := A1.Dn K O x hD (4) (w + 5) (4) (5) (6) (w + 9) (w + 10) (w + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t7 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (w + 7))) := O.mul_nonneg _ _ (hx (4)) (hx (w + 6))
+                      have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 7)) (Zs K x (w + 9))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 8))))) := A1.Dn K O x hD (4) (w + 3) (4) (5) (6) (w + 7) (w + 8) (w + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t7 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (w + 11))) := O.mul_nonneg _ _ (hx (4)) (hx (w + 10))
                       exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) (by lib_ring)
     | succ i =>
       cases i with
@@ -14841,25 +15044,26 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                     exact A2.nn_of_nonpos_neg K O _ h
                   have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (9))))) := A1.Dn K O x hD (1) (7) (1) (2) (3) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (11))))) := A1.Dn K O x hD (1) (9) (1) (2) (3) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (7))) (K.neg (K.mul (Zs K x (4)) (Zs K x (6)))))) := by
-                    have h := A2.mk K O x hT (3) (2) (0)
-                    try rw [show (2) + (0) + 1 + (3) = 6 by lib_nat] at h
-                    try rw [show (2) + (0) + 1 = 3 by lib_nat] at h
-                    try rw [show (2) + (3) = 5 by lib_nat] at h
+                  have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (5))))) := A1.Dn K O x hD (3) (1) (3) (4) (5) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (8))) (K.neg (K.mul (Zs K x (5)) (Zs K x (7)))))) := by
+                    have h := A2.mk K O x hT (3) (3) (0)
+                    try rw [show (3) + (0) + 1 + (3) = 7 by lib_nat] at h
+                    try rw [show (3) + (0) + 1 = 4 by lib_nat] at h
+                    try rw [show (3) + (3) = 6 by lib_nat] at h
                     exact A2.nn_of_nonpos_neg K O _ h
-                  have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (5))))) := A1.Dn K O x hD (3) (1) (3) (4) (5) (4) (5) (6) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (9))))) := A1.Dn K O x hD (3) (5) (3) (4) (5) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (11))) (K.neg (K.mul (Zs K x (6)) (Zs K x (10)))))) := by
+                  have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))))) := A1.Dn K O x hD (3) (3) (3) (4) (5) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (9))))) := A1.Dn K O x hD (3) (5) (3) (4) (5) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (11))) (K.neg (K.mul (Zs K x (6)) (Zs K x (10)))))) := by
                     have h := A2.mk K O x hT (5) (4) (0)
                     try rw [show (4) + (0) + 1 + (5) = 10 by lib_nat] at h
                     try rw [show (4) + (0) + 1 = 5 by lib_nat] at h
                     try rw [show (4) + (5) = 9 by lib_nat] at h
                     exact A2.nn_of_nonpos_neg K O _ h
-                  have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (7))))) := A1.Dn K O x hD (5) (1) (5) (6) (7) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t9 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (1)) (hx (3))
-                  have t10 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (1)) (hx (5))
-                  have t11 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (2)) (hx (8))
-                  exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) (by lib_ring)
+                  have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (7))))) := A1.Dn K O x hD (5) (1) (5) (6) (7) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t10 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (1)) (hx (3))
+                  have t11 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (1)) (hx (5))
+                  have t12 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (2)) (hx (8))
+                  exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) (by lib_ring)
                 | succ w =>
                   cases w with
                   | zero =>
@@ -14890,66 +15094,67 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                     cases w with
                     | zero =>
                       show O.le K.zero (K.neg (K.add (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (K.add (K.add (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (11))) (Zs K x (13)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (10))) (Zs K x (12))) (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6)))))))
-                      have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (12))))) := A1.Dn K O x hD (0) (11) (0) (1) (2) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (14))) (K.neg (K.mul (Zs K x (7)) (Zs K x (9)))))) := by
-                        have h := A2.mk K O x hT (7) (1) (4)
-                        try rw [show (1) + (4) + 1 + (7) = 13 by lib_nat] at h
-                        try rw [show (1) + (4) + 1 = 6 by lib_nat] at h
-                        try rw [show (1) + (7) = 8 by lib_nat] at h
+                      have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (8))))) := A1.Dn K O x hD (0) (7) (0) (1) (2) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (7))))) := A1.Dn K O x hD (1) (5) (1) (2) (3) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (9))))) := A1.Dn K O x hD (1) (7) (1) (2) (3) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t3 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (13))) (K.neg (K.mul (Zs K x (7)) (Zs K x (9)))))) := by
+                        have h := A2.mk K O x hT (6) (2) (3)
+                        try rw [show (2) + (3) + 1 + (6) = 12 by lib_nat] at h
+                        try rw [show (2) + (3) + 1 = 6 by lib_nat] at h
+                        try rw [show (2) + (6) = 8 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (11))))) := A1.Dn K O x hD (1) (9) (1) (2) (3) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (13))))) := A1.Dn K O x hD (1) (11) (1) (2) (3) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (9))) (K.neg (K.mul (Zs K x (6)) (Zs K x (6)))))) := by
-                        have h := A2.mk K O x hT (3) (2) (2)
-                        try rw [show (2) + (2) + 1 + (3) = 8 by lib_nat] at h
-                        try rw [show (2) + (2) + 1 = 5 by lib_nat] at h
-                        try rw [show (2) + (3) = 5 by lib_nat] at h
-                        exact A2.nn_of_nonpos_neg K O _ h
-                      have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))))) := A1.Dn K O x hD (3) (3) (3) (4) (5) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (11))))) := A1.Dn K O x hD (3) (7) (3) (4) (5) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (13))) (K.neg (K.mul (Zs K x (6)) (Zs K x (12)))))) := by
+                      have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (7))))) := A1.Dn K O x hD (3) (3) (3) (4) (5) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (11))))) := A1.Dn K O x hD (3) (7) (3) (4) (5) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (13))) (K.neg (K.mul (Zs K x (6)) (Zs K x (12)))))) := by
                         have h := A2.mk K O x hT (7) (4) (0)
                         try rw [show (4) + (0) + 1 + (7) = 12 by lib_nat] at h
                         try rw [show (4) + (0) + 1 = 5 by lib_nat] at h
                         try rw [show (4) + (7) = 11 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (9))))) := A1.Dn K O x hD (5) (3) (5) (6) (7) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t9 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (1)) (hx (5))
-                      have t10 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (1)) (hx (7))
-                      have t11 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (11))) := O.mul_nonneg _ _ (hx (2)) (hx (10))
-                      exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) (by lib_ring)
+                      have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (9))))) := A1.Dn K O x hD (5) (3) (5) (6) (7) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t8 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (12))) := O.mul_nonneg _ _ (hx (1)) (hx (11))
+                      have t9 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (2)) (hx (6))
+                      have t10 : O.le K.zero (K.mul (Zs K x (6)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (5)) (hx (5))
+                      exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) (by lib_ring)
                     | succ w =>
                       cases w with
                       | zero =>
                         show O.le K.zero (K.neg (K.add (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (K.add (K.add (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (12))) (Zs K x (14)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (11))) (Zs K x (13))) (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6)))))))
-                        have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (13))))) := A1.Dn K O x hD (0) (12) (0) (1) (2) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (15))) (K.neg (K.mul (Zs K x (10)) (Zs K x (7)))))) := by
+                        have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (9))))) := A1.Dn K O x hD (0) (8) (0) (1) (2) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (12))) (K.neg (K.mul (Zs K x (10)) (Zs K x (3)))))) := by
+                          have h := A2.mk K O x hT (2) (0) (8)
+                          try rw [show (0) + (8) + 1 + (2) = 11 by lib_nat] at h
+                          try rw [show (0) + (8) + 1 = 9 by lib_nat] at h
+                          try rw [show (0) + (2) = 2 by lib_nat] at h
+                          exact A2.nn_of_nonpos_neg K O _ h
+                        have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (8))))) := A1.Dn K O x hD (1) (6) (1) (2) (3) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (10))))) := A1.Dn K O x hD (1) (8) (1) (2) (3) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (15))) (K.neg (K.mul (Zs K x (10)) (Zs K x (7)))))) := by
                           have h := A2.mk K O x hT (5) (1) (7)
                           try rw [show (1) + (7) + 1 + (5) = 14 by lib_nat] at h
                           try rw [show (1) + (7) + 1 = 9 by lib_nat] at h
                           try rw [show (1) + (5) = 6 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
-                        have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (12))))) := A1.Dn K O x hD (1) (10) (1) (2) (3) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (14))))) := A1.Dn K O x hD (1) (12) (1) (2) (3) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (10))) (K.neg (K.mul (Zs K x (6)) (Zs K x (7)))))) := by
+                        have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (13)) (Zs K x (15))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (14))))) := A1.Dn K O x hD (1) (12) (1) (2) (3) (13) (14) (15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (10))) (K.neg (K.mul (Zs K x (6)) (Zs K x (7)))))) := by
                           have h := A2.mk K O x hT (4) (2) (2)
                           try rw [show (2) + (2) + 1 + (4) = 9 by lib_nat] at h
                           try rw [show (2) + (2) + 1 = 5 by lib_nat] at h
                           try rw [show (2) + (4) = 6 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
-                        have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (8))))) := A1.Dn K O x hD (3) (4) (3) (4) (5) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (12))))) := A1.Dn K O x hD (3) (8) (3) (4) (5) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (14))) (K.neg (K.mul (Zs K x (13)) (Zs K x (6)))))) := by
+                        have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (8))))) := A1.Dn K O x hD (3) (4) (3) (4) (5) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (12))))) := A1.Dn K O x hD (3) (8) (3) (4) (5) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (14))) (K.neg (K.mul (Zs K x (13)) (Zs K x (6)))))) := by
                           have h := A2.mk K O x hT (1) (4) (7)
                           try rw [show (4) + (7) + 1 + (1) = 13 by lib_nat] at h
                           try rw [show (4) + (7) + 1 = 12 by lib_nat] at h
                           try rw [show (4) + (1) = 5 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
-                        have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (10))))) := A1.Dn K O x hD (5) (4) (5) (6) (7) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t9 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (7))) := O.mul_nonneg _ _ (hx (1)) (hx (6))
-                        have t10 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (1)) (hx (8))
-                        have t11 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (12))) := O.mul_nonneg _ _ (hx (2)) (hx (11))
-                        exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) (by lib_ring)
+                        have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (10))))) := A1.Dn K O x hD (5) (4) (5) (6) (7) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t11 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (12))) := O.mul_nonneg _ _ (hx (0)) (hx (11))
+                        have t12 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (14))) := O.mul_nonneg _ _ (hx (0)) (hx (13))
+                        have t13 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (2)) (hx (7))
+                        exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) (by lib_ring)
                       | succ w =>
                         rw [show 0 + 1 + 1 + (w + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = w + 11 by lib_nat]
                         show O.le K.zero (K.neg (K.add (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (K.add (K.add (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (w + 13))) (Zs K x (w + 15)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (w + 8)) (Zs K x (w + 10))) (Zs K x (w + 12))) (Zs K x (w + 14))) (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6)))))))
@@ -15086,73 +15291,60 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                   cases w with
                   | zero =>
                     show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (K.add (K.add (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (10))) (Zs K x (12)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (9))) (Zs K x (11))) (K.add (K.add (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (5))) (Zs K x (7)))))))
-                    have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (7))) (K.neg (K.mul (Zs K x (3)) (Zs K x (5)))))) := by
-                      have h := A2.mk K O x hT (4) (0) (1)
-                      try rw [show (0) + (1) + 1 + (4) = 6 by lib_nat] at h
-                      try rw [show (0) + (1) + 1 = 2 by lib_nat] at h
-                      try rw [show (0) + (4) = 4 by lib_nat] at h
+                    have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (11))) (K.neg (K.mul (Zs K x (5)) (Zs K x (7)))))) := by
+                      have h := A2.mk K O x hT (6) (0) (3)
+                      try rw [show (0) + (3) + 1 + (6) = 10 by lib_nat] at h
+                      try rw [show (0) + (3) + 1 = 4 by lib_nat] at h
+                      try rw [show (0) + (6) = 6 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
                     have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (6))))) := A1.Dn K O x hD (0) (5) (0) (1) (2) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (8))))) := A1.Dn K O x hD (0) (7) (0) (1) (2) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (10))))) := A1.Dn K O x hD (0) (9) (0) (1) (2) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (10))) (K.neg (K.mul (Zs K x (5)) (Zs K x (7)))))) := by
-                      have h := A2.mk K O x hT (5) (1) (2)
-                      try rw [show (1) + (2) + 1 + (5) = 9 by lib_nat] at h
-                      try rw [show (1) + (2) + 1 = 4 by lib_nat] at h
-                      try rw [show (1) + (5) = 6 by lib_nat] at h
-                      exact A2.nn_of_nonpos_neg K O _ h
-                    have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (9))))) := A1.Dn K O x hD (1) (7) (1) (2) (3) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (8))))) := A1.Dn K O x hD (2) (5) (2) (3) (4) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (13))) (K.neg (K.mul (Zs K x (8)) (Zs K x (8)))))) := by
+                    have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (10))))) := A1.Dn K O x hD (0) (9) (0) (1) (2) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (8))))) := A1.Dn K O x hD (2) (5) (2) (3) (4) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (13))) (K.neg (K.mul (Zs K x (8)) (Zs K x (8)))))) := by
                       have h := A2.mk K O x hT (5) (2) (4)
                       try rw [show (2) + (4) + 1 + (5) = 12 by lib_nat] at h
                       try rw [show (2) + (4) + 1 = 7 by lib_nat] at h
                       try rw [show (2) + (5) = 7 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (12))))) := A1.Dn K O x hD (2) (9) (2) (3) (4) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (6))))) := A1.Dn K O x hD (4) (1) (4) (5) (6) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (10))))) := A1.Dn K O x hD (4) (5) (4) (5) (6) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t11 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (12))) (K.neg (K.mul (Zs K x (7)) (Zs K x (11)))))) := by
+                    have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (11)) (Zs K x (13))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (12))))) := A1.Dn K O x hD (2) (9) (2) (3) (4) (11) (12) (13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (6))))) := A1.Dn K O x hD (4) (1) (4) (5) (6) (5) (6) (7) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (10))))) := A1.Dn K O x hD (4) (5) (4) (5) (6) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (12))) (K.neg (K.mul (Zs K x (7)) (Zs K x (11)))))) := by
                       have h := A2.mk K O x hT (5) (5) (0)
                       try rw [show (5) + (0) + 1 + (5) = 11 by lib_nat] at h
                       try rw [show (5) + (0) + 1 = 6 by lib_nat] at h
                       try rw [show (5) + (5) = 10 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (8))))) := A1.Dn K O x hD (6) (1) (6) (7) (8) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t13 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (9))) := O.mul_nonneg _ _ (hx (2)) (hx (8))
-                    exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) (by lib_ring)
+                    have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (8))))) := A1.Dn K O x hD (6) (1) (6) (7) (8) (7) (8) (9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t10 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (11))) := O.mul_nonneg _ _ (hx (0)) (hx (10))
+                    have t11 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (2)) (hx (4))
+                    exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) (by lib_ring)
                   | succ w =>
                     cases w with
                     | zero =>
                       show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (K.add (K.add (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (11))) (Zs K x (13)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (10))) (Zs K x (12))) (K.add (K.add (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (5))) (Zs K x (7)))))))
-                      have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (10))) (K.neg (K.mul (Zs K x (5)) (Zs K x (6)))))) := by
-                        have h := A2.mk K O x hT (5) (0) (3)
-                        try rw [show (0) + (3) + 1 + (5) = 9 by lib_nat] at h
-                        try rw [show (0) + (3) + 1 = 4 by lib_nat] at h
-                        try rw [show (0) + (5) = 5 by lib_nat] at h
-                        exact A2.nn_of_nonpos_neg K O _ h
-                      have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (14))) (K.neg (K.mul (Zs K x (7)) (Zs K x (8)))))) := by
+                      have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (14))) (K.neg (K.mul (Zs K x (7)) (Zs K x (8)))))) := by
                         have h := A2.mk K O x hT (7) (0) (5)
                         try rw [show (0) + (5) + 1 + (7) = 13 by lib_nat] at h
                         try rw [show (0) + (5) + 1 = 6 by lib_nat] at h
                         try rw [show (0) + (7) = 7 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (9))))) := A1.Dn K O x hD (0) (8) (0) (1) (2) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (13))))) := A1.Dn K O x hD (0) (12) (0) (1) (2) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (7))))) := A1.Dn K O x hD (2) (4) (2) (3) (4) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (11))))) := A1.Dn K O x hD (2) (8) (2) (3) (4) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (14))) (K.neg (K.mul (Zs K x (8)) (Zs K x (11)))))) := by
+                      have t1 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (9))))) := A1.Dn K O x hD (0) (8) (0) (1) (2) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (13))))) := A1.Dn K O x hD (0) (12) (0) (1) (2) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (7))))) := A1.Dn K O x hD (2) (4) (2) (3) (4) (6) (7) (8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (11))))) := A1.Dn K O x hD (2) (8) (2) (3) (4) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (14))) (K.neg (K.mul (Zs K x (8)) (Zs K x (11)))))) := by
                         have h := A2.mk K O x hT (6) (4) (2)
                         try rw [show (4) + (2) + 1 + (6) = 13 by lib_nat] at h
                         try rw [show (4) + (2) + 1 = 7 by lib_nat] at h
                         try rw [show (4) + (6) = 10 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (9))))) := A1.Dn K O x hD (4) (4) (4) (5) (6) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (13))))) := A1.Dn K O x hD (4) (8) (4) (5) (6) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (11))))) := A1.Dn K O x hD (6) (4) (6) (7) (8) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t10 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (0)) (hx (5))
-                      have t11 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (0)) (hx (9))
-                      exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) (by lib_ring)
+                      have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (9))))) := A1.Dn K O x hD (4) (4) (4) (5) (6) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (13))))) := A1.Dn K O x hD (4) (8) (4) (5) (6) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (11))))) := A1.Dn K O x hD (6) (4) (6) (7) (8) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t9 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (0)) (hx (5))
+                      have t10 : O.le K.zero (K.mul (Zs K x (5)) (Zs K x (6))) := O.mul_nonneg _ _ (hx (4)) (hx (5))
+                      exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) (by lib_ring)
                     | succ w =>
                       cases w with
                       | zero =>
@@ -15191,12 +15383,7 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                         cases w with
                         | zero =>
                           show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (K.add (K.add (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (13))) (Zs K x (15)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (12))) (Zs K x (14))) (K.add (K.add (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (5))) (Zs K x (7)))))))
-                          have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (12))) (K.neg (K.mul (Zs K x (5)) (Zs K x (8)))))) := by
-                            have h := A2.mk K O x hT (7) (0) (3)
-                            try rw [show (0) + (3) + 1 + (7) = 11 by lib_nat] at h
-                            try rw [show (0) + (3) + 1 = 4 by lib_nat] at h
-                            try rw [show (0) + (7) = 7 by lib_nat] at h
-                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t0 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (9))))) := A1.Dn K O x hD (0) (8) (0) (1) (2) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (1)) (Zs K x (16))) (K.neg (K.mul (Zs K x (9)) (Zs K x (8)))))) := by
                             have h := A2.mk K O x hT (7) (0) (7)
                             try rw [show (0) + (7) + 1 + (7) = 15 by lib_nat] at h
@@ -15205,21 +15392,27 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                             exact A2.nn_of_nonpos_neg K O _ h
                           have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (11))))) := A1.Dn K O x hD (0) (10) (0) (1) (2) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (1))) (K.neg (K.mul (K.add K.zero (Zs K x (2))) (Zs K x (15))))) := A1.Dn K O x hD (0) (14) (0) (1) (2) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (9))))) := A1.Dn K O x hD (2) (6) (2) (3) (4) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (13))))) := A1.Dn K O x hD (2) (10) (2) (3) (4) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (11))))) := A1.Dn K O x hD (4) (6) (4) (5) (6) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (16))) (K.neg (K.mul (Zs K x (13)) (Zs K x (8)))))) := by
+                          have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (11))) (K.neg (K.mul (Zs K x (5)) (Zs K x (8)))))) := by
+                            have h := A2.mk K O x hT (6) (1) (2)
+                            try rw [show (1) + (2) + 1 + (6) = 10 by lib_nat] at h
+                            try rw [show (1) + (2) + 1 = 4 by lib_nat] at h
+                            try rw [show (1) + (6) = 7 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (10))))) := A1.Dn K O x hD (1) (8) (1) (2) (3) (9) (10) (11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (9))))) := A1.Dn K O x hD (2) (6) (2) (3) (4) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (13))))) := A1.Dn K O x hD (2) (10) (2) (3) (4) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (10)) (Zs K x (12))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (11))))) := A1.Dn K O x hD (4) (6) (4) (5) (6) (10) (11) (12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (16))) (K.neg (K.mul (Zs K x (13)) (Zs K x (8)))))) := by
                             have h := A2.mk K O x hT (3) (4) (7)
                             try rw [show (4) + (7) + 1 + (3) = 15 by lib_nat] at h
                             try rw [show (4) + (7) + 1 = 12 by lib_nat] at h
                             try rw [show (4) + (3) = 7 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (15))))) := A1.Dn K O x hD (4) (10) (4) (5) (6) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (9))))) := A1.Dn K O x hD (6) (2) (6) (7) (8) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (13))))) := A1.Dn K O x hD (6) (6) (6) (7) (8) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t11 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (8))) := O.mul_nonneg _ _ (hx (0)) (hx (7))
-                          have t12 : O.le K.zero (K.mul (Zs K x (1)) (Zs K x (12))) := O.mul_nonneg _ _ (hx (0)) (hx (11))
-                          exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) (by lib_ring)
+                          have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (14)) (Zs K x (16))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (15))))) := A1.Dn K O x hD (4) (10) (4) (5) (6) (14) (15) (16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t11 : O.le K.zero (K.add (K.mul (K.add (Zs K x (8)) (Zs K x (10))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (9))))) := A1.Dn K O x hD (6) (2) (6) (7) (8) (8) (9) (10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t12 : O.le K.zero (K.add (K.mul (K.add (Zs K x (12)) (Zs K x (14))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (13))))) := A1.Dn K O x hD (6) (6) (6) (7) (8) (12) (13) (14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                          have t13 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (10))) := O.mul_nonneg _ _ (hx (2)) (hx (9))
+                          exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) t11) t12) t13) (by lib_ring)
                         | succ w =>
                           rw [show 0 + 1 + 1 + 1 + (w + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1) + 1 = w + 12 by lib_nat]
                           show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (6))) (K.add (K.add (K.add (Zs K x (w + 10)) (Zs K x (w + 12))) (Zs K x (w + 14))) (Zs K x (w + 16)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (w + 9)) (Zs K x (w + 11))) (Zs K x (w + 13))) (Zs K x (w + 15))) (K.add (K.add (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (5))) (Zs K x (7)))))))
@@ -15546,23 +15739,28 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                               exact A2.nn_of_nonpos_neg K O _ h
                             have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 10)) (Zs K x (w + 12))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (w + 11))))) := A1.Dn K O x hD (1) (w + 9) (1) (2) (3) (w + 10) (w + 11) (w + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                             have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 14)) (Zs K x (w + 16))) (Zs K x (2))) (K.neg (K.mul (K.add (Zs K x (1)) (Zs K x (3))) (Zs K x (w + 15))))) := A1.Dn K O x hD (1) (w + 13) (1) (2) (3) (w + 14) (w + 15) (w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 18))) (K.neg (K.mul (Zs K x (9)) (Zs K x (w + 13)))))) := by
-                              have h := A2.mk K O x hT (w + 9) (3) (4)
-                              try rw [show (3) + (4) + 1 + (w + 9) = w + 17 by lib_nat] at h
-                              try rw [show (3) + (4) + 1 = 8 by lib_nat] at h
-                              try rw [show (3) + (w + 9) = w + 12 by lib_nat] at h
+                            have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 18))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 14)))))) := by
+                              have h := A2.mk K O x hT (w + 10) (3) (3)
+                              try rw [show (3) + (3) + 1 + (w + 10) = w + 17 by lib_nat] at h
+                              try rw [show (3) + (3) + 1 = 7 by lib_nat] at h
+                              try rw [show (3) + (w + 10) = w + 13 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
                             have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 13))))) := A1.Dn K O x hD (3) (w + 9) (3) (4) (5) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                             have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 16)) (Zs K x (w + 18))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 17))))) := A1.Dn K O x hD (3) (w + 13) (3) (4) (5) (w + 16) (w + 17) (w + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                             have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 10)) (Zs K x (w + 12))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 11))))) := A1.Dn K O x hD (5) (w + 5) (5) (6) (7) (w + 10) (w + 11) (w + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                             have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 14)) (Zs K x (w + 16))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 15))))) := A1.Dn K O x hD (5) (w + 9) (5) (6) (7) (w + 14) (w + 15) (w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (w + 17))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 16)))))) := by
+                            have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (w + 13))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 12)))))) := by
+                              have h := A2.mk K O x hT (w + 5) (6) (0)
+                              try rw [show (6) + (0) + 1 + (w + 5) = w + 12 by lib_nat] at h
+                              try rw [show (6) + (0) + 1 = 7 by lib_nat] at h
+                              try rw [show (6) + (w + 5) = w + 11 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (w + 17))) (K.neg (K.mul (Zs K x (8)) (Zs K x (w + 16)))))) := by
                               have h := A2.mk K O x hT (w + 9) (6) (0)
                               try rw [show (6) + (0) + 1 + (w + 9) = w + 16 by lib_nat] at h
                               try rw [show (6) + (0) + 1 = 7 by lib_nat] at h
                               try rw [show (6) + (w + 9) = w + 15 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (w + 13))))) := A1.Dn K O x hD (7) (w + 5) (7) (8) (9) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                             exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) (by lib_ring)
           | succ i =>
             cases i with
@@ -15854,19 +16052,14 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                                 exact A2.nn_of_nonpos_neg K O _ h
                               have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (w + 12))))) := A1.Dn K O x hD (2) (w + 9) (2) (3) (4) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                               have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 15)) (Zs K x (w + 17))) (Zs K x (3))) (K.neg (K.mul (K.add (Zs K x (2)) (Zs K x (4))) (Zs K x (w + 16))))) := A1.Dn K O x hD (2) (w + 13) (2) (3) (4) (w + 15) (w + 16) (w + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (4)) (Zs K x (w + 18))) (K.neg (K.mul (Zs K x (5)) (Zs K x (w + 17)))))) := by
-                                have h := A2.mk K O x hT (w + 13) (3) (0)
-                                try rw [show (3) + (0) + 1 + (w + 13) = w + 17 by lib_nat] at h
-                                try rw [show (3) + (0) + 1 = 4 by lib_nat] at h
-                                try rw [show (3) + (w + 13) = w + 16 by lib_nat] at h
+                              have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (9)) (Zs K x (w + 15)))))) := by
+                                have h := A2.mk K O x hT (w + 10) (4) (3)
+                                try rw [show (4) + (3) + 1 + (w + 10) = w + 18 by lib_nat] at h
+                                try rw [show (4) + (3) + 1 = 8 by lib_nat] at h
+                                try rw [show (4) + (w + 10) = w + 14 by lib_nat] at h
                                 exact A2.nn_of_nonpos_neg K O _ h
                               have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 13)) (Zs K x (w + 15))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 14))))) := A1.Dn K O x hD (4) (w + 9) (4) (5) (6) (w + 13) (w + 14) (w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                              have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (w + 18))) (K.neg (K.mul (Zs K x (9)) (Zs K x (w + 15)))))) := by
-                                have h := A2.mk K O x hT (w + 9) (5) (2)
-                                try rw [show (5) + (2) + 1 + (w + 9) = w + 17 by lib_nat] at h
-                                try rw [show (5) + (2) + 1 = 8 by lib_nat] at h
-                                try rw [show (5) + (w + 9) = w + 14 by lib_nat] at h
-                                exact A2.nn_of_nonpos_neg K O _ h
+                              have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 17)) (Zs K x (w + 19))) (Zs K x (5))) (K.neg (K.mul (K.add (Zs K x (4)) (Zs K x (6))) (Zs K x (w + 18))))) := A1.Dn K O x hD (4) (w + 13) (4) (5) (6) (w + 17) (w + 18) (w + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                               have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 11)) (Zs K x (w + 13))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 12))))) := A1.Dn K O x hD (6) (w + 5) (6) (7) (8) (w + 11) (w + 12) (w + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                               have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 15)) (Zs K x (w + 17))) (Zs K x (7))) (K.neg (K.mul (K.add (Zs K x (6)) (Zs K x (8))) (Zs K x (w + 16))))) := A1.Dn K O x hD (6) (w + 9) (6) (7) (8) (w + 15) (w + 16) (w + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                               have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (8)) (Zs K x (w + 14))) (K.neg (K.mul (Zs K x (9)) (Zs K x (w + 13)))))) := by
@@ -16172,28 +16365,28 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                                   exact A2.nn_of_nonpos_neg K O _ h
                                 have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 13))))) := A1.Dn K O x hD (3) (w + 9) (3) (4) (5) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 16)) (Zs K x (w + 18))) (Zs K x (4))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (w + 17))))) := A1.Dn K O x hD (3) (w + 13) (3) (4) (5) (w + 16) (w + 17) (w + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (6)) (Zs K x (w + 20))) (K.neg (K.mul (Zs K x (10)) (Zs K x (w + 16)))))) := by
-                                  have h := A2.mk K O x hT (w + 10) (5) (3)
-                                  try rw [show (5) + (3) + 1 + (w + 10) = w + 19 by lib_nat] at h
-                                  try rw [show (5) + (3) + 1 = 9 by lib_nat] at h
-                                  try rw [show (5) + (w + 10) = w + 15 by lib_nat] at h
+                                have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (5)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (6)) (Zs K x (w + 18)))))) := by
+                                  have h := A2.mk K O x hT (w + 13) (4) (0)
+                                  try rw [show (4) + (0) + 1 + (w + 13) = w + 18 by lib_nat] at h
+                                  try rw [show (4) + (0) + 1 = 5 by lib_nat] at h
+                                  try rw [show (4) + (w + 13) = w + 17 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
                                 have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 14)) (Zs K x (w + 16))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 15))))) := A1.Dn K O x hD (5) (w + 9) (5) (6) (7) (w + 14) (w + 15) (w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 18)) (Zs K x (w + 20))) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (5)) (Zs K x (7))) (Zs K x (w + 19))))) := A1.Dn K O x hD (5) (w + 13) (5) (6) (7) (w + 18) (w + 19) (w + 20) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                                have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (7)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (11)) (Zs K x (w + 15)))))) := by
+                                  have h := A2.mk K O x hT (w + 8) (6) (3)
+                                  try rw [show (6) + (3) + 1 + (w + 8) = w + 18 by lib_nat] at h
+                                  try rw [show (6) + (3) + 1 = 10 by lib_nat] at h
+                                  try rw [show (6) + (w + 8) = w + 14 by lib_nat] at h
+                                  exact A2.nn_of_nonpos_neg K O _ h
                                 have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 12)) (Zs K x (w + 14))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (w + 13))))) := A1.Dn K O x hD (7) (w + 5) (7) (8) (9) (w + 12) (w + 13) (w + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 16)) (Zs K x (w + 18))) (Zs K x (8))) (K.neg (K.mul (K.add (Zs K x (7)) (Zs K x (9))) (Zs K x (w + 17))))) := A1.Dn K O x hD (7) (w + 9) (7) (8) (9) (w + 16) (w + 17) (w + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (w + 15))) (K.neg (K.mul (Zs K x (10)) (Zs K x (w + 14)))))) := by
-                                  have h := A2.mk K O x hT (w + 5) (8) (0)
-                                  try rw [show (8) + (0) + 1 + (w + 5) = w + 14 by lib_nat] at h
-                                  try rw [show (8) + (0) + 1 = 9 by lib_nat] at h
-                                  try rw [show (8) + (w + 5) = w + 13 by lib_nat] at h
-                                  exact A2.nn_of_nonpos_neg K O _ h
-                                have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (10)) (Zs K x (w + 18)))))) := by
+                                have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (9)) (Zs K x (w + 19))) (K.neg (K.mul (Zs K x (10)) (Zs K x (w + 18)))))) := by
                                   have h := A2.mk K O x hT (w + 9) (8) (0)
                                   try rw [show (8) + (0) + 1 + (w + 9) = w + 18 by lib_nat] at h
                                   try rw [show (8) + (0) + 1 = 9 by lib_nat] at h
                                   try rw [show (8) + (w + 9) = w + 17 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
+                                have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (w + 14)) (Zs K x (w + 16))) (Zs K x (10))) (K.neg (K.mul (K.add (Zs K x (9)) (Zs K x (11))) (Zs K x (w + 15))))) := A1.Dn K O x hD (9) (w + 5) (9) (10) (11) (w + 14) (w + 15) (w + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) (by lib_ring)
               | succ a =>
                 cases w with
@@ -16212,34 +16405,44 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                   have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 4) (7) (a + 4) (a + 5) (a + 6) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 8))))) := A1.Dn K O x hD (a + 6) (1) (a + 6) (a + 7) (a + 8) (a + 7) (a + 8) (a + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                   have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 6) (3) (a + 6) (a + 7) (a + 8) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 8) (1) (a + 8) (a + 9) (a + 10) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                  have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 9)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 11)))))) := by
-                    have h := A2.mk K O x hT (2) (a + 8) (1)
-                    try rw [show (a + 8) + (1) + 1 + (2) = a + 12 by lib_nat] at h
-                    try rw [show (a + 8) + (1) + 1 = a + 10 by lib_nat] at h
-                    try rw [show (a + 8) + (2) = a + 10 by lib_nat] at h
+                  have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + 12))) (K.neg (K.mul (Zs K x (a + 9)) (Zs K x (a + 11)))))) := by
+                    have h := A2.mk K O x hT (3) (a + 7) (0)
+                    try rw [show (a + 7) + (0) + 1 + (3) = a + 11 by lib_nat] at h
+                    try rw [show (a + 7) + (0) + 1 = a + 8 by lib_nat] at h
+                    try rw [show (a + 7) + (3) = a + 10 by lib_nat] at h
                     exact A2.nn_of_nonpos_neg K O _ h
-                  have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 8) (3) (a + 8) (a + 9) (a + 10) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 8) (1) (a + 8) (a + 9) (a + 10) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                  have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 12))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 11)))))) := by
+                    have h := A2.mk K O x hT (1) (a + 9) (0)
+                    try rw [show (a + 9) + (0) + 1 + (1) = a + 11 by lib_nat] at h
+                    try rw [show (a + 9) + (0) + 1 = a + 10 by lib_nat] at h
+                    try rw [show (a + 9) + (1) = a + 10 by lib_nat] at h
+                    exact A2.nn_of_nonpos_neg K O _ h
                   exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) (by lib_ring)
                 | succ w =>
                   cases w with
                   | zero =>
                     rw [show a + 1 + 1 + 1 + 1 + 1 + 1 + 1 + (0 + 1) + 1 = a + 9 by lib_nat]
                     show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 8))) (Zs K x (a + 10))) (K.add (K.add (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))) (Zs K x (a + 13)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 10))) (Zs K x (a + 12))) (K.add (K.add (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 9))) (Zs K x (a + 11)))))))
-                    have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 9))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 7)))))) := by
+                    have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 11))) (K.neg (K.mul (Zs K x (a + 5)) (Zs K x (a + 10)))))) := by
+                      have h := A2.mk K O x hT (6) (a + 3) (0)
+                      try rw [show (a + 3) + (0) + 1 + (6) = a + 10 by lib_nat] at h
+                      try rw [show (a + 3) + (0) + 1 = a + 4 by lib_nat] at h
+                      try rw [show (a + 3) + (6) = a + 9 by lib_nat] at h
+                      exact A2.nn_of_nonpos_neg K O _ h
+                    have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 5)) (Zs K x (a + 12)))))) := by
+                      have h := A2.mk K O x hT (8) (a + 3) (0)
+                      try rw [show (a + 3) + (0) + 1 + (8) = a + 12 by lib_nat] at h
+                      try rw [show (a + 3) + (0) + 1 = a + 4 by lib_nat] at h
+                      try rw [show (a + 3) + (8) = a + 11 by lib_nat] at h
+                      exact A2.nn_of_nonpos_neg K O _ h
+                    have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 9))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 7)))))) := by
                       have h := A2.mk K O x hT (3) (a + 3) (1)
                       try rw [show (a + 3) + (1) + 1 + (3) = a + 8 by lib_nat] at h
                       try rw [show (a + 3) + (1) + 1 = a + 5 by lib_nat] at h
                       try rw [show (a + 3) + (3) = a + 6 by lib_nat] at h
                       exact A2.nn_of_nonpos_neg K O _ h
-                    have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 11)))))) := by
-                      have h := A2.mk K O x hT (7) (a + 3) (1)
-                      try rw [show (a + 3) + (1) + 1 + (7) = a + 12 by lib_nat] at h
-                      try rw [show (a + 3) + (1) + 1 = a + 5 by lib_nat] at h
-                      try rw [show (a + 3) + (7) = a + 10 by lib_nat] at h
-                      exact A2.nn_of_nonpos_neg K O _ h
-                    have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 7))))) := A1.Dn K O x hD (a + 4) (2) (a + 4) (a + 5) (a + 6) (a + 6) (a + 7) (a + 8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                    have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 4) (6) (a + 4) (a + 5) (a + 6) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                    have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 7))))) := A1.Dn K O x hD (a + 4) (2) (a + 4) (a + 5) (a + 6) (a + 6) (a + 7) (a + 8) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                     have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 6)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 7)) (Zs K x (a + 12)))))) := by
                       have h := A2.mk K O x hT (6) (a + 5) (0)
                       try rw [show (a + 5) + (0) + 1 + (6) = a + 12 by lib_nat] at h
@@ -16259,39 +16462,29 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                     | zero =>
                       rw [show a + 1 + 1 + 1 + 1 + 1 + 1 + 1 + (0 + 1 + 1) + 1 = a + 10 by lib_nat]
                       show O.le K.zero (K.neg (K.add (K.mul (K.add (K.add (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 8))) (Zs K x (a + 10))) (K.add (K.add (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 12))) (Zs K x (a + 14)))) (K.neg (K.mul (K.add (K.add (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 11))) (Zs K x (a + 13))) (K.add (K.add (K.add (Zs K x (a + 5)) (Zs K x (a + 7))) (Zs K x (a + 9))) (Zs K x (a + 11)))))))
-                      have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 8))) (K.neg (K.mul (Zs K x (a + 5)) (Zs K x (a + 7)))))) := by
-                        have h := A2.mk K O x hT (3) (a + 3) (0)
-                        try rw [show (a + 3) + (0) + 1 + (3) = a + 7 by lib_nat] at h
-                        try rw [show (a + 3) + (0) + 1 = a + 4 by lib_nat] at h
-                        try rw [show (a + 3) + (3) = a + 6 by lib_nat] at h
+                      have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 10))) (K.neg (K.mul (Zs K x (a + 6)) (Zs K x (a + 8)))))) := by
+                        have h := A2.mk K O x hT (4) (a + 3) (1)
+                        try rw [show (a + 3) + (1) + 1 + (4) = a + 9 by lib_nat] at h
+                        try rw [show (a + 3) + (1) + 1 = a + 5 by lib_nat] at h
+                        try rw [show (a + 3) + (4) = a + 7 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 10))) (K.neg (K.mul (Zs K x (a + 5)) (Zs K x (a + 9)))))) := by
-                        have h := A2.mk K O x hT (5) (a + 3) (0)
-                        try rw [show (a + 3) + (0) + 1 + (5) = a + 9 by lib_nat] at h
-                        try rw [show (a + 3) + (0) + 1 = a + 4 by lib_nat] at h
-                        try rw [show (a + 3) + (5) = a + 8 by lib_nat] at h
-                        exact A2.nn_of_nonpos_neg K O _ h
-                      have t2 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 7)) (Zs K x (a + 11)))))) := by
+                      have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 4)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 7)) (Zs K x (a + 11)))))) := by
                         have h := A2.mk K O x hT (7) (a + 3) (2)
                         try rw [show (a + 3) + (2) + 1 + (7) = a + 13 by lib_nat] at h
                         try rw [show (a + 3) + (2) + 1 = a + 6 by lib_nat] at h
                         try rw [show (a + 3) + (7) = a + 10 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
+                      have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 8))))) := A1.Dn K O x hD (a + 4) (3) (a + 4) (a + 5) (a + 6) (a + 7) (a + 8) (a + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 4) (7) (a + 4) (a + 5) (a + 6) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 6)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 7)) (Zs K x (a + 13)))))) := by
-                        have h := A2.mk K O x hT (7) (a + 5) (0)
-                        try rw [show (a + 5) + (0) + 1 + (7) = a + 13 by lib_nat] at h
-                        try rw [show (a + 5) + (0) + 1 = a + 6 by lib_nat] at h
-                        try rw [show (a + 5) + (7) = a + 12 by lib_nat] at h
+                      have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 8))))) := A1.Dn K O x hD (a + 6) (1) (a + 6) (a + 7) (a + 8) (a + 7) (a + 8) (a + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 6) (3) (a + 6) (a + 7) (a + 8) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                      have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 11)))))) := by
+                        have h := A2.mk K O x hT (4) (a + 6) (3)
+                        try rw [show (a + 6) + (3) + 1 + (4) = a + 14 by lib_nat] at h
+                        try rw [show (a + 6) + (3) + 1 = a + 10 by lib_nat] at h
+                        try rw [show (a + 6) + (4) = a + 10 by lib_nat] at h
                         exact A2.nn_of_nonpos_neg K O _ h
-                      have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 7)) (Zs K x (a + 9))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 8))))) := A1.Dn K O x hD (a + 6) (1) (a + 6) (a + 7) (a + 8) (a + 7) (a + 8) (a + 9) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 6) (3) (a + 6) (a + 7) (a + 8) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                      have t7 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 11)))))) := by
-                        have h := A2.mk K O x hT (3) (a + 7) (2)
-                        try rw [show (a + 7) + (2) + 1 + (3) = a + 13 by lib_nat] at h
-                        try rw [show (a + 7) + (2) + 1 = a + 10 by lib_nat] at h
-                        try rw [show (a + 7) + (3) = a + 10 by lib_nat] at h
-                        exact A2.nn_of_nonpos_neg K O _ h
+                      have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 6) (7) (a + 6) (a + 7) (a + 8) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 8) (1) (a + 8) (a + 9) (a + 10) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t9 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 8) (3) (a + 8) (a + 9) (a + 10) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                       have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 14))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 13)))))) := by
@@ -16320,19 +16513,14 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                           exact A2.nn_of_nonpos_neg K O _ h
                         have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 9))))) := A1.Dn K O x hD (a + 4) (4) (a + 4) (a + 5) (a + 6) (a + 8) (a + 9) (a + 10) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                         have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 4) (8) (a + 4) (a + 5) (a + 6) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 6)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 7)) (Zs K x (a + 14)))))) := by
-                          have h := A2.mk K O x hT (8) (a + 5) (0)
-                          try rw [show (a + 5) + (0) + 1 + (8) = a + 14 by lib_nat] at h
-                          try rw [show (a + 5) + (0) + 1 = a + 6 by lib_nat] at h
-                          try rw [show (a + 5) + (8) = a + 13 by lib_nat] at h
+                        have t4 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 6) (4) (a + 6) (a + 7) (a + 8) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
+                        have t5 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 12)))))) := by
+                          have h := A2.mk K O x hT (5) (a + 6) (3)
+                          try rw [show (a + 6) + (3) + 1 + (5) = a + 15 by lib_nat] at h
+                          try rw [show (a + 6) + (3) + 1 = a + 10 by lib_nat] at h
+                          try rw [show (a + 6) + (5) = a + 11 by lib_nat] at h
                           exact A2.nn_of_nonpos_neg K O _ h
-                        have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 6) (4) (a + 6) (a + 7) (a + 8) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                        have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 12)))))) := by
-                          have h := A2.mk K O x hT (4) (a + 7) (2)
-                          try rw [show (a + 7) + (2) + 1 + (4) = a + 14 by lib_nat] at h
-                          try rw [show (a + 7) + (2) + 1 = a + 10 by lib_nat] at h
-                          try rw [show (a + 7) + (4) = a + 11 by lib_nat] at h
-                          exact A2.nn_of_nonpos_neg K O _ h
+                        have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 6) (8) (a + 6) (a + 7) (a + 8) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                         have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 8) (4) (a + 8) (a + 9) (a + 10) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                         have t8 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 15))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 14)))))) := by
                           have h := A2.mk K O x hT (4) (a + 9) (0)
@@ -16360,28 +16548,28 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                             exact A2.nn_of_nonpos_neg K O _ h
                           have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 4) (5) (a + 4) (a + 5) (a + 6) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 4) (9) (a + 4) (a + 5) (a + 6) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 6)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 7)) (Zs K x (a + 15)))))) := by
-                            have h := A2.mk K O x hT (9) (a + 5) (0)
-                            try rw [show (a + 5) + (0) + 1 + (9) = a + 15 by lib_nat] at h
-                            try rw [show (a + 5) + (0) + 1 = a + 6 by lib_nat] at h
-                            try rw [show (a + 5) + (9) = a + 14 by lib_nat] at h
+                          have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 13)))))) := by
+                            have h := A2.mk K O x hT (6) (a + 6) (3)
+                            try rw [show (a + 6) + (3) + 1 + (6) = a + 16 by lib_nat] at h
+                            try rw [show (a + 6) + (3) + 1 = a + 10 by lib_nat] at h
+                            try rw [show (a + 6) + (6) = a + 12 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
                           have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 6) (5) (a + 6) (a + 7) (a + 8) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 12)))))) := by
-                            have h := A2.mk K O x hT (4) (a + 7) (3)
-                            try rw [show (a + 7) + (3) + 1 + (4) = a + 15 by lib_nat] at h
-                            try rw [show (a + 7) + (3) + 1 = a + 11 by lib_nat] at h
-                            try rw [show (a + 7) + (4) = a + 11 by lib_nat] at h
-                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 15)) (Zs K x (a + 17))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 16))))) := A1.Dn K O x hD (a + 6) (9) (a + 6) (a + 7) (a + 8) (a + 15) (a + 16) (a + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 9)) (Zs K x (a + 11))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 10))))) := A1.Dn K O x hD (a + 8) (1) (a + 8) (a + 9) (a + 10) (a + 9) (a + 10) (a + 11) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 13)) (Zs K x (a + 15))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 14))))) := A1.Dn K O x hD (a + 8) (5) (a + 8) (a + 9) (a + 10) (a + 13) (a + 14) (a + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                          have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 15)))))) := by
+                          have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 12))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 11)))))) := by
+                            have h := A2.mk K O x hT (1) (a + 9) (0)
+                            try rw [show (a + 9) + (0) + 1 + (1) = a + 11 by lib_nat] at h
+                            try rw [show (a + 9) + (0) + 1 = a + 10 by lib_nat] at h
+                            try rw [show (a + 9) + (1) = a + 10 by lib_nat] at h
+                            exact A2.nn_of_nonpos_neg K O _ h
+                          have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 16))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 15)))))) := by
                             have h := A2.mk K O x hT (5) (a + 9) (0)
                             try rw [show (a + 9) + (0) + 1 + (5) = a + 15 by lib_nat] at h
                             try rw [show (a + 9) + (0) + 1 = a + 10 by lib_nat] at h
                             try rw [show (a + 9) + (5) = a + 14 by lib_nat] at h
                             exact A2.nn_of_nonpos_neg K O _ h
-                          have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 11)) (Zs K x (a + 13))) (Zs K x (a + 11))) (K.neg (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 12))))) := A1.Dn K O x hD (a + 10) (1) (a + 10) (a + 11) (a + 12) (a + 11) (a + 12) (a + 13) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                           exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) (by lib_ring)
                         | succ w =>
                           cases w with
@@ -16402,23 +16590,28 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                               exact A2.nn_of_nonpos_neg K O _ h
                             have t2 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 4) (6) (a + 4) (a + 5) (a + 6) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                             have t3 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 5))) (K.neg (K.mul (K.add (Zs K x (a + 4)) (Zs K x (a + 6))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 4) (10) (a + 4) (a + 5) (a + 6) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + 13)))))) := by
-                              have h := A2.mk K O x hT (6) (a + 6) (4)
-                              try rw [show (a + 6) + (4) + 1 + (6) = a + 17 by lib_nat] at h
-                              try rw [show (a + 6) + (4) + 1 = a + 11 by lib_nat] at h
-                              try rw [show (a + 6) + (6) = a + 12 by lib_nat] at h
+                            have t4 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 7)) (Zs K x (a + 18))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 14)))))) := by
+                              have h := A2.mk K O x hT (7) (a + 6) (3)
+                              try rw [show (a + 6) + (3) + 1 + (7) = a + 17 by lib_nat] at h
+                              try rw [show (a + 6) + (3) + 1 = a + 10 by lib_nat] at h
+                              try rw [show (a + 6) + (7) = a + 13 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
                             have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 6) (6) (a + 6) (a + 7) (a + 8) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                             have t6 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 16)) (Zs K x (a + 18))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + 17))))) := A1.Dn K O x hD (a + 6) (10) (a + 6) (a + 7) (a + 8) (a + 16) (a + 17) (a + 18) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                             have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 11))))) := A1.Dn K O x hD (a + 8) (2) (a + 8) (a + 9) (a + 10) (a + 10) (a + 11) (a + 12) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                             have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 14)) (Zs K x (a + 16))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + 15))))) := A1.Dn K O x hD (a + 8) (6) (a + 8) (a + 9) (a + 10) (a + 14) (a + 15) (a + 16) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                            have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 16)))))) := by
+                            have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 13))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 12)))))) := by
+                              have h := A2.mk K O x hT (2) (a + 9) (0)
+                              try rw [show (a + 9) + (0) + 1 + (2) = a + 12 by lib_nat] at h
+                              try rw [show (a + 9) + (0) + 1 = a + 10 by lib_nat] at h
+                              try rw [show (a + 9) + (2) = a + 11 by lib_nat] at h
+                              exact A2.nn_of_nonpos_neg K O _ h
+                            have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + 17))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + 16)))))) := by
                               have h := A2.mk K O x hT (6) (a + 9) (0)
                               try rw [show (a + 9) + (0) + 1 + (6) = a + 16 by lib_nat] at h
                               try rw [show (a + 9) + (0) + 1 = a + 10 by lib_nat] at h
                               try rw [show (a + 9) + (6) = a + 15 by lib_nat] at h
                               exact A2.nn_of_nonpos_neg K O _ h
-                            have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + 12)) (Zs K x (a + 14))) (Zs K x (a + 11))) (K.neg (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + 13))))) := A1.Dn K O x hD (a + 10) (2) (a + 10) (a + 11) (a + 12) (a + 12) (a + 13) (a + 14) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                             exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) (by lib_ring)
                           | succ w =>
                             cases w with
@@ -16518,26 +16711,21 @@ theorem sg11 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (Zs K (pv3 K x))
                                   try rw [show (a + 5) + (w + 13) = a + w + 18 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
                                 have t5 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 15)) (Zs K x (a + w + 17))) (Zs K x (a + 7))) (K.neg (K.mul (K.add (Zs K x (a + 6)) (Zs K x (a + 8))) (Zs K x (a + w + 16))))) := A1.Dn K O x hD (a + 6) (w + 9) (a + 6) (a + 7) (a + 8) (a + w + 15) (a + w + 16) (a + w + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + w + 20))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + w + 17)))))) := by
-                                  have h := A2.mk K O x hT (w + 9) (a + 7) (2)
-                                  try rw [show (a + 7) + (2) + 1 + (w + 9) = a + w + 19 by lib_nat] at h
-                                  try rw [show (a + 7) + (2) + 1 = a + 10 by lib_nat] at h
-                                  try rw [show (a + 7) + (w + 9) = a + w + 16 by lib_nat] at h
+                                have t6 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 8)) (Zs K x (a + w + 20))) (K.neg (K.mul (Zs K x (a + 12)) (Zs K x (a + w + 16)))))) := by
+                                  have h := A2.mk K O x hT (w + 8) (a + 7) (3)
+                                  try rw [show (a + 7) + (3) + 1 + (w + 8) = a + w + 19 by lib_nat] at h
+                                  try rw [show (a + 7) + (3) + 1 = a + 11 by lib_nat] at h
+                                  try rw [show (a + 7) + (w + 8) = a + w + 15 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
                                 have t7 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 13)) (Zs K x (a + w + 15))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + w + 14))))) := A1.Dn K O x hD (a + 8) (w + 5) (a + 8) (a + 9) (a + 10) (a + w + 13) (a + w + 14) (a + w + 15) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 have t8 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 17)) (Zs K x (a + w + 19))) (Zs K x (a + 9))) (K.neg (K.mul (K.add (Zs K x (a + 8)) (Zs K x (a + 10))) (Zs K x (a + w + 18))))) := A1.Dn K O x hD (a + 8) (w + 9) (a + 8) (a + 9) (a + 10) (a + w + 17) (a + w + 18) (a + w + 19) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
-                                have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + w + 16))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + w + 15)))))) := by
-                                  have h := A2.mk K O x hT (w + 5) (a + 9) (0)
-                                  try rw [show (a + 9) + (0) + 1 + (w + 5) = a + w + 15 by lib_nat] at h
-                                  try rw [show (a + 9) + (0) + 1 = a + 10 by lib_nat] at h
-                                  try rw [show (a + 9) + (w + 5) = a + w + 14 by lib_nat] at h
-                                  exact A2.nn_of_nonpos_neg K O _ h
-                                have t10 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + w + 20))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + w + 19)))))) := by
+                                have t9 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (a + 10)) (Zs K x (a + w + 20))) (K.neg (K.mul (Zs K x (a + 11)) (Zs K x (a + w + 19)))))) := by
                                   have h := A2.mk K O x hT (w + 9) (a + 9) (0)
                                   try rw [show (a + 9) + (0) + 1 + (w + 9) = a + w + 19 by lib_nat] at h
                                   try rw [show (a + 9) + (0) + 1 = a + 10 by lib_nat] at h
                                   try rw [show (a + 9) + (w + 9) = a + w + 18 by lib_nat] at h
                                   exact A2.nn_of_nonpos_neg K O _ h
+                                have t10 : O.le K.zero (K.add (K.mul (K.add (Zs K x (a + w + 15)) (Zs K x (a + w + 17))) (Zs K x (a + 11))) (K.neg (K.mul (K.add (Zs K x (a + 10)) (Zs K x (a + 12))) (Zs K x (a + w + 16))))) := A1.Dn K O x hD (a + 10) (w + 5) (a + 10) (a + 11) (a + 12) (a + w + 15) (a + w + 16) (a + w + 17) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat) (by lib_nat)
                                 exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) t3) t4) t5) t6) t7) t8) t9) t10) (by lib_ring)
 
 include hx hT hD h1 h10 in
@@ -17370,14 +17558,20 @@ theorem sg13 (i w : Nat) : O.le K.zero (K.neg (Lagrange.minor K (pv1 K (fun i =>
       cases w with
       | zero =>
         show O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (6))) (K.neg (K.mul (K.add (Zs K x (3)) (Zs K x (5))) (Zs K x (4))))))
-        have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (6))) (K.neg (K.mul (Zs K x (4)) (Zs K x (5)))))) := by
+        have t0 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (2)) (Zs K x (5))) (K.neg (K.mul (Zs K x (3)) (Zs K x (4)))))) := by
+          have h := A2.mk K O x hT (2) (1) (0)
+          try rw [show (1) + (0) + 1 + (2) = 4 by lib_nat] at h
+          try rw [show (1) + (0) + 1 = 2 by lib_nat] at h
+          try rw [show (1) + (2) = 3 by lib_nat] at h
+          exact A2.nn_of_nonpos_neg K O _ h
+        have t1 : O.le K.zero (K.neg (K.add (K.mul (Zs K x (3)) (Zs K x (6))) (K.neg (K.mul (Zs K x (4)) (Zs K x (5)))))) := by
           have h := A2.mk K O x hT (2) (2) (0)
           try rw [show (2) + (0) + 1 + (2) = 5 by lib_nat] at h
           try rw [show (2) + (0) + 1 = 3 by lib_nat] at h
           try rw [show (2) + (2) = 4 by lib_nat] at h
           exact A2.nn_of_nonpos_neg K O _ h
-        have t1 : O.le K.zero (K.mul (Zs K x (3)) (Zs K x (4))) := O.mul_nonneg _ _ (hx (2)) (hx (3))
-        exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ t0 t1) (by lib_ring)
+        have t2 : O.le K.zero (K.mul (Zs K x (2)) (Zs K x (5))) := O.mul_nonneg _ _ (hx (1)) (hx (4))
+        exact A1.nn_of_eq K O _ _ (A1.nn_add K O _ _ (A1.nn_add K O _ _ t0 t1) t2) (by lib_ring)
       | succ w =>
         cases w with
         | zero =>

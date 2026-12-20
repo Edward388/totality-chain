@@ -10,6 +10,7 @@
   Written with ASCII forms only. CIC dependence: none.
 -/
 import found.Pnp1747
+import found.Pnp2082
 import found.Pnp1750
 
 namespace Found.Pnp1763
@@ -128,7 +129,8 @@ open Found.Pnp1466 (jAny)
 open Found.Pnp1474 (blkI)
 open Found.Pnp1279 (Cons)
 open Found.Pnp1385 (bitsW)
-open Found.Pnp1281 (coneL)
+
+open Found.Pnp2081 (cX)
 open Found.Pnp1731 (predL)
 
 theorem chk_honC (h K : Nat) (psK : Nat -> List Bool) (d : V2) (pj : List Bool) (kc : Nat) (Wps : Nat -> List Bool)
@@ -235,10 +237,10 @@ theorem chk_honC (h K : Nat) (psK : Nat -> List Bool) (d : V2) (pj : List Bool) 
     (Nr0 Eacc : Nat) (ya : Nat -> List Bool) (hrun : IRuns xs q Nr0 o0 x Eacc ya) (hEl : q.length <= Eacc)
     (hNl : q.length <= Nn_2) (hne : Not (Eacc = Nn_2))
      
-    (pr : Nat -> List Nat) (jt : Nat) (hpr : forall j i, i ∈ pr j -> i < j) (hjt : (jAny xs k (binV pj) (2 * h) nJ) jt = false)
+    (pr : Nat -> List Nat) (jt : Nat) (hpr : forall j i, i ∈ pr j -> i < j)
     (hJ0 : (jAny xs k (binV pj) (2 * h) nJ) 0 = true) (hRep : Found.Pnp1732.JRep xs k pj (2 * h) nJ (jAny xs k (binV pj) (2 * h) nJ)) (hp1 : forall w, w ∈ pr (w + 1))
-    (hWc : forall i, i < (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length -> Found.Pnp1726.nthN (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1 < pw 2 (2 * h))
-    (hcount : binV (fN xs k Q0 (2 * h) 0) = (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length)
+    (hWc : forall i, i < (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length -> Found.Pnp1726.nthN (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1 < pw 2 (2 * h))
+    (hcount : binV (fN xs k Q0 (2 * h) 0) = (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length)
     (mw0 : Nat) (xw0 : List (List Bool)) (p0 : List IIns) (b0 : Nat) (c0 : Cfg) (ps' psPd' : List Bool)
     (C0' C1' Ps' K0' P1' P2' Hh' psO' psG' Q0' Q1' Cl' : Nat -> List Bool)
     (zhok : Found.Pnp1256.ProgOK m xs Pg T) (zeps : ps' = ps) (zepd : psPd' = psPd)
@@ -246,18 +248,18 @@ theorem chk_honC (h K : Nat) (psK : Nat -> List Bool) (d : V2) (pj : List Bool) 
     (ze4 : forall r, K0' r = psK r) (ze5 : forall r, P1' r = P1 r) (ze6 : forall r, P2' r = P2 r)
     (ze7 : forall r, Hh' r = P1 r) (ze8 : forall r, psO' r = Wps (2 * r + 0)) (ze9 : forall r, psG' r = Ps r)
     (ze10 : forall r, Q0' r = psK r) (ze11 : forall r, Q1' r = P1 r) (ze12 : forall r, Cl' r = Wps (2 * r + 0))
-    (zhA : forall i, i < (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length ->
-      fN xs k ((Q0 + 1 * (2 * h)) + i * itemL (2 * h) T) (2 * h) 0 = bitsW (2 * h) (Found.Pnp1726.nthN (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1) /\
-      Found.Pnp1650.HonI xs k s (2 * h) T m b ps' psPd' C0' C1' Ps' K0' P1' P2' Hh' psO' psG' Q0' Q1' Cl' Pg ((Q0 + 1 * (2 * h)) + i * itemL (2 * h) T) (Found.Pnp671.tops (pw 2 s) (Found.Pnp1244.St mw0 xw0 p0 b0 c0 (Found.Pnp1726.nthN (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1))))
-    (zhe : forall i, i < (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length -> Found.Pnp744.EqvK T ((cfQ xs k h s K psK K Ps ps (fun u => skH s K (tbT xs k psK s (2 * h) (2 * h)) (u + 1)) d (jAny xs k (binV pj) (2 * h) nJ) kc Wps T (binV (fN xs k Q0 (2 * h) 0)) (fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * h) + i * itemL (2 * h) T) (2 * h) 0))) (2 * h) [])) c) ((Q0 + 1 * (2 * h)) + i * itemL (2 * h) T)) (Found.Pnp671.tops (pw 2 s) (Found.Pnp1244.St mw0 xw0 p0 b0 c0 (Found.Pnp1726.nthN (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1))))
-    (hCl : forall i, i < (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length -> forall dd, dd < 2 * kc -> Exists fun bb => Exists fun uu =>
-      rdL xs k (binV (rA (Wps dd) (bitsW (2 * h) (Found.Pnp1726.nthN (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1)))) (2 * h) [] = bb :: uu /\
-      (bb = true -> binV uu ∈ pr (Found.Pnp1726.nthN (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1))) :
+    (zhA : forall i, i < (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length ->
+      fN xs k ((Q0 + 1 * (2 * h)) + i * itemL (2 * h) T) (2 * h) 0 = bitsW (2 * h) (Found.Pnp1726.nthN (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1) /\
+      Found.Pnp1650.HonI xs k s (2 * h) T m b ps' psPd' C0' C1' Ps' K0' P1' P2' Hh' psO' psG' Q0' Q1' Cl' Pg ((Q0 + 1 * (2 * h)) + i * itemL (2 * h) T) (Found.Pnp671.tops (pw 2 s) (Found.Pnp1244.St mw0 xw0 p0 b0 c0 (Found.Pnp1726.nthN (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1))))
+    (zhe : forall i, i < (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length -> Found.Pnp744.EqvK T ((cfQ xs k h s K psK K Ps ps (fun u => skH s K (tbT xs k psK s (2 * h) (2 * h)) (u + 1)) d (jAny xs k (binV pj) (2 * h) nJ) kc Wps T (binV (fN xs k Q0 (2 * h) 0)) (fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * h) + i * itemL (2 * h) T) (2 * h) 0))) (2 * h) [])) c) ((Q0 + 1 * (2 * h)) + i * itemL (2 * h) T)) (Found.Pnp671.tops (pw 2 s) (Found.Pnp1244.St mw0 xw0 p0 b0 c0 (Found.Pnp1726.nthN (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1))))
+    (hCl : forall i, i < (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length -> forall dd, dd < 2 * kc -> Exists fun bb => Exists fun uu =>
+      rdL xs k (binV (rA (Wps dd) (bitsW (2 * h) (Found.Pnp1726.nthN (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1)))) (2 * h) [] = bb :: uu /\
+      (bb = true -> binV uu ∈ pr (Found.Pnp1726.nthN (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1))) :
     (forall w, Cons d (prP kc (Cof xs k (2 * h) (2 * h) Wps)) (F2 m xs Pg b (pw 2 s) c K (skH s K (tbT xs k psK s (2 * h) (2 * h)))) (jAny xs k (binV pj) (2 * h) nJ) (tv xs k (2 * h) K Ps (pcTab xs k (2 * h) ps) (fun u => skH s K (tbT xs k psK s (2 * h) (2 * h)) (u + 1))) w ->
       CovW (prP kc (Cof xs k (2 * h) (2 * h) Wps)) (jAny xs k (binV pj) (2 * h) nJ) w (j + 1) ->
   Qc (F2 m xs Pg b (pw 2 s) c K (skH s K (tbT xs k psK s (2 * h) (2 * h)))) (jAny xs k (binV pj) (2 * h) nJ) (tv xs k (2 * h) K Ps (pcTab xs k (2 * h) ps) (fun u => skH s K (tbT xs k psK s (2 * h) (2 * h)) (u + 1))) (skH s K (tbT xs k psK s (2 * h) (2 * h))) (accPc a) N (j + 1)
       (valW d (prP kc (Cof xs k (2 * h) (2 * h) Wps)) (F2 m xs Pg b (pw 2 s) c K (skH s K (tbT xs k psK s (2 * h) (2 * h)))) (jAny xs k (binV pj) (2 * h) nJ) (tv xs k (2 * h) K Ps (pcTab xs k (2 * h) ps) (fun u => skH s K (tbT xs k psK s (2 * h) (2 * h)) (u + 1))) w (j + 1)) (look (vw d (jAny xs k (binV pj) (2 * h) nJ) (tv xs k (2 * h) K Ps (pcTab xs k (2 * h) ps) (fun u => skH s K (tbT xs k psK s (2 * h) (2 * h)) (u + 1))) w) ((prP kc (Cof xs k (2 * h) (2 * h) Wps)) (j + 1)))) :=
-  Found.Pnp1747.chk_hon h K psK d pj kc Wps c j xs q o0 WS SS b1 b2 b3 b4 b5 hp0 h_c Kc Ex F_c Pv d1 d2 dc d3 d4 ed j0 j1 jc jo j3 j4 j5 j6 R2 Jv Jn o k R M u a1 a2 a3 a4 e0 ob T Nn S t wB E e1 D2 b vr Z ee Kt pa1 pa2 Yc ps L0 pd0 po1 qa1 qa2 qY1 qY2 qY3 lo psPd Ps P1 P2 Pg hp hpush hh Bc he hl ho hj_c hok_c hR hS ht hu hMT hKT hSt hSu htu hSM htM huM hKS hKt hKu hKM hSR htR huR hMR hKR hWS hSS hFT hPT hFR hPR hPF hFS hFt hFu hFM hFK hPS hPt hPu hPM hPK hR2 hS2 ht2 hu2 hM2 hK2 hF2 hP2 hvT hnT hvR hnR hv2_c hn2 hvn hvu hnu hvS hnS hvt hnt hvM hnM hvK hnK hvF hnF hvP hnP qv qvR qSv qtv quv qvM qK quK qvK qMK qvKc qKcK qvF qvP qvJv qvJn qvR2 qFK qPK qJvK qJnK qL quL qKcL qFL qPL qJvL qJnL qLK hRB huB hMB hBo m s Q0 nJ hs x hz x16 hji xW xS xK xM hE_c hT hxS hxt hxu xF hxv x0_c xL hBx Rc R4 R5 R6 WS2 RS WC QB PJs nJs Qs Cnt Ex2 Nn2 ca1 ca2 cnx B cb cD cL cA cp cl h4 h5 h6 cWS cRS cWC cQB cPJ cnJ cQ cC dQC dQW dQR dQV dQP dQn dCW dCR dCV dCP dCn hBR hB2 hBT hBu hBK hBF hBP hBv hBn bWS bRS bWC bQB bPJ bnJ bQ bC bRc rI qb zc z4 z5 z6 xW2 xR xV xB hqb xPJ xnJ xQ xC a1_2 a2_2 a3_2 a4_2 e0_2 ob_2 Nn_2 wB_2 E_2 e1_2 D2_2 Z_2 ee_2 pa1_2 pa2_2 Yc_2 pd0_2 po1_2 qa1_2 qa2_2 qY1_2 qY2_2 qY3_2 lo_2 he_2 hok_2 hR_2 hS_2 ht_2 hu_2 hMT_2 hSt_2 hSu_2 htu_2 hSM_2 htM_2 huM_2 hSR_2 htR_2 huR_2 hMR_2 hv_2 hvR_2 hSv_2 htv_2 huv_2 hvM_2 hK_2 huK_2 hvK_2 hMK_2 hL0_2 huL_2 hLK_2 hreg_2 hpc_2 hRB_2 huB_2 hMB_2 DS_2 heS_2 qpR qpM qpE qpT qpS qpt qpu qpv qpK qpL qpB hTc hTn hTK hkT hW hall hza hl1 hl2 hv1 hv2 hc hP hWr hj hcov a N aa1 aa2 Yacc heA Nr0 Eacc ya hrun hEl hNl hne pr jt hpr hjt hJ0 hRep hp1 hWc hcount (Found.Pnp1750.hon_items xs k s (2 * h) T m b ps' psPd' ps psPd C0' C1' Ps' K0' P1' P2' Hh' psO' psG' Q0' Q1' Cl' _ _ Ps psK P1 P2 P1 _ Ps psK P1 _ Pg (cfQ xs k h s K psK K Ps ps (fun u => skH s K (tbT xs k psK s (2 * h) (2 * h)) (u + 1)) d (jAny xs k (binV pj) (2 * h) nJ) kc Wps T (binV (fN xs k Q0 (2 * h) 0)) (fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * h) + i * itemL (2 * h) T) (2 * h) 0))) (2 * h) [])) c) (fun i => (Found.Pnp671.tops (pw 2 s) (Found.Pnp1244.St mw0 xw0 p0 b0 c0 (Found.Pnp1726.nthN (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1)))) (Q0 + 1 * (2 * h)) (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length (predL (coneL pr (jAny xs k (binV pj) (2 * h) nJ) jt)) zhok zeps zepd ze1 ze2 ze3 ze4 ze5 ze6 ze7 ze8 ze9 ze10 ze11 ze12 zhA zhe) hCl
+  Found.Pnp1747.chk_hon h K psK d pj kc Wps c j xs q o0 WS SS b1 b2 b3 b4 b5 hp0 h_c Kc Ex F_c Pv d1 d2 dc d3 d4 ed j0 j1 jc jo j3 j4 j5 j6 R2 Jv Jn o k R M u a1 a2 a3 a4 e0 ob T Nn S t wB E e1 D2 b vr Z ee Kt pa1 pa2 Yc ps L0 pd0 po1 qa1 qa2 qY1 qY2 qY3 lo psPd Ps P1 P2 Pg hp hpush hh Bc he hl ho hj_c hok_c hR hS ht hu hMT hKT hSt hSu htu hSM htM huM hKS hKt hKu hKM hSR htR huR hMR hKR hWS hSS hFT hPT hFR hPR hPF hFS hFt hFu hFM hFK hPS hPt hPu hPM hPK hR2 hS2 ht2 hu2 hM2 hK2 hF2 hP2 hvT hnT hvR hnR hv2_c hn2 hvn hvu hnu hvS hnS hvt hnt hvM hnM hvK hnK hvF hnF hvP hnP qv qvR qSv qtv quv qvM qK quK qvK qMK qvKc qKcK qvF qvP qvJv qvJn qvR2 qFK qPK qJvK qJnK qL quL qKcL qFL qPL qJvL qJnL qLK hRB huB hMB hBo m s Q0 nJ hs x hz x16 hji xW xS xK xM hE_c hT hxS hxt hxu xF hxv x0_c xL hBx Rc R4 R5 R6 WS2 RS WC QB PJs nJs Qs Cnt Ex2 Nn2 ca1 ca2 cnx B cb cD cL cA cp cl h4 h5 h6 cWS cRS cWC cQB cPJ cnJ cQ cC dQC dQW dQR dQV dQP dQn dCW dCR dCV dCP dCn hBR hB2 hBT hBu hBK hBF hBP hBv hBn bWS bRS bWC bQB bPJ bnJ bQ bC bRc rI qb zc z4 z5 z6 xW2 xR xV xB hqb xPJ xnJ xQ xC a1_2 a2_2 a3_2 a4_2 e0_2 ob_2 Nn_2 wB_2 E_2 e1_2 D2_2 Z_2 ee_2 pa1_2 pa2_2 Yc_2 pd0_2 po1_2 qa1_2 qa2_2 qY1_2 qY2_2 qY3_2 lo_2 he_2 hok_2 hR_2 hS_2 ht_2 hu_2 hMT_2 hSt_2 hSu_2 htu_2 hSM_2 htM_2 huM_2 hSR_2 htR_2 huR_2 hMR_2 hv_2 hvR_2 hSv_2 htv_2 huv_2 hvM_2 hK_2 huK_2 hvK_2 hMK_2 hL0_2 huL_2 hLK_2 hreg_2 hpc_2 hRB_2 huB_2 hMB_2 DS_2 heS_2 qpR qpM qpE qpT qpS qpt qpu qpv qpK qpL qpB hTc hTn hTK hkT hW hall hza hl1 hl2 hv1 hv2 hc hP hWr hj hcov a N aa1 aa2 Yacc heA Nr0 Eacc ya hrun hEl hNl hne pr jt hpr hJ0 hRep hp1 hWc hcount (Found.Pnp1750.hon_items xs k s (2 * h) T m b ps' psPd' ps psPd C0' C1' Ps' K0' P1' P2' Hh' psO' psG' Q0' Q1' Cl' _ _ Ps psK P1 P2 P1 _ Ps psK P1 _ Pg (cfQ xs k h s K psK K Ps ps (fun u => skH s K (tbT xs k psK s (2 * h) (2 * h)) (u + 1)) d (jAny xs k (binV pj) (2 * h) nJ) kc Wps T (binV (fN xs k Q0 (2 * h) 0)) (fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * h) + i * itemL (2 * h) T) (2 * h) 0))) (2 * h) [])) c) (fun i => (Found.Pnp671.tops (pw 2 s) (Found.Pnp1244.St mw0 xw0 p0 b0 c0 (Found.Pnp1726.nthN (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)) i + 1)))) (Q0 + 1 * (2 * h)) (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)).length (predL (cX pr (jAny xs k (binV pj) (2 * h) nJ) jt)) zhok zeps zepd ze1 ze2 ze3 ze4 ze5 ze6 ze7 ze8 ze9 ze10 ze11 ze12 zhA zhe) hCl
 
 end Found.Pnp1763
 

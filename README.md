@@ -35,13 +35,13 @@ Each folder is a Lake project of its own (its own `lakefile.toml`, `lean-toolcha
 
 | Folder | What it covers | Lean files | Source commit |
 |---|---|---|---|
-| `totality/` | Langlands reciprocity (Gauss sums, quadratic, cubic and quartic reciprocity, Hecke characters), standard conjectures, motives | 3338 | `8f956d6b` |
-| `totality2/` | Navier–Stokes, Birch and Swinnerton-Dyer, Hodge | 9189 | `66a09099` |
-| `totality3/` | Yang–Mills | 5638 | `615e0b4b` |
-| `totality4/` | the shared library (natural numbers, integers, rings) used by the other folders | 4106 | `81c579a2` |
-| `totality5/` | foundations of mathematics, P vs NP and one-way functions; earlier files kept here: motives (`Mot1`–`Mot111`), Langlands (`work/lang/`), Yang–Mills (`work/ym/`) | 3525 | `a5690d49` |
+| `totality/` | Langlands reciprocity (Gauss sums, quadratic, cubic and quartic reciprocity, Hecke characters), standard conjectures, motives | 3372 | `1f68aa22` |
+| `totality2/` | Navier–Stokes, Birch and Swinnerton-Dyer, Hodge | 9293 | `5d2d1187` |
+| `totality3/` | Yang–Mills | 5736 | `92d4f200` |
+| `totality4/` | the shared library (natural numbers, integers, rings) used by the other folders | 4237 | `9454a95c` |
+| `totality5/` | foundations of mathematics, P vs NP and one-way functions; earlier files kept here: motives (`Mot1`–`Mot111`), Langlands (`work/lang/`), Yang–Mills (`work/ym/`) | 3724 | `a8aa587b` |
 
-This version, tag `v2026.12.18`, is the same as the Lean appendix of the paper ([Section 94](https://yoonsulee.org/ref/sec-lean-all.html)): its source commits are the ones in the table. `scripts/check_axioms.sh <folder> <file> ...` compiles files and fails if a `#print axioms` line reports an axiom; the CI workflow runs it on the files changed by each push.
+This version, tag `v2026.12.19`, is the same as the Lean appendix of the paper ([Section 94](https://yoonsulee.org/ref/sec-lean-all.html)): its source commits are the ones in the table. `scripts/check_axioms.sh <folder> <file> ...` compiles files and fails if a `#print axioms` line reports an axiom; the CI workflow runs it on the files changed by each push.
 
 ## Not yet included
 

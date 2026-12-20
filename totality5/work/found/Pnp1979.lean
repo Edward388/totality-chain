@@ -1,0 +1,327 @@
+/-
+  T330 piece 1979. found/Pnp1979 -- the goal check results from an accepted run (route (a)-2, concrete
+  checker H10-m, PNP_MAP note 91 progress 660): goal_stepW (Pnp1978) closed the joined check with the
+  honest cone reasons (c1_hon_cone), whose cone items need the table fact of the goal node, so its
+  hypotheses still held the goal check facts. On an accepted run the two failure exits of check (C1)
+  are ruled out directly: the run reaches its exit E, which is neither of them, and runs are
+  deterministic (cell_closeE, cell_close of Pnp1745 with E <> Nn and E <> Nn2 in place of the two
+  reasons). goal_stepE is goal_stepW closed this way: its hypotheses no longer contain the goal check
+  facts (hacc, hend, hd, hdl, hst, hle, hokS, hE, hlo, hsrc, hfix, hpd, hG), which it concludes.
+
+  cell_closeE, goal_stepE.
+  Written with ASCII forms only. CIC dependence: none.
+-/
+import found.Pnp1960
+import found.Pnp2082
+import found.Pnp1976
+import found.Pnp1746
+
+namespace Found.Pnp1979
+
+set_option autoImplicit false
+
+
+
+open Found.Pnp20 (Cfg upd upd_same upd_other)
+open Found.Pnp774 (IIns inthI binV)
+open Found.Pnp799 (IRuns iruns_seq)
+open Found.Pnp779 (onesL)
+open Found.Pnp1237 (irunW)
+open Found.Pnp1289 (hcd')
+open Found.Pnp1304 (Ab Be)
+open Found.Pnp1305 (SOk nb_lt nb_gt)
+open Found.Pnp1341 (below2)
+open Found.Pnp1361 (okOC)
+open Found.Pnp1362 (oC)
+open Found.Pnp1363 (hi3)
+open Found.Pnp1430 (fN)
+open Found.Pnp1431 (allA)
+open Found.Pnp1434 (OSt)
+open Found.Pnp1437 (itemP ItemAt)
+open Found.Pnp1438 (itemL LoopAt GoodItem ost_tr wr_tr)
+open Found.Pnp1440 (PreAt)
+open Found.Pnp1451 (pre_runQ)
+open Found.Pnp1443 (OrdAt)
+open Found.Pnp1446 (jE)
+open Found.Pnp1447 (JStepAt)
+open Found.Pnp1449 (JI)
+open Found.Pnp1450 (ji_tr loopJ_run)
+open Found.Pnp1453 (valsJ_run)
+open Found.Pnp1454 (ent)
+open Found.Pnp1462 (ItemOK CovLoopAt)
+open Found.Pnp1463 (CovPreAt cov_pass)
+open Found.Pnp1289 (rdL)
+open Found.Pnp1294 (rA)
+open Found.Pnp1304 (mnL)
+open Found.Pnp1523 (ItemAtP3)
+open Found.Pnp1525 (valsJ_runP3)
+open Found.Pnp20 (Cfg)
+open Found.Pnp1289 (hcd' rdL)
+open Found.Pnp1304 (Ab Be mnL)
+open Found.Pnp1508 (SimPAt)
+open Found.Pnp1498 (okOS)
+open Found.Pnp1530 (OutAllCS)
+open Found.Pnp1430 (decN fN)
+open Found.Pnp1431 (RecsAt allA)
+open Found.Pnp1432 (WReady)
+open Found.Pnp1434 (OSt ItemHdAt item_hd)
+open Found.Pnp1531 (blkO_runS)
+open Found.Pnp1436 (PcLdAt pc_ld)
+open Found.Pnp1437 (itemP)
+open Found.Pnp1517 (PredChkAt predchk_run)
+open Found.Pnp1522 (LeAt le_run)
+open Found.Pnp1507 (ln ln' kb)
+open Found.Pnp1532 (ItemAtS)
+open Found.Pnp1620 (Rdy)
+open Found.Pnp774 (IIns binV)
+open Found.Pnp690 (look)
+open Found.Pnp731 (nthC)
+open Found.Pnp752 (V2 mapFst)
+open Found.Pnp1179 (pw)
+open Found.Pnp1279 (lk vw CovW)
+open Found.Pnp1286 (LCk)
+open Found.Pnp1287 (prP tp)
+open Found.Pnp1338 (decC)
+open Found.Pnp1339 (fldA)
+open Found.Pnp1354 (allF)
+open Found.Pnp1357 (fixC)
+open Found.Pnp1359 (lstC)
+open Found.Pnp1387 (skH)
+open Found.Pnp1415 (tbT)
+open Found.Pnp1433 (cfgD)
+open Found.Pnp1466 (wOf)
+open Found.Pnp1471 (Cof)
+open Found.Pnp1472 (vR)
+open Found.Pnp1479 (tv)
+open Found.Pnp743 (rdC)
+open Found.Pnp740 (nthP)
+open Found.Pnp707 (segI)
+open Found.Pnp746 (winCfg)
+open Found.Pnp1261 (F2)
+open Found.Pnp1475 (PadV)
+open Found.Pnp1502 (pcTab)
+open Found.Pnp1516 (ClosedP)
+open Found.Pnp1528 (cI)
+open Found.Pnp1492 (hw_wOf pad_all)
+open Found.Pnp1415 (cPos)
+open Found.Pnp1535 (eqV)
+open Found.Pnp752 (V2)
+open Found.Pnp1279 (lk CovW)
+open Found.Pnp1287 (prP prC tp)
+open Found.Pnp1433 (cfgD eqv_D blk_sound)
+open Found.Pnp1498 (okOS out_F2S out_padS)
+open Found.Pnp743 (rdC gLL)
+open Found.Pnp1350 (ownO)
+open Found.Pnp1385 (bitsW)
+open Found.Pnp1469 (bitsW_binV)
+open Found.Pnp750 (skN)
+open Found.Pnp1279 (vw)
+open Found.Pnp1259 (outL)
+open Found.Pnp1475 (PadO)
+open Found.Pnp1479 (tvF)
+open Found.Pnp1495 (gLL_eq)
+open Found.Pnp1543 (SkEq)
+open Found.Pnp1353 (eqB)
+open Found.Pnp1283 (valW)
+open Found.Pnp1285 (Qc)
+open Found.Pnp741 (prH)
+open Found.Pnp1549 (accPc)
+open Found.Pnp1588 (coB)
+open Found.Pnp1595 (coO)
+open Found.Pnp1607 (cfQ)
+open Found.Pnp1438 (itemL)
+open Found.Pnp1462 (ItemOK)
+open Found.Pnp1466 (jAny)
+open Found.Pnp1474 (blkI)
+open Found.Pnp1279 (Cons)
+open Found.Pnp1385 (bitsW)
+
+open Found.Pnp2081 (cX)
+open Found.Pnp1731 (predL)
+open Found.Pnp1653 (nthL AllW putFs)
+open Found.Pnp1654 (putAll AllOut)
+open Found.Pnp1850 (catF)
+open Found.Pnp774 (strAt)
+open Found.Pnp1849 (itemF)
+open Found.Pnp1650 (HonI)
+open Found.Pnp1861 (roZ)
+open Found.Pnp1249 (beta)
+open Found.Pnp1466 (wOf)
+
+open Found.Pnp1921 (CodeAt)
+
+
+open Found.Pnp799 (irun_eqv irun_add')
+
+
+theorem cell_closeE (xs : List (List Bool)) (q : List IIns) (o0 E Nr0 Nn Nn2 Nn_2 Qf n : Nat) (x ya : Nat -> List Bool)
+    (Goal V : Prop) (CW : List Bool -> Nat -> Prop)
+    (D : Goal \/ (Exists fun Nr => Exists fun y => IRuns xs q Nr o0 x Nn_2 y) \/
+      (Exists fun Nr => Exists fun y => (IRuns xs q Nr o0 x Nn y /\ V) \/
+        (IRuns xs q Nr o0 x Nn2 y /\ Exists fun qs => binV qs = Qf /\ Exists fun i => i < n /\ CW qs i)))
+    (hrun : IRuns xs q Nr0 o0 x E ya) (hE : q.length <= E) (hN : q.length <= Nn_2) (hne : Not (E = Nn_2))
+    (hN1 : q.length <= Nn) (hN2 : q.length <= Nn2) (hne1 : Not (E = Nn)) (hne2 : Not (E = Nn2)) : Goal := by
+  cases D with
+  | inl g => exact g
+  | inr D =>
+    cases D with
+    | inl r =>
+      obtain ⟨Nr, y, hy⟩ := r
+      exact absurd (Found.Pnp1631.iruns_det xs q Nr0 Nr o0 E Nn_2 x ya y hrun hy hE hN).1 hne
+    | inr r =>
+      obtain ⟨Nr, y, hy⟩ := r
+      cases hy with
+      | inl a => exact absurd (Found.Pnp1631.iruns_det xs q Nr0 Nr o0 E Nn x ya y hrun a.1 hE hN1).1 hne1
+      | inr a => exact absurd (Found.Pnp1631.iruns_det xs q Nr0 Nr o0 E Nn2 x ya y hrun a.1 hE hN2).1 hne2
+
+theorem goal_stepE (h K : Nat)
+    (psK : Nat -> List Bool)
+    (d : V2)
+    (pj : List Bool)
+    (Wps : Nat -> List Bool)
+    (c : Cfg)
+    (j : Nat)
+    (xs : List (List Bool))
+    (q : List IIns)
+    (o0 WS SS : Nat)
+    (Kc F_c Pv R2 Jv Jn : Nat)
+    (k R M u : Nat)
+    (T Nn S t D2 b : Nat)
+    (vr Kt : Nat)
+    (ps : List Bool)
+    (L0 : Nat)
+    (psPd : List Bool)
+    (Ps P1 P2 : Nat -> List Bool)
+    (Pg : List IIns)
+    (Bc : Nat)
+    (hok_c : forall n ins, inthI Pg n = some ins -> SOk T ins)
+    (hBo : forall i, Bc <= i -> i < Bc + 26 -> Nat.beq i Kc = false /\ Nat.beq i F_c = false /\ Nat.beq i Pv = false /\ (i < R2 \/ R2 + 92 <= i) /\ Nat.beq i Jv = false /\ Nat.beq i Jn = false)
+    (m s Q0 nJ : Nat)
+    (hs : forall i, i + 1 < nJ -> binV (jE xs k (binV pj) (2 * (h + 1)) i) < binV (jE xs k (binV pj) (2 * (h + 1)) (i + 1)))
+    (x : Nat -> List Bool)
+    (hz : forall c, c < 92 -> Nat.beq c 16 = false -> x (R + c) = [])
+    (x16 : binV (x (R + 16)) = Q0)
+    (hji : JI xs k R2 (2 * (h + 1)) Jv Jn x (binV pj) nJ 0)
+    (xW : x WS = onesL (2 * (h + 1)))
+    (xS : x SS = onesL s)
+    (xK : x Kc = [])
+    (xM : x M = onesL m)
+    (hE_c : forall i, i < T -> x i = [] /\ x (Ab T i) = [] /\ x (Be T i) = [])
+    (hT : x T = [])
+    (hxS : x S = onesL b)
+    (hxt : x t = [])
+    (hxu : x u = [])
+    (xF : x F_c = [])
+    (hxv : x vr = [])
+    (x0_c : forall c, 1 <= c -> c <= 11 -> x (Kt + c) = [])
+    (xL : forall c, 1 <= c -> c <= 10 -> x (L0 + c) = [])
+    (hBx : forall i, Bc <= i -> i < Bc + 26 -> x i = [])
+    (Rc R4 R5 R6 WS2 RS WC QB PJs nJs Qs Cnt Nn2 B : Nat)
+    (rI : Nat)
+    (qb : List Bool)
+    (zc : forall c, c < 92 -> x (Rc + c) = [])
+    (z4 : forall c, c < 92 -> x (R4 + c) = [])
+    (z5 : forall c, c < 92 -> x (R5 + c) = [])
+    (z6 : forall c, c < 92 -> x (R6 + c) = [])
+    (xW2 : x WS2 = onesL (2 * (h + 1)))
+    (xR : x RS = onesL rI)
+    (xV : x WC = onesL (2 * (h + 1)))
+    (xB : x QB = qb)
+    (hqb : binV qb = Q0)
+    (xPJ : x PJs = pj)
+    (xnJ : x nJs = onesL nJ)
+    (xQ : x Qs = [])
+    (xC : x Cnt = [])
+    (Nn_2 : Nat)
+    (hok_2 : forall n ins, inthI Pg n = some ins -> SOk T ins)
+    (hreg_2 : forall r, r < T -> (cI (Found.Pnp746.winCfg c (pw 2 s) (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) (Found.Pnp1486.iVals xs k (h + 1) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1)) d (jAny xs k (binV pj) (2 * (h + 1)) nJ) (wOf (fun i => (fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1) (fun i => (tv xs k (2 * (h + 1)) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1))) ((fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1)) (binV (fN xs k Q0 (2 * (h + 1)) 0))) K Wps j) (binV (fN xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) T (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps).regs r = decN xs k (itemP (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) + 8 * (2 * (h + 1)) * r) (2 * (h + 1)) ((fun r => Wps (2 * r + 0)) r) ((fun r => Wps (2 * r + 1)) r) (Ps r) (fN xs k (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))
+    (hpc_2 : (cI (Found.Pnp746.winCfg c (pw 2 s) (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) (Found.Pnp1486.iVals xs k (h + 1) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1)) d (jAny xs k (binV pj) (2 * (h + 1)) nJ) (wOf (fun i => (fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1) (fun i => (tv xs k (2 * (h + 1)) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1))) ((fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1)) (binV (fN xs k Q0 (2 * (h + 1)) 0))) K Wps j) (binV (fN xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) T (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps).pc = binV (fN xs k ((Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) + 1 * (2 * (h + 1))) (2 * (h + 1)) 0))
+    (DS : Nat)
+    (qpR : forall c, c < 92 -> ((R + c < Rc /\ Nat.beq (R + c) Cnt = false /\ Nat.beq (R + c) Qs = false) \/ R6 + 92 <= R + c))
+    (qpE : forall i, i < T -> ((i < Rc /\ Nat.beq (i) Cnt = false /\ Nat.beq (i) Qs = false) \/ R6 + 92 <= i) /\ ((Ab T i < Rc /\ Nat.beq (Ab T i) Cnt = false /\ Nat.beq (Ab T i) Qs = false) \/ R6 + 92 <= Ab T i) /\ ((Be T i < Rc /\ Nat.beq (Be T i) Cnt = false /\ Nat.beq (Be T i) Qs = false) \/ R6 + 92 <= Be T i))
+    (qpK : forall c, 1 <= c -> c <= 11 -> ((Kt + c < Rc /\ Nat.beq (Kt + c) Cnt = false /\ Nat.beq (Kt + c) Qs = false) \/ R6 + 92 <= Kt + c))
+    (qpL : forall c, 1 <= c -> c <= 10 -> ((L0 + c < Rc /\ Nat.beq (L0 + c) Cnt = false /\ Nat.beq (L0 + c) Qs = false) \/ R6 + 92 <= L0 + c))
+    (qpB : forall i, Bc <= i -> i < Bc + 26 -> ((i < Rc /\ Nat.beq (i) Cnt = false /\ Nat.beq (i) Qs = false) \/ R6 + 92 <= i))
+    (hl1 : forall r, (P1 r).length = (psK r).length)
+    (hl2 : forall r, (P2 r).length = (psK r).length)
+    (a : Nat)
+    (Yacc : Nat)
+    (Nr0 Eacc : Nat)
+    (ya : Nat -> List Bool)
+    (hrun : IRuns xs q Nr0 o0 x Eacc ya)
+    (hEl : q.length <= Eacc)
+    (hNl : q.length <= Nn_2)
+    (hne : Not (Eacc = Nn_2))
+    (D P : Nat)
+    (X1 X2 Y0 Y2 Z0 Z2 : Nat -> List Bool)
+    (lqQ : Found.Pnp1921.CodeAt q o0 (Found.Pnp1956.QL o0 k R WS SS Kc F_c M u T Nn S t vr Kt L0 Bc D D2 Pv R2 Jv Jn Rc R4 R5 R6 WS2 RS WC QB Qs Cnt PJs nJs Nn2 P K Nn_2 DS a Yacc Wps Ps psK P1 P2 X1 X2 Y0 Y2 Z0 Z2 Pg ps psPd))
+    (e_S : S = 3 * T + 1 + 0)
+    (e_t : t = 3 * T + 1 + 1)
+    (e_u : u = 3 * T + 1 + 2)
+    (e_M : M = 3 * T + 1 + 3)
+    (e_Kc : Kc = 3 * T + 1 + 4)
+    (e_F_c : F_c = 3 * T + 1 + 5)
+    (e_Pv : Pv = 3 * T + 1 + 6)
+    (e_Jv : Jv = 3 * T + 1 + 7)
+    (e_Jn : Jn = 3 * T + 1 + 8)
+    (e_vr : vr = 3 * T + 1 + 9)
+    (e_WS : WS = 3 * T + 1 + 10)
+    (e_SS : SS = 3 * T + 1 + 11)
+    (e_R : R = 3 * T + 1 + 114)
+    (e_R2 : R2 = 3 * T + 1 + 206)
+    (e_L0 : L0 = 3 * T + 1 + 298)
+    (e_Kt : Kt = 3 * T + 1 + 309)
+    (e_Bc : Bc = 3 * T + 1 + 310)
+    (e_B : B = 3 * T + 1 + 336)
+    (e_WS2 : WS2 = 3 * T + 1 + 336)
+    (e_RS : RS = 3 * T + 1 + 337)
+    (e_WC : WC = 3 * T + 1 + 338)
+    (e_QB : QB = 3 * T + 1 + 339)
+    (e_PJs : PJs = 3 * T + 1 + 340)
+    (e_nJs : nJs = 3 * T + 1 + 341)
+    (e_Qs : Qs = 3 * T + 1 + 342)
+    (e_Cnt : Cnt = 3 * T + 1 + 343)
+    (e_Rc : Rc = 3 * T + 1 + 344)
+    (e_R4 : R4 = 3 * T + 1 + 436)
+    (e_R5 : R5 = 3 * T + 1 + 528)
+    (e_R6 : R6 = 3 * T + 1 + 620)
+    (hNn : q.length <= Nn)
+    (L : Nat)
+    (hwK : forall r, (psK r).length = L)
+    (hwPs : forall r, (Ps r).length = L)
+    (hwW : forall d, (Wps d).length = L)
+    (hwX1 : forall r, (X1 r).length = L)
+    (hwX2 : forall r, (X2 r).length = L)
+    (hwY0 : forall r, (Y0 r).length = L)
+    (hwY2 : forall r, (Y2 r).length = L)
+    (hwZ0 : forall r, (Z0 r).length = L)
+    (hwZ2 : forall r, (Z2 r).length = L)
+    (eD : D = 13 * L + 1938)
+    (eD2 : D2 = 13 * L + 1103)
+    (eP : P = L)
+    (eDS : DS = 7 * L + 631)
+    (hNN : q.length <= Nn)
+    (hNN2 : q.length <= Nn2)
+    (hneN1 : Not (Eacc = Nn))
+    (hneN2 : Not (Eacc = Nn2)) :
+    (allA xs k s (2 * (h + 1)) (fN xs k (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0) (itemP (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1))) (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps psK P1 P2 P1 T = true /\
+      mnL (irunW m xs Pg b (cI (Found.Pnp746.winCfg c (pw 2 s) (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) (Found.Pnp1486.iVals xs k (h + 1) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1)) d (jAny xs k (binV pj) (2 * (h + 1)) nJ) (wOf (fun i => (fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1) (fun i => (tv xs k (2 * (h + 1)) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1))) ((fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1)) (binV (fN xs k Q0 (2 * (h + 1)) 0))) K Wps j) (binV (fN xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) T (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps)).pc Pg.length = binV (rdL xs k (binV (rA ps (fN xs k (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) []) /\
+      binV (fN xs k (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0) = binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) []) + 1 /\
+      (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) []).length = (2 * (h + 1)) /\
+      (cI (Found.Pnp746.winCfg c (pw 2 s) (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) (Found.Pnp1486.iVals xs k (h + 1) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1)) d (jAny xs k (binV pj) (2 * (h + 1)) nJ) (wOf (fun i => (fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1) (fun i => (tv xs k (2 * (h + 1)) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1))) ((fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1)) (binV (fN xs k Q0 (2 * (h + 1)) 0))) K Wps j) (binV (fN xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) T (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps).pc = binV (rdL xs k (binV (rA ps (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) []))) (2 * (h + 1)) []) /\
+      (cI (Found.Pnp746.winCfg c (pw 2 s) (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) (Found.Pnp1486.iVals xs k (h + 1) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1)) d (jAny xs k (binV pj) (2 * (h + 1)) nJ) (wOf (fun i => (fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1) (fun i => (tv xs k (2 * (h + 1)) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1))) ((fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1)) (binV (fN xs k Q0 (2 * (h + 1)) 0))) K Wps j) (binV (fN xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) T (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps).pc <= Pg.length /\
+      (forall r, r < T -> okOS xs k (oC (itemP (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) + 8 * (2 * (h + 1)) * T) (2 * (h + 1)) r) (2 * (h + 1)) (2 * (h + 1)) ((fun r => Wps (2 * r + 0)) r) (Ps r) (fN xs k (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0)
+            ((irunW m xs Pg b (cI (Found.Pnp746.winCfg c (pw 2 s) (skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1)))) (Found.Pnp1486.iVals xs k (h + 1) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1)) d (jAny xs k (binV pj) (2 * (h + 1)) nJ) (wOf (fun i => (fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1) (fun i => (tv xs k (2 * (h + 1)) K Ps (pcTab xs k (2 * (h + 1)) ps) (fun u => skH s K (tbT xs k psK s (2 * (h + 1)) (2 * (h + 1))) (u + 1))) ((fun i => binV (rdL xs k (binV (rA psPd (fN xs k (Q0 + 1 * (2 * (h + 1)) + i * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) (2 * (h + 1)) [])) i + 1)) (binV (fN xs k Q0 (2 * (h + 1)) 0))) K Wps j) (binV (fN xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0))) xs k (Q0 + 1 * (2 * (h + 1)) + (binV (fN xs k Q0 (2 * (h + 1)) 0)) * itemL (2 * (h + 1)) T) (2 * (h + 1)) T (fun r => Wps (2 * r + 0)) (fun r => Wps (2 * r + 1)) Ps)).regs r) = true) /\
+      (forall r, r < T -> Found.Pnp1596.coRd xs k s (2 * (h + 1)) (2 * (h + 1)) (itemP (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) + 8 * (2 * (h + 1)) * T) psK P1 (fun r => Wps (2 * r + 0)) (fN xs k (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0) r = true) /\
+      (forall r, r < K -> Found.Pnp1543.SkEq xs k s (2 * (h + 1)) (psK r) (P1 r) (P2 r) (Ps r) (fN xs k (Q0 + 1 * (2 * (h + 1)) + binV (fN xs k Q0 (2 * (h + 1)) 0) * itemL (2 * (h + 1)) T) (2 * (h + 1)) 0)))  := by
+  obtain ⟨hp0, h_c, ed, o, b1, b2, b3, b4, b5, a1, a2, a3, a4, e0, ob, wB, E, e1, Z, ee, pa1, pa2, Yc, pd0, po1, qa1, qa2, qY1, qY2, qY3, lo, d1, d2, dc, d3, d4, j0, j1, jc, jo, j3, j4, j5, j6, Ex, cb, Ex2, ca1, ca2, cnx, cD, cL, cA, a1_2, a2_2, a3_2, a4_2, e0_2, ob_2, wB_2, E_2, e1_2, Z_2, ee_2, pa1_2, pa2_2, Yc_2, pd0_2, po1_2, qa1_2, qa2_2, qY1_2, qY2_2, qY3_2, lo_2, aa1, aa2,
+    hp, hpush, hh, hl, he, ho, hj_c, cp, cl, he_2, heS_2, heA⟩ := Found.Pnp1956.q_layout q o0 k R WS SS Kc F_c M u T Nn S t vr Kt L0 Bc D D2 Pv R2 Jv Jn Rc R4 R5 R6 WS2 RS WC QB Qs Cnt PJs nJs Nn2 P K Nn_2 DS a Yacc Wps Ps psK P1 P2 X1 X2 Y0 Y2 Z0 Z2 Pg ps psPd
+      (fun i => by rw [hl1 i, hl2 i, hwK i, hwPs i, hwW (2 * i + 0), hwW (2 * i + 1), eD]; nat_lin) (Found.Pnp1959.n1 q o0 k R WS SS Kc F_c M u T Nn S t vr Kt L0 Bc D D2 Pv R2 Jv Jn Rc R4 R5 R6 WS2 RS WC QB Qs Cnt PJs nJs Nn2 P K Nn_2 DS a Yacc Wps Ps psK P1 P2 X1 X2 Y0 Y2 Z0 Z2 Pg ps psPd (fun i => by rw [hl1 i, hl2 i, hwK i, hwPs i, hwW (2 * i + 0), hwW (2 * i + 1), eD]; nat_lin) (fun r => by unfold Found.Pnp1953.cLen; rw [hl1 r, hwK r, hwPs r, hwW (2 * r + 0), hwX1 r, hwX2 r, hwY0 r, hwY2 r, hwZ0 r, hwZ2 r, eD2]; nat_lin) (fun d => (hwW d).trans eP.symm) lqQ hNn) (Found.Pnp1959.n2 q o0 k R WS SS Kc F_c M u T Nn S t vr Kt L0 Bc D D2 Pv R2 Jv Jn Rc R4 R5 R6 WS2 RS WC QB Qs Cnt PJs nJs Nn2 P K Nn_2 DS a Yacc Wps Ps psK P1 P2 X1 X2 Y0 Y2 Z0 Z2 Pg ps psPd (fun i => by rw [hl1 i, hl2 i, hwK i, hwPs i, hwW (2 * i + 0), hwW (2 * i + 1), eD]; nat_lin) (fun r => by unfold Found.Pnp1953.cLen; rw [hl1 r, hwK r, hwPs r, hwW (2 * r + 0), hwX1 r, hwX2 r, hwY0 r, hwY2 r, hwZ0 r, hwZ2 r, eD2]; nat_lin) (fun r => by unfold Found.Pnp1945.cLen; rw [hl1 r, hwK r, hwPs r, hwW (2 * r + 0), hwX1 r, hwX2 r, hwY0 r, hwY2 r, hwZ0 r, hwZ2 r, eD2]; nat_lin) (fun d => (hwW d).trans eP.symm) lqQ hNl) (fun r => by unfold Found.Pnp1953.cLen; rw [hl1 r, hwK r, hwPs r, hwW (2 * r + 0), hwX1 r, hwX2 r, hwY0 r, hwY2 r, hwZ0 r, hwZ2 r, eD2]; nat_lin) (fun r => by unfold Found.Pnp1945.cLen; rw [hl1 r, hwK r, hwPs r, hwW (2 * r + 0), hwX1 r, hwX2 r, hwY0 r, hwY2 r, hwZ0 r, hwZ2 r, eD2]; nat_lin) (fun d => (hwW d).trans eP.symm) (fun r => by rw [hl1 r, hl2 r, hwK r, hwPs r, eDS]; nat_lin) lqQ
+  exact Found.Pnp1979.cell_closeE xs q o0 Eacc Nr0 Nn Nn2 Nn_2 _ _ x ya _ _ (fun qs i => Found.Pnp1646.CWhy xs k (2 * (h + 1)) rI (2 * (h + 1)) nJ (binV (fN xs k Q0 (2 * (h + 1)) 0)) (2 * K) pj qs Wps (Found.Pnp1454.ent xs k (Q0 + 1 * (2 * (h + 1))) (2 * (h + 1)) rI i))
+    (Found.Pnp1976.chk_goalD (h + 1) K psK d pj K Wps c j xs q o0 WS SS b1 b2 b3 b4 b5 hp0 h_c Kc Ex F_c Pv d1 d2 dc d3 d4 ed j0 j1 jc jo j3 j4 j5 j6 R2 Jv Jn o k R M u a1 a2 a3 a4 e0 ob T Nn S t wB E e1 D2 b vr Z ee Kt pa1 pa2 Yc ps L0 pd0 po1 qa1 qa2 qY1 qY2 qY3 lo psPd Ps P1 P2 Pg hp hpush hh Bc he hl ho hj_c hok_c (Found.Pnp1958.le_via _ _ 1 115 (3 * T) (by nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 1 (3 * T) (by nat_lin) (by rw [e_S]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 2 (3 * T) (by nat_lin) (by rw [e_t]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 3 (3 * T) (by nat_lin) (by rw [e_u]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 4 (3 * T) (by nat_lin) (by rw [e_M]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 5 (3 * T) (by nat_lin) (by rw [e_Kc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.beq_via _ _ 1 2 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_t]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 1 3 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_u]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 2 3 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_u]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 1 4 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 2 4 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 3 4 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 5 1 (3 * T) (by rw [e_Kc]; nat_lin) (by rw [e_S]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 5 2 (3 * T) (by rw [e_Kc]; nat_lin) (by rw [e_t]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 5 3 (3 * T) (by rw [e_Kc]; nat_lin) (by rw [e_u]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 5 4 (3 * T) (by rw [e_Kc]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Or.inl (Found.Pnp1958.le_via _ _ 2 115 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 3 115 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 4 115 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 5 115 (3 * T) (by rw [e_M]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 6 115 (3 * T) (by rw [e_Kc]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 12 115 (3 * T) (by rw [e_WS]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 13 115 (3 * T) (by rw [e_SS]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Found.Pnp1958.le_via _ _ 1 6 (3 * T) (by nat_lin) (by rw [e_F_c]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 7 (3 * T) (by nat_lin) (by rw [e_Pv]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Or.inl (Found.Pnp1958.le_via _ _ 7 115 (3 * T) (by rw [e_F_c]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 8 115 (3 * T) (by rw [e_Pv]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Found.Pnp1958.beq_via _ _ 7 6 (3 * T) (by rw [e_Pv]; nat_lin) (by rw [e_F_c]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 6 1 (3 * T) (by rw [e_F_c]; nat_lin) (by rw [e_S]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 6 2 (3 * T) (by rw [e_F_c]; nat_lin) (by rw [e_t]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 6 3 (3 * T) (by rw [e_F_c]; nat_lin) (by rw [e_u]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 6 4 (3 * T) (by rw [e_F_c]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 6 5 (3 * T) (by rw [e_F_c]; nat_lin) (by rw [e_Kc]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 7 1 (3 * T) (by rw [e_Pv]; nat_lin) (by rw [e_S]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 7 2 (3 * T) (by rw [e_Pv]; nat_lin) (by rw [e_t]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 7 3 (3 * T) (by rw [e_Pv]; nat_lin) (by rw [e_u]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 7 4 (3 * T) (by rw [e_Pv]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 7 5 (3 * T) (by rw [e_Pv]; nat_lin) (by rw [e_Kc]; nat_lin) rfl) (Found.Pnp1958.le_via _ _ 207 207 (3 * T) (by rw [e_R]; nat_lin) (by rw [e_R2]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 2 207 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_R2]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 3 207 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_R2]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 4 207 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_R2]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 5 207 (3 * T) (by rw [e_M]; nat_lin) (by rw [e_R2]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 6 207 (3 * T) (by rw [e_Kc]; nat_lin) (by rw [e_R2]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 7 207 (3 * T) (by rw [e_F_c]; nat_lin) (by rw [e_R2]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 8 207 (3 * T) (by rw [e_Pv]; nat_lin) (by rw [e_R2]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 8 (3 * T) (by nat_lin) (by rw [e_Jv]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 9 (3 * T) (by nat_lin) (by rw [e_Jn]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Or.inl (Found.Pnp1958.le_via _ _ 9 115 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 10 115 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 9 207 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_R2]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 10 207 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_R2]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Found.Pnp1958.beq_via _ _ 8 9 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_Jn]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 8 3 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_u]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 9 3 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_u]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 8 1 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_S]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 9 1 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_S]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 8 2 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_t]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 9 2 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_t]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 8 4 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 9 4 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 8 5 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_Kc]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 9 5 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_Kc]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 8 6 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_F_c]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 9 6 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_F_c]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 8 7 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_Pv]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 9 7 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_Pv]; nat_lin) rfl) (Found.Pnp1958.le_via _ _ 1 10 (3 * T) (by nat_lin) (by rw [e_vr]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Or.inl (Found.Pnp1958.le_via _ _ 11 115 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Found.Pnp1958.beq_via _ _ 1 10 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_vr]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 2 10 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_vr]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 3 10 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_vr]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 10 4 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Found.Pnp1958.le_via _ _ 299 310 (3 * T) (by rw [e_R2]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 4 310 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 11 310 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 5 310 (3 * T) (by rw [e_M]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.beq_via _ _ 10 5 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_Kc]; nat_lin) rfl) (Found.Pnp1958.le_via _ _ 6 310 (3 * T) (by rw [e_Kc]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.beq_via _ _ 10 6 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_F_c]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 10 7 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_Pv]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 10 8 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_Jv]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 10 9 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_Jn]; nat_lin) rfl) (Or.inl (Found.Pnp1958.le_via _ _ 11 207 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_R2]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Found.Pnp1958.le_via _ _ 7 310 (3 * T) (by rw [e_F_c]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 8 310 (3 * T) (by rw [e_Pv]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 9 310 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 10 310 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 299 299 (3 * T) (by rw [e_R2]; nat_lin) (by rw [e_L0]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 4 299 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_L0]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 6 299 (3 * T) (by rw [e_Kc]; nat_lin) (by rw [e_L0]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 7 299 (3 * T) (by rw [e_F_c]; nat_lin) (by rw [e_L0]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 8 299 (3 * T) (by rw [e_Pv]; nat_lin) (by rw [e_L0]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 9 299 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_L0]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 10 299 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_L0]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 310 310 (3 * T) (by rw [e_L0]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 207 311 (3 * T) (by rw [e_R]; nat_lin) (by rw [e_Bc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Or.inl (Found.Pnp1958.le_via _ _ 4 311 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_Bc]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 5 311 (3 * T) (by rw [e_M]; nat_lin) (by rw [e_Bc]; nat_lin) (Nat.le_of_ble_eq_true rfl))) hBo m s Q0 nJ hs x hz x16 hji xW xS xK xM hE_c hT hxS hxt hxu xF hxv x0_c xL hBx (fun _ _ => Found.Pnp1745.good_cI _ _ _ _ _ _ _ _ _) Rc R4 R5 R6 WS2 RS WC QB PJs nJs Qs Cnt Ex2 Nn2 ca1 ca2 cnx B cb cD cL cA cp cl (Found.Pnp1958.le_via _ _ 437 437 (3 * T) (by rw [e_Rc]; nat_lin) (by rw [e_R4]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 529 529 (3 * T) (by rw [e_R4]; nat_lin) (by rw [e_R5]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 621 621 (3 * T) (by rw [e_R5]; nat_lin) (by rw [e_R6]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 338 345 (3 * T) (by rw [e_WS2]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 339 345 (3 * T) (by rw [e_RS]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 340 345 (3 * T) (by rw [e_WC]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 341 345 (3 * T) (by rw [e_QB]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 342 345 (3 * T) (by rw [e_PJs]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 343 345 (3 * T) (by rw [e_nJs]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 344 345 (3 * T) (by rw [e_Qs]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 345 345 (3 * T) (by rw [e_Cnt]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.beq_via _ _ 343 344 (3 * T) (by rw [e_Qs]; nat_lin) (by rw [e_Cnt]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 343 337 (3 * T) (by rw [e_Qs]; nat_lin) (by rw [e_WS2]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 343 338 (3 * T) (by rw [e_Qs]; nat_lin) (by rw [e_RS]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 343 339 (3 * T) (by rw [e_Qs]; nat_lin) (by rw [e_WC]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 343 341 (3 * T) (by rw [e_Qs]; nat_lin) (by rw [e_PJs]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 343 342 (3 * T) (by rw [e_Qs]; nat_lin) (by rw [e_nJs]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 344 337 (3 * T) (by rw [e_Cnt]; nat_lin) (by rw [e_WS2]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 344 338 (3 * T) (by rw [e_Cnt]; nat_lin) (by rw [e_RS]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 344 339 (3 * T) (by rw [e_Cnt]; nat_lin) (by rw [e_WC]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 344 341 (3 * T) (by rw [e_Cnt]; nat_lin) (by rw [e_PJs]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 344 342 (3 * T) (by rw [e_Cnt]; nat_lin) (by rw [e_nJs]; nat_lin) rfl) (Found.Pnp1958.le_via _ _ 207 337 (3 * T) (by rw [e_R]; nat_lin) (by rw [e_B]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 299 337 (3 * T) (by rw [e_R2]; nat_lin) (by rw [e_B]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 337 (3 * T) (by nat_lin) (by rw [e_B]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 4 337 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_B]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 6 337 (3 * T) (by rw [e_Kc]; nat_lin) (by rw [e_B]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 7 337 (3 * T) (by rw [e_F_c]; nat_lin) (by rw [e_B]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 8 337 (3 * T) (by rw [e_Pv]; nat_lin) (by rw [e_B]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 9 337 (3 * T) (by rw [e_Jv]; nat_lin) (by rw [e_B]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 10 337 (3 * T) (by rw [e_Jn]; nat_lin) (by rw [e_B]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 337 337 (3 * T) (by rw [e_B]; nat_lin) (by rw [e_WS2]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 337 338 (3 * T) (by rw [e_B]; nat_lin) (by rw [e_RS]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 337 339 (3 * T) (by rw [e_B]; nat_lin) (by rw [e_WC]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 337 340 (3 * T) (by rw [e_B]; nat_lin) (by rw [e_QB]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 337 341 (3 * T) (by rw [e_B]; nat_lin) (by rw [e_PJs]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 337 342 (3 * T) (by rw [e_B]; nat_lin) (by rw [e_nJs]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 337 343 (3 * T) (by rw [e_B]; nat_lin) (by rw [e_Qs]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 337 344 (3 * T) (by rw [e_B]; nat_lin) (by rw [e_Cnt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 337 345 (3 * T) (by rw [e_B]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) rI qb zc z4 z5 z6 xW2 xR xV xB hqb xPJ xnJ xQ xC a1_2 a2_2 a3_2 a4_2 e0_2 ob_2 Nn_2 wB_2 E_2 e1_2 D2 Z_2 ee_2 pa1_2 pa2_2 Yc_2 pd0_2 po1_2 qa1_2 qa2_2 qY1_2 qY2_2 qY3_2 lo_2 he_2 hok_2 (Found.Pnp1958.le_via _ _ 1 115 (3 * T) (by nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 1 (3 * T) (by nat_lin) (by rw [e_S]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 2 (3 * T) (by nat_lin) (by rw [e_t]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 3 (3 * T) (by nat_lin) (by rw [e_u]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 1 4 (3 * T) (by nat_lin) (by rw [e_M]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.beq_via _ _ 1 2 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_t]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 1 3 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_u]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 2 3 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_u]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 1 4 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 2 4 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 3 4 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Or.inl (Found.Pnp1958.le_via _ _ 2 115 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 3 115 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 4 115 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 5 115 (3 * T) (by rw [e_M]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Found.Pnp1958.le_via _ _ 1 10 (3 * T) (by nat_lin) (by rw [e_vr]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Or.inl (Found.Pnp1958.le_via _ _ 11 115 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_R]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Found.Pnp1958.beq_via _ _ 1 10 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_vr]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 2 10 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_vr]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 3 10 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_vr]; nat_lin) rfl) (Found.Pnp1958.beq_via _ _ 10 4 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_M]; nat_lin) rfl) (Found.Pnp1958.le_via _ _ 207 310 (3 * T) (by rw [e_R]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 4 310 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 11 310 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 5 310 (3 * T) (by rw [e_M]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 207 299 (3 * T) (by rw [e_R]; nat_lin) (by rw [e_L0]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 4 299 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_L0]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Found.Pnp1958.le_via _ _ 310 310 (3 * T) (by rw [e_L0]; nat_lin) (by rw [e_Kt]; nat_lin) (Nat.le_of_ble_eq_true rfl)) hreg_2 hpc_2 (Found.Pnp1958.le_via _ _ 207 311 (3 * T) (by rw [e_R]; nat_lin) (by rw [e_Bc]; nat_lin) (Nat.le_of_ble_eq_true rfl)) (Or.inl (Found.Pnp1958.le_via _ _ 4 311 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_Bc]; nat_lin) (Nat.le_of_ble_eq_true rfl))) (Or.inl (Found.Pnp1958.le_via _ _ 5 311 (3 * T) (by rw [e_M]; nat_lin) (by rw [e_Bc]; nat_lin) (Nat.le_of_ble_eq_true rfl))) DS heS_2 qpR (Or.inl ⟨(Found.Pnp1958.le_via _ _ 5 345 (3 * T) (by rw [e_M]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)), ⟨(Found.Pnp1958.beq_via _ _ 4 344 (3 * T) (by rw [e_M]; nat_lin) (by rw [e_Cnt]; nat_lin) rfl), (Found.Pnp1958.beq_via _ _ 4 343 (3 * T) (by rw [e_M]; nat_lin) (by rw [e_Qs]; nat_lin) rfl)⟩⟩) qpE (Or.inl ⟨(Found.Pnp1958.ltT T _ 344 (by rw [e_Rc]; nat_lin)), ⟨(Found.Pnp1958.beqT T _ 343 (by rw [e_Cnt]; nat_lin)), (Found.Pnp1958.beqT T _ 342 (by rw [e_Qs]; nat_lin))⟩⟩) (Or.inl ⟨(Found.Pnp1958.le_via _ _ 2 345 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)), ⟨(Found.Pnp1958.beq_via _ _ 1 344 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_Cnt]; nat_lin) rfl), (Found.Pnp1958.beq_via _ _ 1 343 (3 * T) (by rw [e_S]; nat_lin) (by rw [e_Qs]; nat_lin) rfl)⟩⟩) (Or.inl ⟨(Found.Pnp1958.le_via _ _ 3 345 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)), ⟨(Found.Pnp1958.beq_via _ _ 2 344 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_Cnt]; nat_lin) rfl), (Found.Pnp1958.beq_via _ _ 2 343 (3 * T) (by rw [e_t]; nat_lin) (by rw [e_Qs]; nat_lin) rfl)⟩⟩) (Or.inl ⟨(Found.Pnp1958.le_via _ _ 4 345 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)), ⟨(Found.Pnp1958.beq_via _ _ 3 344 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_Cnt]; nat_lin) rfl), (Found.Pnp1958.beq_via _ _ 3 343 (3 * T) (by rw [e_u]; nat_lin) (by rw [e_Qs]; nat_lin) rfl)⟩⟩) (Or.inl ⟨(Found.Pnp1958.le_via _ _ 11 345 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_Rc]; nat_lin) (Nat.le_of_ble_eq_true rfl)), ⟨(Found.Pnp1958.beq_via _ _ 10 344 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_Cnt]; nat_lin) rfl), (Found.Pnp1958.beq_via _ _ 10 343 (3 * T) (by rw [e_vr]; nat_lin) (by rw [e_Qs]; nat_lin) rfl)⟩⟩) qpK qpL qpB a aa1 aa2 Yacc heA)
+    hrun hEl hNl hne hNN hNN2 hneN1 hneN2
+
+end Found.Pnp1979
+
+#print axioms Found.Pnp1979.cell_closeE
+#print axioms Found.Pnp1979.goal_stepE

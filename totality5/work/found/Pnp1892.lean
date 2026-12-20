@@ -10,13 +10,15 @@
   Written with ASCII forms only. CIC dependence: none.
 -/
 import found.Pnp1889
+import found.Pnp2082
 
 namespace Found.Pnp1892
 
 set_option autoImplicit false
 
 open Found.Pnp1279 (lk CovW)
-open Found.Pnp1281 (coneL)
+
+open Found.Pnp2081 (cX)
 open Found.Pnp1726 (nthN)
 open Found.Pnp1731 (predL)
 open Found.Pnp1466 (wOf)
@@ -31,25 +33,25 @@ theorem wOf_congr {α : Type} (blk blk' : Nat -> Nat) (val val' : Nat -> α) :
 
 section
 variable (pr : Nat -> List Nat) (J : Nat -> Bool) (jt : Nat)
-  (hpr : forall j i, i ∈ pr j -> i < j) (hj : J jt = false) (h0 : J 0 = true)
-include hpr hj h0
+  (hpr : forall j i, i ∈ pr j -> i < j) (h0 : J 0 = true)
+include hpr h0
 
 theorem cov_jf {α : Type} (jf : Nat -> Nat) (val : Nat -> α)
-    (hjf : forall i, i < (predL (coneL pr J jt)).length -> jf i = nthN (predL (coneL pr J jt)) i)
-    (pr2 : Nat -> List Nat) (v : Nat) (hv : v ∈ coneL pr J jt) (hsub : forall u, u ∈ pr2 v -> u ∈ pr v) :
-    CovW pr2 J (wOf (fun i => jf i + 1) val (predL (coneL pr J jt)).length) v := by
-  rw [wOf_congr (fun i => jf i + 1) (fun i => nthN (predL (coneL pr J jt)) i + 1) val val _
+    (hjf : forall i, i < (predL (cX pr J jt)).length -> jf i = nthN (predL (cX pr J jt)) i)
+    (pr2 : Nat -> List Nat) (v : Nat) (hv : v ∈ cX pr J jt) (hsub : forall u, u ∈ pr2 v -> u ∈ pr v) :
+    CovW pr2 J (wOf (fun i => jf i + 1) val (predL (cX pr J jt)).length) v := by
+  rw [wOf_congr (fun i => jf i + 1) (fun i => nthN (predL (cX pr J jt)) i + 1) val val _
     (fun i hi => ⟨by rw [hjf i hi], rfl⟩)]
-  exact Found.Pnp1889.cov_cone pr J jt hpr hj h0 val pr2 v hv hsub
+  exact Found.Pnp1889.cov_cone pr J jt hpr h0 val pr2 v hv hsub
 
 theorem covH_jf {α : Type} (jf : Nat -> Nat) (val : Nat -> α)
-    (hjf : forall i, i < (predL (coneL pr J jt)).length -> jf i = nthN (predL (coneL pr J jt)) i)
-    (P : List Nat) (v : Nat) (hv : v ∈ coneL pr J jt) (hsub : forall u, u ∈ P -> u ∈ pr v) :
+    (hjf : forall i, i < (predL (cX pr J jt)).length -> jf i = nthN (predL (cX pr J jt)) i)
+    (P : List Nat) (v : Nat) (hv : v ∈ cX pr J jt) (hsub : forall u, u ∈ P -> u ∈ pr v) :
     forall u, u ∈ P -> J u = true \/
-      Exists fun a => lk (wOf (fun i => jf i + 1) val (predL (coneL pr J jt)).length) u = some a := by
-  rw [wOf_congr (fun i => jf i + 1) (fun i => nthN (predL (coneL pr J jt)) i + 1) val val _
+      Exists fun a => lk (wOf (fun i => jf i + 1) val (predL (cX pr J jt)).length) u = some a := by
+  rw [wOf_congr (fun i => jf i + 1) (fun i => nthN (predL (cX pr J jt)) i + 1) val val _
     (fun i hi => ⟨by rw [hjf i hi], rfl⟩)]
-  exact Found.Pnp1889.cov_coneH pr J jt hpr hj h0 val P v hv hsub
+  exact Found.Pnp1889.cov_coneH pr J jt hpr h0 val P v hv hsub
 
 end
 
