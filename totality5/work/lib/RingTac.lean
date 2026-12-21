@@ -84,7 +84,7 @@ partial def findK (e : Expr) : Option (Expr × Expr) :=
 /-- `lib_ring`: closes commutative ring (DetChain.CRing) equalities by comparing normal forms. -/
 elab "lib_ring" : tactic => withMainContext do
   let g ← getMainGoal
-  let t := (← instantiateMVars (← g.getType)).consumeMData
+  let t := (← zetaReduce (← instantiateMVars (← g.getType))).consumeMData
   let some (_, lhs, rhs) := t.eq? | throwError "lib_ring: goal is not an equality"
   let some (R, K) := (findK lhs).orElse (fun _ => findK rhs)
     | throwError "lib_ring: no CRing operation found"
@@ -136,6 +136,13 @@ example (x y : R) : True := by
   have : K.mul x y = K.add x y ∨ True := by
     fail_if_success (apply Or.inl; lib_ring)
     exact Or.inr trivial
+  trivial
+
+/-- Names bound by let may be mixed with their values (cycle 61). -/
+example (x y : R) : True := by
+  let s := K.add x y
+  have : K.mul s s = K.add (K.add (K.mul x x) (K.mul (castZ K 2) (K.mul x y))) (K.mul y y) := by lib_ring
+  have : K.mul s (sub K x y) = sub K (K.mul (K.add x y) x) (K.mul s y) := by lib_ring
   trivial
 
 end Tests

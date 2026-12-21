@@ -106,6 +106,34 @@ def sortP : P → P
   | [] => []
   | x :: l => insT x (sortP l)
 
+
+/-! ### Merge sort (cycle 44: replaces O(n²) insertion sort; structural recursion with fuel) -/
+
+def splitP : P → P × P
+  | [] => ([], [])
+  | [x] => ([x], [])
+  | x :: y :: l => (x :: (splitP l).1, y :: (splitP l).2)
+
+def mergeF : Nat → P → P → P
+  | 0, a, b => a ++ b
+  | f + 1, a, b =>
+    match a with
+    | [] => b
+    | x :: xs =>
+      match b with
+      | [] => x :: xs
+      | y :: ys => cond (leT x y) (x :: mergeF f xs (y :: ys)) (y :: mergeF f (x :: xs) ys)
+
+def msortF : Nat → P → P
+  | 0, p => p
+  | f + 1, p =>
+    match p with
+    | [] => []
+    | [x] => [x]
+    | x :: y :: l => mergeF (l.length + 2) (msortF f (splitP (x :: y :: l)).1) (msortF f (splitP (x :: y :: l)).2)
+
+def msort (p : P) : P := msortF p.length p
+
 def eqL : List Nat → List Nat → Bool
   | [], [] => true
   | [], _ :: _ => false
@@ -153,7 +181,7 @@ def nf0 : E → P
   | .pow a n => powP (nf0 a) n
 
 /-- Normal form (sort → cancel; cancellation produces a reversed list, so sort once more). -/
-def nf (e : E) : P := sortP (cancel [] (sortP (nf0 e)))
+def nf (e : E) : P := msort (cancel [] (msort (nf0 e)))
 
 /-! ## Basic ring lemmas -/
 
@@ -265,6 +293,43 @@ theorem evalP_sortP (ρ : Nat → R) : ∀ p, evalP K ρ (sortP p) = evalP K ρ 
     show evalP K ρ (insT x (sortP l)) = K.add (evalT K ρ x) (evalP K ρ l)
     rw [evalP_insT, evalP_sortP ρ l]
 
+
+theorem evalP_split (ρ : Nat → R) : ∀ p, K.add (evalP K ρ (splitP p).1) (evalP K ρ (splitP p).2) = evalP K ρ p
+  | [] => K.zero_add _
+  | [x] => add_zero' K _
+  | x :: y :: l => by
+    show K.add (K.add (evalT K ρ x) (evalP K ρ (splitP l).1)) (K.add (evalT K ρ y) (evalP K ρ (splitP l).2))
+      = K.add (evalT K ρ x) (K.add (evalT K ρ y) (evalP K ρ l))
+    rw [← evalP_split ρ l, K.add_assoc, add_left_comm' K (evalP K ρ (splitP l).1) (evalT K ρ y)]
+
+theorem evalP_merge (ρ : Nat → R) : ∀ f a b, evalP K ρ (mergeF f a b) = K.add (evalP K ρ a) (evalP K ρ b)
+  | 0, a, b => evalP_append K ρ a b
+  | _ + 1, [], b => (K.zero_add _).symm
+  | _ + 1, _ :: _, [] => (add_zero' K _).symm
+  | f + 1, x :: xs, y :: ys => by
+    show evalP K ρ (cond (leT x y) (x :: mergeF f xs (y :: ys)) (y :: mergeF f (x :: xs) ys))
+      = K.add (K.add (evalT K ρ x) (evalP K ρ xs)) (K.add (evalT K ρ y) (evalP K ρ ys))
+    cases leT x y with
+    | true =>
+      show K.add (evalT K ρ x) (evalP K ρ (mergeF f xs (y :: ys))) = _
+      rw [evalP_merge ρ f xs (y :: ys), K.add_assoc]; rfl
+    | false =>
+      show K.add (evalT K ρ y) (evalP K ρ (mergeF f (x :: xs) ys)) = _
+      rw [evalP_merge ρ f (x :: xs) ys]
+      show K.add (evalT K ρ y) (K.add (K.add (evalT K ρ x) (evalP K ρ xs)) (evalP K ρ ys))
+        = K.add (K.add (evalT K ρ x) (evalP K ρ xs)) (K.add (evalT K ρ y) (evalP K ρ ys))
+      rw [add_left_comm']
+
+theorem evalP_msortF (ρ : Nat → R) : ∀ f p, evalP K ρ (msortF f p) = evalP K ρ p
+  | 0, _ => rfl
+  | _ + 1, [] => rfl
+  | _ + 1, [_] => rfl
+  | f + 1, x :: y :: l => by
+    show evalP K ρ (mergeF (l.length + 2) (msortF f (splitP (x :: y :: l)).1) (msortF f (splitP (x :: y :: l)).2)) = _
+    rw [evalP_merge, evalP_msortF ρ f, evalP_msortF ρ f, evalP_split]
+
+theorem evalP_msort (ρ : Nat → R) (p : P) : evalP K ρ (msort p) = evalP K ρ p := evalP_msortF K ρ _ p
+
 theorem and_true_l {a b : Bool} (h : (a && b) = true) : a = true := by
   cases a
   · exact Bool.noConfusion h
@@ -374,7 +439,7 @@ theorem eval_nf0 (ρ : Nat → R) : ∀ e, eval K ρ e = evalP K ρ (nf0 e)
 
 theorem eval_nf (ρ : Nat → R) (e : E) : eval K ρ e = evalP K ρ (nf e) := by
   unfold nf
-  rw [evalP_sortP, evalP_cancel, evalP_sortP, ← eval_nf0]
+  rw [evalP_msort, evalP_cancel, evalP_msort, ← eval_nf0]
   exact (K.zero_add _).symm
 
 /-- **Soundness.** Equal normal forms give equal values in every commutative ring. -/

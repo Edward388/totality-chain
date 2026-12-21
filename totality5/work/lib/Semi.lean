@@ -88,6 +88,34 @@ def sortP : P → P
   | [] => []
   | x :: l => insM x (sortP l)
 
+
+/-! ### Merge sort (cycle 44) -/
+
+def splitP : P → P × P
+  | [] => ([], [])
+  | [x] => ([x], [])
+  | x :: y :: l => (x :: (splitP l).1, y :: (splitP l).2)
+
+def mergeF : Nat → P → P → P
+  | 0, a, b => a ++ b
+  | f + 1, a, b =>
+    match a with
+    | [] => b
+    | x :: xs =>
+      match b with
+      | [] => x :: xs
+      | y :: ys => cond (leL x y) (x :: mergeF f xs (y :: ys)) (y :: mergeF f (x :: xs) ys)
+
+def msortF : Nat → P → P
+  | 0, p => p
+  | f + 1, p =>
+    match p with
+    | [] => []
+    | [x] => [x]
+    | x :: y :: l => mergeF (l.length + 2) (msortF f (splitP (x :: y :: l)).1) (msortF f (splitP (x :: y :: l)).2)
+
+def msort (p : P) : P := msortF p.length p
+
 def mulMono (m : List Nat) (q : P) : P := q.map (fun n => sortN (m ++ n))
 
 def mulP : P → P → P
@@ -109,7 +137,7 @@ def nf0 : E → P
   | .mul a b => mulP (nf0 a) (nf0 b)
   | .pow a n => powP (nf0 a) n
 
-def nf (e : E) : P := sortP (nf0 e)
+def nf (e : E) : P := msort (nf0 e)
 
 /-! ## Soundness -/
 
@@ -178,6 +206,43 @@ theorem evalP_sortP (ρ : Nat → R) : ∀ p, evalP K ρ (sortP p) = evalP K ρ 
     show evalP K ρ (insM x (sortP l)) = K.add (evalM K ρ x) (evalP K ρ l)
     rw [evalP_insM, evalP_sortP ρ l]
 
+
+theorem evalP_split (ρ : Nat → R) : ∀ p, K.add (evalP K ρ (splitP p).1) (evalP K ρ (splitP p).2) = evalP K ρ p
+  | [] => K.zero_add _
+  | [x] => add_zero' K _
+  | x :: y :: l => by
+    show K.add (K.add (evalM K ρ x) (evalP K ρ (splitP l).1)) (K.add (evalM K ρ y) (evalP K ρ (splitP l).2))
+      = K.add (evalM K ρ x) (K.add (evalM K ρ y) (evalP K ρ l))
+    rw [← evalP_split ρ l, K.add_assoc, add_left_comm' K (evalP K ρ (splitP l).1) (evalM K ρ y)]
+
+theorem evalP_merge (ρ : Nat → R) : ∀ f a b, evalP K ρ (mergeF f a b) = K.add (evalP K ρ a) (evalP K ρ b)
+  | 0, a, b => evalP_append K ρ a b
+  | _ + 1, [], b => (K.zero_add _).symm
+  | _ + 1, _ :: _, [] => (add_zero' K _).symm
+  | f + 1, x :: xs, y :: ys => by
+    show evalP K ρ (cond (leL x y) (x :: mergeF f xs (y :: ys)) (y :: mergeF f (x :: xs) ys))
+      = K.add (K.add (evalM K ρ x) (evalP K ρ xs)) (K.add (evalM K ρ y) (evalP K ρ ys))
+    cases leL x y with
+    | true =>
+      show K.add (evalM K ρ x) (evalP K ρ (mergeF f xs (y :: ys))) = _
+      rw [evalP_merge ρ f xs (y :: ys), K.add_assoc]; rfl
+    | false =>
+      show K.add (evalM K ρ y) (evalP K ρ (mergeF f (x :: xs) ys)) = _
+      rw [evalP_merge ρ f (x :: xs) ys]
+      show K.add (evalM K ρ y) (K.add (K.add (evalM K ρ x) (evalP K ρ xs)) (evalP K ρ ys))
+        = K.add (K.add (evalM K ρ x) (evalP K ρ xs)) (K.add (evalM K ρ y) (evalP K ρ ys))
+      rw [add_left_comm']
+
+theorem evalP_msortF (ρ : Nat → R) : ∀ f p, evalP K ρ (msortF f p) = evalP K ρ p
+  | 0, _ => rfl
+  | _ + 1, [] => rfl
+  | _ + 1, [_] => rfl
+  | f + 1, x :: y :: l => by
+    show evalP K ρ (mergeF (l.length + 2) (msortF f (splitP (x :: y :: l)).1) (msortF f (splitP (x :: y :: l)).2)) = _
+    rw [evalP_merge, evalP_msortF ρ f, evalP_msortF ρ f, evalP_split]
+
+theorem evalP_msort (ρ : Nat → R) (p : P) : evalP K ρ (msort p) = evalP K ρ p := evalP_msortF K ρ _ p
+
 theorem evalP_mulMono (ρ : Nat → R) (m : List Nat) : ∀ q,
     evalP K ρ (mulMono m q) = K.mul (evalM K ρ m) (evalP K ρ q)
   | [] => (mul_zero' K _).symm
@@ -219,7 +284,7 @@ theorem eval_nf0 (ρ : Nat → R) : ∀ e, eval K ρ e = evalP K ρ (nf0 e)
 
 /-- **Soundness.** -/
 theorem sound (ρ : Nat → R) (a b : E) (h : nf a = nf b) : eval K ρ a = eval K ρ b := by
-  rw [eval_nf0, eval_nf0, ← evalP_sortP K ρ (nf0 a), ← evalP_sortP K ρ (nf0 b)]
+  rw [eval_nf0, eval_nf0, ← evalP_msort K ρ (nf0 a), ← evalP_msort K ρ (nf0 b)]
   show evalP K ρ (nf a) = evalP K ρ (nf b)
   rw [h]
 
@@ -284,7 +349,7 @@ partial def reify (e : Expr) : StateT (Array Expr) MetaM (E × Expr) := do
 /-- `lib_nat`: closes natural-number equalities (+, ·, numerals, ^numeral) by comparing normal forms. -/
 elab "lib_nat" : tactic => withMainContext do
   let g ← getMainGoal
-  let t := (← instantiateMVars (← g.getType)).consumeMData
+  let t := (← zetaReduce (← instantiateMVars (← g.getType))).consumeMData
   let some (ty, lhs, rhs) := t.eq? | throwError "lib_nat: goal is not an equality"
   unless ← isDefEq ty (mkConst ``Nat) do throwError "lib_nat: not a Nat equality"
   let ((a, ea), as1) ← (reify lhs).run #[]

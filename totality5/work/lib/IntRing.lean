@@ -2,8 +2,7 @@
   lib/IntRing.lean — T46 shared library, cycle 5: core `Int` as a commutative ring without axioms (agent2 request #3).
 
   Core's Int.add_assoc, Int.mul_comm, Int.mul_add, Int.mul_eq_zero … all depend on propext.
-  Here every integer is written as x = subNatNat (pos x) (ng x); addition, multiplication and sign are turned into
-  formulas on that representation, and then
+  Here every integer is written as x = subNatNat (pos x) (ng x); addition, multiplication and negation are turned into formulas on that representation and then
   reduced to natural-number equalities (lib_nat).
       sNN_eq     m + n' = m' + n → subNatNat m n = subNatNat m' n'
       add_sNN    subNatNat a b + subNatNat c d = subNatNat (a+c) (b+d)
@@ -12,9 +11,9 @@
       intR : DetChain.CRing Int        (add := Int.add, mul := Int.mul, neg := Int.neg, 0, 1)
       int_noZD : DetChain.NoZD intR    (ab = 0 → a = 0 ∨ b = 0)
       lib_int    tactic: closes Int goals (+, −, ·, negation, numerals, LibRing.pw intR x n) with the LibRing normalizer.
-  Note: core's `x ^ n` (Int.pow) is defined by sign cases using `n % 2`, so it is not definitionally the iterated product,
-  and the lemmas Int.pow_succ, Int.pow_zero and Nat.mod all depend on propext. So `x ^ n` is treated as an atom;
-  powers are written as `x * x` or `LibRing.pw intR x n`.
+  Core's `x ^ n` (Int.pow) is defined by sign cases via `n % 2`, so it is not definitionally the iterated product, and Int.pow_succ etc. use propext.
+  Since cycle 69, lib_int first establishes ∀ y, y ^ k = pw intR y k for each numeral exponent k by cases y <;> rfl (computation) and rewrites the goal —
+  so expressions like `x ^ 2`, `(a + b) ^ 3` can be used directly (the exponent must be a numeral).
 
   Usage: `import lib.IntRing`, then `by lib_int`, or pass `LibInt.intR` to theorems that need a CRing.
 
@@ -264,7 +263,7 @@ partial def readInt? (e : Expr) : MetaM (Option Int) := do
   if let some n ← getIntValue? e then return some n
   match e.getAppFnArgs with
   | (``OfNat.ofNat, #[_, n, _]) => return n.rawNatLit?.map Int.ofNat
-  | (``Int.ofNat, #[n]) => return n.rawNatLit?.map Int.ofNat
+  | (``Int.ofNat, #[n]) => return (← (evalNat n).run).map Int.ofNat
   | _ => return none
 
 partial def reify (e : Expr) : StateT (Array Expr) MetaM (E × Expr) := do
@@ -289,6 +288,14 @@ partial def reify (e : Expr) : StateT (Array Expr) MetaM (E × Expr) := do
   | (``Neg.neg, #[_, _, a]) | (``Int.neg, #[a]) => do
     let (x, ex) ← reify a
     return (.neg x, mkApp (mkConst ``E.neg) ex)
+  | (``Int.ofNat, #[x]) =>
+    -- ofNat (a + b) = ofNat a + ofNat b, ofNat (a · b) = ofNat a · ofNat b (definitionally)
+    match x.getAppFnArgs with
+    | (``HAdd.hAdd, #[_, _, _, _, a, b]) | (``Nat.add, #[a, b]) =>
+      bin .add ``E.add (mkApp (mkConst ``Int.ofNat) a) (mkApp (mkConst ``Int.ofNat) b)
+    | (``HMul.hMul, #[_, _, _, _, a, b]) | (``Nat.mul, #[a, b]) =>
+      bin .mul ``E.mul (mkApp (mkConst ``Int.ofNat) a) (mkApp (mkConst ``Int.ofNat) b)
+    | _ => atom
   | (``LibRing.pw, #[_, _, a, n]) => do
     match ← liftM (m := MetaM) (evalNat n).run with
     | some k =>
@@ -297,10 +304,43 @@ partial def reify (e : Expr) : StateT (Array Expr) MetaM (E × Expr) := do
     | none => atom
   | _ => atom
 
-/-- `lib_int`: closes an integer equality (+, −, ·, sign, numerals, `LibRing.pw intR x n`; `x ^ n` is an atom) by comparing normal forms. -/
+/-- Collect the integer powers x ^ k (k a numeral) in the goal. -/
+partial def collectPows (e : Expr) (acc : Array (Expr × Nat)) : MetaM (Array (Expr × Nat)) := do
+  let mut acc := acc
+  match e.getAppFnArgs with
+  | (``HPow.hPow, #[ty, nt, _, _, x, n]) =>
+    if (← isDefEq ty (mkConst ``Int)) && (← isDefEq nt (mkConst ``Nat)) then
+      if let some k ← (evalNat n).run then
+        unless acc.any (fun p => p.1 == x && p.2 == k) do acc := acc.push (x, k)
+    acc ← collectPows x acc
+  | _ =>
+    for a in e.getAppArgs do acc ← collectPows a acc
+  return acc
+
+/-- Prove x ^ k = pw intR x k (stated as ∀ y, by cases) and rewrite the goal. -/
+def rewritePows (g : MVarId) : TacticM MVarId := do
+  let t := (← zetaReduce (← instantiateMVars (← g.getType))).consumeMData
+  let pows ← collectPows t #[]
+  let mut goal := g
+  for (x, k) in pows do
+    let stmt ← withLocalDeclD `y (mkConst ``Int) fun y => do
+      let lhs ← mkAppM ``HPow.hPow #[y, mkNatLit k]
+      let rhs := mkApp3 (mkConst ``LibRing.pw) (mkConst ``Int) (mkConst ``intR) y |>.app (mkNatLit k)
+      mkForallFVars #[y] (← mkEq lhs rhs)
+    let hm ← mkFreshExprSyntheticOpaqueMVar stmt
+    let _ ← Lean.Elab.Term.TermElabM.run' (Lean.Elab.Tactic.run hm.mvarId!
+      (evalTactic (← `(tactic| (intro y; cases y <;> rfl)))))
+    let pf := mkApp hm x
+    let r ← goal.rewrite (← goal.getType) pf
+    goal ← goal.replaceTargetEq r.eNew r.eqProof
+  return goal
+
+/-- `lib_int`: closes integer equalities (+, −, ·, negation, numerals, `x ^ numeral`, `LibRing.pw intR x n`) by comparing normal forms. -/
 elab "lib_int" : tactic => withMainContext do
-  let g ← getMainGoal
-  let t := (← instantiateMVars (← g.getType)).consumeMData
+  let g0 ← getMainGoal
+  let g ← rewritePows g0
+  g.withContext do
+  let t := (← zetaReduce (← instantiateMVars (← g.getType))).consumeMData
   let some (ty, lhs, rhs) := t.eq? | throwError "lib_int: goal is not an equality"
   unless ← isDefEq ty (mkConst ``Int) do throwError "lib_int: not an Int equality"
   let ((a, ea), as1) ← (reify lhs).run #[]
@@ -333,8 +373,15 @@ theorem ex4 (x y : Int) : -(x - 3) * y = 3 * y - x * y := by lib_int
 theorem ex5 (f : Nat → Int) (n : Nat) :
     LibRing.pw intR (f n + 1) 3 = LibRing.pw intR (f n) 3 + 3 * (f n * f n) + 3 * f n + 1 := by lib_int
 
-/-- `x ^ n` is an atom: equal atoms are matched. -/
+/-- Also reads `x ^ numeral` (cycle 69; bridged by cases). -/
 theorem ex6 (x y : Int) : x ^ 2 * (y - 1) + x ^ 2 = y * x ^ 2 := by lib_int
+
+theorem ex7 (x y : Int) : (x - y) * (x + y) = x ^ 2 - y ^ 2 := by lib_int
+
+/-- Also expands natural-number + · inside ofNat (cycle 74). -/
+theorem ex9 (a b : Nat) (x : Int) : x * Int.ofNat (a * b + 1) = x * Int.ofNat a * Int.ofNat b + x := by lib_int
+
+theorem ex8 (a b : Int) : (a + b) ^ 3 = a ^ 3 + 3 * a ^ 2 * b + 3 * a * b ^ 2 + b ^ 3 := by lib_int
 
 end LibInt
 
@@ -346,3 +393,6 @@ end LibInt
 #print axioms LibInt.ex4
 #print axioms LibInt.ex5
 #print axioms LibInt.ex6
+#print axioms LibInt.ex7
+#print axioms LibInt.ex8
+#print axioms LibInt.ex9

@@ -21,6 +21,7 @@ import found.Pnp1927
 import found.Pnp1929
 import found.Pnp1930
 import lib.Semi
+import lib.SemiC
 
 namespace Found.Pnp1934
 
@@ -324,7 +325,7 @@ def SkRegAtL (o : Nat) (k : Nat) (R : Nat) (e : Nat) (Nn : Nat) (ps0 : List Bool
 theorem SkRegAtL_len (o : Nat) (k : Nat) (R : Nat) (e : Nat) (Nn : Nat) (ps0 : List Bool) (ps1 : List Bool) (ps2 : List Bool) (ps3 : List Bool) : (SkRegAtL o k R e Nn ps0 ps1 ps2 ps3).length = 2 * ps0.length + 2 * ps1.length + 2 * ps2.length + ps3.length + 631 := by
   unfold SkRegAtL
   rewrite [Found.Pnp668.len_app, SkAAt_Pnp1539L_len, Found.Pnp668.len_app, SkBAtL_len, Found.Pnp668.len_app, len_SkCAt, len_nil]
-  lib_nat
+  lib_natc
 
 theorem g_SkAAt_Pnp1539 (q : List IIns) (y x0 : Nat) (x1 : Nat) (x2 : Nat) (x3 : Nat) (x4 : Nat) (x5 : Nat) (x6 : Nat) (x7 : Nat) (x8 : Nat) (x9 : Nat) (x10 : Nat) (x11 : Nat) (x12 : Nat) (x13 : Nat) (x14 : Nat) (x15 : Nat) (x16 : Nat) (x17 : Nat) (x18 : Nat) (x19 : List Bool) (x20 : List Bool) (x21 : List Bool) (x22 : List Bool) (h : CodeAt q y (SkAAt_Pnp1539L y x1 x2 x18 x19 x20 x21 x22)) (e0 : x0 = y) (e3 : x3 = x0 + 12) (e4 : x4 = x0 + x19.length + 51) (e5 : x5 = x0 + x19.length + 63) (e6 : x6 = x0 + x19.length + x20.length + 102) (e7 : x7 = x0 + x19.length + x20.length + 114) (e8 : x8 = x0 + x19.length + x20.length + x21.length + 153) (e9 : x9 = x0 + x19.length + x20.length + x21.length + 154) (e10 : x10 = x0 + x19.length + x20.length + x21.length + 155) (e11 : x11 = x0 + x19.length + x20.length + x21.length + 167) (e12 : x12 = x0 + x19.length + x20.length + x21.length + 170) (e13 : x13 = x0 + x19.length + x20.length + x21.length + 183) (e14 : x14 = x0 + x19.length + x20.length + x21.length + 182) (e15 : x15 = x0 + x19.length + x20.length + x21.length + x22.length + 234) (e16 : x16 = x0 + x19.length + x20.length + x21.length + 195) (e17 : x17 = x0 + x19.length + x20.length + x21.length + x22.length + 286)  :
     Found.Pnp1539.SkAAt q x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 := by

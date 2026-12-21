@@ -13,6 +13,7 @@
 import lang.Fp2Count
 import lang.CubicTrace
 import lang.GaussInt
+import lib.IntRingC
 
 namespace SuperSing
 
@@ -33,6 +34,7 @@ theorem not_8p4 (X : Int) (h : 8 * X + 4 = 0) : False := by
 
 variable (j : Nat)
 
+set_option maxRecDepth 100000 in
 /-- **The supersingular count**: Σ_{z ∈ 𝔽_{p²}} χ(z³ − z) = 2p for p = 4j + 3. -/
 theorem supersingular (hpr : ∀ d, Dv d (2 * (2 * j) + 1 + 1 + 1) → d = 1 ∨ d = (2 * (2 * j) + 1 + 1 + 1))
     (hn : Frobenius.pw (ring (2 * (2 * j) + 1 + 1)) ((ring (2 * (2 * j) + 1 + 1)).neg (ring (2 * (2 * j) + 1 + 1)).one) (2 * j + 1) = (ring (2 * (2 * j) + 1 + 1)).neg (ring (2 * (2 * j) + 1 + 1)).one) :
@@ -78,7 +80,7 @@ theorem supersingular (hpr : ∀ d, Dv d (2 * (2 * j) + 1 + 1 + 1) → d = 1 ∨
     rw [hM, hPP] at hG
     have hP1 : Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) + -1 ≠ 0 := fun e => by
       have e2 : Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) = Int.ofNat 1 := by
-        have : Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) = (Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) + -1) + 1 := by lib_int
+        have : Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) = (Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) + -1) + 1 := by lib_intc
         rw [this, e]; rfl
       have e3 := Int.ofNat.inj e2
       rw [show (2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1) = (16 * (j * j) + 24 * j + 7) + 1 + 1 by lib_nat] at e3
@@ -89,16 +91,16 @@ theorem supersingular (hpr : ∀ d, Dv d (2 * (2 * j) + 1 + 1 + 1) → d = 1 ∨
         have : (Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) + -1) * (phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one * phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one + phi (Fp2Inst.ff2 (2 * j) hpr hn) n * phi (Fp2Inst.ff2 (2 * j) hpr hn) n
             + -1 * (4 * Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1))))
             = (Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) + -1) * (phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one * phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one + phi (Fp2Inst.ff2 (2 * j) hpr hn) n * phi (Fp2Inst.ff2 (2 * j) hpr hn) n)
-              + -1 * (2 * (Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) * ((1 + 1) * (Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) + -1)))) := by lib_int
-        rw [this, ← hG]; lib_int
+              + -1 * (2 * (Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) * ((1 + 1) * (Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) + -1)))) := by lib_intc
+        rw [this, ← hG]; lib_intc
       cases LibInt.int_noZD _ _ hz with
       | inl h => exact absurd h hP1
       | inr h =>
         have h' : phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one * phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one + phi (Fp2Inst.ff2 (2 * j) hpr hn) n * phi (Fp2Inst.ff2 (2 * j) hpr hn) n + -1 * (4 * Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1))) = 0 := h
         have : phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one * phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one + phi (Fp2Inst.ff2 (2 * j) hpr hn) n * phi (Fp2Inst.ff2 (2 * j) hpr hn) n
             = (phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one * phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one + phi (Fp2Inst.ff2 (2 * j) hpr hn) n * phi (Fp2Inst.ff2 (2 * j) hpr hn) n + -1 * (4 * Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1))))
-              + 4 * Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) := by lib_int
-        rw [this, h']; lib_int
+              + 4 * Int.ofNat ((2 * (2 * j) + 1 + 1 + 1) * (2 * (2 * j) + 1 + 1 + 1)) := by lib_intc
+        rw [this, h']; lib_intc
     match CMModular.nat_sq (phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one), CMModular.nat_sq (phi (Fp2Inst.ff2 (2 * j) hpr hn) n) with
     | ⟨a, ha, hsa⟩, ⟨b, hb, _⟩ =>
       rw [ha, hb] at hAB
@@ -113,16 +115,16 @@ theorem supersingular (hpr : ∀ d, Dv d (2 * (2 * j) + 1 + 1 + 1) → d = 1 ∨
             rw [show (Fp2Inst.ff2 (2 * j) hpr hn).K.add ((Fp2Inst.ff2 (2 * j) hpr hn).K.mul ((Fp2Inst.ff2 (2 * j) hpr hn).K.mul x x) x) ((Fp2Inst.ff2 (2 * j) hpr hn).K.neg x) = (Fp2Inst.ff2 (2 * j) hpr hn).K.mul x ((Fp2Inst.ff2 (2 * j) hpr hn).K.add ((Fp2Inst.ff2 (2 * j) hpr hn).K.mul x x) ((Fp2Inst.ff2 (2 * j) hpr hn).K.neg (Fp2Inst.ff2 (2 * j) hpr hn).K.one)) by lib_ring]) _
         rw [hS] at hM8 ⊢
         have hX : chi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Count.i2 j) * phi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Inst.ff2 (2 * j) hpr hn).K.one
-            = 8 * (H2 + -2 * (Int.ofNat j * Int.ofNat j) + -3 * Int.ofNat j) + -2 := by rw [hM8]; lib_int
+            = 8 * (H2 + -2 * (Int.ofNat j * Int.ofNat j) + -3 * Int.ofNat j) + -2 := by rw [hM8]; lib_intc
         have hval : ∀ s : Int, (s = 1 ∨ s = -1) → ∀ t : Int, (t = Int.ofNat a ∨ t = -Int.ofNat a) → s * t = 1 * Int.ofNat a ∨ s * t = -1 * Int.ofNat a := by
           intro s hs t ht
           cases hs with
           | inl e => cases ht with
             | inl e' => left; rw [e, e']
-            | inr e' => right; rw [e, e']; lib_int
+            | inr e' => right; rw [e, e']; lib_intc
           | inr e => cases ht with
             | inl e' => right; rw [e, e']
-            | inr e' => left; rw [e, e']; lib_int
+            | inr e' => left; rw [e, e']; lib_intc
         have hchi : chi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Count.i2 j) = 1 ∨ chi (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Count.i2 j) = -1 := by
           cases FinClass.chi_cases (Fp2Inst.ff2 (2 * j) hpr hn) (Fp2Count.i2 j) with
           | inl h0 => exact absurd h0 (FinClass.chi_ne_zero (Fp2Inst.ff2 (2 * j) hpr hn) _ hi0)
@@ -132,18 +134,18 @@ theorem supersingular (hpr : ∀ d, Dv d (2 * (2 * j) + 1 + 1 + 1) → d = 1 ∨
           have hv := hval _ hchi _ hsa
           rw [hau, e.1] at hv
           cases hv with
-          | inl h1 => rw [h1]; lib_int
+          | inl h1 => rw [h1]; lib_intc
           | inr h1 =>
             exfalso
             rw [h1] at hX
             apply not_8p4 (H2 + -2 * (Int.ofNat j * Int.ofNat j) + -3 * Int.ofNat j + Int.ofNat j)
             have : -1 * Int.ofNat (2 * (2 * (2 * j) + 1 + 1 + 1)) = -8 * Int.ofNat j + -6 := by
               show -1 * Int.ofNat (2 * (2 * (2 * j) + 1 + 1 + 1)) = _
-              rw [show 2 * (2 * (2 * j) + 1 + 1 + 1) = 8 * j + 6 by lib_nat]; show -1 * (8 * Int.ofNat j + 6) = _; lib_int
+              rw [show 2 * (2 * (2 * j) + 1 + 1 + 1) = 8 * j + 6 by lib_nat]; show -1 * (8 * Int.ofNat j + 6) = _; lib_intc
             rw [this] at hX
             rw [show 8 * (H2 + -2 * (Int.ofNat j * Int.ofNat j) + -3 * Int.ofNat j + Int.ofNat j) + 4
-              = (8 * (H2 + -2 * (Int.ofNat j * Int.ofNat j) + -3 * Int.ofNat j) + -2) + -1 * (-8 * Int.ofNat j + -6) by lib_int, ← hX]
-            lib_int
+              = (8 * (H2 + -2 * (Int.ofNat j * Int.ofNat j) + -3 * Int.ofNat j) + -2) + -1 * (-8 * Int.ofNat j + -6) by lib_intc, ← hX]
+            lib_intc
         | inr e =>
           exfalso
           have hv := hval _ hchi _ hsa

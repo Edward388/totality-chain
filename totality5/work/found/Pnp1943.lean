@@ -23,6 +23,7 @@ import found.Pnp1927
 import found.Pnp1929
 import found.Pnp1930
 import lib.Semi
+import lib.SemiC
 
 namespace Found.Pnp1943
 
@@ -355,7 +356,7 @@ def OffChkAtL (o : Nat) (k : Nat) (R : Nat) (D1 : Nat) (D2 : Nat) (U1 : Nat) (U2
 theorem OffChkAtL_len (o : Nat) (k : Nat) (R : Nat) (D1 : Nat) (D2 : Nat) (U1 : Nat) (U2 : Nat) (P : Nat) (S : Nat) (T : Nat) (Zf : Nat) (Nc : Nat) (Y : Nat) (Nn : Nat) (ps0 : List Bool) (ps1 : List Bool) (ps2 : List Bool) (psC : List Bool) (ps0' : List Bool) (ps1' : List Bool) (ps2' : List Bool) : (OffChkAtL o k R D1 D2 U1 U2 P S T Zf Nc Y Nn ps0 ps1 ps2 psC ps0' ps1' ps2').length = ps0'.length + ps0.length + ps1'.length + ps1.length + ps2'.length + ps2.length + psC.length + 513 := by
   unfold OffChkAtL
   rewrite [Found.Pnp668.len_app, HiAtL_len, Found.Pnp668.len_app, len_CopyAt, Found.Pnp668.len_app, len_CopyAt, Found.Pnp668.len_app, ClmAtL_len, Found.Pnp668.len_app, len_OffAt, len_nil]
-  lib_nat
+  lib_natc
 
 theorem g_ClmAt (q : List IIns) (y x0 : Nat) (x1 : Nat) (x2 : Nat) (x3 : Nat) (x4 : Nat) (x5 : Nat) (x6 : Nat) (x7 : Nat) (x8 : Nat) (x9 : Nat) (x10 : Nat) (x11 : Nat) (x12 : Nat) (x13 : Nat) (x14 : Nat) (x15 : Nat) (x16 : Nat) (x17 : Nat) (x18 : Nat) (x19 : Nat) (x20 : Nat) (x21 : Nat) (x22 : Nat) (x23 : Nat) (x24 : Nat) (x25 : Nat) (x26 : Nat) (x27 : Nat) (x28 : List Bool) (x29 : List Bool) (x30 : List Bool) (x31 : List Bool) (h : CodeAt q y (ClmAtL y x1 x2 x12 x14 x15 x16 x17 x18 x28 x29 x30 x31)) (e0 : x0 = y) (e3 : x3 = x0 + x28.length + 51) (e4 : x4 = x0 + 12) (e5 : x5 = x0 + x28.length + 52) (e6 : x6 = x0 + x28.length + 65) (e7 : x7 = x0 + x28.length + 64) (e8 : x8 = x0 + x28.length + 78) (e9 : x9 = x0 + x28.length + 77) (e10 : x10 = x0 + x29.length + x30.length + x31.length + x28.length + 246) (e11 : x11 = x0 + x29.length + x30.length + x31.length + x28.length + 247) (e13 : x13 = x0 + x29.length + x30.length + x31.length + x28.length + 259) (e19 : x19 = x0 + x28.length + 90) (e20 : x20 = x0 + x29.length + x28.length + 129) (e21 : x21 = x0 + x29.length + x28.length + 141) (e22 : x22 = x0 + x29.length + x30.length + x28.length + 180) (e23 : x23 = x0 + x29.length + x30.length + x28.length + 192) (e24 : x24 = x0 + x29.length + x30.length + x31.length + x28.length + 231) (e25 : x25 = x0 + x29.length + x30.length + x31.length + x28.length + 232) (e26 : x26 = x0 + x29.length + x30.length + x31.length + x28.length + 233) (e27 : x27 = x0 + x29.length + x30.length + x31.length + x28.length + 245)  :
     Found.Pnp1582.ClmAt q x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 := by
