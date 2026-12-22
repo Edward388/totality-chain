@@ -2,14 +2,15 @@
   T330 piece 2353. found/Pnp2353 -- one round of the replay verifier, and the round on a push instruction (cell 3,
   step (S0')).
 
-  rndP xL xR (213 instructions) places the fragments: fetch_pre (Pnp2347) at 0, READI (Pnp2345) at 52, PUSH-ACT
+  rndP xL xR (216 instructions) places the fragments: fetch_pre (Pnp2347) at 0, READI (Pnp2345) at 52, PUSH-ACT
   (Pnp2349) at 107, POP-ACT (Pnp2350) at 135, SETPC 23, 24, 25 (Pnp2351) at 167, 178, 189, ENT (end of program) at
   200, MVALL 21 -> 20 (put the program code back) at 202, then jmp to 207 + xL (next round) at 207 and jmps to
-  207 + xR (reject) at 208--212. Inv p pc w s r x is the round invariant: 20 = encP p, 27 = 1^pc, 30 = the remaining record bits w,
+  207 + xR (reject) at 208--212, and at 213--215 the record entry of a jump step (jT) followed by a jump to
+  SETPC 23. Inv p pc w s r x is the round invariant: 20 = encP p, 27 = 1^pc, 30 = the remaining record bits w,
   31 = the replayed stack s, 32 = 1^r, all work registers empty. round_push: on a push instruction at pc and a
   record entry e, one round reaches 207 + xL with the invariant at pc + 1, the rest of the record, the stack
   stkStep r (push) s e, every register outside 20--34 kept, within 16 |encP p| + 8 r + 40 steps.
-    * B1, B2, B3, B4, B5, B6, B7, B8, B9, rndP, Inv, regs, Keep, rev_app, rev_unC, len_rev, len_enc_pos, len_cat,
+    * B1, B2, B3, B4, B5, B6, B7, B8, B9, jT, rndP, Inv, regs, Keep, rev_app, rev_unC, len_rev, len_enc_pos, len_cat,
       len_push, rnd_bnd, Out, out_of, round_push.
   Written with ASCII forms only. CIC dependence: none.
 -/
@@ -37,7 +38,7 @@ open Found.Pnp2350 (popA)
 open Found.Pnp2351 (setP)
 open Found.Pnp2352 (push_spec enc_mid rev_rev)
 
-def B1 : List Ins := readP 55 83 115 148 156
+def B1 : List Ins := readP 55 83 161 148 156
 def B2 : List Ins := pushA 95 77
 def B3 : List Ins := popA 32 43 54 73 55
 def B4 : List Ins := setP 23 41 35
@@ -47,9 +48,12 @@ def B7 : List Ins := entP 2 2 2 8
 def B8 : List Ins := mvallP 21 20
 def B9 (xL xR : Nat) : List Ins := [.jmp xL, .jmp xR, .jmp xR, .jmp xR, .jmp xR, .jmp xR]
 
+/-- The record entry of a jump step (offsets 213--215, targets from the round start): read it, then SETPC 23. -/
+def jT : List Ins := [.pop 30 208 215 214, .pop 30 208 215 215, .jmp 167]
+
 def rndP (xL xR : Nat) : List Ins :=
   preP ++ (B1.map (shift 52) ++ (B2.map (shift 107) ++ (B3.map (shift 135) ++ (B4.map (shift 167) ++
-    (B5.map (shift 178) ++ (B6.map (shift 189) ++ (B7.map (shift 200) ++ (B8.map (shift 202) ++ ((B9 xL xR).map (shift 207) ++ [])))))))))
+    (B5.map (shift 178) ++ (B6.map (shift 189) ++ (B7.map (shift 200) ++ (B8.map (shift 202) ++ ((B9 xL xR).map (shift 207) ++ jT)))))))))
 
 structure Inv (p : List Ins) (pc : Nat) (w s : List Bool) (r : Nat) (x : Nat -> List Bool) : Prop where
   h20 : x 20 = encP p
@@ -179,7 +183,7 @@ theorem round_push (prog : List Ins) (o xL xR : Nat) (hf : Frag prog o (rndP xL 
   have h27 : x 27 = tr p1.length := by rw [hI.h27, hc.1]
   have s1 := fetch_pre prog o (frag_pre prog o _ _ hf) p1 _ x h27 hI.h28 hI.h29 h20
   have hfr : Frag prog (o + 52) B1 := frag_mid prog o preP B1 _ hf
-  cases read_push prog (o + 52) 55 83 115 148 156 hfr r0 b0 c
+  cases read_push prog (o + 52) 55 83 161 148 156 hfr r0 b0 c
     (upd (upd (upd (upd (upd x 20 (encI (.push r0 b0) ++ c)) 21 (revApp (cat p1) (x 21))) 27 (tr p1.length)) 28 []) 29 []) rfl with
   | intro y1 hy1 =>
   have s2 := runs_seq _ _ _ _ _ _ _ _ _ s1 hy1.1
@@ -214,7 +218,7 @@ theorem round_push (prog : List Ins) (o xL xR : Nat) (hf : Frag prog o (rndP xL 
   have s4 := mvall_after prog _ o x _ _ s3 21 20 hfm rfl
   have hfj : Frag prog (o + 207) (B9 xL xR) :=
     frag_mid prog o (preP ++ (B1.map (shift 52) ++ (B2.map (shift 107) ++ (B3.map (shift 135) ++ (B4.map (shift 167) ++
-      (B5.map (shift 178) ++ (B6.map (shift 189) ++ (B7.map (shift 200) ++ B8.map (shift 202))))))))) (B9 xL xR) [] hf
+      (B5.map (shift 178) ++ (B6.map (shift 189) ++ (B7.map (shift 200) ++ B8.map (shift 202))))))))) (B9 xL xR) jT hf
   have s5 := jmp_after prog _ o x _ _ s4 (o + 207 + xL) (hfj 0 _ rfl)
   have kp2 := hy2.2.2.2.2.2.2.2.2.2.2
   have st1 : forall i, Nat.beq i 20 = false -> Nat.beq i 21 = false -> Nat.beq i 22 = false -> Nat.beq i 26 = false ->
@@ -280,6 +284,7 @@ end Found.Pnp2353
 #print axioms Found.Pnp2353.B7
 #print axioms Found.Pnp2353.B8
 #print axioms Found.Pnp2353.B9
+#print axioms Found.Pnp2353.jT
 #print axioms Found.Pnp2353.rndP
 #print axioms Found.Pnp2353.Inv
 #print axioms Found.Pnp2353.regs

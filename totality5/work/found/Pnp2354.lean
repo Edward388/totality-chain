@@ -154,7 +154,7 @@ theorem round_pop (prog : List Ins) (o xL xR : Nat) (hf : Frag prog o (rndP xL x
   have h27 : x 27 = tr p1.length := by rw [hI.h27, hc.1]
   have s1 := fetch_pre prog o (frag_pre prog o _ _ hf) p1 _ x h27 hI.h28 hI.h29 h20
   have hfr : Frag prog (o + 52) B1 := frag_mid prog o preP B1 _ hf
-  cases read_pop prog (o + 52) 55 83 115 148 156 hfr r0 e0 z0 w0 c
+  cases read_pop prog (o + 52) 55 83 161 148 156 hfr r0 e0 z0 w0 c
     (upd (upd (upd (upd (upd x 20 (encI (.pop r0 e0 z0 w0) ++ c)) 21 (revApp (cat p1) (x 21))) 27 (tr p1.length)) 28 []) 29 []) rfl with
   | intro y1 hy1 =>
   have s2 := runs_seq _ _ _ _ _ _ _ _ _ s1 hy1.1
@@ -187,7 +187,7 @@ theorem round_pop (prog : List Ins) (o xL xR : Nat) (hf : Frag prog o (rndP xL x
   have kp2 := hy2.2.2.2.2.2.2.2.2
   have hfj : Frag prog (o + 207) (B9 xL xR) :=
     frag_mid prog o (preP ++ (B1.map (shift 52) ++ (B2.map (shift 107) ++ (B3.map (shift 135) ++ (B4.map (shift 167) ++
-      (B5.map (shift 178) ++ (B6.map (shift 189) ++ (B7.map (shift 200) ++ B8.map (shift 202))))))))) (B9 xL xR) [] hf
+      (B5.map (shift 178) ++ (B6.map (shift 189) ++ (B7.map (shift 200) ++ B8.map (shift 202))))))))) (B9 xL xR) Found.Pnp2353.jT hf
   have hE := len_pop r0 e0 z0 w0
   have bigB : 7 * p1.length + 2 + skN p1 + (4 * (r0 + e0 + z0 + w0) + 17) + N2 + 0 +
       (3 * ((encI (.pop r0 e0 z0 w0)).length + ((cat p1).length + 0)) + 1) + 1 <= 16 * (encP p).length + 8 * r + 50 := by
