@@ -4,8 +4,8 @@
              κ(κ+2) δ N₂ ≤ y² (n(n+1) + 2nκ(κ+2)),   N₂ = 2 + 2ny + n(n+1)y²,
            one has r² ((κ+2)² − (κ+1)(κ+3)ρ) ≤ (κ+1)² − κ(κ+2)ρ',
   i.e. (TuranSeg.vv_turan) the Turán defect still decreases although the ratio-of-ratios goes down from ρ' to ρ.
-  The allowance is δ ≈ 2κy²: the drop from p₀ to p₀² is spread over about 1/(2κy) steps (switchadv.py: 16 steps suffice in
-  every adversarial case tested, a sudden drop fails).  The proof uses the second-order Bernoulli bound (ym/Bern2).
+  The allowance is δ ≈ 2κy²: the drop from p₀ to p₀² is spread over about 1/(2κy) steps (refexact.py: exact
+  rational check of the resulting lists).  The proof uses the second-order Bernoulli bound (ym/Bern2).
   Lean 4 core only, no axioms.
 -/
 import ym.Bern2
