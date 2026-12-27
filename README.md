@@ -58,6 +58,25 @@ This version, tag `v2026.12.25`, is the same as the Lean appendix of the paper (
 
   In `totality5/` (3 files): `OPEN_LEMMAS_PNP`, `imported.NoSelfVerify`, `orig.FTAChain`
 
+<!-- ttcite -->
+## How to cite
+
+Cite the paper (also offered by GitHub's "Cite this repository", from [CITATION.cff](CITATION.cff); this repository is
+version v2026.12.25 of `totality-chain`):
+
+```bibtex
+@misc{lee_totality_theorem,
+  author    = {Lee, Yoonsu},
+  title     = {The Totality Theorem: Resolution of the Closed Universe Paradox through Observer-Universe Equivalence},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.18439957},
+  url       = {https://doi.org/10.5281/zenodo.18439957},
+  note      = {Lean proofs: https://github.com/Edward388/totality-chain, version v2026.12.25}
+}
+```
+<!-- /ttcite -->
+
 ## License
 
 Copyright 2026 Yoonsu Lee. Licensed under the Apache License 2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
