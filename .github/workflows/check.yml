@@ -4,6 +4,8 @@
 name: check
 on:
   push:
+    branches: [main]
+    paths-ignore: ['CITATION.cff', 'README*', '**.md', 'LICENSE', 'NOTICE']
   pull_request:
 jobs:
   check:
@@ -27,7 +29,7 @@ jobs:
       - name: install Lean
         if: steps.ch.outputs.folders != ''
         run: |
-          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          curl -sSfL --retry 3 --retry-all-errors https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: build and check
         if: steps.ch.outputs.folders != ''
