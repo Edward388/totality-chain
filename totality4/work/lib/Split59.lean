@@ -224,3 +224,18 @@ end LibSplit59
 
 #print axioms LibSplit59.inert0
 #print axioms LibSplit59.rep_of_root59
+
+#print axioms LibSplit59.tab2
+#print axioms LibSplit59.tab11
+#print axioms LibSplit59.tab13
+#print axioms LibSplit59.cast_g0N
+#print axioms LibSplit59.contra0
+#print axioms LibSplit59.sq_down
+#print axioms LibSplit59.not_dvd_root
+#print axioms LibSplit59.lt_17
+#print axioms LibSplit59.P2
+#print axioms LibSplit59.P7
+#print axioms LibSplit59.P11
+#print axioms LibSplit59.P13
+#print axioms LibSplit59.nI
+#print axioms LibSplit59.ndk

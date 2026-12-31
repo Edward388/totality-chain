@@ -329,3 +329,27 @@ end LibSplit88
 #print axioms LibSplit88.d13
 #print axioms LibSplit88.d19
 #print axioms LibSplit88.rep_of_root88
+
+#print axioms LibSplit88.tab3
+#print axioms LibSplit88.tab5
+#print axioms LibSplit88.tab7
+#print axioms LibSplit88.tab17
+#print axioms LibSplit88.P3
+#print axioms LibSplit88.P5
+#print axioms LibSplit88.P7
+#print axioms LibSplit88.P11
+#print axioms LibSplit88.P13
+#print axioms LibSplit88.P17
+#print axioms LibSplit88.P19
+#print axioms LibSplit88.cast_g1N
+#print axioms LibSplit88.ndm
+#print axioms LibSplit88.prime_eq
+#print axioms LibSplit88.sq_down
+#print axioms LibSplit88.P2
+#print axioms LibSplit88.n2_11
+#print axioms LibSplit88.d11
+#print axioms LibSplit88.n11_2
+#print axioms LibSplit88.d22
+#print axioms LibSplit88.lt_23
+#print axioms LibSplit88.not_dvd_root
+#print axioms LibSplit88.ndq

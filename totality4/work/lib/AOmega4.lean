@@ -161,3 +161,6 @@ end LibAOmega4
 #print axioms LibAOmega4.dispatch
 #print axioms LibAOmega4.no_omega4
 #print axioms LibAOmega4.omega_ge5
+
+#print axioms LibAOmega4.good_cons
+#print axioms LibAOmega4.not_even_odd

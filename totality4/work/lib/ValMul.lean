@@ -68,3 +68,6 @@ end LibValMul
 #print axioms LibValMul.vp_unique
 #print axioms LibValMul.vp_mul
 #print axioms LibValMul.vp_pow_mul
+
+#print axioms LibValMul.pow_add'
+#print axioms LibValMul.lt_contra

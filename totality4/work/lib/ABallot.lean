@@ -98,3 +98,6 @@ end LibABallot
 #print axioms LibABallot.cB_zero_of_lt
 #print axioms LibABallot.ballot_closed
 #print axioms LibABallot.haar_catalan
+
+#print axioms LibABallot.cB_zero
+#print axioms LibABallot.main

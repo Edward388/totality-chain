@@ -94,3 +94,6 @@ end Found
 #print axioms Found.Gt.force_ren
 #print axioms Found.Gt.ent_trans
 #print axioms Found.Gt.ent_ax
+#print axioms Found.Gt.force_eqval
+#print axioms Found.Gt.lmapG_lmapG
+#print axioms Found.Gt.ent_refl

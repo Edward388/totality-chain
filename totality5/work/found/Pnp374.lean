@@ -161,3 +161,8 @@ end Found.Pnp374
 #print axioms Found.Pnp374.le_cancel_add_l
 #print axioms Found.Pnp374.cr_ratio
 #print axioms Found.Pnp374.switching
+#print axioms Found.Pnp374.ac3
+#print axioms Found.Pnp374.ac4
+#print axioms Found.Pnp374.ac5
+#print axioms Found.Pnp374.ac6
+#print axioms Found.Pnp374.ac7

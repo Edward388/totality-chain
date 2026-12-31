@@ -112,3 +112,12 @@ end LibTPChar
 #print axioms LibTPChar.iota_mul
 #print axioms LibTPChar.coeff_X_pow
 #print axioms LibTPChar.coeff_char
+
+#print axioms LibTPChar.dl_add
+#print axioms LibTPChar.iota_add
+#print axioms LibTPChar.iota_neg
+#print axioms LibTPChar.iota_zero
+#print axioms LibTPChar.iota_one
+#print axioms LibTPChar.coeff_iota_mul
+#print axioms LibTPChar.coeff_zero
+#print axioms LibTPChar.coeff_sum

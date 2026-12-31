@@ -66,3 +66,10 @@ theorem cm_all : allCM 7 c7 = true ∧ allCM 11 c11 = true ∧ allCM 19 c19 = tr
 end LibCMCurves
 
 #print axioms LibCMCurves.cm_all
+
+#print axioms LibCMCurves.cm7
+#print axioms LibCMCurves.cm11
+#print axioms LibCMCurves.cm19
+#print axioms LibCMCurves.cm43
+#print axioms LibCMCurves.cm67
+#print axioms LibCMCurves.cm163

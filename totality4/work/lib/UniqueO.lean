@@ -222,3 +222,5 @@ end LibUniqueO
 #print axioms LibUniqueO.unique
 #print axioms LibUniqueO.omega_welldef
 #print axioms LibUniqueO.ufd163
+
+#print axioms LibUniqueO.neg_neg2

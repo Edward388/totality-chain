@@ -182,3 +182,9 @@ end Found
 #print axioms Found.HitLines.pushLift_unique
 #print axioms Found.HitLines.toCocone
 #print axioms Found.HitLines.meridS
+#print axioms Found.HitLines.quotLift_comm
+#print axioms Found.HitLines.truncS_prop
+#print axioms Found.HitLines.truncLift_comm
+#print axioms Found.HitLines.poRel_refl
+#print axioms Found.HitLines.pushS
+#print axioms Found.HitLines.pushLift_inr

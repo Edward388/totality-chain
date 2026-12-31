@@ -286,3 +286,28 @@ theorem yoneda_back
 #print axioms yoneda_back
 
 end IdChain
+#print axioms IdChain.id_app
+#print axioms IdChain.p1_mk
+#print axioms IdChain.p2_mk
+#print axioms IdChain.tri1_right
+#print axioms IdChain.e_idem
+#print axioms IdChain.e_fix
+#print axioms IdChain.adj_tri1
+#print axioms IdChain.E_refl
+#print axioms IdChain.E_to_eq
+#print axioms IdChain.E_of_eq
+#print axioms IdChain.sw_sw
+#print axioms IdChain.sw_diag
+#print axioms IdChain.transport
+#print axioms IdChain.transport'
+#print axioms IdChain.sw_step
+#print axioms IdChain.fn_tri1
+#print axioms IdChain.K_app
+#print axioms IdChain.S_app
+#print axioms IdChain.SKK_app
+#print axioms IdChain.comp_id_left
+#print axioms IdChain.comp_id_right
+#print axioms IdChain.tri1_comp
+#print axioms IdChain.e1_comp
+#print axioms IdChain.sw_sw_comp
+#print axioms IdChain.ker_symm

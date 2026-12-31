@@ -70,3 +70,4 @@ end Gt
 end Found
 
 #print axioms Found.Gt.covT_pull
+#print axioms Found.Gt.extLV_base

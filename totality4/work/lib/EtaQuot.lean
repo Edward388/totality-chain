@@ -70,3 +70,5 @@ end LibEtaQuot
 
 #print axioms LibEtaQuot.even_split
 #print axioms LibEtaQuot.eta27_quot
+
+#print axioms LibEtaQuot.X2_nil

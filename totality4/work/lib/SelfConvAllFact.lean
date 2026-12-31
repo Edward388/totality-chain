@@ -248,3 +248,5 @@ end LibSelfConvAllFact
 #print axioms LibSelfConvAllFact.fact12
 #print axioms LibSelfConvAllFact.fact13
 #print axioms LibSelfConvAllFact.fact14
+
+#print axioms LibSelfConvAllFact.C_self

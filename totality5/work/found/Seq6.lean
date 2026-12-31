@@ -397,3 +397,14 @@ end Found
 #print axioms Found.SQ.run
 #print axioms Found.SQ.sequentialization
 #print axioms Found.SQ.derivable
+#print axioms Found.SQ.sumL_app
+#print axioms Found.SQ.mem_swap_end
+#print axioms Found.SQ.nd_toEnd
+#print axioms Found.SQ.mv
+#print axioms Found.SQ.mem_cons'
+#print axioms Found.SQ.memB
+#print axioms Found.SQ.cond_tt
+#print axioms Found.SQ.inl_app
+#print axioms Found.SQ.ar3
+#print axioms Found.SQ.fin_state
+#print axioms Found.SQ.uc_le

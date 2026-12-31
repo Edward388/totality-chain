@@ -116,3 +116,5 @@ end LibInertPow
 #print axioms LibInertPow.pw_add
 #print axioms LibInertPow.pw_neg
 #print axioms LibInertPow.ram_pow
+
+#print axioms LibInertPow.neg_neg'

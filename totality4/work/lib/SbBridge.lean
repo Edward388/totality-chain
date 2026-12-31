@@ -26,3 +26,6 @@ end LibSbBridge
 
 #print axioms LibSbBridge.sb_eq_sub
 #print axioms LibSbBridge.sb_add_of_le
+
+#print axioms LibSbBridge.sb_add_r
+#print axioms LibSbBridge.sb_zero_of_le

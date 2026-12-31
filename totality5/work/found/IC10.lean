@@ -231,3 +231,17 @@ end Found
 #print axioms Found.IC.nondeg_strict
 #print axioms Found.IC.ez_dim
 #print axioms Found.IC.ez_uniq
+#print axioms Found.IC.dmono
+#print axioms Found.IC.pre_lt
+#print axioms Found.IC.surj_id
+#print axioms Found.IC.surj_comp
+#print axioms Found.IC.pre_spec
+#print axioms Found.IC.secf_spec
+#print axioms Found.IC.secf_at
+#print axioms Found.IC.succ_pred_of
+#print axioms Found.IC.surj_degen
+#print axioms Found.IC.strict_ge
+#print axioms Found.IC.strict_dim
+#print axioms Found.IC.strict_le_aux
+#print axioms Found.IC.nondeg_eqv
+#print axioms Found.IC.sec_pull

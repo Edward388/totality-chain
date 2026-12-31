@@ -122,3 +122,9 @@ end Found
 #print axioms Found.Lind.bfs
 #print axioms Found.Lind.cnt_sub
 #print axioms Found.Lind.partsIso
+#print axioms Found.Lind.getT
+#print axioms Found.Lind.getP
+#print axioms Found.Lind.fst_vals
+#print axioms Found.Lind.snd_vals
+#print axioms Found.Lind.len_vals
+#print axioms Found.Lind.mem_vals

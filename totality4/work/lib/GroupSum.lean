@@ -155,3 +155,10 @@ end LibGS
 #print axioms LibGS.reindex
 #print axioms LibGS.double_count
 #print axioms LibGS.orbit_stabilizer
+
+#print axioms LibGS.S_mul_const
+#print axioms LibGS.S_ext
+#print axioms LibGS.S_swap
+#print axioms LibGS.ind_mul
+#print axioms LibGS.decide_congr
+#print axioms LibGS.S_const

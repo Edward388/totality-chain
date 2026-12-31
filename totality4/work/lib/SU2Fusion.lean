@@ -145,3 +145,13 @@ end LibSU2Fusion
 #print axioms LibSU2Fusion.nc_chi
 #print axioms LibSU2Fusion.nc_chi_chi
 #print axioms LibSU2Fusion.nc_mul
+
+#print axioms LibSU2Fusion.ev_cut_le
+#print axioms LibSU2Fusion.ev_cut_ext
+#print axioms LibSU2Fusion.ev_add
+#print axioms LibSU2Fusion.ev_smul
+#print axioms LibSU2Fusion.nc_zero
+#print axioms LibSU2Fusion.nc_smul
+#print axioms LibSU2Fusion.ev_ind_low
+#print axioms LibSU2Fusion.nc_cg1
+#print axioms LibSU2Fusion.nc_chi_mul

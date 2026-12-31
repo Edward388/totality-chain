@@ -144,3 +144,8 @@ end LibBernAxis
 #print axioms LibBernAxis.ev_axisT
 #print axioms LibBernAxis.ev_axes
 #print axioms LibBernAxis.bernAx_sound
+
+#print axioms LibBernAxis.ev_foldMerge
+#print axioms LibBernAxis.ev_one
+#print axioms LibBernAxis.ev_nthP
+#print axioms LibBernAxis.ev_binT

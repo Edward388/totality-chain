@@ -152,3 +152,11 @@ end LibRowSubsets
 
 #print axioms LibRowSubsets.SB_add
 #print axioms LibRowSubsets.det_add_rows
+
+#print axioms LibRowSubsets.SB_congr
+#print axioms LibRowSubsets.ble_true
+#print axioms LibRowSubsets.ble_false
+#print axioms LibRowSubsets.beq_self
+#print axioms LibRowSubsets.blt_true
+#print axioms LibRowSubsets.blt_false
+#print axioms LibRowSubsets.main

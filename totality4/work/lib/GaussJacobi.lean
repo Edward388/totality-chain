@@ -92,3 +92,5 @@ end LibGaussJacobi
 #print axioms LibGaussJacobi.inner_ne
 #print axioms LibGaussJacobi.inner_zero
 #print axioms LibGaussJacobi.gauss_jacobi
+
+#print axioms LibGaussJacobi.oh

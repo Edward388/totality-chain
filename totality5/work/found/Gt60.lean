@@ -145,3 +145,6 @@ end Found
 #print axioms Found.Gt.exSv_cov
 #print axioms Found.Gt.kl_ex
 #print axioms Found.Gt.key_lemma
+#print axioms Found.Gt.ex_hit_cov
+#print axioms Found.Gt.kl_ex_l
+#print axioms Found.Gt.kl_ex_r

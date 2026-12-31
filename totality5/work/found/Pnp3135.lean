@@ -151,3 +151,17 @@ theorem revCL_val (xs : List (List Bool)) : revCL (cList (fun y => y) xs) = cLis
     iterRL xs [] _ (len_cl_le xs), fET_enc, rvL_eq, app_nilL]
 
 end Found.Pnp3135
+
+#print axioms Found.Pnp3135.app_assocL
+#print axioms Found.Pnp3135.rvL_eq
+#print axioms Found.Pnp3135.app_nilL
+#print axioms Found.Pnp3135.cf_gL
+#print axioms Found.Pnp3135.gL_cons
+#print axioms Found.Pnp3135.gL_nil
+#print axioms Found.Pnp3135.len_cl_le
+#print axioms Found.Pnp3135.iterRL
+#print axioms Found.Pnp3135.sum_mv
+#print axioms Found.Pnp3135.iter_invL
+#print axioms Found.Pnp3135.bnd
+#print axioms Found.Pnp3135.cf_revCL
+#print axioms Found.Pnp3135.revCL_val

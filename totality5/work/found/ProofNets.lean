@@ -120,3 +120,4 @@ end Found
 #print axioms Found.PN.ten_arith
 #print axioms Found.PN.sumL_swap
 #print axioms Found.PN.euler
+#print axioms Found.PN.sumL_app

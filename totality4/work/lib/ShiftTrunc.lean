@@ -63,3 +63,6 @@ end LibShiftTrunc
 
 #print axioms LibShiftTrunc.shift_tp
 #print axioms LibShiftTrunc.jtp_shift
+
+#print axioms LibShiftTrunc.trunc_corrS
+#print axioms LibShiftTrunc.trunc_rhsS

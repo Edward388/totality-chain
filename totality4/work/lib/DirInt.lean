@@ -80,3 +80,11 @@ theorem dir_isZ (N n : Nat) (M : Nat → Nat → R) (hc : ∀ j, IsZ K (LibCharP
 end LibDirInt
 
 #print axioms LibDirInt.dir_isZ
+
+#print axioms LibDirInt.isZ_zero
+#print axioms LibDirInt.isZ_one
+#print axioms LibDirInt.isZ_add
+#print axioms LibDirInt.isZ_neg
+#print axioms LibDirInt.isZ_mul
+#print axioms LibDirInt.isZ_sg
+#print axioms LibDirInt.cv_isZ

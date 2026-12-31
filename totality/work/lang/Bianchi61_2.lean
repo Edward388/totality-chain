@@ -61,3 +61,32 @@ theorem s807 : det LibInt.intR 187 S807 = det LibInt.intR 187 S806 :=
 theorem t807 : det LibInt.intR 187 S0 = det LibInt.intR 187 S807 := t806.trans (s807).symm
 
 end Bianchi61
+
+#print axioms Bianchi61.a801
+#print axioms Bianchi61.b801
+#print axioms Bianchi61.s801
+#print axioms Bianchi61.t801
+#print axioms Bianchi61.a802
+#print axioms Bianchi61.b802
+#print axioms Bianchi61.s802
+#print axioms Bianchi61.t802
+#print axioms Bianchi61.a803
+#print axioms Bianchi61.b803
+#print axioms Bianchi61.s803
+#print axioms Bianchi61.t803
+#print axioms Bianchi61.a804
+#print axioms Bianchi61.b804
+#print axioms Bianchi61.s804
+#print axioms Bianchi61.t804
+#print axioms Bianchi61.a805
+#print axioms Bianchi61.b805
+#print axioms Bianchi61.s805
+#print axioms Bianchi61.t805
+#print axioms Bianchi61.a806
+#print axioms Bianchi61.b806
+#print axioms Bianchi61.s806
+#print axioms Bianchi61.t806
+#print axioms Bianchi61.a807
+#print axioms Bianchi61.b807
+#print axioms Bianchi61.s807
+#print axioms Bianchi61.t807

@@ -65,3 +65,5 @@ end LibConvAnti
 #print axioms LibConvAnti.conv_sq_odd
 #print axioms LibConvAnti.conv_trunc
 #print axioms LibConvAnti.conv_nn
+
+#print axioms LibConvAnti.sym

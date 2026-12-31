@@ -186,3 +186,16 @@ end Found
 #print axioms Found.PF.gen_meet
 #print axioms Found.PF.F_avoids
 #print axioms Found.PF.F_prime
+#print axioms Found.PF.gen_of
+#print axioms Found.PF.gen_up
+#print axioms Found.PF.gen_mono
+#print axioms Found.PF.mL_app
+#print axioms Found.PF.mem_app_inv
+#print axioms Found.PF.nil_sub
+#print axioms Found.PF.gen_top
+#print axioms Found.PF.ded
+#print axioms Found.PF.gen_ded
+#print axioms Found.PF.Cs_eq
+#print axioms Found.PF.le_refl'
+#print axioms Found.PF.split
+#print axioms Found.PF.P_all

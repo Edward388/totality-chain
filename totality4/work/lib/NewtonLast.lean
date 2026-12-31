@@ -87,3 +87,8 @@ end LibNewtonLast
 #print axioms LibNewtonLast.s1_uu
 #print axioms LibNewtonLast.e2_uu
 #print axioms LibNewtonLast.newton_last
+
+#print axioms LibNewtonLast.len_smul
+#print axioms LibNewtonLast.len_uu
+#print axioms LibNewtonLast.s1_smul
+#print axioms LibNewtonLast.e2_smul

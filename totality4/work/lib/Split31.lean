@@ -201,3 +201,15 @@ end LibSplit31
 
 #print axioms LibSplit31.inert0
 #print axioms LibSplit31.rep_of_root31
+
+#print axioms LibSplit31.tab3
+#print axioms LibSplit31.cast_g0N
+#print axioms LibSplit31.contra0
+#print axioms LibSplit31.sq_down
+#print axioms LibSplit31.not_dvd_root
+#print axioms LibSplit31.lt_10
+#print axioms LibSplit31.P5
+#print axioms LibSplit31.P7
+#print axioms LibSplit31.P31
+#print axioms LibSplit31.nI
+#print axioms LibSplit31.c2

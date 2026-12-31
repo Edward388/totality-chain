@@ -79,3 +79,6 @@ end LibCentralBinom2
 #print axioms LibCentralBinom2.half_sq
 #print axioms LibCentralBinom2.central_vanish_zp
 #print axioms LibCentralBinom2.half_sq_zp
+
+#print axioms LibCentralBinom2.two_h_zero
+#print axioms LibCentralBinom2.nz_lt

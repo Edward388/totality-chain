@@ -150,3 +150,6 @@ end LibQuintSplit
 #print axioms LibQuintSplit.suppJ
 #print axioms LibQuintSplit.part
 #print axioms LibQuintSplit.quint_split
+
+#print axioms LibQuintSplit.sqN_ofNat
+#print axioms LibQuintSplit.sqN_negOfNat

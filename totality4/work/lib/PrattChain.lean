@@ -115,3 +115,8 @@ end LibPrattChain
 
 #print axioms LibPrattChain.certL_sound
 #print axioms LibPrattChain.prime_1000000007
+
+#print axioms LibPrattChain.memB_spec
+#print axioms LibPrattChain.chkQ_spec
+#print axioms LibPrattChain.chk'_spec
+#print axioms LibPrattChain.one_sound

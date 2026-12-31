@@ -114,3 +114,4 @@ end Found
 #print axioms Found.TMR.mv_spec
 #print axioms Found.TMR.push_spec
 #print axioms Found.TMR.pop_spec
+#print axioms Found.TMR.bit_of

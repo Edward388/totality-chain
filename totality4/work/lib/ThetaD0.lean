@@ -133,3 +133,10 @@ end LibThetaD0
 #print axioms LibThetaD0.D0_eq
 #print axioms LibThetaD0.oddsum_lower1
 #print axioms LibThetaD0.D0_lower
+
+#print axioms LibThetaD0.ssum_succ'
+#print axioms LibThetaD0.ssum_mul
+#print axioms LibThetaD0.ssum_mul_r
+#print axioms LibThetaD0.oddT_zero
+#print axioms LibThetaD0.altT_zero
+#print axioms LibThetaD0.ssum_ge0

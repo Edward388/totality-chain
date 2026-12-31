@@ -157,3 +157,6 @@ end LibAPn
 #print axioms LibAPn.sum_app
 #print axioms LibAPn.both_dvd
 #print axioms LibAPn.a_pn
+
+#print axioms LibAPn.mul_add'
+#print axioms LibAPn.add_mul'

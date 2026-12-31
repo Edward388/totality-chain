@@ -319,3 +319,5 @@ end Found
 #print axioms Found.Adj.triangle_G
 #print axioms Found.Adj.monad
 #print axioms Found.optionMonad
+#print axioms Found.ECat.lcong
+#print axioms Found.ECat.rcong

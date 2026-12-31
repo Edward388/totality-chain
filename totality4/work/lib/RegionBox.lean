@@ -71,3 +71,6 @@ end LibRegionBox
 #print axioms LibRegionBox.region_sound
 #print axioms LibRegionBox.region_scaled_sound
 #print axioms LibRegionBox.region_demo
+
+#print axioms LibRegionBox.pr_id
+#print axioms LibRegionBox.rr_ok

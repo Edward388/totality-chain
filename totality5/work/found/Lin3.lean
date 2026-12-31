@@ -347,3 +347,15 @@ end Found
 #print axioms Found.Lind.base_char
 #print axioms Found.Lind.hint
 #print axioms Found.Lind.closed_def
+#print axioms Found.Lind.mem_appL
+#print axioms Found.Lind.mem_appL_l
+#print axioms Found.Lind.mem_appL_r
+#print axioms Found.Lind.mem_bind
+#print axioms Found.Lind.bind_mem
+#print axioms Found.Lind.mem_lmap
+#print axioms Found.Lind.lmap_mem
+#print axioms Found.Lind.range_mem
+#print axioms Found.Lind.diag_lit
+#print axioms Found.Lind.diag_has
+#print axioms Found.Lind.len_lmap
+#print axioms Found.Lind.bits_len

@@ -178,3 +178,5 @@ end Found
 #print axioms Found.SD.istep_read
 #print axioms Found.SD.deq_read
 #print axioms Found.SD.joyal_street
+#print axioms Found.SD.ty_wh
+#print axioms Found.SD.E_trans

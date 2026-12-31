@@ -315,3 +315,9 @@ end Found
 #print axioms Found.NBGc.creplAx_D'
 #print axioms Found.NBGc.foundZ_use
 #print axioms Found.NBGc.cfoundAx_D'
+#print axioms Found.NBGc.mapD_agree
+#print axioms Found.NBGc.ext_agree
+#print axioms Found.NBGc.fv_pfA
+#print axioms Found.NBGc.l0_m
+#print axioms Found.NBGc.l0_iff
+#print axioms Found.NBGc.l0_eqF

@@ -152,3 +152,12 @@ end LibE2KronExact
 
 #print axioms LibE2KronExact.e2_flat
 #print axioms LibE2KronExact.e2_kron_parts
+
+#print axioms LibE2KronExact.flat2
+#print axioms LibE2KronExact.SS_add
+#print axioms LibE2KronExact.SS_mul
+#print axioms LibE2KronExact.SS_neg
+#print axioms LibE2KronExact.SS_prod
+#print axioms LibE2KronExact.SS_mulr
+#print axioms LibE2KronExact.Ieq_collapse
+#print axioms LibE2KronExact.SS_congr

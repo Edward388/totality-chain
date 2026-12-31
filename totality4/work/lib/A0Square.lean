@@ -83,3 +83,7 @@ end LibA0Square
 #print axioms LibA0Square.sq_lin
 #print axioms LibA0Square.msq_sum
 #print axioms LibA0Square.msq_sum_supp
+
+#print axioms LibA0Square.ssum_succ_left
+#print axioms LibA0Square.cross_eq
+#print axioms LibA0Square.msq_eq

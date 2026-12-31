@@ -38,3 +38,6 @@ end LibHHScale
 
 #print axioms LibHHScale.hh_smul
 #print axioms LibHHScale.hh_neg
+
+#print axioms LibHHScale.hstep_smul
+#print axioms LibHHScale.esym_neg

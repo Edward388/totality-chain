@@ -44,3 +44,6 @@ end LibDirTwist
 
 #print axioms LibDirTwist.mult_mul
 #print axioms LibDirTwist.twist_euler
+
+#print axioms LibDirTwist.cmult_mult
+#print axioms LibDirTwist.cmult_pow

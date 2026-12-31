@@ -62,3 +62,5 @@ end Found
 
 #print axioms Found.IC.app_tri
 #print axioms Found.IC.hFun
+#print axioms Found.IC.app_dd
+#print axioms Found.IC.app_idv

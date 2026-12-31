@@ -18,3 +18,5 @@ theorem ker9 : ColCert2.Rows0 V M9 :=
   ColCert2.rows0_of (fun a b => decide (a = b)) (fun _ _ h => of_decide_eq_true h) V M9 rfl
 
 end Bianchi121
+
+#print axioms Bianchi121.ker9

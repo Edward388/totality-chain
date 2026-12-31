@@ -82,3 +82,8 @@ end LibSym2CoefTP
 #print axioms LibSym2CoefTP.s2_c1
 #print axioms LibSym2CoefTP.s2_c2
 #print axioms LibSym2CoefTP.s2_c3
+
+#print axioms LibSym2CoefTP.coeff_neg
+#print axioms LibSym2CoefTP.coeff_P3
+#print axioms LibSym2CoefTP.Dm_s2
+#print axioms LibSym2CoefTP.sgc

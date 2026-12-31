@@ -30,3 +30,6 @@ theorem unique23 {p : Nat} (hP : LibPrimePow.Prime p) (hp : 7 ≤ p) (t : Nat)
 end LibSplit23Unique
 
 #print axioms LibSplit23Unique.unique23
+
+#print axioms LibSplit23Unique.f0_eq
+#print axioms LibSplit23Unique.f1_eq

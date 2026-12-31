@@ -90,3 +90,7 @@ end LibSU2Char
 #print axioms LibSU2Char.tr_s2_chi
 #print axioms LibSU2Char.tr_s3_chi
 #print axioms LibSU2Char.tr_S4_chi
+
+#print axioms LibSU2Char.chi_zero
+#print axioms LibSU2Char.chi_rec
+#print axioms LibSU2Char.chi_t

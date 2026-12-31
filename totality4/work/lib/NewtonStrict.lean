@@ -184,3 +184,8 @@ end LibNewtonStrict
 #print axioms LibNewtonStrict.PS_pos
 #print axioms LibNewtonStrict.L_pos
 #print axioms LibNewtonStrict.newton_strict
+
+#print axioms LibNewtonStrict.sq_pos
+#print axioms LibNewtonStrict.SS_nonnegP
+#print axioms LibNewtonStrict.PS_nonnegP
+#print axioms LibNewtonStrict.all_or_exists

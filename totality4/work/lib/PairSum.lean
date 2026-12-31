@@ -92,3 +92,9 @@ end LibPairSum
 #print axioms LibPairSum.full_halve
 #print axioms LibPairSum.full_mul
 #print axioms LibPairSum.pairS_nonneg
+
+#print axioms LibPairSum.col_eq_row
+#print axioms LibPairSum.full_cons_right
+#print axioms LibPairSum.row_mul
+#print axioms LibPairSum.nn_add0
+#print axioms LibPairSum.rowS_nonneg

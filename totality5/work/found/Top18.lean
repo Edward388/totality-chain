@@ -175,3 +175,10 @@ end Found
 #print axioms Found.TP.bw_op
 #print axioms Found.TP.bw_inj
 #print axioms Found.TP.bw_lab
+#print axioms Found.TP.lt3
+#print axioms Found.TP.nlt3
+#print axioms Found.TP.addLC2
+#print axioms Found.TP.len_in
+#print axioms Found.TP.len_out
+#print axioms Found.TP.lt_R
+#print axioms Found.TP.ne_L_O

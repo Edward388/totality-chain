@@ -262,3 +262,12 @@ end Found.Pnp217
 #print axioms Found.Pnp217.parN_flip
 #print axioms Found.Pnp217.cnt_rng_lt
 #print axioms Found.Pnp217.parity_shrink
+#print axioms Found.Pnp217.add_eq_zero
+#print axioms Found.Pnp217.parN_congr
+#print axioms Found.Pnp217.px_not_r
+#print axioms Found.Pnp217.px_not_l
+#print axioms Found.Pnp217.beq_lt
+#print axioms Found.Pnp217.len_rng
+#print axioms Found.Pnp217.cnt_rng_ge
+#print axioms Found.Pnp217.cnt_rng_le1
+#print axioms Found.Pnp217.cnt_eq_one

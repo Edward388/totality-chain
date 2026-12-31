@@ -473,3 +473,5 @@ end LibQuat11IdealsP7
 #print axioms LibQuat11IdealsP7.nonp3
 #print axioms LibQuat11IdealsP7.nonp4
 #print axioms LibQuat11IdealsP7.nonp5
+
+#print axioms LibQuat11IdealsP7.distB_ok

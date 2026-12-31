@@ -130,3 +130,5 @@ end LibAOddPerfect3513
 
 #print axioms LibAOddPerfect3513.no_succ_self
 #print axioms LibAOddPerfect3513.not_perfect_3513
+
+#print axioms LibAOddPerfect3513.p13

@@ -129,3 +129,13 @@ end LibPrimRoot
 
 #print axioms LibPrimRoot.max_ord
 #print axioms LibPrimRoot.prim_root
+
+#print axioms LibPrimRoot.pw_eq
+#print axioms LibPrimRoot.ev_xm1
+#print axioms LibPrimRoot.allZ_last
+#print axioms LibPrimRoot.not_allZ_xm1
+#print axioms LibPrimRoot.len_xm1
+#print axioms LibPrimRoot.one_mem
+#print axioms LibPrimRoot.len_pos
+#print axioms LibPrimRoot.ord_of_mem
+#print axioms LibPrimRoot.ne_zero_of_ord

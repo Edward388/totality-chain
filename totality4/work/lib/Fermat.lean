@@ -158,3 +158,10 @@ end LibFermat
 #print axioms LibFermat.frob_one
 #print axioms LibFermat.fermat
 #print axioms LibFermat.fermat_unit
+
+#print axioms LibFermat.C_one
+#print axioms LibFermat.C_self
+#print axioms LibFermat.castN_val
+#print axioms LibFermat.castN_C_zero
+#print axioms LibFermat.pw_one
+#print axioms LibFermat.mk_succ

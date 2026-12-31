@@ -63,3 +63,8 @@ end Found.Pnp1165
 #print axioms Found.Pnp1165.lin_smul
 #print axioms Found.Pnp1165.lin_le
 #print axioms Found.Pnp1165.lin_comp
+#print axioms Found.Pnp1165.e_const
+#print axioms Found.Pnp1165.e_id
+#print axioms Found.Pnp1165.e_add
+#print axioms Found.Pnp1165.e_smul
+#print axioms Found.Pnp1165.e_comp

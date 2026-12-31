@@ -39,3 +39,5 @@ end LibCvTerm
 
 #print axioms LibCvTerm.esym_term
 #print axioms LibCvTerm.hh_term
+
+#print axioms LibCvTerm.cv_term

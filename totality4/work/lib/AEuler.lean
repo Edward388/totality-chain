@@ -124,3 +124,6 @@ end LibAEuler
 #print axioms LibAEuler.euler43
 #print axioms LibAEuler.euler67
 #print axioms LibAEuler.euler163
+
+#print axioms LibAEuler.not_idv_two
+#print axioms LibAEuler.two_not_inert7

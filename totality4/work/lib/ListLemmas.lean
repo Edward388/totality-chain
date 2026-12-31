@@ -144,3 +144,18 @@ end LibList
 #print axioms LibList.mem_rangeL
 #print axioms LibList.mem_rangeL_of
 #print axioms LibList.foldr_append
+
+#print axioms LibList.len_map
+#print axioms LibList.len_replicate
+#print axioms LibList.append_nil'
+#print axioms LibList.append_assoc'
+#print axioms LibList.map_append'
+#print axioms LibList.map_map'
+#print axioms LibList.map_id'
+#print axioms LibList.mem_append_l
+#print axioms LibList.mem_append_r
+#print axioms LibList.mem_map_of'
+#print axioms LibList.mem_cons_or
+#print axioms LibList.mem_singleton
+#print axioms LibList.len_rangeL
+#print axioms LibList.forall_append

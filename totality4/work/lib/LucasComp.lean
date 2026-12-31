@@ -94,3 +94,6 @@ end LibLucasComp
 #print axioms LibLucasComp.U_root
 #print axioms LibLucasComp.U_per
 #print axioms LibLucasComp.V_per
+
+#print axioms LibLucasComp.rec_Vn
+#print axioms LibLucasComp.rec_Un

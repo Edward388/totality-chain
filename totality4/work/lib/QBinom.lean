@@ -122,3 +122,7 @@ end LibQBinom
 #print axioms LibQBinom.gb_above
 #print axioms LibQBinom.sum_head
 #print axioms LibQBinom.rothe
+
+#print axioms LibQBinom.pw_add'
+#print axioms LibQBinom.pw_mul'
+#print axioms LibQBinom.gb_zero_col

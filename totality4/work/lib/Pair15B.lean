@@ -216,3 +216,7 @@ end LibPair15B
 #print axioms LibPair15B.pairB12
 #print axioms LibPair15B.pairB21
 #print axioms LibPair15B.relB
+
+#print axioms LibPair15B.hp'
+#print axioms LibPair15B.ab_ndvd
+#print axioms LibPair15B.b_ndvd

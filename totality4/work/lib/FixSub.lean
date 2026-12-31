@@ -85,3 +85,7 @@ end LibFixSub
 #print axioms LibFixSub.val_pw
 #print axioms LibFixSub.fix_nozd
 #print axioms LibFixSub.fix_char
+
+#print axioms LibFixSub.frob_neg_e
+#print axioms LibFixSub.pw_zero_pos
+#print axioms LibFixSub.val_castN

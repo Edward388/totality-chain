@@ -47,3 +47,5 @@ end LibWeierDom
 #print axioms LibWeierDom.two_tors
 #print axioms LibWeierDom.two_tors_quartic
 #print axioms LibWeierDom.chord_on_dom
+
+#print axioms LibWeierDom.chord_dom

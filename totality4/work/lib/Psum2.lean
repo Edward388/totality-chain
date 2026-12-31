@@ -55,3 +55,5 @@ end LibPsum2
 
 #print axioms LibPsum2.ptr_one
 #print axioms LibPsum2.tr_pow2
+
+#print axioms LibPsum2.ptr_s

@@ -193,3 +193,8 @@ end LibTheta7
 #print axioms LibTheta7.RH_one
 #print axioms LibTheta7.theta7_half
 #print axioms LibTheta7.theta7
+
+#print axioms LibTheta7.chkLeg_true
+#print axioms LibTheta7.chkCases_true
+#print axioms LibTheta7.prime_eq
+#print axioms LibTheta7.n7_2

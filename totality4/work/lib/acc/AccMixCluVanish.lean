@@ -148,3 +148,5 @@ end LibAccMixCluVanish
 #print axioms LibAccMixCluVanish.kq_aff
 #print axioms LibAccMixCluVanish.xk_aff
 #print axioms LibAccMixCluVanish.clu_vanish
+
+#print axioms LibAccMixCluVanish.cadd_zero

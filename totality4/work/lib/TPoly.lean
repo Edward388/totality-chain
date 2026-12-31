@@ -97,3 +97,10 @@ end LibTPoly
 #print axioms LibTPoly.coeff_build
 #print axioms LibTPoly.tp_ext
 #print axioms LibTPoly.tpR
+
+#print axioms LibTPoly.build_coeff
+#print axioms LibTPoly.build_ext
+#print axioms LibTPoly.cv_build_l
+#print axioms LibTPoly.cv_build_r
+#print axioms LibTPoly.coeff_add
+#print axioms LibTPoly.coeff_mul

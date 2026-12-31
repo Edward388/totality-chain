@@ -97,3 +97,12 @@ end LibTheta88
 #print axioms LibTheta88.theta88
 #print axioms LibTheta88.theta88D
 #print axioms LibTheta88.r1_formula88
+
+#print axioms LibTheta88.hb1
+#print axioms LibTheta88.hb2
+#print axioms LibTheta88.vals
+#print axioms LibTheta88.nidv
+#print axioms LibTheta88.n2_11
+#print axioms LibTheta88.n11_2
+#print axioms LibTheta88.RF1_one
+#print axioms LibTheta88.RF2_one

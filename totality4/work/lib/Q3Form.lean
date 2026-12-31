@@ -126,3 +126,7 @@ end LibQ3Form
 #print axioms LibQ3Form.q_split
 #print axioms LibQ3Form.Q3_form
 #print axioms LibQ3Form.sumQ3
+
+#print axioms LibQ3Form.F_diag
+#print axioms LibQ3Form.dsub
+#print axioms LibQ3Form.FF

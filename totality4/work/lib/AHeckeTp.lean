@@ -71,3 +71,9 @@ end LibAHeckeTp
 #print axioms LibAHeckeTp.td
 #print axioms LibAHeckeTp.tp7
 #print axioms LibAHeckeTp.tp163
+
+#print axioms LibAHeckeTp.pN_pos
+#print axioms LibAHeckeTp.tp11
+#print axioms LibAHeckeTp.tp19
+#print axioms LibAHeckeTp.tp43
+#print axioms LibAHeckeTp.tp67

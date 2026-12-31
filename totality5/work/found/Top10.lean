@@ -237,3 +237,9 @@ end Found
 #print axioms Found.TP.R1Q
 #print axioms Found.TP.L1P
 #print axioms Found.TP.R1P
+#print axioms Found.TP.vst_Q
+#print axioms Found.TP.sP0
+#print axioms Found.TP.sQ0
+#print axioms Found.TP.sP1
+#print axioms Found.TP.sQ1
+#print axioms Found.TP.lt_le_lt

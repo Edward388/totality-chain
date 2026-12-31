@@ -161,3 +161,7 @@ end Found
 #print axioms Found.IC.extMapG
 #print axioms Found.IC.attachG
 #print axioms Found.IC.ext_stepG
+#print axioms Found.IC.faceVal_specG
+#print axioms Found.IC.consistG
+#print axioms Found.IC.extP_exG
+#print axioms Found.IC.extA_specG

@@ -56,3 +56,6 @@ end LibCovBilin
 
 #print axioms LibCovBilin.covPair_add
 #print axioms LibCovBilin.covPair_smul
+
+#print axioms LibCovBilin.covRow_add
+#print axioms LibCovBilin.covRow_smul

@@ -87,3 +87,5 @@ end LibPascalLC
 #print axioms LibPascalLC.pascal_col
 #print axioms LibPascalLC.add_ne_zero_nn
 #print axioms LibPascalLC.pascal_pos_lc
+
+#print axioms LibPascalLC.congr_le

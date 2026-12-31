@@ -93,3 +93,5 @@ end LibEtaQuotQ
 #print axioms LibEtaQuotQ.ev_Wt
 #print axioms LibEtaQuotQ.eta27_Y
 #print axioms LibEtaQuotQ.eta27_q
+
+#print axioms LibEtaQuotQ.sq_eq

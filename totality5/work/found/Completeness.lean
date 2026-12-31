@@ -47,3 +47,4 @@ end Found
 #print axioms Found.Prp.classical_completeness
 #print axioms Found.Prp.classical_iff
 #print axioms Found.Prp.intuitionistic_iff
+#print axioms Found.Prp.interp_LT'

@@ -100,3 +100,9 @@ end LibWilsonFF
 #print axioms LibWilsonFF.factor_units
 #print axioms LibWilsonFF.wilson_ff
 #print axioms LibWilsonFF.wilson_odd
+
+#print axioms LibWilsonFF.ev_zo
+#print axioms LibWilsonFF.zo_cons
+#print axioms LibWilsonFF.lead_skip
+#print axioms LibWilsonFF.lead_zo
+#print axioms LibWilsonFF.len_zo

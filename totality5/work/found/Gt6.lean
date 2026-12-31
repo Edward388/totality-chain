@@ -124,3 +124,8 @@ end Found
 #print axioms Found.Gt.force
 #print axioms Found.Gt.force_resp
 #print axioms Found.Gt.force_stable
+#print axioms Found.Gt.leq_map
+#print axioms Found.Gt.extV_eqv
+#print axioms Found.Gt.lmapG_comp
+#print axioms Found.Gt.res_comp
+#print axioms Found.Gt.ext_res

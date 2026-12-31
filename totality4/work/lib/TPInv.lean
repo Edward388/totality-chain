@@ -76,3 +76,5 @@ end LibTPInv
 #print axioms LibTPInv.mul_tinv
 #print axioms LibTPInv.inv_unique
 #print axioms LibTPInv.inv_mul
+
+#print axioms LibTPInv.bs_stable

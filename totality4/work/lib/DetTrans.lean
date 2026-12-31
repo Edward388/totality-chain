@@ -126,3 +126,8 @@ end LibDetTrans
 #print axioms LibDetTrans.distB_rep
 #print axioms LibDetTrans.sel_zero
 #print axioms LibDetTrans.det_trans
+
+#print axioms LibDetTrans.distB_sound
+#print axioms LibDetTrans.distB_of_dist
+#print axioms LibDetTrans.sig_mem
+#print axioms LibDetTrans.sig_sig

@@ -52,3 +52,5 @@ end LibDetCol
 #print axioms LibDetCol.det_col_eq
 #print axioms LibDetCol.det_col_smul
 #print axioms LibDetCol.det_col_add
+
+#print axioms LibDetCol.tr

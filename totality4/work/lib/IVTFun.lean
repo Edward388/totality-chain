@@ -128,3 +128,5 @@ end LibIVTFun
 #print axioms LibIVTFun.stG_in
 #print axioms LibIVTFun.stepsG
 #print axioms LibIVTFun.ivt_fun
+
+#print axioms LibIVTFun.stepG_cases

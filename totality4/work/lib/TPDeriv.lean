@@ -111,3 +111,7 @@ end LibTPDeriv
 #print axioms LibTPDeriv.dlt_iota
 #print axioms LibTPDeriv.dlt_Xpow
 #print axioms LibTPDeriv.dlt_inv
+
+#print axioms LibTPDeriv.coeff_dlt
+#print axioms LibTPDeriv.dlt_add
+#print axioms LibTPDeriv.dlt_one

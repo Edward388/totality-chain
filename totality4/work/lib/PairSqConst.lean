@@ -41,3 +41,6 @@ end LibPairSqConst
 
 #print axioms LibPairSqConst.pairSq_rep
 #print axioms LibPairSqConst.covPair_const_y
+
+#print axioms LibPairSqConst.rowSq_rep
+#print axioms LibPairSqConst.covRow_const_y

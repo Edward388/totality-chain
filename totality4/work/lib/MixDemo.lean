@@ -32,3 +32,6 @@ end LibMixDemo
 
 #print axioms LibMixDemo.mx1
 #print axioms LibMixDemo.mx2
+
+#print axioms LibMixDemo.mx1_ok
+#print axioms LibMixDemo.mx2_ok

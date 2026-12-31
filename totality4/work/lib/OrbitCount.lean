@@ -43,3 +43,5 @@ end LibOrbitCount
 
 #print axioms LibOrbitCount.count_ring
 #print axioms LibOrbitCount.count_int
+
+#print axioms LibOrbitCount.sum_const_int

@@ -172,3 +172,8 @@ end Found
 #print axioms Found.IST.zf_l0
 #print axioms Found.IST.extractI
 #print axioms Found.IST.ist_meta
+#print axioms Found.IST.top_mem
+#print axioms Found.IST.l0_replZ
+#print axioms Found.IST.l0_foundZ
+#print axioms Found.IST.istIn_mono
+#print axioms Found.IST.ist_in

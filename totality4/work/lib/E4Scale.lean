@@ -47,3 +47,6 @@ theorem e4_sc : ∀ (n : Nat) (M : Nat → Nat → R), e4 K n (sc K l M) = K.mul
 end LibE4Scale
 
 #print axioms LibE4Scale.e4_sc
+
+#print axioms LibE4Scale.q_sc
+#print axioms LibE4Scale.Q3_sc

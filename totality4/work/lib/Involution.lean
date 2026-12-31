@@ -125,3 +125,5 @@ end LibInv
 #print axioms LibInv.pair_count
 #print axioms LibInv.parity
 #print axioms LibInv.fixed_exists
+
+#print axioms LibInv.one_eq

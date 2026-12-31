@@ -110,3 +110,6 @@ theorem cubic27 (r : Nat) (h1 : 1 ≤ r) :
 
 #print axioms LibPhi27b.relA
 #print axioms LibPhi27b.cubic27
+
+#print axioms LibPhi27b.pw23
+#print axioms LibPhi27b.suppS1

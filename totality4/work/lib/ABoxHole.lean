@@ -193,3 +193,9 @@ end LibABoxHole
 #print axioms LibABoxHole.tight_okH
 #print axioms LibABoxHole.test_hole
 #print axioms LibABoxHole.test_base
+
+#print axioms LibABoxHole.and_split
+#print axioms LibABoxHole.or_split
+#print axioms LibABoxHole.optEq_eq
+#print axioms LibABoxHole.base_okH
+#print axioms LibABoxHole.hole_okH

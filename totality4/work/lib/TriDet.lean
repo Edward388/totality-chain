@@ -50,3 +50,5 @@ end LibTriDet
 #print axioms LibTriDet.det_tri
 #print axioms LibTriDet.det_tri_mul
 #print axioms LibTriDet.kron_tri_psum
+
+#print axioms LibTriDet.prodN_mul

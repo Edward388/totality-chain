@@ -103,3 +103,10 @@ end LibDetAlt
 #print axioms LibDetAlt.blt_false
 #print axioms LibDetAlt.minor2_swap
 #print axioms LibDetAlt.sum_skip
+
+#print axioms LibDetAlt.colMap_lt
+#print axioms LibDetAlt.colMap_ge
+#print axioms LibDetAlt.minor_col
+#print axioms LibDetAlt.beq_ne
+#print axioms LibDetAlt.sum_colMap_low
+#print axioms LibDetAlt.sum_skip_low

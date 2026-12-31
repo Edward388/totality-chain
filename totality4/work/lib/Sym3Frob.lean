@@ -138,3 +138,7 @@ end LibSym3Frob
 #print axioms LibSym3Frob.t132_eq
 #print axioms LibSym3Frob.frob_sym3
 #print axioms LibSym3Frob.frob_alt3
+
+#print axioms LibSym3Frob.S3_ext
+#print axioms LibSym3Frob.S3_swap23
+#print axioms LibSym3Frob.S3_swap12

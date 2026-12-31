@@ -265,3 +265,13 @@ end Found
 
 #print axioms Found.MR.mr_ext
 #print axioms Found.MR.mr_subst
+#print axioms Found.MR.beq'_true
+#print axioms Found.MR.beq'_false
+#print axioms Found.MR.beq'_self
+#print axioms Found.MR.beq'_of_ne
+#print axioms Found.MR.aev_ext
+#print axioms Found.MR.upd_ext
+#print axioms Found.MR.aev_subst
+#print axioms Found.MR.aev_upd_notocc
+#print axioms Found.MR.upd_same
+#print axioms Found.MR.upd_comm

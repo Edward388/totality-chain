@@ -96,3 +96,7 @@ end Found
 #print axioms Found.Gt.OmP
 #print axioms Found.Gt.glueS_closed
 #print axioms Found.Gt.omP_sheaf
+#print axioms Found.Gt.pull_comp_seq
+#print axioms Found.Gt.memX_resp
+#print axioms Found.Gt.memX_of
+#print axioms Found.Gt.memX_to

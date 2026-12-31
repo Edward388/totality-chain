@@ -98,3 +98,5 @@ end LibPhi27
 #print axioms LibPhi27.sqN_32_neg
 #print axioms LibPhi27.relD
 #print axioms LibPhi27.relC
+
+#print axioms LibPhi27.e_sq3

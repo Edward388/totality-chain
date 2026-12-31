@@ -103,3 +103,16 @@ end LibGenus20
 #print axioms LibGenus20.gen1
 #print axioms LibGenus20.gen2
 #print axioms LibGenus20.not_both
+
+#print axioms LibGenus20.md2_of_md20
+#print axioms LibGenus20.md5_of_md20
+#print axioms LibGenus20.cast_mul'
+#print axioms LibGenus20.c5
+#print axioms LibGenus20.c2
+#print axioms LibGenus20.c3
+#print axioms LibGenus20.c20
+#print axioms LibGenus20.or3'
+#print axioms LibGenus20.or2'
+#print axioms LibGenus20.conclude
+#print axioms LibGenus20.sh1
+#print axioms LibGenus20.sh2

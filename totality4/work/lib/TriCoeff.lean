@@ -78,3 +78,5 @@ end LibTriCoeff
 #print axioms LibTriCoeff.ev_mul
 #print axioms LibTriCoeff.prod_ev
 #print axioms LibTriCoeff.tri_coeff
+
+#print axioms LibTriCoeff.cf_zero

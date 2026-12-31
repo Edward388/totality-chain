@@ -104,3 +104,9 @@ end LibDegSubsets
 
 #print axioms LibDegSubsets.SG_sum
 #print axioms LibDegSubsets.D_mix
+
+#print axioms LibDegSubsets.SG_add
+#print axioms LibDegSubsets.SG_mul
+#print axioms LibDegSubsets.SG_zero
+#print axioms LibDegSubsets.SG_congr
+#print axioms LibDegSubsets.SG_zero_deg

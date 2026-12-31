@@ -243,3 +243,5 @@ end LibAccEisQ
 #print axioms LibAccEisQ.run_le
 #print axioms LibAccEisQ.n4_sum
 #print axioms LibAccEisQ.out_le
+
+#print axioms LibAccEisQ.le_of_eq_add

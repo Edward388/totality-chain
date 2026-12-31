@@ -146,3 +146,9 @@ end Found
 
 #print axioms Found.SQ.sum_blocks
 #print axioms Found.SQ.count_ten
+#print axioms Found.SQ.cond_or
+#print axioms Found.SQ.sumR_split
+#print axioms Found.SQ.ar1
+#print axioms Found.SQ.addLC
+#print axioms Found.SQ.ar2
+#print axioms Found.SQ.sumB_cnt

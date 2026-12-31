@@ -38,3 +38,5 @@ end LibSOSQuad
 
 #print axioms LibSOSQuad.scaledZ_sound
 #print axioms LibSOSQuad.quad_demo
+
+#print axioms LibSOSQuad.quad_demo_ok

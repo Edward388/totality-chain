@@ -99,3 +99,9 @@ end LibQuat11Units
 #print axioms LibQuat11Units.nat_one
 #print axioms LibQuat11Units.abs_one
 #print axioms LibQuat11Units.en_units
+
+#print axioms LibQuat11Units.sqc
+#print axioms LibQuat11Units.nat_zero_sq
+#print axioms LibQuat11Units.nat_le_one
+#print axioms LibQuat11Units.abs_zero
+#print axioms LibQuat11Units.ofNat_inj

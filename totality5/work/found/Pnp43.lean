@@ -364,3 +364,5 @@ end Found.Pnp43
 #print axioms Found.Pnp43.wr_eq
 #print axioms Found.Pnp43.step_inside
 #print axioms Found.Pnp43.step_boundary
+#print axioms Found.Pnp43.ltS
+#print axioms Found.Pnp43.lt1

@@ -87,3 +87,8 @@ end LibNewtonK5Sum
 #print axioms LibNewtonK5Sum.inner_eq
 #print axioms LibNewtonK5Sum.full_eq
 #print axioms LibNewtonK5Sum.pairs_full
+
+#print axioms LibNewtonK5Sum.h5_symm
+#print axioms LibNewtonK5Sum.h5_diag
+#print axioms LibNewtonK5Sum.col_eq
+#print axioms LibNewtonK5Sum.full_cons_right

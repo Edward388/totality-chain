@@ -66,3 +66,4 @@ end Found
 
 #print axioms Found.HoTTL.path_eq_iff_connected
 #print axioms Found.HoTTL.not_univalent
+#print axioms Found.HoTTL.notB_notB

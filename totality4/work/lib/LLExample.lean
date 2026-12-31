@@ -41,3 +41,8 @@ end LibLLExample
 #print axioms LibLLExample.ll_val
 #print axioms LibLLExample.m7
 #print axioms LibLLExample.m31
+
+#print axioms LibLLExample.ll_test
+#print axioms LibLLExample.m13
+#print axioms LibLLExample.m17
+#print axioms LibLLExample.m19

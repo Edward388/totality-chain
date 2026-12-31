@@ -78,3 +78,9 @@ theorem two_nonsq (b : Nat) (h : m + 1 = 4 * b + 1 ∨ m + 1 = 4 * b + 2) (y : Z
 end LibTwoSquare
 #print axioms LibTwoSquare.two_sq
 #print axioms LibTwoSquare.two_nonsq
+
+#print axioms LibTwoSquare.neg_one_pow_even
+#print axioms LibTwoSquare.neg_one_pow_odd
+#print axioms LibTwoSquare.pow_eq_one
+#print axioms LibTwoSquare.pow_eq_neg
+#print axioms LibTwoSquare.hlen

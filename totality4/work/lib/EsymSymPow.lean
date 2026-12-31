@@ -95,3 +95,6 @@ end LibEsymSymPow
 #print axioms LibEsymSymPow.symk_one
 #print axioms LibEsymSymPow.symk_two
 #print axioms LibEsymSymPow.symk_map
+
+#print axioms LibEsymSymPow.symk_zero
+#print axioms LibEsymSymPow.aux_map

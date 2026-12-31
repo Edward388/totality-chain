@@ -128,3 +128,8 @@ end LibMobiusInv
 #print axioms LibMobiusInv.dvdB_cof
 #print axioms LibMobiusInv.mu_divs_cof
 #print axioms LibMobiusInv.mobius_inv
+
+#print axioms LibMobiusInv.dvd_of_dvdB
+#print axioms LibMobiusInv.dvdB_of_dvd
+#print axioms LibMobiusInv.dvd_trans'
+#print axioms LibMobiusInv.pos_of_mem

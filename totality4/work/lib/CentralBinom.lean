@@ -108,3 +108,5 @@ end LibCentralBinom
 #print axioms LibCentralBinom.central
 #print axioms LibCentralBinom.half_central
 #print axioms LibCentralBinom.half_central_zp
+
+#print axioms LibCentralBinom.cast_eq

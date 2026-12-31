@@ -140,3 +140,7 @@ end LibSU2LevelImg
 #print axioms LibSU2LevelImg.level_images
 #print axioms LibSU2LevelImg.level_exact
 #print axioms LibSU2LevelImg.limg_check
+
+#print axioms LibSU2LevelImg.Pw_succ0
+#print axioms LibSU2LevelImg.dl0_succ
+#print axioms LibSU2LevelImg.A_zero_start

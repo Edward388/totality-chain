@@ -48,3 +48,6 @@ end LibDivsDist
 
 #print axioms LibDivsDist.divs_cnt
 #print axioms LibDivsDist.divs_dist
+
+#print axioms LibDivsDist.cnt_append
+#print axioms LibDivsDist.cnt_zero_of_gt

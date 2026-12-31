@@ -254,3 +254,16 @@ end LibTheta24
 #print axioms LibTheta24.eig24
 #print axioms LibTheta24.R_one
 #print axioms LibTheta24.theta24
+
+#print axioms LibTheta24.eig_of
+#print axioms LibTheta24.cast2
+#print axioms LibTheta24.two_P
+#print axioms LibTheta24.three_P
+#print axioms LibTheta24.n2_3
+#print axioms LibTheta24.n3_2
+#print axioms LibTheta24.chkC_true
+#print axioms LibTheta24.prime_eq
+#print axioms LibTheta24.not_dvd_of
+#print axioms LibTheta24.swap_eig
+#print axioms LibTheta24.RF1_one
+#print axioms LibTheta24.RF2_one

@@ -114,3 +114,5 @@ end LibThetaSubst
 #print axioms LibThetaSubst.ev_neg
 #print axioms LibThetaSubst.ev_prodF
 #print axioms LibThetaSubst.theta_subst
+
+#print axioms LibThetaSubst.ev_one

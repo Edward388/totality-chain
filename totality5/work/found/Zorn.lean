@@ -93,3 +93,6 @@ end Found
 #print axioms Found.ZL.inC_chain
 #print axioms Found.ZL.zorn
 #print axioms Found.ZL.zorn_pre
+#print axioms Found.ZL.inC_eq
+#print axioms Found.ZL.inCp_eq
+#print axioms Found.ZL.inCp_chain

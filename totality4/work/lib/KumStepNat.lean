@@ -47,3 +47,5 @@ end LibKumStepNat
 
 #print axioms LibKumStepNat.step_nat
 #print axioms LibKumStepNat.step_mul
+
+#print axioms LibKumStepNat.pow_add

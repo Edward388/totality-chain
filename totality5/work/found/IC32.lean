@@ -174,3 +174,12 @@ end Found
 #print axioms Found.IC.Op
 #print axioms Found.IC.dd_op
 #print axioms Found.IC.op_quasi
+#print axioms Found.IC.le_split'
+#print axioms Found.IC.sub_of_add
+#print axioms Found.IC.sub_sub'
+#print axioms Found.IC.sub_le'
+#print axioms Found.IC.sub_anti
+#print axioms Found.IC.le_of_add_le_add_r'
+#print axioms Found.IC.opD_comp
+#print axioms Found.IC.opD_id
+#print axioms Found.IC.opD_resp

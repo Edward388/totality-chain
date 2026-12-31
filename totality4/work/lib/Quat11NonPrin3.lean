@@ -142,3 +142,10 @@ end LibQuat11NonPrin3
 #print axioms LibQuat11NonPrin3.chkb
 #print axioms LibQuat11NonPrin3.no_norm3_a
 #print axioms LibQuat11NonPrin3.no_norm3_b
+
+#print axioms LibQuat11NonPrin3.abs_three
+#print axioms LibQuat11NonPrin3.nzI_three
+#print axioms LibQuat11NonPrin3.three_coord
+#print axioms LibQuat11NonPrin3.par3
+#print axioms LibQuat11NonPrin3.split_y3
+#print axioms LibQuat11NonPrin3.no_hit3

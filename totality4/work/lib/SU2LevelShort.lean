@@ -143,3 +143,7 @@ end LibSU2LevelShort
 #print axioms LibSU2LevelShort.trace_short
 #print axioms LibSU2LevelShort.Fr_mid
 #print axioms LibSU2LevelShort.short_check
+
+#print axioms LibSU2LevelShort.sum_one
+#print axioms LibSU2LevelShort.lt_two
+#print axioms LibSU2LevelShort.lt_same

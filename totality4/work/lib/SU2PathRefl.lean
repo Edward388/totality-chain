@@ -127,3 +127,10 @@ end LibSU2PathRefl
 #print axioms LibSU2PathRefl.Fr_binom
 #print axioms LibSU2PathRefl.ballot
 #print axioms LibSU2PathRefl.refl_check
+
+#print axioms LibSU2PathRefl.Fr_succ
+#print axioms LibSU2PathRefl.Fr_succ0
+#print axioms LibSU2PathRefl.ad_zero_right
+#print axioms LibSU2PathRefl.dl_succ
+#print axioms LibSU2PathRefl.two_mul'
+#print axioms LibSU2PathRefl.ad_add

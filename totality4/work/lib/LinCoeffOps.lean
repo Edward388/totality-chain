@@ -44,3 +44,5 @@ end LibLinCoeffOps
 #print axioms LibLinCoeffOps.lin_pow2
 #print axioms LibLinCoeffOps.lin_kron
 #print axioms LibLinCoeffOps.lin_dsum
+
+#print axioms LibLinCoeffOps.lin_pow

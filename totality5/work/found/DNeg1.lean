@@ -188,3 +188,5 @@ end Found
 #print axioms Found.DN.clo_pf
 #print axioms Found.DN.cut_list
 #print axioms Found.DN.gg_sound
+#print axioms Found.DN.sub_cons2
+#print axioms Found.DN.sub_tl1

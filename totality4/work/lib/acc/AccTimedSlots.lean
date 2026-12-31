@@ -123,3 +123,7 @@ end LibAccTimedSlots
 #print axioms LibAccTimedSlots.timed_good
 #print axioms LibAccTimedSlots.len_layerOf
 #print axioms LibAccTimedSlots.len_layersUpTo
+
+#print axioms LibAccTimedSlots.beq_false_of_lt
+#print axioms LibAccTimedSlots.len_layerAux
+#print axioms LibAccTimedSlots.len_app1

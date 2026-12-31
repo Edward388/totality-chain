@@ -116,3 +116,4 @@ end Found
 #print axioms Found.Gt.rel_fwd_N
 #print axioms Found.Gt.rel_bwd_N
 #print axioms Found.Gt.nfn_iso
+#print axioms Found.Gt.leq_comm_map

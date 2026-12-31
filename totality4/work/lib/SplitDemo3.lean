@@ -139,3 +139,26 @@ theorem sd3_n0 {R : Type} (K : DetChain.CRing R) (O : YMChain.ORing K) (h10 : K.
 end LibSplitDemo3
 
 #print axioms LibSplitDemo3.sd3_n0
+
+#print axioms LibSplitDemo3.sd3_n2_ok
+#print axioms LibSplitDemo3.sd3_n2
+#print axioms LibSplitDemo3.sd3_n3_ok
+#print axioms LibSplitDemo3.sd3_n3
+#print axioms LibSplitDemo3.sd3_n1_homog
+#print axioms LibSplitDemo3.sd3_n1_c0
+#print axioms LibSplitDemo3.sd3_n1_c1
+#print axioms LibSplitDemo3.sd3_n1_deh
+#print axioms LibSplitDemo3.sd3_n1
+#print axioms LibSplitDemo3.sd3_n5_ok
+#print axioms LibSplitDemo3.sd3_n5
+#print axioms LibSplitDemo3.sd3_n6_ok
+#print axioms LibSplitDemo3.sd3_n6
+#print axioms LibSplitDemo3.sd3_n4_homog
+#print axioms LibSplitDemo3.sd3_n4_c0
+#print axioms LibSplitDemo3.sd3_n4_c1
+#print axioms LibSplitDemo3.sd3_n4_deh
+#print axioms LibSplitDemo3.sd3_n4
+#print axioms LibSplitDemo3.sd3_n0_homog
+#print axioms LibSplitDemo3.sd3_n0_c0
+#print axioms LibSplitDemo3.sd3_n0_c1
+#print axioms LibSplitDemo3.sd3_n0_deh

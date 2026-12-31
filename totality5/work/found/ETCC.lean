@@ -252,3 +252,5 @@ end Found
 #print axioms Found.ETCC.disc
 #print axioms Found.ETCC.discF_obj
 #print axioms Found.ETCC.disc_round
+#print axioms Found.ETCC.ofObj_toObj
+#print axioms Found.ETCC.pair_snd

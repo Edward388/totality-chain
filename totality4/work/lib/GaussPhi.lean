@@ -80,3 +80,7 @@ end LibGaussPhi
 #print axioms LibGaussPhi.one_hot_gcd
 #print axioms LibGaussPhi.swap
 #print axioms LibGaussPhi.gauss_phi
+
+#print axioms LibGaussPhi.cnt_mem
+#print axioms LibGaussPhi.sR_add_fn
+#print axioms LibGaussPhi.lsum_ext

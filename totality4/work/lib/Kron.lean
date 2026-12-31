@@ -73,3 +73,5 @@ end LibKron
 #print axioms LibKron.ppow_kron
 #print axioms LibKron.ptr_kron
 #print axioms LibKron.ptr_kron_pow
+
+#print axioms LibKron.pmul_congr_l

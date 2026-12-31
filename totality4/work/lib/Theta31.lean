@@ -215,3 +215,17 @@ end LibTheta31
 #print axioms LibTheta31.data31
 #print axioms LibTheta31.theta31
 #print axioms LibTheta31.cusp31
+
+#print axioms LibTheta31.P31'
+#print axioms LibTheta31.P31
+#print axioms LibTheta31.chi31_cmult
+#print axioms LibTheta31.c31
+#print axioms LibTheta31.f0_nf
+#print axioms LibTheta31.chi_of_rep
+#print axioms LibTheta31.no_root31
+#print axioms LibTheta31.inert31_f0
+#print axioms LibTheta31.odd_of_chi
+#print axioms LibTheta31.ne31
+#print axioms LibTheta31.ne6
+#print axioms LibTheta31.RF0_one
+#print axioms LibTheta31.RF1_one

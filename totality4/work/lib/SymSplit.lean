@@ -139,3 +139,8 @@ end LibSymSplit
 
 #print axioms LibSymSplit.lexI
 #print axioms LibSymSplit.sym_split
+
+#print axioms LibSymSplit.lt_lex
+#print axioms LibSymSplit.lex_lt
+#print axioms LibSymSplit.tri_ind
+#print axioms LibSymSplit.diag_pick

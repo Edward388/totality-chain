@@ -112,3 +112,7 @@ end Found
 #print axioms Found.Eff.goodR
 #print axioms Found.Eff.iffR
 #print axioms Found.Eff.chiF
+#print axioms Found.Eff.chi_un
+#print axioms Found.Eff.un_chi
+#print axioms Found.Eff.pE_un
+#print axioms Found.Eff.un_pE

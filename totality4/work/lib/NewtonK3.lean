@@ -47,3 +47,5 @@ theorem newton_k3 (h10 : K.one ≠ K.zero) (m : Nat) (l : List R) (hl : l.length
 end LibNewtonK3
 
 #print axioms LibNewtonK3.newton_k3
+
+#print axioms LibNewtonK3.add_zero0

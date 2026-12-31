@@ -294,3 +294,12 @@ end Found
 #print axioms Found.SQ.frontier
 #print axioms Found.SQ.pig
 #print axioms Found.SQ.progress
+#print axioms Found.SQ.inAny_mem
+#print axioms Found.SQ.mem_inAny
+#print axioms Found.SQ.sumR_mono
+#print axioms Found.SQ.sumL_const
+#print axioms Found.SQ.single_le
+#print axioms Found.SQ.unproc_comp
+#print axioms Found.SQ.other_vertex
+#print axioms Found.SQ.neb_of
+#print axioms Found.SQ.one_block

@@ -136,3 +136,8 @@ end Found.Pnp254
 #print axioms Found.Pnp254.fetchL_val
 #print axioms Found.Pnp254.fetchL_len
 #print axioms Found.Pnp254.cf_fetchL
+#print axioms Found.Pnp254.len_wF
+#print axioms Found.Pnp254.len_aF
+#print axioms Found.Pnp254.len_bF
+#print axioms Found.Pnp254.len_cF
+#print axioms Found.Pnp254.fl_isE

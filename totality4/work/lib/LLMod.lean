@@ -77,3 +77,9 @@ end LibLLMod
 #print axioms LibLLMod.md_dvd
 #print axioms LibLLMod.phi_neg
 #print axioms LibLLMod.ll_red
+
+#print axioms LibLLMod.phi_add
+#print axioms LibLLMod.phi_mul
+#print axioms LibLLMod.phi_one
+#print axioms LibLLMod.phi_zero
+#print axioms LibLLMod.phi_ll

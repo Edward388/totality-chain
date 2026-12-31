@@ -76,3 +76,7 @@ end LibInfDemo
 
 #print axioms LibInfDemo.inf_2mod3
 #print axioms LibInfDemo.inf_3mod4
+
+#print axioms LibInfDemo.fact_pos
+#print axioms LibInfDemo.shape
+#print axioms LibInfDemo.res_ne_zero

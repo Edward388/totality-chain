@@ -88,3 +88,6 @@ end LibDetKernel
 #print axioms LibDetKernel.det_E
 #print axioms LibDetKernel.det_row0_single
 #print axioms LibDetKernel.colmap_surj
+
+#print axioms LibDetKernel.pick_rng
+#print axioms LibDetKernel.sum_split0

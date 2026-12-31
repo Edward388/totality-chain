@@ -156,3 +156,20 @@ end BianchiT109H
 #print axioms BianchiT109H.hecke2_1_3
 #print axioms BianchiT109H.hecke2_1m_3
 #print axioms BianchiT109H.hecke3_0_3
+
+#print axioms BianchiT109H.h1_1_3_0
+#print axioms BianchiT109H.h1_1_3_1
+#print axioms BianchiT109H.h1_1_3_2
+#print axioms BianchiT109H.h1_1_3_3
+#print axioms BianchiT109H.h2_1_3_0
+#print axioms BianchiT109H.h2_1_3_1
+#print axioms BianchiT109H.h2_1_3_2
+#print axioms BianchiT109H.h2_1_3_3
+#print axioms BianchiT109H.h2_1m_3_0
+#print axioms BianchiT109H.h2_1m_3_1
+#print axioms BianchiT109H.h2_1m_3_2
+#print axioms BianchiT109H.h2_1m_3_3
+#print axioms BianchiT109H.h3_0_3_0
+#print axioms BianchiT109H.h3_0_3_1
+#print axioms BianchiT109H.h3_0_3_2
+#print axioms BianchiT109H.h3_0_3_3

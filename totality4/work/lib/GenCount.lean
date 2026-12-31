@@ -54,3 +54,6 @@ end LibGenCount
 
 #print axioms LibGenCount.coprime_of_gen
 #print axioms LibGenCount.gen_count
+
+#print axioms LibGenCount.sR_front
+#print axioms LibGenCount.gcd_self_zero

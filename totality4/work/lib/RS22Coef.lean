@@ -120,3 +120,21 @@ end LibRS22Coef
 #print axioms LibRS22Coef.rs_c2
 #print axioms LibRS22Coef.rs_c3
 #print axioms LibRS22Coef.rs_c4
+
+#print axioms LibRS22Coef.e00
+#print axioms LibRS22Coef.e01
+#print axioms LibRS22Coef.e02
+#print axioms LibRS22Coef.e03
+#print axioms LibRS22Coef.e10
+#print axioms LibRS22Coef.e11
+#print axioms LibRS22Coef.e12
+#print axioms LibRS22Coef.e13
+#print axioms LibRS22Coef.e20
+#print axioms LibRS22Coef.e21
+#print axioms LibRS22Coef.e22
+#print axioms LibRS22Coef.e23
+#print axioms LibRS22Coef.e30
+#print axioms LibRS22Coef.e31
+#print axioms LibRS22Coef.e32
+#print axioms LibRS22Coef.e33
+#print axioms LibRS22Coef.rs_c1

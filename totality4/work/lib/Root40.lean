@@ -201,3 +201,13 @@ end LibRoot40
 #print axioms LibRoot40.no_root40
 #print axioms LibRoot40.inert40_g1
 #print axioms LibRoot40.inert40_g2
+
+#print axioms LibRoot40.chkMul_true
+#print axioms LibRoot40.chi40_mul
+#print axioms LibRoot40.chkZ_true
+#print axioms LibRoot40.chkP_true
+#print axioms LibRoot40.chkQ_true
+#print axioms LibRoot40.prime_to_10
+#print axioms LibRoot40.md8_of_md40
+#print axioms LibRoot40.prime3
+#print axioms LibRoot40.not3

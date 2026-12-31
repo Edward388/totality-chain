@@ -96,3 +96,10 @@ end LibQuat11Orb3
 #print axioms LibQuat11Orb3.solve_a
 #print axioms LibQuat11Orb3.three_assoc
 #print axioms LibQuat11Orb3.orbits_distinct
+
+#print axioms LibQuat11Orb3.m0
+#print axioms LibQuat11Orb3.m1
+#print axioms LibQuat11Orb3.m2
+#print axioms LibQuat11Orb3.m3
+#print axioms LibQuat11Orb3.r0
+#print axioms LibQuat11Orb3.r1

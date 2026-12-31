@@ -100,3 +100,5 @@ end LibRamDiag
 
 #print axioms LibRamDiag.ram2_diag
 #print axioms LibRamDiag.ramk_diag
+
+#print axioms LibRamDiag.two_P

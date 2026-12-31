@@ -138,3 +138,11 @@ end LibNormPhi
 #print axioms LibNormPhi.nP_t_pow
 #print axioms LibNormPhi.int_pow_odd
 #print axioms LibNormPhi.nP_t
+
+#print axioms LibNormPhi.nP_mul
+#print axioms LibNormPhi.nP_c
+#print axioms LibNormPhi.nP_one
+#print axioms LibNormPhi.two_le_mul
+#print axioms LibNormPhi.pw_nat
+#print axioms LibNormPhi.pw_neg_odd
+#print axioms LibNormPhi.one_le_pow

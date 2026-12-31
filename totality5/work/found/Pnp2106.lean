@@ -353,3 +353,6 @@ end Found.Pnp2106
 #print axioms Found.Pnp2106.jrep_any
 #print axioms Found.Pnp2106.j0_of
 #print axioms Found.Pnp2106.sound_accJ
+#print axioms Found.Pnp2106.or_l
+#print axioms Found.Pnp2106.or_r
+#print axioms Found.Pnp2106.beq_self

@@ -93,3 +93,7 @@ end LibCompanionCH2
 #print axioms LibCompanionCH2.lin
 #print axioms LibCompanionCH2.ch_all
 #print axioms LibCompanionCH2.ch_ej
+
+#print axioms LibCompanionCH2.mvec_congr
+#print axioms LibCompanionCH2.itv_congr
+#print axioms LibCompanionCH2.it_itv

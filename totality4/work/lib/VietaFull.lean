@@ -120,3 +120,8 @@ end LibVietaFull
 #print axioms LibVietaFull.ev_mulLin
 #print axioms LibVietaFull.pl_root
 #print axioms LibVietaFull.vieta_full
+
+#print axioms LibVietaFull.ev_succ
+#print axioms LibVietaFull.pl_big
+#print axioms LibVietaFull.pl_top
+#print axioms LibVietaFull.ev_pl

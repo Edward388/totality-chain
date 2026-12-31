@@ -155,3 +155,7 @@ end LibQR11
 #print axioms LibQR11.odd_rep
 #print axioms LibQR11.four_dvd
 #print axioms LibQR11.root11
+
+#print axioms LibQR11.chkLeg_true
+#print axioms LibQR11.bx_true
+#print axioms LibQR11.not_not'

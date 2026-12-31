@@ -54,3 +54,5 @@ end LibDetMul
 
 #print axioms LibDetMul.vals_choices
 #print axioms LibDetMul.det_mul
+
+#print axioms LibDetMul.rowsC_sel

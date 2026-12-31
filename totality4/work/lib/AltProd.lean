@@ -87,3 +87,7 @@ end LibAltProd
 #print axioms LibAltProd.prod1p_neg
 #print axioms LibAltProd.esumTo_le
 #print axioms LibAltProd.prod1m_sub
+
+#print axioms LibAltProd.esumTo_nil
+#print axioms LibAltProd.prod1m_le_cons
+#print axioms LibAltProd.prod1m_cons_mono

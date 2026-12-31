@@ -132,3 +132,6 @@ end LibAccGateNorm
 #print axioms LibAccGateNorm.norm_prodE
 #print axioms LibAccGateNorm.norm_modPeI
 #print axioms LibAccGateNorm.norm_notI
+
+#print axioms LibAccGateNorm.norm_roundI
+#print axioms LibAccGateNorm.norm_factI

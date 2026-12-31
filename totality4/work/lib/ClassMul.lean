@@ -81,3 +81,7 @@ end LibClassMul
 #print axioms LibClassMul.mul111_23
 #print axioms LibClassMul.mul111_31
 #print axioms LibClassMul.mul111_59
+
+#print axioms LibClassMul.inv_23
+#print axioms LibClassMul.inv_31
+#print axioms LibClassMul.inv_59

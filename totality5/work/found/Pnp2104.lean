@@ -103,3 +103,5 @@ end Found.Pnp2104
 #print axioms Found.Pnp2104.hdr_tv
 #print axioms Found.Pnp2104.hdr_pc
 #print axioms Found.Pnp2104.hdr_z
+#print axioms Found.Pnp2104.and_l
+#print axioms Found.Pnp2104.and_r

@@ -256,3 +256,5 @@ end LibAccTripSplit
 #print axioms LibAccTripSplit.trip_split
 #print axioms LibAccTripSplit.pts_zq3
 #print axioms LibAccTripSplit.clu_trip
+
+#print axioms LibAccTripSplit.le_of_eq_add

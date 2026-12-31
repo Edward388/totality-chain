@@ -158,3 +158,8 @@ end Found.Pnp238
 #print axioms Found.Pnp238.dec_encP
 #print axioms Found.Pnp238.encP_len
 #print axioms Found.Pnp238.decode_enc
+#print axioms Found.Pnp238.app_assoc'
+#print axioms Found.Pnp238.encI_cons
+#print axioms Found.Pnp238.decP_step
+#print axioms Found.Pnp238.encI_len
+#print axioms Found.Pnp238.len_app'

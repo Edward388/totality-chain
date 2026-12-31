@@ -187,3 +187,16 @@ end Found
 #print axioms Found.TP.istep_of_form
 #print axioms Found.TP.lev_hi
 #print axioms Found.TP.bw_i2
+#print axioms Found.TP.len3
+#print axioms Found.TP.hDR
+#print axioms Found.TP.gL1
+#print axioms Found.TP.gL2
+#print axioms Found.TP.gR2
+#print axioms Found.TP.gR1
+#print axioms Found.TP.g_lo
+#print axioms Found.TP.g_hi
+#print axioms Found.TP.d_hi
+#print axioms Found.TP.lenLR
+#print axioms Found.TP.bw_lo
+#print axioms Found.TP.lev_lo
+#print axioms Found.TP.lev_i2

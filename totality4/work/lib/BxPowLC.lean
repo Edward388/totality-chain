@@ -45,3 +45,5 @@ end LibBxPowLC
 #print axioms LibBxPowLC.bx_pos
 #print axioms LibBxPowLC.bpow_pos
 #print axioms LibBxPowLC.bpow_lc
+
+#print axioms LibBxPowLC.add_pos'

@@ -119,3 +119,7 @@ end LibSchurTrace
 #print axioms LibSchurTrace.avg_E
 #print axioms LibSchurTrace.chr_E
 #print axioms LibSchurTrace.schur_same
+
+#print axioms LibSchurTrace.chr_congr
+#print axioms LibSchurTrace.pick_comm
+#print axioms LibSchurTrace.sum_const_mul

@@ -78,3 +78,6 @@ end LibTPEulerLog
 #print axioms LibTPEulerLog.dlt_um
 #print axioms LibTPEulerLog.logder_term
 #print axioms LibTPEulerLog.euler_logder_sigma
+
+#print axioms LibTPEulerLog.shN_lo
+#print axioms LibTPEulerLog.castN_shN

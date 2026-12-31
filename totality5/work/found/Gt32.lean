@@ -116,3 +116,4 @@ end Found
 #print axioms Found.Gt.glT_amalg_r
 #print axioms Found.Gt.glT_amalg_l
 #print axioms Found.Gt.glT_amalg
+#print axioms Found.Gt.fv_glT

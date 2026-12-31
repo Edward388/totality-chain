@@ -99,3 +99,5 @@ end Found
 #print axioms Found.CwF.sig_eta
 #print axioms Found.CwF.id_reflect
 #print axioms Found.CwF.id_uip
+#print axioms Found.CwF.sig_beta
+#print axioms Found.CwF.plift_eq

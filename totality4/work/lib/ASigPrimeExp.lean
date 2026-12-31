@@ -99,3 +99,5 @@ end LibASigPrimeExp
 #print axioms LibASigPrimeExp.md_zero_pow
 #print axioms LibASigPrimeExp.prime_factor_sig
 #print axioms LibASigPrimeExp.ex121
+
+#print axioms LibASigPrimeExp.pow1

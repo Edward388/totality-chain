@@ -67,3 +67,6 @@ end LibSU2CGSupp
 #print axioms LibSU2CGSupp.cgc_low
 #print axioms LibSU2CGSupp.cgc_hit
 #print axioms LibSU2CGSupp.cgc_odd
+
+#print axioms LibSU2CGSupp.odd_ne_even
+#print axioms LibSU2CGSupp.ind_ne

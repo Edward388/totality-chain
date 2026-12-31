@@ -150,3 +150,4 @@ end Found.Owf184
 #print axioms Found.Owf184.fx_len
 #print axioms Found.Owf184.in_len
 #print axioms Found.Owf184.gl_law_n
+#print axioms Found.Owf184.up

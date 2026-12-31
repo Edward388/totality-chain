@@ -185,3 +185,9 @@ end Found
 #print axioms Found.IZ.vl_sub
 #print axioms Found.IZ.vl_mono'
 #print axioms Found.IZ.vl_cover
+#print axioms Found.IZ.val_in_uu
+#print axioms Found.IZ.vl_resp
+#print axioms Found.IZ.vl_exists
+#print axioms Found.IZ.vl_uniq
+#print axioms Found.IZ.vl_mono
+#print axioms Found.IZ.vl_mem_of

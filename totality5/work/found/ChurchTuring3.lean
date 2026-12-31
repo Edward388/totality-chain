@@ -236,3 +236,10 @@ end Found
 #print axioms Found.CT3.cor
 #print axioms Found.CT3.corMu
 #print axioms Found.CT3.corL
+#print axioms Found.CT3.env_eq
+#print axioms Found.CT3.ren_env
+#print axioms Found.CT3.sub_env
+#print axioms Found.CT3.step_red'
+#print axioms Found.CT3.evL_len
+#print axioms Found.CT3.fin_prec
+#print axioms Found.CT3.corIt

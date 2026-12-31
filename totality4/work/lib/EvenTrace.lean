@@ -91,3 +91,6 @@ end LibEvenTrace
 #print axioms LibEvenTrace.sq_mod8
 #print axioms LibEvenTrace.even_trace
 #print axioms LibEvenTrace.aZ_even7
+
+#print axioms LibEvenTrace.le1_cases
+#print axioms LibEvenTrace.not_two_dvd_one

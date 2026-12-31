@@ -209,3 +209,12 @@ end LibSplit24
 #print axioms LibSplit24.descend5
 #print axioms LibSplit24.descend6
 #print axioms LibSplit24.rep_of_root24
+
+#print axioms LibSplit24.dvd_sq
+#print axioms LibSplit24.P2
+#print axioms LibSplit24.P3
+#print axioms LibSplit24.P5
+#print axioms LibSplit24.descend2
+#print axioms LibSplit24.descend3
+#print axioms LibSplit24.descend4
+#print axioms LibSplit24.lt_seven

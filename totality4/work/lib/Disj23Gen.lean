@@ -110,3 +110,10 @@ end LibDisj23Gen
 #print axioms LibDisj23Gen.cross
 #print axioms LibDisj23Gen.f1_ne_one
 #print axioms LibDisj23Gen.disj
+
+#print axioms LibDisj23Gen.comp_B
+#print axioms LibDisj23Gen.nine_le
+#print axioms LibDisj23Gen.nat_eq8
+#print axioms LibDisj23Gen.not_dvd_small
+#print axioms LibDisj23Gen.dvd_of_sq
+#print axioms LibDisj23Gen.final

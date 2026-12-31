@@ -221,3 +221,18 @@ end LibRoot20
 #print axioms LibRoot20.no_root20
 #print axioms LibRoot20.inert20_f1
 #print axioms LibRoot20.inert20_f2
+
+#print axioms LibRoot20.chkMul_true
+#print axioms LibRoot20.chi20_mul
+#print axioms LibRoot20.chkZ_true
+#print axioms LibRoot20.chkP_true
+#print axioms LibRoot20.chkQ_true
+#print axioms LibRoot20.or2
+#print axioms LibRoot20.not_true
+#print axioms LibRoot20.prime_to_10
+#print axioms LibRoot20.md4_of_md20
+#print axioms LibRoot20.leg5_md
+#print axioms LibRoot20.ndvd2
+#print axioms LibRoot20.par_md4
+#print axioms LibRoot20.leg_p5
+#print axioms LibRoot20.mk5_ne

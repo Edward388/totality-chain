@@ -100,3 +100,5 @@ end LibSU2VerlindeInv
 #print axioms LibSU2VerlindeInv.fus_point
 #print axioms LibSU2VerlindeInv.fus_split
 #print axioms LibSU2VerlindeInv.verlinde_1
+
+#print axioms LibSU2VerlindeInv.congr_sa

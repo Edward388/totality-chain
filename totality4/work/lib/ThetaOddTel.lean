@@ -117,3 +117,9 @@ end LibThetaOddTel
 
 #print axioms LibThetaOddTel.tel
 #print axioms LibThetaOddTel.tel_nonneg
+
+#print axioms LibThetaOddTel.e_odd
+#print axioms LibThetaOddTel.e_next
+#print axioms LibThetaOddTel.e_8
+#print axioms LibThetaOddTel.step
+#print axioms LibThetaOddTel.ssum_nn

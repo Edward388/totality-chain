@@ -211,3 +211,5 @@ end Found.Pnp269
 #print axioms Found.Pnp269.cf_mstep
 #print axioms Found.Pnp269.mcat_len
 #print axioms Found.Pnp269.cf_mcat
+#print axioms Found.Pnp269.dp_nil
+#print axioms Found.Pnp269.len_of

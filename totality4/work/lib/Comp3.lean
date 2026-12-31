@@ -54,3 +54,6 @@ end LibComp3
 
 #print axioms LibComp3.Dm_comp3
 #print axioms LibComp3.comp3_c2
+
+#print axioms LibComp3.comp3_c1
+#print axioms LibComp3.comp3_c3

@@ -79,3 +79,18 @@ end LibQuat11Iso57
 
 #print axioms LibQuat11Iso57.iso5
 #print axioms LibQuat11Iso57.iso7
+
+#print axioms LibQuat11Iso57.i5_h1
+#print axioms LibQuat11Iso57.i5_h2
+#print axioms LibQuat11Iso57.i5_h3
+#print axioms LibQuat11Iso57.i5_h5
+#print axioms LibQuat11Iso57.i5_h0
+#print axioms LibQuat11Iso57.i5_h4
+#print axioms LibQuat11Iso57.i7_h0
+#print axioms LibQuat11Iso57.i7_h1
+#print axioms LibQuat11Iso57.i7_h6
+#print axioms LibQuat11Iso57.i7_h7
+#print axioms LibQuat11Iso57.i7_h2
+#print axioms LibQuat11Iso57.i7_h3
+#print axioms LibQuat11Iso57.i7_h4
+#print axioms LibQuat11Iso57.i7_h5

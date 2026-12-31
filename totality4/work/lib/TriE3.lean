@@ -84,3 +84,6 @@ theorem tri_e3 (m : Nat) : ∀ (n : Nat) (M : Nat → Nat → R), (∀ i j, n �
 end LibTriE3
 
 #print axioms LibTriE3.tri_e3
+
+#print axioms LibTriE3.inner_split
+#print axioms LibTriE3.outer_split

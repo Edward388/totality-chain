@@ -189,3 +189,15 @@ end LibAOddEuler
 #print axioms LibAOddEuler.sig_pow_odd_exp
 #print axioms LibAOddEuler.all_even_of_odd
 #print axioms LibAOddEuler.euler_form
+
+#print axioms LibAOddEuler.two_ne_odd
+#print axioms LibAOddEuler.odd_left
+#print axioms LibAOddEuler.odd_right
+#print axioms LibAOddEuler.cancel2
+#print axioms LibAOddEuler.sig_nat
+#print axioms LibAOddEuler.sig_par
+#print axioms LibAOddEuler.not2
+#print axioms LibAOddEuler.nval_odd
+#print axioms LibAOddEuler.sig_cons
+#print axioms LibAOddEuler.sig_split
+#print axioms LibAOddEuler.euler_aux

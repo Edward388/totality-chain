@@ -46,3 +46,9 @@ end LibExt3Sq
 
 #print axioms LibExt3Sq.tr_ext3_mm
 #print axioms LibExt3Sq.ext3_sq_tr
+
+#print axioms LibExt3Sq.d_0
+#print axioms LibExt3Sq.d_1
+#print axioms LibExt3Sq.d_2
+#print axioms LibExt3Sq.d_3
+#print axioms LibExt3Sq.diag_eq

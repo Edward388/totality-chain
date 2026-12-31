@@ -105,3 +105,6 @@ end LibVal
 #print axioms LibVal.qr_spec
 #print axioms LibVal.vp_spec
 #print axioms LibVal.euclid
+
+#print axioms LibVal.pow_succ'
+#print axioms LibVal.vpF_spec

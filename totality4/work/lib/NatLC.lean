@@ -165,3 +165,6 @@ end LibNatLC
 #print axioms LibNatLC.ex1
 #print axioms LibNatLC.ex2
 #print axioms LibNatLC.ex3
+
+#print axioms LibNatLC.of_int
+#print axioms LibNatLC.cast_eq

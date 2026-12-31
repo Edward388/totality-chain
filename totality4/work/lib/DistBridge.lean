@@ -35,3 +35,5 @@ end LibDistBridge
 
 #print axioms LibDistBridge.cnt_eq
 #print axioms LibDistBridge.dist_of_distinctM
+
+#print axioms LibDistBridge.dist_of_distinctB

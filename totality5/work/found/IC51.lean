@@ -93,3 +93,4 @@ end Found
 #print axioms Found.IC.liftSl
 #print axioms Found.IC.sig_full
 #print axioms Found.IC.lim_full
+#print axioms Found.IC.vert_of_eqv

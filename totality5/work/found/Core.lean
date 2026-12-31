@@ -271,3 +271,6 @@ end Found
 #print axioms Found.Core.locLift_comm
 #print axioms Found.Core.locLift_uniq
 #print axioms Found.Core.loc_inverts
+#print axioms Found.Core.iso_refl
+#print axioms Found.Core.iso_symm
+#print axioms Found.Core.gen_resp

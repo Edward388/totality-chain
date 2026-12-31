@@ -115,3 +115,8 @@ end LibCharTrz
 #print axioms LibCharTrz.newton_trz
 #print axioms LibCharTrz.c_kron_trz
 #print axioms LibCharTrz.c_kron_pow_trz
+
+#print axioms LibCharTrz.mk_eq
+#print axioms LibCharTrz.mk_low
+#print axioms LibCharTrz.mk_diag
+#print axioms LibCharTrz.tr_pow_sim

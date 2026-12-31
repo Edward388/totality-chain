@@ -86,3 +86,6 @@ end LibMSort
 #print axioms LibMSort.merge_cnt
 #print axioms LibMSort.msort_cnt
 #print axioms LibMSort.distinctM_sound
+
+#print axioms LibMSort.cnt_append
+#print axioms LibMSort.split_cnt

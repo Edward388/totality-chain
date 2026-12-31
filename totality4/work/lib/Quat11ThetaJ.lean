@@ -130,3 +130,6 @@ end LibQuat11ThetaJ
 #print axioms LibQuat11ThetaJ.r6
 #print axioms LibQuat11ThetaJ.r8
 #print axioms LibQuat11ThetaJ.r2
+
+#print axioms LibQuat11ThetaJ.and4
+#print axioms LibQuat11ThetaJ.anyL_of

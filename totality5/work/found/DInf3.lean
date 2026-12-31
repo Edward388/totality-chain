@@ -139,3 +139,9 @@ end Found
 #print axioms Found.DI.psiC
 #print axioms Found.DI.iso
 #print axioms Found.DI.nontrivial
+#print axioms Found.DI.eqv_dinf
+#print axioms Found.DI.iota_e
+#print axioms Found.DI.psi_compat
+#print axioms Found.DI.chain_mono
+#print axioms Found.DI.phi_chain
+#print axioms Found.DI.psi_phi_succ

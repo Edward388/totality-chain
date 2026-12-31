@@ -69,3 +69,5 @@ end LibInvParity
 #print axioms LibInvParity.inv_par
 #print axioms LibInvParity.inv_par2
 #print axioms LibInvParity.e4_four
+
+#print axioms LibInvParity.fx_tau

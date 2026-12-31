@@ -83,3 +83,6 @@ end LibUpperVand
 #print axioms LibUpperVand.lin_conv
 #print axioms LibUpperVand.conv_ext_right
 #print axioms LibUpperVand.upper_vand_succ
+
+#print axioms LibUpperVand.u_zero
+#print axioms LibUpperVand.u0

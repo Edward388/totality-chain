@@ -93,3 +93,7 @@ end LibNewtonK2Zero
 
 #print axioms LibNewtonK2Zero.zero_front
 #print axioms LibNewtonK2Zero.newton_dual2_zero
+
+#print axioms LibNewtonK2Zero.same_cons
+#print axioms LibNewtonK2Zero.same_swap
+#print axioms LibNewtonK2Zero.same_trans

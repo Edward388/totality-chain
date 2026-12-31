@@ -236,3 +236,7 @@ end Found
 #print axioms Found.Lind.bound
 #print axioms Found.Lind.no_bound
 #print axioms Found.Lind.lindstrom
+#print axioms Found.Lind.negS_spec
+#print axioms Found.Lind.conjS_spec
+#print axioms Found.Lind.renS_spec
+#print axioms Found.Lind.ne_big

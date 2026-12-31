@@ -159,3 +159,4 @@ end Found
 #print axioms Found.ETB.ETCS.zero_no_pt
 #print axioms Found.ETB.ETCS.no_pt_eq
 #print axioms Found.ETB.ETCS.pt_pair
+#print axioms Found.ETB.ETCS.congrArg'

@@ -223,3 +223,14 @@ end Found
 #print axioms Found.TP.outP_side
 #print axioms Found.TP.inP_side1
 #print axioms Found.TP.outQ_side1
+#print axioms Found.TP.lin_in'
+#print axioms Found.TP.hiF
+#print axioms Found.TP.xsF
+#print axioms Found.TP.xtF
+#print axioms Found.TP.xs_in0
+#print axioms Found.TP.xt_in0
+#print axioms Found.TP.bars
+#print axioms Found.TP.bars'
+#print axioms Found.TP.nodesF
+#print axioms Found.TP.pxleP
+#print axioms Found.TP.pxleQ

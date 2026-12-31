@@ -110,3 +110,8 @@ end Found
 #print axioms Found.IZ.not_mem_self
 #print axioms Found.IZ.ord_cmp
 #print axioms Found.IZ.ord_least
+#print axioms Found.IZ.def_Trans
+#print axioms Found.IZ.mem_ceq_l
+#print axioms Found.IZ.mem_ceq_r
+#print axioms Found.IZ.trans_resp
+#print axioms Found.IZ.def_Cmp

@@ -38,3 +38,6 @@ end LibFunctorLin
 #print axioms LibFunctorLin.ext2_lin4
 #print axioms LibFunctorLin.S4_lin
 #print axioms LibFunctorLin.S5_lin
+
+#print axioms LibFunctorLin.gen_lin
+#print axioms LibFunctorLin.ext2_lin3

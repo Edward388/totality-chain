@@ -112,3 +112,8 @@ theorem orbit_gen (els : List A) (hinj : ∀ u v, code u = code v → u = v) (hp
 end LibOrbitGen
 
 #print axioms LibOrbitGen.orbit_gen
+
+#print axioms LibOrbitGen.perB_true
+#print axioms LibOrbitGen.perB_false
+#print axioms LibOrbitGen.uniq'
+#print axioms LibOrbitGen.count1'

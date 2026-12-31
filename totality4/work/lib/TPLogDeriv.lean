@@ -55,3 +55,5 @@ end LibTPLogDeriv
 #print axioms LibTPLogDeriv.dlt_const_mul
 #print axioms LibTPLogDeriv.dlt_sum
 #print axioms LibTPLogDeriv.dlt_prodF
+
+#print axioms LibTPLogDeriv.dlt_zero

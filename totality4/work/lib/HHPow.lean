@@ -32,3 +32,5 @@ theorem hh_pow (l : List R) (hx : ∀ x, List.Mem x l → O.le K.zero x) : ∀ k
 end LibHHPow
 
 #print axioms LibHHPow.hh_pow
+
+#print axioms LibHHPow.hh_one

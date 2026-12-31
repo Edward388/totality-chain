@@ -213,3 +213,12 @@ end Found.Pnp267
 #print axioms Found.Pnp267.KX_val
 #print axioms Found.Pnp267.vF_sim
 #print axioms Found.Pnp267.vF_end
+#print axioms Found.Pnp267.cf_cX
+#print axioms Found.Pnp267.cf_nX
+#print axioms Found.Pnp267.cf_yX
+#print axioms Found.Pnp267.cf_z0X
+#print axioms Found.Pnp267.cf_lenpe
+#print axioms Found.Pnp267.cf_KX
+#print axioms Found.Pnp267.cf_len'
+#print axioms Found.Pnp267.cf_z0F
+#print axioms Found.Pnp267.hBn_ex

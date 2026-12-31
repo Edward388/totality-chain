@@ -85,3 +85,5 @@ end LibRepClassOne
 #print axioms LibRepClassOne.rep163
 #print axioms LibRepClassOne.rep31
 #print axioms LibRepClassOne.rep59
+
+#print axioms LibRepClassOne.from_L1

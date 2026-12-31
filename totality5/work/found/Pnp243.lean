@@ -110,3 +110,4 @@ end Found.Pnp243
 #print axioms Found.Pnp243.read_val
 #print axioms Found.Pnp243.cf_walk
 #print axioms Found.Pnp243.cf_read
+#print axioms Found.Pnp243.rr_isE

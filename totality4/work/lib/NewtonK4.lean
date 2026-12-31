@@ -53,3 +53,5 @@ theorem newton_k4 (h10 : K.one ≠ K.zero) (m : Nat) (l : List R) (hl : l.length
 end LibNewtonK4
 
 #print axioms LibNewtonK4.newton_k4
+
+#print axioms LibNewtonK4.add_zero0

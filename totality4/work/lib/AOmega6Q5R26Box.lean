@@ -38,3 +38,10 @@ theorem cert_ok : checkH LibAOmega6Q5RHoles.holes [⟨2, (some 2), 1, none⟩, �
 end LibAOmega6Q5R26Box
 
 #print axioms LibAOmega6Q5R26Box.cert_ok
+
+#print axioms LibAOmega6Q5R26Box.hok1
+#print axioms LibAOmega6Q5R26Box.hok5
+#print axioms LibAOmega6Q5R26Box.hok4
+#print axioms LibAOmega6Q5R26Box.hok3
+#print axioms LibAOmega6Q5R26Box.hok2
+#print axioms LibAOmega6Q5R26Box.hok0

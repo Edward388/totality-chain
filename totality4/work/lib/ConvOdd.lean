@@ -62,3 +62,5 @@ end LibConvOdd
 #print axioms LibConvOdd.two_sub_succ
 #print axioms LibConvOdd.conv_odd_odd
 #print axioms LibConvOdd.conv_odd_even
+
+#print axioms LibConvOdd.two_le

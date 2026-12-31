@@ -151,3 +151,10 @@ end LibDirAssocGen
 #print axioms LibDirAssocGen.triple_l
 #print axioms LibDirAssocGen.triple_r
 #print axioms LibDirAssocGen.dconv_assoc_gen
+
+#print axioms LibDirAssocGen.ind_zero
+#print axioms LibDirAssocGen.ind_sum
+#print axioms LibDirAssocGen.ind_mul_l
+#print axioms LibDirAssocGen.ind_mul_r
+#print axioms LibDirAssocGen.D2_le
+#print axioms LibDirAssocGen.one_le_mul

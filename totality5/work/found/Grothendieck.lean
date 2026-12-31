@@ -101,3 +101,4 @@ end Found
 #print axioms Found.Groth.U_pair
 #print axioms Found.Groth.U_union
 #print axioms Found.Groth.U_power
+#print axioms Found.Groth.mem_U

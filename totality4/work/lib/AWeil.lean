@@ -110,3 +110,5 @@ end LibAWeil
 #print axioms LibAWeil.aZ_cassini
 #print axioms LibAWeil.natAbs_ne_zero
 #print axioms LibAWeil.weil_strict
+
+#print axioms LibAWeil.v_cong_pair

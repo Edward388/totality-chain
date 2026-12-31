@@ -123,3 +123,10 @@ end LibJacobiTPEps
 #print axioms LibJacobiTPEps.sum_side
 #print axioms LibJacobiTPEps.jtp_eps_raw
 #print axioms LibJacobiTPEps.jtp_eps
+
+#print axioms LibJacobiTPEps.fac
+#print axioms LibJacobiTPEps.prod_side_factor
+#print axioms LibJacobiTPEps.fz_qp
+#print axioms LibJacobiTPEps.P_dn
+#print axioms LibJacobiTPEps.coef_iota
+#print axioms LibJacobiTPEps.term_dn

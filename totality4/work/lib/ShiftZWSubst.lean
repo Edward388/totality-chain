@@ -46,3 +46,6 @@ theorem shift_subst (hr : 1 ≤ r) (c c' : R) (h : K.mul c c' = K.one) :
 end LibShiftZWSubst
 
 #print axioms LibShiftZWSubst.shift_subst
+
+#print axioms LibShiftZWSubst.ev_P
+#print axioms LibShiftZWSubst.ev_term

@@ -286,3 +286,13 @@ end Found
 #print axioms Found.DE.get_zcat
 #print axioms Found.DE.args_range_eq
 #print axioms Found.DE.get_padC
+#print axioms Found.DE.nthP_app_l
+#print axioms Found.DE.nthP_app_r
+#print axioms Found.DE.qf_eqTup
+#print axioms Found.DE.qf_neqTup
+#print axioms Found.DE.sem_bigAndN
+#print axioms Found.DE.le_cases'
+#print axioms Found.DE.qfn_bigAndN
+#print axioms Found.DE.qfn_bigOrN
+#print axioms Found.DE.len_padC
+#print axioms Found.DE.len_zcat

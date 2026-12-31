@@ -69,3 +69,5 @@ end LibFermatExp
 
 #print axioms LibFermatExp.odd_dvd
 #print axioms LibFermatExp.fermat_exp
+
+#print axioms LibFermatExp.dvd_of_add

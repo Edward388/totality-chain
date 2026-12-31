@@ -174,3 +174,6 @@ end Found
 #print axioms Found.IC.pbS
 #print axioms Found.IC.phi_transport
 #print axioms Found.IC.SpS
+#print axioms Found.IC.spEq_refl
+#print axioms Found.IC.spEq_symm
+#print axioms Found.IC.spEq_trans

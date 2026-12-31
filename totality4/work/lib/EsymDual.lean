@@ -103,3 +103,5 @@ end LibEsymDual
 #print axioms LibEsymDual.paired_len
 #print axioms LibEsymDual.pr_paired
 #print axioms LibEsymDual.esym_dual
+
+#print axioms LibEsymDual.zero_ne_succ_add

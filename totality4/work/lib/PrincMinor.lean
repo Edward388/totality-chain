@@ -223,3 +223,22 @@ end LibPrincMinor
 #print axioms LibPrincMinor.selL_lt
 #print axioms LibPrincMinor.selL_sk
 #print axioms LibPrincMinor.det_mix
+
+#print axioms LibPrincMinor.all_app
+#print axioms LibPrincMinor.all_mono
+#print axioms LibPrincMinor.selL_congr
+#print axioms LibPrincMinor.map_app
+#print axioms LibPrincMinor.map_id_on
+#print axioms LibPrincMinor.sk_lt
+#print axioms LibPrincMinor.sk_ge
+#print axioms LibPrincMinor.len_map
+#print axioms LibPrincMinor.nth_map
+#print axioms LibPrincMinor.len_app1
+#print axioms LibPrincMinor.nth_app_lt
+#print axioms LibPrincMinor.nth_app_eq
+#print axioms LibPrincMinor.selL_all
+#print axioms LibPrincMinor.search_false
+#print axioms LibPrincMinor.idM_eq
+#print axioms LibPrincMinor.idM_ne
+#print axioms LibPrincMinor.sk_inj
+#print axioms LibPrincMinor.sg_sq

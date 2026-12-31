@@ -38,3 +38,10 @@ theorem theta_all : thetaOK 7 c7 = true ∧ thetaOK 11 c11 = true ∧ thetaOK 19
 end LibCMThetaAll
 
 #print axioms LibCMThetaAll.theta_all
+
+#print axioms LibCMThetaAll.t7
+#print axioms LibCMThetaAll.t11
+#print axioms LibCMThetaAll.t19
+#print axioms LibCMThetaAll.t43
+#print axioms LibCMThetaAll.t67
+#print axioms LibCMThetaAll.t163

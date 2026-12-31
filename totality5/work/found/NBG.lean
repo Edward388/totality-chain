@@ -71,3 +71,5 @@ end Found
 #print axioms Found.NBG.russell
 #print axioms Found.NBG.russell_univ
 #print axioms Found.NBG.univ_proper
+#print axioms Found.NBG.clsEq_refl
+#print axioms Found.NBG.clsEq_symm

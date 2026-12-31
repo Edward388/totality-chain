@@ -48,3 +48,6 @@ end LibFpPrimRoot
 
 #print axioms LibFpPrimRoot.len_unitsZ
 #print axioms LibFpPrimRoot.prim_root_Fp
+
+#print axioms LibFpPrimRoot.mem_unitsZ
+#print axioms LibFpPrimRoot.ne_of_mem_unitsZ

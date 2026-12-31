@@ -107,3 +107,9 @@ end IC
 end Found
 
 #print axioms Found.IC.hornBH
+#print axioms Found.IC.succ_add'
+#print axioms Found.IC.front_eq
+#print axioms Found.IC.back_eq
+#print axioms Found.IC.succ_cancel
+#print axioms Found.IC.idx_b
+#print axioms Found.IC.idx_c

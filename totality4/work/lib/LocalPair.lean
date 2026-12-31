@@ -144,3 +144,5 @@ end LibLocalPair
 #print axioms LibLocalPair.no_point_pair
 #print axioms LibLocalPair.ex_tab
 #print axioms LibLocalPair.ex_pair
+
+#print axioms LibLocalPair.idv_sub_cg

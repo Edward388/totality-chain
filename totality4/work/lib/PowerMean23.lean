@@ -83,3 +83,9 @@ end LibPowerMean23
 #print axioms LibPowerMean23.e23_id
 #print axioms LibPowerMean23.cs23
 #print axioms LibPowerMean23.pm23
+
+#print axioms LibPowerMean23.j3_eq
+#print axioms LibPowerMean23.j3_nonneg
+#print axioms LibPowerMean23.g3_nonneg
+#print axioms LibPowerMean23.p2_nonneg'
+#print axioms LibPowerMean23.p3_nonneg

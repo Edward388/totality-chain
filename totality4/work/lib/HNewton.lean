@@ -111,3 +111,8 @@ end LibHNewton
 #print axioms LibHNewton.cv_sg
 #print axioms LibHNewton.esg_newton
 #print axioms LibHNewton.h_newton
+
+#print axioms LibHNewton.sg_succ
+#print axioms LibHNewton.sg_sq
+#print axioms LibHNewton.cv_delta_l
+#print axioms LibHNewton.cv_delta_r

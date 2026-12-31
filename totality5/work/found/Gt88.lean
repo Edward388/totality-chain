@@ -100,3 +100,5 @@ end Found
 #print axioms Found.Gt.dir_back_forth
 #print axioms Found.Gt.dir_forth_back
 #print axioms Found.Gt.classifying_topos
+#print axioms Found.Gt.geomOfModel_lex
+#print axioms Found.Gt.modelOfGeom_carrier

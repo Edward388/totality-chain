@@ -115,3 +115,10 @@ end LibDetAlt3
 #print axioms LibDetAlt3.det_adj_eq
 #print axioms LibDetAlt3.det_swap_adj
 #print axioms LibDetAlt3.det_eq_rows
+
+#print axioms LibDetAlt3.setR_i
+#print axioms LibDetAlt3.setR_i1
+#print axioms LibDetAlt3.setR_other
+#print axioms LibDetAlt3.add_u
+#print axioms LibDetAlt3.add_v
+#print axioms LibDetAlt3.setR_same

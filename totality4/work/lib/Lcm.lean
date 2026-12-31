@@ -75,3 +75,6 @@ end LibLcm
 #print axioms LibLcm.dvd_lcm_right
 #print axioms LibLcm.gcd_mul_lcm
 #print axioms LibLcm.lcm_dvd
+
+#print axioms LibLcm.cof_eq
+#print axioms LibLcm.dvd_lcm_left

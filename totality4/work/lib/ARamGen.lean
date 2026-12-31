@@ -191,3 +191,5 @@ end LibARamGen
 #print axioms LibARamGen.ramJ
 #print axioms LibARamGen.ramJ7
 #print axioms LibARamGen.ramJ163
+
+#print axioms LibARamGen.one_pow'

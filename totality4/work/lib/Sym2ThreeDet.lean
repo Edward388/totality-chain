@@ -39,3 +39,5 @@ end LibSym2ThreeDet
 
 #print axioms LibSym2ThreeDet.det_tensor_sq3
 #print axioms LibSym2ThreeDet.sym2_det_rel
+
+#print axioms LibSym2ThreeDet.det_ext2'

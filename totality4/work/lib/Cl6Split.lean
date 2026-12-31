@@ -66,3 +66,5 @@ end LibCl6Split
 
 #print axioms LibCl6Split.regroup2
 #print axioms LibCl6Split.cl6_split
+
+#print axioms LibCl6Split.part2

@@ -101,3 +101,6 @@ end LibSelHalfK
 #print axioms LibSelHalfK.sel_half_K
 #print axioms LibSelHalfK.swap_count_K
 #print axioms LibSelHalfK.transport_K
+
+#print axioms LibSelHalfK.sel_ite
+#print axioms LibSelHalfK.sel_sum

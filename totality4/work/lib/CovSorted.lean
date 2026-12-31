@@ -65,3 +65,5 @@ end LibCovSorted
 #print axioms LibCovSorted.covPair_np_anti
 #print axioms LibCovSorted.cov_sorted
 #print axioms LibCovSorted.cov_anti
+
+#print axioms LibCovSorted.covRow_np

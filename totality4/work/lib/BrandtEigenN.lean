@@ -80,3 +80,5 @@ end LibBrandtEigenN
 #print axioms LibBrandtEigenN.dot_vecM
 #print axioms LibBrandtEigenN.eis_eigenN
 #print axioms LibBrandtEigenN.ex11
+
+#print axioms LibBrandtEigenN.dot_nil_r

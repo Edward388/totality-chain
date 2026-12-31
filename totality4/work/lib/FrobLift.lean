@@ -121,3 +121,5 @@ end LibFrobLift
 #print axioms LibFrobLift.frob_lift
 #print axioms LibFrobLift.frob_congr
 #print axioms LibFrobLift.frob_iter
+
+#print axioms LibFrobLift.pw_succ'

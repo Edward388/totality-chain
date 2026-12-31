@@ -82,3 +82,9 @@ end LibDirCMultInv
 #print axioms LibDirCMultInv.lam_even
 #print axioms LibDirCMultInv.lam_odd
 #print axioms LibDirCMultInv.cmult_inv
+
+#print axioms LibDirCMultInv.gs_neg
+#print axioms LibDirCMultInv.lam_pp
+#print axioms LibDirCMultInv.cv_pw_succ
+#print axioms LibDirCMultInv.cv_geom_inv
+#print axioms LibDirCMultInv.muA_mult

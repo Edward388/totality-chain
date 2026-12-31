@@ -80,3 +80,8 @@ example : pm 3 100000 1000003 = 799099 := by decide
 end LibFPM
 
 #print axioms LibFPM.pm_spec
+
+#print axioms LibFPM.mm_eq
+#print axioms LibFPM.pmL_spec
+#print axioms LibFPM.md_sq
+#print axioms LibFPM.pmF_spec

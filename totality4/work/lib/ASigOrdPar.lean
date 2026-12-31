@@ -77,3 +77,9 @@ end LibASigOrdPar
 #print axioms LibASigOrdPar.no_dvd_sig_even
 #print axioms LibASigOrdPar.no7_sig3
 #print axioms LibASigOrdPar.no17_sig11
+
+#print axioms LibASigOrdPar.pow_odd_ne_one
+#print axioms LibASigOrdPar.p3
+#print axioms LibASigOrdPar.p11
+#print axioms LibASigOrdPar.no17_sig3
+#print axioms LibASigOrdPar.no3_sig11

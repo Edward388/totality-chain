@@ -120,3 +120,4 @@ end Found
 #print axioms Found.Gt.kl_eq
 #print axioms Found.Gt.fac_meet
 #print axioms Found.Gt.kl_conj
+#print axioms Found.Gt.sem_eq_of_heq

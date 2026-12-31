@@ -85,3 +85,6 @@ end LibCycloRed
 #print axioms LibCycloRed.red_t
 #print axioms LibCycloRed.red_ex
 #print axioms LibCycloRed.red_ex2
+
+#print axioms LibCycloRed.cycg_supp
+#print axioms LibCycloRed.hz_cyc

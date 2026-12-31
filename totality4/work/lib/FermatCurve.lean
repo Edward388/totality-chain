@@ -127,3 +127,5 @@ end LibFermatCurve
 #print axioms LibFermatCurve.fiber
 #print axioms LibFermatCurve.cnt_eq
 #print axioms LibFermatCurve.fermat_count
+
+#print axioms LibFermatCurve.sum_ind_cast

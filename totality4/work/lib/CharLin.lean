@@ -95,3 +95,7 @@ end LibCharLin
 
 #print axioms LibCharLin.col_div
 #print axioms LibCharLin.lin_coeff
+
+#print axioms LibCharLin.idM_succ
+#print axioms LibCharLin.idM_succ_zero
+#print axioms LibCharLin.idM_zero_succ

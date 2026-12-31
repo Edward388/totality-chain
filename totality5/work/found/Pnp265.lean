@@ -373,3 +373,9 @@ end Found.Pnp265
 #print axioms Found.Pnp265.cf_bf
 #print axioms Found.Pnp265.bf_yes
 #print axioms Found.Pnp265.bf_sound
+#print axioms Found.Pnp265.q0
+#print axioms Found.Pnp265.q1
+#print axioms Found.Pnp265.q2
+#print axioms Found.Pnp265.la_l
+#print axioms Found.Pnp265.la_tup
+#print axioms Found.Pnp265.cf_certF

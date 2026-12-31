@@ -217,3 +217,5 @@ end LibPsatzN
 #print axioms LibPsatzN.psatzZ_sound
 #print axioms LibPsatzN.sos_ok
 #print axioms LibPsatzN.psatz_demo
+
+#print axioms LibPsatzN.psatz_ok

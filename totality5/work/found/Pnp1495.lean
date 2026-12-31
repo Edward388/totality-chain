@@ -73,3 +73,4 @@ end Found.Pnp1495
 #print axioms Found.Pnp1495.padO_eq
 #print axioms Found.Pnp1495.gLL_eq
 #print axioms Found.Pnp1495.padV_eq
+#print axioms Found.Pnp1495.app_nil

@@ -76,3 +76,5 @@ end LibLinWeightConv
 
 #print axioms LibLinWeightConv.lin_conv
 #print axioms LibLinWeightConv.self_lin
+
+#print axioms LibLinWeightConv.castN_add

@@ -182,3 +182,15 @@ end Found
 #print axioms Found.IZ.union_ex
 #print axioms Found.IZ.power_ex
 #print axioms Found.IZ.inf_ex
+#print axioms Found.IZ.def_mem
+#print axioms Found.IZ.def_congr
+#print axioms Found.IZ.def_and
+#print axioms Found.IZ.def_or
+#print axioms Found.IZ.def_imp
+#print axioms Found.IZ.def_false
+#print axioms Found.IZ.def_true
+#print axioms Found.IZ.def_not
+#print axioms Found.IZ.def_iff
+#print axioms Found.IZ.def_ex
+#print axioms Found.IZ.ceq_ext0
+#print axioms Found.IZ.def_sh2

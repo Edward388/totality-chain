@@ -77,3 +77,7 @@ end Found
 #print axioms Found.NFLb.stage_common
 #print axioms Found.NFLb.prod_small
 #print axioms Found.NFLb.orbitSmall_of_labels
+#print axioms Found.NFLb.single_inj
+#print axioms Found.NFLb.stage_mono
+#print axioms Found.NFLb.stage_sq
+#print axioms Found.NFLb.nat_small

@@ -1,6 +1,6 @@
 /-
   (found/ version: the axiom-free version of the user's NoSelfVerify.lean. The original and
-  work/imported/NoSelfVerify.lean are unchanged; here Classical.em in cantor_inj is replaced by
+  work/open/axiom_ref/NoSelfVerify.lean are unchanged; here Classical.em in cantor_inj is replaced by
   the constructive diagonal, and simp in no_self_checker / not_every_map_coded by Bool case
   splits and rw. The statements are the same.)
   No prover verifies itself.

@@ -89,3 +89,8 @@ end LibPrattC
 
 #print axioms LibPrattC.chk_spec
 #print axioms LibPrattC.pratt_sound
+
+#print axioms LibPrattC.two_le_of_isPrimeB
+#print axioms LibPrattC.pw_val'
+#print axioms LibPrattC.to_pw
+#print axioms LibPrattC.of_pw

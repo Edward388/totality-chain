@@ -97,3 +97,9 @@ end LibLCBinom
 #print axioms LibLCBinom.binom_row_lc
 #print axioms LibLCBinom.binom_lc
 #print axioms LibLCBinom.binom_ne_zero
+
+#print axioms LibLCBinom.cv_lin_tail
+#print axioms LibLCBinom.rep_length
+#print axioms LibLCBinom.rep_mem
+#print axioms LibLCBinom.pw_one
+#print axioms LibLCBinom.one_pos

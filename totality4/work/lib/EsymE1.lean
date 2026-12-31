@@ -85,3 +85,6 @@ end LibEsymE1
 #print axioms LibEsymE1.D_nn
 #print axioms LibEsymE1.e1_ek
 #print axioms LibEsymE1.fact_ek
+
+#print axioms LibEsymE1.e1_ek_all
+#print axioms LibEsymE1.fct_nn

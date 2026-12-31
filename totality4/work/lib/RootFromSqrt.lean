@@ -122,3 +122,5 @@ end LibRootFromSqrt
 #print axioms LibRootFromSqrt.cof_nat
 #print axioms LibRootFromSqrt.rep_of_sqrt
 #print axioms LibRootFromSqrt.euler163
+
+#print axioms LibRootFromSqrt.not_dvd_four

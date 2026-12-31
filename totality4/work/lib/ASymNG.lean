@@ -148,3 +148,6 @@ end LibASymNG
 #print axioms LibASymNG.symO_global_inert
 #print axioms LibASymNG.gOf_mult7
 #print axioms LibASymNG.gOf_mult163
+
+#print axioms LibASymNG.powZ_mul
+#print axioms LibASymNG.comp_pow

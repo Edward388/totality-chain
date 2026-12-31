@@ -201,3 +201,5 @@ end Found
 #print axioms Found.IC.init_transfer
 #print axioms Found.IC.limit_empty_iff
 #print axioms Found.IC.colimit_empty_iff
+#print axioms Found.IC.term_eqv
+#print axioms Found.IC.init_eqv

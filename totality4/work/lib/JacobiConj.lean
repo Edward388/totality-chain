@@ -124,3 +124,5 @@ end LibJacobiConj
 #print axioms LibJacobiConj.sig_tau
 #print axioms LibJacobiConj.tau_sig
 #print axioms LibJacobiConj.jacobi_conj
+
+#print axioms LibJacobiConj.inv_uniq

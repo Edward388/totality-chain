@@ -186,3 +186,5 @@ end LibACMExp
 #print axioms LibACMExp.cw_binom
 #print axioms LibACMExp.lucas_expand
 #print axioms LibACMExp.aZ_cm_expand
+
+#print axioms LibACMExp.t_L

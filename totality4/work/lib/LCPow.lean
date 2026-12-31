@@ -50,3 +50,5 @@ theorem lc_pow (h10 : K.one ≠ K.zero) (a : Nat → R) (N : Nat)
 end LibLCPow
 
 #print axioms LibLCPow.lc_pow
+
+#print axioms LibLCPow.pw_add3

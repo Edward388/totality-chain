@@ -141,3 +141,5 @@ end LibRepOps
 #print axioms LibRepOps.tens_hom
 #print axioms LibRepOps.chr_tens
 #print axioms LibRepOps.coeff_extract
+
+#print axioms LibRepOps.mul4

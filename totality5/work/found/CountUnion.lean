@@ -61,3 +61,4 @@ end Found
 
 #print axioms Found.CU.sigma_countable
 #print axioms Found.CU.omega1_regular
+#print axioms Found.CU.pair_inj

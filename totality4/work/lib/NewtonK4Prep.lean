@@ -172,3 +172,8 @@ end LibNewtonK4Prep
 #print axioms LibNewtonK4Prep.S2_id
 #print axioms LibNewtonK4Prep.S3_id
 #print axioms LibNewtonK4Prep.S3_nonneg
+
+#print axioms LibNewtonK4Prep.I2_id
+#print axioms LibNewtonK4Prep.S1_nonneg
+#print axioms LibNewtonK4Prep.I2_nonneg
+#print axioms LibNewtonK4Prep.S2_nonneg

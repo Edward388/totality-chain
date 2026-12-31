@@ -272,3 +272,12 @@ end Found
 #print axioms Found.TP.incr_out
 #print axioms Found.TP.labs_in
 #print axioms Found.TP.labs_out
+#print axioms Found.TP.mem_rng
+#print axioms Found.TP.incr_cons
+#print axioms Found.TP.mem_appG
+#print axioms Found.TP.incr_transfer
+#print axioms Found.TP.memC
+#print axioms Found.TP.mem_mapG
+#print axioms Found.TP.nd_map_rng
+#print axioms Found.TP.map_map'
+#print axioms Found.TP.map_congr'

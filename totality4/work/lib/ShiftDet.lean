@@ -81,3 +81,5 @@ theorem shift_det : ∀ (i n : Nat) (v : Nat → R), i < n →
 end LibShiftDet
 
 #print axioms LibShiftDet.shift_det
+
+#print axioms LibShiftDet.entry_shift

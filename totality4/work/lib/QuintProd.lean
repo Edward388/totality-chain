@@ -162,3 +162,8 @@ end LibQuintProd
 #print axioms LibQuintProd.Bj_jac
 #print axioms LibQuintProd.Z0_pent
 #print axioms LibQuintProd.eta27
+
+#print axioms LibQuintProd.tri_dbl
+#print axioms LibQuintProd.tri_dbl0
+#print axioms LibQuintProd.X4_nil
+#print axioms LibQuintProd.sum_tail_zero

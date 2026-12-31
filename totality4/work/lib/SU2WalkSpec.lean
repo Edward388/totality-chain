@@ -101,3 +101,6 @@ end LibSU2WalkSpec
 #print axioms LibSU2WalkSpec.walk_swap
 #print axioms LibSU2WalkSpec.walk_spectral
 #print axioms LibSU2WalkSpec.closed_walks
+
+#print axioms LibSU2WalkSpec.sS_mul_left
+#print axioms LibSU2WalkSpec.sS_zero

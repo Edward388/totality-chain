@@ -112,3 +112,5 @@ end Los
 end Found
 
 #print axioms Found.Los.los
+#print axioms Found.Los.sat_ext
+#print axioms Found.Los.ext_at

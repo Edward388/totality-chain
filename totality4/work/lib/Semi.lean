@@ -394,3 +394,25 @@ end LibSemi
 #print axioms LibSemi.ex2
 #print axioms LibSemi.ex3
 #print axioms LibSemi.ex4
+
+#print axioms LibSemi.add_zero'
+#print axioms LibSemi.mul_one'
+#print axioms LibSemi.mul_zero'
+#print axioms LibSemi.right_distrib'
+#print axioms LibSemi.add_left_comm'
+#print axioms LibSemi.mul_left_comm'
+#print axioms LibSemi.evalM_insN
+#print axioms LibSemi.evalM_sortN
+#print axioms LibSemi.evalM_append
+#print axioms LibSemi.evalP_append
+#print axioms LibSemi.evalP_insM
+#print axioms LibSemi.evalP_sortP
+#print axioms LibSemi.evalP_split
+#print axioms LibSemi.evalP_merge
+#print axioms LibSemi.evalP_msortF
+#print axioms LibSemi.evalP_msort
+#print axioms LibSemi.evalP_mulMono
+#print axioms LibSemi.evalP_mulP
+#print axioms LibSemi.evalP_rep
+#print axioms LibSemi.evalP_powP
+#print axioms LibSemi.eval_nf0

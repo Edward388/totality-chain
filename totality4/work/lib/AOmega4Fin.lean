@@ -164,3 +164,9 @@ end LibAOmega4Fin
 #print axioms LibAOmega4Fin.no_3_5_19_s
 #print axioms LibAOmega4Fin.no_3_5_23_s
 #print axioms LibAOmega4Fin.no_3_5_29_s
+
+#print axioms LibAOmega4Fin.or_split3
+#print axioms LibAOmega4Fin.tab17
+#print axioms LibAOmega4Fin.tab19
+#print axioms LibAOmega4Fin.tab23
+#print axioms LibAOmega4Fin.tab29

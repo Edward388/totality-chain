@@ -49,3 +49,6 @@ end LibDirInvGen
 #print axioms LibDirInvGen.invert_zeta_gen
 #print axioms LibDirInvGen.invert_mu_gen
 #print axioms LibDirInvGen.inv_unique_gen
+
+#print axioms LibDirInvGen.dconv_congr_l
+#print axioms LibDirInvGen.mu_one1

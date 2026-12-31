@@ -118,3 +118,15 @@ end LibComp40
 #print axioms LibComp40.gen1
 #print axioms LibComp40.gen2
 #print axioms LibComp40.not_both
+
+#print axioms LibComp40.chk1_true
+#print axioms LibComp40.chk2_true
+#print axioms LibComp40.res40
+#print axioms LibComp40.md2_of_md40
+#print axioms LibComp40.md5_of_md40
+#print axioms LibComp40.inL_spec
+#print axioms LibComp40.conclude
+#print axioms LibComp40.sh1
+#print axioms LibComp40.sh2
+#print axioms LibComp40.c10
+#print axioms LibComp40.c40

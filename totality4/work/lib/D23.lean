@@ -116,3 +116,9 @@ end LibD23
 #print axioms LibD23.D_f1
 #print axioms LibD23.D_inert
 #print axioms LibD23.D_23
+
+#print axioms LibD23.D_one
+#print axioms LibD23.cI
+#print axioms LibD23.nd1
+#print axioms LibD23.D_splitP
+#print axioms LibD23.D_splitC

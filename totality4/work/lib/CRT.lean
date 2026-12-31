@@ -99,3 +99,5 @@ end LibCRT
 
 #print axioms LibCRT.inv_mod
 #print axioms LibCRT.crt
+
+#print axioms LibCRT.ofNat_inj

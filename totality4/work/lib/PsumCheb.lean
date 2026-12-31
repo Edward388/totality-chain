@@ -72,3 +72,5 @@ end LibPsumCheb
 #print axioms LibPsumCheb.cheb_pt
 #print axioms LibPsumCheb.cheb_row
 #print axioms LibPsumCheb.psum_cheb
+
+#print axioms LibPsumCheb.sub_nn

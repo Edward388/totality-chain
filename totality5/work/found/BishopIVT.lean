@@ -165,3 +165,7 @@ end Found
 #print axioms Found.BIVT.least_nat
 #print axioms Found.BIVT.total_le
 #print axioms Found.BIVT.approx_ivt
+#print axioms Found.BIVT.le_mulI
+#print axioms Found.BIVT.le_nat
+#print axioms Found.BIVT.le_cancel'
+#print axioms Found.BIVT.pos_prod

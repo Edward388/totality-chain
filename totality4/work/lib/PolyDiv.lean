@@ -120,3 +120,8 @@ end LibPolyDiv
 #print axioms LibPolyDiv.ev_initLast
 #print axioms LibPolyDiv.smul_spec
 #print axioms LibPolyDiv.div_spec
+
+#print axioms LibPolyDiv.len_initLast
+#print axioms LibPolyDiv.ev_zeros
+#print axioms LibPolyDiv.len_zeros
+#print axioms LibPolyDiv.ev_q

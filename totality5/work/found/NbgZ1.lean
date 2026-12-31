@@ -177,3 +177,11 @@ end Found
 #print axioms Found.NBGc.memb_isM
 #print axioms Found.NBGc.memb_inl_l
 #print axioms Found.NBGc.asCl_ceq
+#print axioms Found.NBGc.ceq_refl
+#print axioms Found.NBGc.ceq_symm
+#print axioms Found.NBGc.ext_ceq
+#print axioms Found.NBGc.ceq'_refl
+#print axioms Found.NBGc.ceq'_symm
+#print axioms Found.NBGc.ext_ceq0
+#print axioms Found.NBGc.ceq'_inl
+#print axioms Found.NBGc.isM_inl

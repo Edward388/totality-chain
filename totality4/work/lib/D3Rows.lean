@@ -111,3 +111,8 @@ end LibD3Rows
 
 #print axioms LibD3Rows.T3_split
 #print axioms LibD3Rows.D3_rows
+
+#print axioms LibD3Rows.I_succ
+#print axioms LibD3Rows.I_zero
+#print axioms LibD3Rows.I_0s
+#print axioms LibD3Rows.split_drop

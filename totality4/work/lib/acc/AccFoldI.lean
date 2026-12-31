@@ -93,3 +93,7 @@ end LibAccFoldI
 #print axioms LibAccFoldI.le_aN
 #print axioms LibAccFoldI.fold_stepI
 #print axioms LibAccFoldI.norm_foldI
+
+#print axioms LibAccFoldI.evalI_amp1
+#print axioms LibAccFoldI.norm_amp1
+#print axioms LibAccFoldI.le_amp

@@ -129,3 +129,5 @@ end LibASymNE
 #print axioms LibASymNE.symE_global_split
 #print axioms LibASymNE.gEf_inert_pow
 #print axioms LibASymNE.symE_global_inert
+
+#print axioms LibASymNE.gEf_mult163

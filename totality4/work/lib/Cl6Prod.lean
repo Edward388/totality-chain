@@ -122,3 +122,6 @@ end LibCl6Prod
 #print axioms LibCl6Prod.Jn_jac
 #print axioms LibCl6Prod.Zd_pent
 #print axioms LibCl6Prod.cl6_prod
+
+#print axioms LibCl6Prod.e_d_pos
+#print axioms LibCl6Prod.e_d_neg

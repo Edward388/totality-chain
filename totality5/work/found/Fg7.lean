@@ -118,3 +118,9 @@ end Found
 #print axioms Found.Fg.num_max
 #print axioms Found.Fg.inc_spec
 #print axioms Found.Fg.iter_spec
+#print axioms Found.Fg.len_replG
+#print axioms Found.Fg.num_zero
+#print axioms Found.Fg.incL_cons_max
+#print axioms Found.Fg.incL_cons_nmax
+#print axioms Found.Fg.incL_len
+#print axioms Found.Fg.digits_zero

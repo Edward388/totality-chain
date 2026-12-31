@@ -150,3 +150,10 @@ end Found
 #print axioms Found.RF.foundZ_V
 #print axioms Found.RF.replZ_V
 #print axioms Found.RF.zfc_V
+#print axioms Found.RF.extAx_V
+#print axioms Found.RF.pairAx_V
+#print axioms Found.RF.unionAx_V
+#print axioms Found.RF.powerAx_V
+#print axioms Found.RF.succ_mem
+#print axioms Found.RF.infAx_V
+#print axioms Found.RF.ext_eq0'

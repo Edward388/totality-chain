@@ -61,3 +61,5 @@ end LibTridiagConst
 #print axioms LibTridiagConst.hS_rec
 #print axioms LibTridiagConst.det_const
 #print axioms LibTridiagConst.det_two
+
+#print axioms LibTridiagConst.hS_one

@@ -63,3 +63,5 @@ end Found
 #print axioms Found.Para.k3_no_tautology
 #print axioms Found.Para.k3_explosive
 #print axioms Found.Para.k3_lp_dual
+#print axioms Found.Para.des_neg_iff
+#print axioms Found.Para.desK_dec

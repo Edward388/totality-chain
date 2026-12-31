@@ -214,3 +214,12 @@ end Found
 #print axioms Found.IC.cover1
 #print axioms Found.IC.allJ
 #print axioms Found.IC.prism1_ext
+#print axioms Found.IC.sj_cases
+#print axioms Found.IC.sj_at
+#print axioms Found.IC.sj_idx
+#print axioms Found.IC.sj_inj
+#print axioms Found.IC.sj_gen
+#print axioms Found.IC.nmemJ
+#print axioms Found.IC.memJ_next
+#print axioms Found.IC.inclJ
+#print axioms Found.IC.before1

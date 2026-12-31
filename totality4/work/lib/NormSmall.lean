@@ -66,3 +66,7 @@ end LibNormSmall
 
 #print axioms LibNormSmall.norm_small
 #print axioms LibNormSmall.norm_ne_two
+
+#print axioms LibNormSmall.big
+#print axioms LibNormSmall.nat_y
+#print axioms LibNormSmall.nat_two

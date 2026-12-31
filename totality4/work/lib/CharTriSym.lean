@@ -97,3 +97,9 @@ end LibCharTriSym
 #print axioms LibCharTriSym.c_s2_trz
 #print axioms LibCharTriSym.c_s3_trz
 #print axioms LibCharTriSym.c_pow_trz
+
+#print axioms LibCharTriSym.c_upper_lt
+#print axioms LibCharTriSym.s2_diag_tri
+#print axioms LibCharTriSym.s3_diag_tri
+#print axioms LibCharTriSym.c_s2_tri
+#print axioms LibCharTriSym.c_s3_tri

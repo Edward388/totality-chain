@@ -102,3 +102,7 @@ end LibEsymTP2
 #print axioms LibEsymTP2.tp2_T
 #print axioms LibEsymTP2.tp2
 #print axioms LibEsymTP2.esym_lc
+
+#print axioms LibEsymTP2.nn_add
+#print axioms LibEsymTP2.le_of_diff
+#print axioms LibEsymTP2.esym_nn

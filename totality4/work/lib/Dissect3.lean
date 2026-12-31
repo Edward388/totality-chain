@@ -59,3 +59,5 @@ end LibDissect3
 
 #print axioms LibDissect3.dissect3_even
 #print axioms LibDissect3.phi_dissect3
+
+#print axioms LibDissect3.sqN_neg

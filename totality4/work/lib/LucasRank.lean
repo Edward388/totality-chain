@@ -105,3 +105,6 @@ end LibLucasRank
 #print axioms LibLucasRank.U_plus
 #print axioms LibLucasRank.U_minus
 #print axioms LibLucasRank.U_disc0
+
+#print axioms LibLucasRank.alpha_succ_p
+#print axioms LibLucasRank.alpha_pred_p

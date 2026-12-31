@@ -166,3 +166,7 @@ end LibG61R2Main
 #print axioms LibG61R2Main.rel_zero
 #print axioms LibG61R2Main.key
 #print axioms LibG61R2Main.g61_r2
+
+#print axioms LibG61R2Main.gs_neg
+#print axioms LibG61R2Main.pair_rel
+#print axioms LibG61R2Main.rel_side

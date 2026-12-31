@@ -164,3 +164,16 @@ end Found
 #print axioms Found.RC.mv3_spec
 #print axioms Found.RC.mvBack_spec
 #print axioms Found.RC.copy_spec
+#print axioms Found.RC.bq_self
+#print axioms Found.RC.bq_true
+#print axioms Found.RC.bq_ne
+#print axioms Found.RC.upd_eq
+#print axioms Found.RC.upd_ne
+#print axioms Found.RC.clear_ex
+#print axioms Found.RC.S3_x
+#print axioms Found.RC.S3_y
+#print axioms Found.RC.S3_t
+#print axioms Found.RC.S3_o
+#print axioms Found.RC.S2_t
+#print axioms Found.RC.S2_x
+#print axioms Found.RC.S2_o

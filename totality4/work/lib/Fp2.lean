@@ -119,3 +119,8 @@ end LibFp2
 #print axioms LibFp2.dist_allQ
 #print axioms LibFp2.len_allQ
 #print axioms LibFp2.len_unitsQ
+
+#print axioms LibFp2.len_prodL
+#print axioms LibFp2.onehot_allQ
+#print axioms LibFp2.dist_unitsQ
+#print axioms LibFp2.mem_unitsQ

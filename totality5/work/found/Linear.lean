@@ -505,3 +505,10 @@ end Found
 #print axioms Found.Lin.L3.M3
 #print axioms Found.Lin.L3.prom
 #print axioms Found.Lin.no_contraction
+#print axioms Found.Lin.perm_ge
+#print axioms Found.Lin.cI_map_bang
+#print axioms Found.Lin.cong2
+#print axioms Found.Lin.L3.tens_z
+#print axioms Found.Lin.L3.tens_o
+#print axioms Found.Lin.L3.ctx_bang
+#print axioms Found.Lin.L3.key

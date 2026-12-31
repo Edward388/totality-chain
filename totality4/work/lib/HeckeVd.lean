@@ -86,3 +86,6 @@ end LibHeckeVd
 #print axioms LibHeckeVd.vd_mul
 #print axioms LibHeckeVd.up_vd
 #print axioms LibHeckeVd.hk_vd
+
+#print axioms LibHeckeVd.vd_nd
+#print axioms LibHeckeVd.cop_of_prime

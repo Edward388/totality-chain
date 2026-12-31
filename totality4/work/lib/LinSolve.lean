@@ -63,3 +63,6 @@ end LibLinSolve
 
 #print axioms LibLinSolve.solve_exists
 #print axioms LibLinSolve.solve_unique
+
+#print axioms LibLinSolve.mvec_congr
+#print axioms LibLinSolve.mvec_congr_m

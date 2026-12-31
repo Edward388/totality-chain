@@ -40,3 +40,5 @@ theorem psi4_rel (x y : R) (h : onW K K.zero K.zero K.zero A B x y) : W K A x y 
 end LibShortPsi4
 
 #print axioms LibShortPsi4.psi4_rel
+
+#print axioms LibShortPsi4.key

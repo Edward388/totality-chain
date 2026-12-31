@@ -121,3 +121,5 @@ end LibAJRec
 #print axioms LibAJRec.aJ_rec
 #print axioms LibAJRec.sumF_mapC
 #print axioms LibAJRec.aJ_rat
+
+#print axioms LibAJRec.add_comm2

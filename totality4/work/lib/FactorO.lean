@@ -214,3 +214,12 @@ end LibFactorO
 #print axioms LibFactorO.factor_odd
 #print axioms LibFactorO.factor11
 #print axioms LibFactorO.factor163
+
+#print axioms LibFactorO.not_two_odd
+#print axioms LibFactorO.sq_ge
+#print axioms LibFactorO.cons_step
+#print axioms LibFactorO.scal_eq
+#print axioms LibFactorO.norm_scal
+#print axioms LibFactorO.factor19
+#print axioms LibFactorO.factor43
+#print axioms LibFactorO.factor67

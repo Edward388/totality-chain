@@ -136,3 +136,8 @@ end LibNewtonGen
 #print axioms LibNewtonGen.T_hi
 #print axioms LibNewtonGen.newton_A
 #print axioms LibNewtonGen.newton
+
+#print axioms LibNewtonGen.split_rng
+#print axioms LibNewtonGen.sum_const
+#print axioms LibNewtonGen.u_e
+#print axioms LibNewtonGen.ptr_zero

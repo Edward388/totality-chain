@@ -70,3 +70,5 @@ theorem c_sim (n k : Nat) (P Q M : LibMat.Mat R)
 end LibCharSim
 
 #print axioms LibCharSim.c_sim
+
+#print axioms LibCharSim.mmul_map

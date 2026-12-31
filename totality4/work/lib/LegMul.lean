@@ -60,3 +60,6 @@ end LibLegMul
 
 #print axioms LibLegMul.leg_legB
 #print axioms LibLegMul.legB_mul
+
+#print axioms LibLegMul.legB_sq_iff
+#print axioms LibLegMul.leg_ne_zero

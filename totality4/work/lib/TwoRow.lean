@@ -110,3 +110,15 @@ end LibTwoRow
 
 #print axioms LibTwoRow.swap_rows
 #print axioms LibTwoRow.rowZ
+
+#print axioms LibTwoRow.sr_i
+#print axioms LibTwoRow.sr_o
+#print axioms LibTwoRow.S2_i
+#print axioms LibTwoRow.S2_r
+#print axioms LibTwoRow.S2_o
+#print axioms LibTwoRow.add_i
+#print axioms LibTwoRow.add_r
+#print axioms LibTwoRow.same
+#print axioms LibTwoRow.bt
+#print axioms LibTwoRow.bf
+#print axioms LibTwoRow.key

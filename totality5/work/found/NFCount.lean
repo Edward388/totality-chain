@@ -131,3 +131,4 @@ end Found
 #print axioms Found.NFC.atomCode_inj
 #print axioms Found.NFC.imgSet
 #print axioms Found.NFC.codeA_inj
+#print axioms Found.NFC.code_aux

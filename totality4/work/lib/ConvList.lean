@@ -82,3 +82,5 @@ end LibConvList
 #print axioms LibConvList.mulT_sound
 #print axioms LibConvList.demo
 #print axioms LibConvList.demo_coef
+
+#print axioms LibConvList.conv_nil

@@ -128,3 +128,16 @@ end BianchiT89Hb
 #print axioms BianchiT89Hb.hecke2_1_11b
 #print axioms BianchiT89Hb.hecke2_1m_11b
 #print axioms BianchiT89Hb.hecke3_0_11b
+
+#print axioms BianchiT89Hb.h1_1_11b_0
+#print axioms BianchiT89Hb.h1_1_11b_1
+#print axioms BianchiT89Hb.h1_1_11b_2
+#print axioms BianchiT89Hb.h2_1_11b_0
+#print axioms BianchiT89Hb.h2_1_11b_1
+#print axioms BianchiT89Hb.h2_1_11b_2
+#print axioms BianchiT89Hb.h2_1m_11b_0
+#print axioms BianchiT89Hb.h2_1m_11b_1
+#print axioms BianchiT89Hb.h2_1m_11b_2
+#print axioms BianchiT89Hb.h3_0_11b_0
+#print axioms BianchiT89Hb.h3_0_11b_1
+#print axioms BianchiT89Hb.h3_0_11b_2

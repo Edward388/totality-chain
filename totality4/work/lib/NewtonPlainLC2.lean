@@ -57,3 +57,7 @@ end LibNewtonPlainLC2
 #print axioms LibNewtonPlainLC2.plain_last
 #print axioms LibNewtonPlainLC2.plain_dual2_zero
 #print axioms LibNewtonPlainLC2.plain_dual5
+
+#print axioms LibNewtonPlainLC2.plain_dual2
+#print axioms LibNewtonPlainLC2.plain_dual3
+#print axioms LibNewtonPlainLC2.plain_dual4

@@ -138,3 +138,7 @@ end LibLCFin
 #print axioms LibLCFin.lc_spread_fin
 #print axioms LibLCFin.lc_inner_fin
 #print axioms LibLCFin.conv_logconcave_fin
+
+#print axioms LibLCFin.tz_nonneg'
+#print axioms LibLCFin.minor_rows'
+#print axioms LibLCFin.minor_cols'

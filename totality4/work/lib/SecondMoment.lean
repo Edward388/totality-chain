@@ -56,3 +56,5 @@ end LibSecondMoment
 #print axioms LibSecondMoment.sA_pairs
 #print axioms LibSecondMoment.sC_pairs
 #print axioms LibSecondMoment.second_moment
+
+#print axioms LibSecondMoment.sB_pairs

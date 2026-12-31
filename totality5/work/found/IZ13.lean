@@ -250,3 +250,13 @@ end Found
 #print axioms Found.IZ.step_pf
 #print axioms Found.IZ.stage_pf
 #print axioms Found.IZ.ultra_ext
+#print axioms Found.IZ.def_SubS
+#print axioms Found.IZ.def_InH
+#print axioms Found.IZ.def_Mt
+#print axioms Found.IZ.def_Dec
+#print axioms Found.IZ.inh_loc
+#print axioms Found.IZ.mt_loc
+#print axioms Found.IZ.dec_loc
+#print axioms Found.IZ.ru_loc
+#print axioms Found.IZ.mt_resp
+#print axioms Found.IZ.inter_ex

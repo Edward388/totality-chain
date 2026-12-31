@@ -104,3 +104,6 @@ end LibASNorm
 #print axioms LibASNorm.nm_scalarA
 #print axioms LibASNorm.nm_zeroA
 #print axioms LibASNorm.as_nozd
+
+#print axioms LibASNorm.xj_p
+#print axioms LibASNorm.nm_zero_elA

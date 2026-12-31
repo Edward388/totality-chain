@@ -128,3 +128,6 @@ end LibTern
 
 #print axioms LibTern.innerN_one
 #print axioms LibTern.inner_eq
+
+#print axioms LibTern.sq_inj
+#print axioms LibTern.innerN_none

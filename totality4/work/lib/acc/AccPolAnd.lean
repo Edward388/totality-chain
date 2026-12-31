@@ -143,3 +143,5 @@ end LibAccPolAnd
 #print axioms LibAccPolAnd.abs_split
 #print axioms LibAccPolAnd.evalI_and
 #print axioms LibAccPolAnd.len_and
+
+#print axioms LibAccPolAnd.ofNat_add'

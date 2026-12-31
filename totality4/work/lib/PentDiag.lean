@@ -93,3 +93,8 @@ end LibPentDiag
 #print axioms LibPentDiag.termM
 #print axioms LibPentDiag.diagP_eq
 #print axioms LibPentDiag.diagM_eq
+
+#print axioms LibPentDiag.pw_negsq
+#print axioms LibPentDiag.pw_neg1
+#print axioms LibPentDiag.pw_cube
+#print axioms LibPentDiag.sgn_sq

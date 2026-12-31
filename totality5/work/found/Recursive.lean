@@ -81,3 +81,4 @@ end Found
 #print axioms Found.Rec.add_correct
 #print axioms Found.Rec.lt_or_ge'
 #print axioms Found.Rec.mu_det
+#print axioms Found.Rec.le_antisymm'

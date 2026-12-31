@@ -78,3 +78,7 @@ end LibCoefMinorsCor
 #print axioms LibCoefMinorsCor.c_tp_all
 #print axioms LibCoefMinorsCor.c_sc_all
 #print axioms LibCoefMinorsCor.c_top
+
+#print axioms LibCoefMinorsCor.det_sc
+#print axioms LibCoefMinorsCor.SG_over
+#print axioms LibCoefMinorsCor.SG_full

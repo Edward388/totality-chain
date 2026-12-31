@@ -255,3 +255,7 @@ end Found
 #print axioms Found.DR.arith
 #print axioms Found.DR.dr_sound
 #print axioms Found.DR.danos_regnier_sound
+#print axioms Found.DR.conn_edge
+#print axioms Found.DR.conn_edge'
+#print axioms Found.DR.inR_widen
+#print axioms Found.DR.le_of_cnt

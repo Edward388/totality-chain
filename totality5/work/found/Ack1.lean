@@ -196,3 +196,5 @@ end Found
 #print axioms Found.AK.her1_A
 #print axioms Found.AK.her2_A
 #print axioms Found.AK.found_A
+#print axioms Found.AK.eqL_mapD
+#print axioms Found.AK.ext_eq0

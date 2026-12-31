@@ -152,3 +152,4 @@ end Found
 #print axioms Found.IZ.satG_ext
 #print axioms Found.IZ.sat_sub
 #print axioms Found.IZ.def_interp
+#print axioms Found.IZ.mapV_mapD

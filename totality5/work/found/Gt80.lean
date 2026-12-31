@@ -101,3 +101,7 @@ end Found
 #print axioms Found.Gt.res_eta
 #print axioms Found.Gt.prS_cov
 #print axioms Found.Gt.prElt
+#print axioms Found.Gt.prS_a
+#print axioms Found.Gt.prS_b
+#print axioms Found.Gt.prW_ex
+#print axioms Found.Gt.pickPr_spec

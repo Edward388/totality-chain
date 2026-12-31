@@ -114,3 +114,9 @@ end LibF2Data
 #print axioms LibF2Data.prime1_one
 #print axioms LibF2Data.f2Data
 #print axioms LibF2Data.ell_two
+
+#print axioms LibF2Data.f2_comp
+#print axioms LibF2Data.f2_dist0
+#print axioms LibF2Data.f2_dist
+#print axioms LibF2Data.f2_nozd
+#print axioms LibF2Data.f2_U

@@ -229,3 +229,5 @@ end Found.Pnp226
 #print axioms Found.Pnp226.tgt_v
 #print axioms Found.Pnp226.pv_read
 #print axioms Found.Pnp226.to_table
+#print axioms Found.Pnp226.cnt_rngFrom_lt
+#print axioms Found.Pnp226.memB_mem

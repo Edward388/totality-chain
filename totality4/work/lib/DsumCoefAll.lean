@@ -50,3 +50,6 @@ end LibDsumCoefAll
 
 #print axioms LibDsumCoefAll.dsum_upper
 #print axioms LibDsumCoefAll.c_dsum_tri
+
+#print axioms LibDsumCoefAll.prod_congr_on
+#print axioms LibDsumCoefAll.esym_congr_lt

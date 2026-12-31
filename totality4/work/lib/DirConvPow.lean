@@ -63,3 +63,6 @@ end LibDirConvPow
 #print axioms LibDirConvPow.divs_pow_sum
 #print axioms LibDirConvPow.cv_as_sum
 #print axioms LibDirConvPow.dconv_pow
+
+#print axioms LibDirConvPow.pw_add
+#print axioms LibDirConvPow.cof_pow

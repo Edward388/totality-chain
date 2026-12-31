@@ -209,3 +209,9 @@ end LibAccGoodMajor
 #print axioms LibAccGoodMajor.bad_lt
 #print axioms LibAccGoodMajor.good_major_gen
 #print axioms LibAccGoodMajor.layer_rate
+
+#print axioms LibAccGoodMajor.cntP_congr
+#print axioms LibAccGoodMajor.cntP_mono
+#print axioms LibAccGoodMajor.cntP_mul
+#print axioms LibAccGoodMajor.cntT_const
+#print axioms LibAccGoodMajor.mul_pos'

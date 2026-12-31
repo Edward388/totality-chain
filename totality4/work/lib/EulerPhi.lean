@@ -194,3 +194,17 @@ end LibEulerPhi
 
 #print axioms LibEulerPhi.euler_zn
 #print axioms LibEulerPhi.euler_phi
+
+#print axioms LibEulerPhi.lt_of_mem_dn
+#print axioms LibEulerPhi.mem_dn
+#print axioms LibEulerPhi.dist_dn
+#print axioms LibEulerPhi.len_filt_dn
+#print axioms LibEulerPhi.len_units
+#print axioms LibEulerPhi.cop_mul_left
+#print axioms LibEulerPhi.mem_map_of
+#print axioms LibEulerPhi.pw_eq
+#print axioms LibEulerPhi.prod_const
+#print axioms LibEulerPhi.prod_ext
+#print axioms LibEulerPhi.prod_unit
+#print axioms LibEulerPhi.inv_of_cop
+#print axioms LibEulerPhi.cop_of_inv

@@ -159,3 +159,14 @@ end LibBinom
 
 #print axioms LibBinom.C_gt
 #print axioms LibBinom.binom
+
+#print axioms LibBinom.C_zero_right
+#print axioms LibBinom.pascal
+#print axioms LibBinom.sub_add_self
+#print axioms LibBinom.sub_succ_eq
+#print axioms LibBinom.mem_app_single
+#print axioms LibBinom.mem_rng
+#print axioms LibBinom.castN_add
+#print axioms LibBinom.sum_rng_one
+#print axioms LibBinom.T_succ
+#print axioms LibBinom.S_mul_b

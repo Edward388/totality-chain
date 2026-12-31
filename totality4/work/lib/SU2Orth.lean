@@ -108,3 +108,11 @@ end LibSU2Orth
 #print axioms LibSU2Orth.orth
 #print axioms LibSU2Orth.chi_i
 #print axioms LibSU2Orth.chi_rot
+
+#print axioms LibSU2Orth.nc_one
+#print axioms LibSU2Orth.cgc_zero
+#print axioms LibSU2Orth.ev_ind
+#print axioms LibSU2Orth.ev_addN
+#print axioms LibSU2Orth.ev_zero_ext
+#print axioms LibSU2Orth.cgc_high
+#print axioms LibSU2Orth.cg_coeff

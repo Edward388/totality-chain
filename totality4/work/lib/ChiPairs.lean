@@ -122,3 +122,6 @@ end LibChiPairs
 #print axioms LibChiPairs.total2
 #print axioms LibChiPairs.pt2
 #print axioms LibChiPairs.count4
+
+#print axioms LibChiPairs.strip
+#print axioms LibChiPairs.strip1

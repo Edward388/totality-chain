@@ -179,3 +179,8 @@ end Found.Pnp264
 #print axioms Found.Pnp264.cf_pwB
 #print axioms Found.Pnp264.pw_small
 #print axioms Found.Pnp264.pw_big
+#print axioms Found.Pnp264.lt_or_le2
+#print axioms Found.Pnp264.tk_le
+#print axioms Found.Pnp264.iter_succ
+#print axioms Found.Pnp264.dbS_val
+#print axioms Found.Pnp264.cf_n1

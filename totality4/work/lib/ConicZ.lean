@@ -86,3 +86,5 @@ end LibConicZ
 
 #print axioms LibConicZ.quad_chi_sum
 #print axioms LibConicZ.conic_Z
+
+#print axioms LibConicZ.sadd

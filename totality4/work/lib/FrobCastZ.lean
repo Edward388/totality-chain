@@ -53,3 +53,5 @@ end LibFrobCastZ
 #print axioms LibFrobCastZ.castN_frob
 #print axioms LibFrobCastZ.castZ_frob
 #print axioms LibFrobCastZ.castZ_frob_e
+
+#print axioms LibFrobCastZ.pw_zero_succ

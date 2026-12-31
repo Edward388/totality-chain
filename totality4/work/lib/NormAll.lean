@@ -71,3 +71,10 @@ end LibNormAll
 #print axioms LibNormAll.bij43
 #print axioms LibNormAll.bij67
 #print axioms LibNormAll.bij163'
+
+#print axioms LibNormAll.t7
+#print axioms LibNormAll.t11
+#print axioms LibNormAll.t19
+#print axioms LibNormAll.t43
+#print axioms LibNormAll.t67
+#print axioms LibNormAll.split3

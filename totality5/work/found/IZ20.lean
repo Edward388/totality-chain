@@ -208,3 +208,6 @@ end Found
 #print axioms Found.IZ.def_Pid
 #print axioms Found.IZ.finF_S
 #print axioms Found.IZ.ideal_S
+#print axioms Found.IZ.E1
+#print axioms Found.IZ.E2
+#print axioms Found.IZ.eBG

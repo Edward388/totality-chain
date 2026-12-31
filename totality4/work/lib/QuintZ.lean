@@ -61,3 +61,7 @@ end LibQuintZ
 
 #print axioms LibQuintZ.z1_eq_z0
 #print axioms LibQuintZ.z2_zero
+
+#print axioms LibQuintZ.B1_neg
+#print axioms LibQuintZ.B2_neg
+#print axioms LibQuintZ.sg_neg_succ

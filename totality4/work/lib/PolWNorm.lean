@@ -114,3 +114,5 @@ end LibPolWNorm
 #print axioms LibPolWNorm.normP_foldl
 #print axioms LibPolWNorm.normP_normW
 #print axioms LibPolWNorm.normP_addW
+
+#print axioms LibPolWNorm.beq_self'

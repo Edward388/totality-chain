@@ -78,3 +78,4 @@ end Found
 #print axioms Found.Gt.SupSv
 #print axioms Found.Gt.supSv_cov
 #print axioms Found.Gt.kl_sup
+#print axioms Found.Gt.sup_hit_cov

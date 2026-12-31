@@ -146,3 +146,9 @@ end LibDet
 #print axioms LibDet.det_ident
 #print axioms LibDet.det_row0_add
 #print axioms LibDet.det_two
+
+#print axioms LibDet.det_row0_single
+#print axioms LibDet.diagProd_ext
+#print axioms LibDet.diagProd_ident
+#print axioms LibDet.det_row0_smul
+#print axioms LibDet.det_one

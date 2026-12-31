@@ -72,3 +72,6 @@ end LibEuler
 #print axioms LibEuler.sq_eq_one
 #print axioms LibEuler.euler_pm
 #print axioms LibEuler.euler_square
+
+#print axioms LibEuler.pw_add_r
+#print axioms LibEuler.mul_pw_r

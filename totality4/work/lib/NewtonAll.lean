@@ -118,3 +118,5 @@ end LibNewtonAll
 #print axioms LibNewtonAll.TT0_nonneg
 #print axioms LibNewtonAll.newton_aux
 #print axioms LibNewtonAll.newton_all
+
+#print axioms LibNewtonAll.TT_nonneg_of

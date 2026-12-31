@@ -100,3 +100,5 @@ end LibRootPsum
 #print axioms LibRootPsum.WC
 #print axioms LibRootPsum.WCk
 #print axioms LibRootPsum.tr_roots
+
+#print axioms LibRootPsum.scaled

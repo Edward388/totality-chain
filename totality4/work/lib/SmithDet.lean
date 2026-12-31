@@ -162,3 +162,10 @@ end LibSmithDet
 #print axioms LibSmithDet.smith_ne_zero
 #print axioms LibSmithDet.diag_unit
 #print axioms LibSmithDet.smith_unit
+
+#print axioms LibSmithDet.nat_mul_one
+#print axioms LibSmithDet.negOfNat_ne_one
+#print axioms LibSmithDet.sign_cancel
+#print axioms LibSmithDet.neg_ne_zero_int
+#print axioms LibSmithDet.one_ne_zero_int
+#print axioms LibSmithDet.pm_mul

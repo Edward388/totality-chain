@@ -79,3 +79,5 @@ end LibQuadConic
 #print axioms LibQuadConic.sum_ne
 #print axioms LibQuadConic.sum_zero
 #print axioms LibQuadConic.conic_count
+
+#print axioms LibQuadConic.qf_eq

@@ -131,3 +131,8 @@ end LibPolyCells
 #print axioms LibPolyCells.chk_all
 #print axioms LibPolyCells.chk_sound
 #print axioms LibPolyCells.ex_quad
+
+#print axioms LibPolyCells.andl
+#print axioms LibPolyCells.andr
+#print axioms LibPolyCells.qp_nn
+#print axioms LibPolyCells.qn_nn

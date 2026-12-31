@@ -207,3 +207,11 @@ end LibSatoTateExp
 #print axioms LibSatoTateExp.st_expand
 #print axioms LibSatoTateExp.chi_two
 #print axioms LibSatoTateExp.st_two
+
+#print axioms LibSatoTateExp.Bf_zero_zero
+#print axioms LibSatoTateExp.Bf_zero_succ
+#print axioms LibSatoTateExp.Bf_succ_zero
+#print axioms LibSatoTateExp.Bf_succ_succ
+#print axioms LibSatoTateExp.nn
+#print axioms LibSatoTateExp.tch_zero
+#print axioms LibSatoTateExp.chi_two2

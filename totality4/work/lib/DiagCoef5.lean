@@ -30,3 +30,5 @@ theorem c_dg5 : ∀ (n : Nat) (α : Nat → R), c K 5 n (dg K α) = es K α 5 n
 end LibDiagCoef5
 
 #print axioms LibDiagCoef5.c_dg5
+
+#print axioms LibDiagCoef5.c_ext5

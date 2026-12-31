@@ -70,3 +70,6 @@ end LibEsymSym2Det
 
 #print axioms LibEsymSym2Det.rts2_val
 #print axioms LibEsymSym2Det.sym2_det_all
+
+#print axioms LibEsymSym2Det.rts2_val'
+#print axioms LibEsymSym2Det.rts2app

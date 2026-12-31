@@ -64,3 +64,6 @@ end LibDirLow3
 #print axioms LibDirLow3.a_three
 #print axioms LibDirLow3.rs_a1
 #print axioms LibDirLow3.sym3_a2
+
+#print axioms LibDirLow3.rs_a2
+#print axioms LibDirLow3.sym3_a1

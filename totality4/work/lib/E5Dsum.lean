@@ -198,3 +198,8 @@ end LibE5Dsum
 #print axioms LibE5Dsum.q4_mid1
 #print axioms LibE5Dsum.q4_mid2
 #print axioms LibE5Dsum.q4_hi3
+
+#print axioms LibE5Dsum.I_mixed
+#print axioms LibE5Dsum.I_back
+#print axioms LibE5Dsum.I_hh
+#print axioms LibE5Dsum.zsum

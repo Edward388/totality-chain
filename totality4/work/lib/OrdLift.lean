@@ -105,3 +105,7 @@ end LibOrdLift
 #print axioms LibOrdLift.ord_pow
 #print axioms LibOrdLift.pow_lt_pow
 #print axioms LibOrdLift.ord_lift
+
+#print axioms LibOrdLift.cancel_dvd
+#print axioms LibOrdLift.pow_dvd_pow
+#print axioms LibOrdLift.pow_le_pow

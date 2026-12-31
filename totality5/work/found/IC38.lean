@@ -249,3 +249,17 @@ end Found
 #print axioms Found.IC.fun_kanA
 #print axioms Found.IC.fun_kanB
 #print axioms Found.IC.fun_kan
+#print axioms Found.IC.eq0_of_ne1
+#print axioms Found.IC.pos_of_ne0'
+#print axioms Found.IC.hiA_0
+#print axioms Found.IC.hiA_pos
+#print axioms Found.IC.hiA_le
+#print axioms Found.IC.hiA_mono
+#print axioms Found.IC.RA_mono
+#print axioms Found.IC.RA_le
+#print axioms Found.IC.RA_le_k
+#print axioms Found.IC.RA_s
+#print axioms Found.IC.RB_mono
+#print axioms Found.IC.RB_le
+#print axioms Found.IC.RB_ge_k
+#print axioms Found.IC.RB_s

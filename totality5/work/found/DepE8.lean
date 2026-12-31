@@ -151,3 +151,8 @@ end Found
 
 #print axioms Found.DE.blockArgs
 #print axioms Found.DE.phi2_elim
+#print axioms Found.DE.len_args'
+#print axioms Found.DE.len_args_range
+#print axioms Found.DE.beqN_f
+#print axioms Found.DE.setAt_eq
+#print axioms Found.DE.setAt_ne

@@ -220,3 +220,7 @@ end Found.Pnp70
 #print axioms Found.Pnp70.eqAt_of_frag
 #print axioms Found.Pnp70.eq_out_push
 #print axioms Found.Pnp70.eq_run
+#print axioms Found.Pnp70.nsym
+#print axioms Found.Pnp70.twoS
+#print axioms Found.Pnp70.beqB_self
+#print axioms Found.Pnp70.beqB_ne

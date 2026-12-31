@@ -86,3 +86,7 @@ end LibAHeckeJ
 #print axioms LibAHeckeJ.aJ_one
 #print axioms LibAHeckeJ.aJ_split
 #print axioms LibAHeckeJ.aJ_inert
+
+#print axioms LibAHeckeJ.sumPow_one
+#print axioms LibAHeckeJ.add_comm'
+#print axioms LibAHeckeJ.add_zero'

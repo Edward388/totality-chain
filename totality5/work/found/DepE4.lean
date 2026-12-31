@@ -432,3 +432,16 @@ end Found
 #print axioms Found.DE.pre_qf
 #print axioms Found.DE.pre_sc
 #print axioms Found.DE.pre_ok
+#print axioms Found.DE.blt_t'
+#print axioms Found.DE.blt_f'
+#print axioms Found.DE.get_sh
+#print axioms Found.DE.args_sh
+#print axioms Found.DE.shi_lt
+#print axioms Found.DE.allLt_mono
+#print axioms Found.DE.args_loc
+#print axioms Found.DE.shi_bnd
+#print axioms Found.DE.shL_bnd
+#print axioms Found.DE.qf_sh
+#print axioms Found.DE.scN_mono
+#print axioms Found.DE.lenB_app
+#print axioms Found.DE.len_snoc'

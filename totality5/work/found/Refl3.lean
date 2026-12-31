@@ -233,3 +233,13 @@ end Found
 #print axioms Found.RF.wit_of
 #print axioms Found.RF.qb_l0
 #print axioms Found.RF.reflection
+#print axioms Found.RF.nthF_of
+#print axioms Found.RF.witP_ex
+#print axioms Found.RF.stage_up
+#print axioms Found.RF.stage_sub
+#print axioms Found.RF.stage_mono
+#print axioms Found.RF.to_top
+#print axioms Found.RF.ext_agree_lt
+#print axioms Found.RF.mem_lapp_l
+#print axioms Found.RF.mem_lapp_r
+#print axioms Found.RF.mem_qbL

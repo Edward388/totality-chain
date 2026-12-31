@@ -106,3 +106,5 @@ end LibSU2QDim
 #print axioms LibSU2QDim.qdim_symm
 #print axioms LibSU2QDim.qdim_ne
 #print axioms LibSU2QDim.qdim_sq
+
+#print axioms LibSU2QDim.inv_neg

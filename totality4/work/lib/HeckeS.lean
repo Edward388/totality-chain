@@ -108,3 +108,5 @@ end LibHeckeS
 #print axioms LibHeckeS.cj_pw
 #print axioms LibHeckeS.T_int
 #print axioms LibHeckeS.luc_hecke
+
+#print axioms LibHeckeS.core2

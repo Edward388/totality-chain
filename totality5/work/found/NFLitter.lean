@@ -88,3 +88,5 @@ end Found
 #print axioms Found.NFL.lmap_inv_left
 #print axioms Found.NFL.lmap_inv_right
 #print axioms Found.NFL.coherence_exact
+#print axioms Found.NFL.near_ex
+#print axioms Found.NFL.lmap_eq

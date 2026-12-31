@@ -108,3 +108,7 @@ end LibASigPowTab
 #print axioms LibASigPowTab.sig5_pow3
 #print axioms LibASigPowTab.sig13_pow7
 #print axioms LibASigPowTab.sig3_pow11
+
+#print axioms LibASigPowTab.p5
+#print axioms LibASigPowTab.p11
+#print axioms LibASigPowTab.p13

@@ -254,3 +254,8 @@ end Found
 #print axioms Found.NFS.allowable_inv
 #print axioms Found.NFS.actA_inv
 #print axioms Found.NFS.supports_act
+#print axioms Found.NFS.sone_mul
+#print axioms Found.NFS.smul_one
+#print axioms Found.NFS.deriv_one
+#print axioms Found.NFS.actA_inv'
+#print axioms Found.NFS.actA_mul

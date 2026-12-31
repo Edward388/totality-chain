@@ -102,3 +102,5 @@ end LibNormPiB
 #print axioms LibNormPiB.mulO_smul_2
 #print axioms LibNormPiB.Nf_smul
 #print axioms LibNormPiB.count_pi
+
+#print axioms LibNormPiB.and_split

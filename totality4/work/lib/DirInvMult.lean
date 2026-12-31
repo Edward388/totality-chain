@@ -120,3 +120,9 @@ end LibDirInvMult
 
 #print axioms LibDirInvMult.split_last
 #print axioms LibDirInvMult.finv_mult
+
+#print axioms LibDirInvMult.finv_one
+#print axioms LibDirInvMult.add_cancel_l
+#print axioms LibDirInvMult.bound
+#print axioms LibDirInvMult.bound'
+#print axioms LibDirInvMult.finv_mult_aux

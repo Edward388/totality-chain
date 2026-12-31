@@ -124,3 +124,6 @@ end LibSqrt
 
 #print axioms LibSqrt.sqrt_count
 #print axioms LibSqrt.point_count
+
+#print axioms LibSqrt.cnt_eq
+#print axioms LibSqrt.two_ne

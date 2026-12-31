@@ -208,3 +208,7 @@ end LibPair20B
 #print axioms LibPair20B.pairB12
 #print axioms LibPair20B.pairB21
 #print axioms LibPair20B.relB
+
+#print axioms LibPair20B.b_ndvd2
+#print axioms LibPair20B.c_ndvd2
+#print axioms LibPair20B.f2_conj

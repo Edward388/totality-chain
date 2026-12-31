@@ -224,3 +224,17 @@ end LibTheta23
 #print axioms LibTheta23.data23
 #print axioms LibTheta23.theta23
 #print axioms LibTheta23.cusp23
+
+#print axioms LibTheta23.P23'
+#print axioms LibTheta23.P23
+#print axioms LibTheta23.chi23_cmult
+#print axioms LibTheta23.c23
+#print axioms LibTheta23.f0_nf
+#print axioms LibTheta23.chi_of_rep
+#print axioms LibTheta23.no_root23
+#print axioms LibTheta23.inert23_f0
+#print axioms LibTheta23.odd_of_chi
+#print axioms LibTheta23.ne23
+#print axioms LibTheta23.ne6
+#print axioms LibTheta23.RF0_one
+#print axioms LibTheta23.RF1_one

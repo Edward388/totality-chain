@@ -277,3 +277,10 @@ end Found.Pnp222
 #print axioms Found.Pnp222.avg_exists
 #print axioms Found.Pnp222.cnt_pos
 #print axioms Found.Pnp222.good_node
+#print axioms Found.Pnp222.sG_add
+#print axioms Found.Pnp222.sG_mulR
+#print axioms Found.Pnp222.sG_const
+#print axioms Found.Pnp222.sG_le_mem
+#print axioms Found.Pnp222.sG_zero_mem
+#print axioms Found.Pnp222.allP_of_mem
+#print axioms Found.Pnp222.dead_le1

@@ -135,3 +135,8 @@ end LibTrPos
 #print axioms LibTrPos.lagr2
 #print axioms LibTrPos.nn_sum_zero
 #print axioms LibTrPos.tr_zero_imp
+
+#print axioms LibTrPos.nn_add
+#print axioms LibTrPos.nn_sq
+#print axioms LibTrPos.nn_sum
+#print axioms LibTrPos.nn_add_zero

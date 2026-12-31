@@ -108,3 +108,8 @@ end LibVieta
 #print axioms LibVieta.factor3
 #print axioms LibVieta.vieta2
 #print axioms LibVieta.cubic_diff
+
+#print axioms LibVieta.sub_zero_eq
+#print axioms LibVieta.sub_ne_zero
+#print axioms LibVieta.cancel_left
+#print axioms LibVieta.eq_zero_of

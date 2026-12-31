@@ -89,3 +89,7 @@ end Found
 #print axioms Found.Gt.leq_trans
 #print axioms Found.Gt.leq_comp
 #print axioms Found.Gt.leq_len
+#print axioms Found.Gt.leq_refl
+#print axioms Found.Gt.leq_symm
+#print axioms Found.Gt.leq_lmap
+#print axioms Found.Gt.leq_resp

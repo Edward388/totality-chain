@@ -227,3 +227,5 @@ end Found
 #print axioms Found.NBGc.zf_to_nbg
 #print axioms Found.NBGc.nbg_iff_zf
 #print axioms Found.NBGc.nbg_iff_zfc
+#print axioms Found.NBGc.l0_psiZ
+#print axioms Found.NBGc.setM

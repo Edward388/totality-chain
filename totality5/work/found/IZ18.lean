@@ -181,3 +181,11 @@ end Found
 #print axioms Found.IZ.def_SatS
 #print axioms Found.IZ.satS_resp
 #print axioms Found.IZ.losC
+#print axioms Found.IZ.satRM
+#print axioms Found.IZ.def_AEUx
+#print axioms Found.IZ.def_EU
+#print axioms Found.IZ.def_STU
+#print axioms Found.IZ.sim_symm
+#print axioms Found.IZ.sim_refl
+#print axioms Found.IZ.eu_resp
+#print axioms Found.IZ.stu_resp

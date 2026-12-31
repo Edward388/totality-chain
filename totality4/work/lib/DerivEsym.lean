@@ -91,3 +91,8 @@ end LibDerivEsym
 
 #print axioms LibDerivEsym.deriv_short
 #print axioms LibDerivEsym.deriv_esym
+
+#print axioms LibDerivEsym.R1_congr
+#print axioms LibDerivEsym.R1_add
+#print axioms LibDerivEsym.R1_smul
+#print axioms LibDerivEsym.R1_one

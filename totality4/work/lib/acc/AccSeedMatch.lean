@@ -105,3 +105,6 @@ end LibAccSeedMatch
 #print axioms LibAccSeedMatch.orBad_rare
 #print axioms LibAccSeedMatch.andBad_rare
 #print axioms LibAccSeedMatch.anyI_zero
+
+#print axioms LibAccSeedMatch.andT_nb
+#print axioms LibAccSeedMatch.zero_rare

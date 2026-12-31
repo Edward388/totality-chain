@@ -102,3 +102,5 @@ end LibAccGoodSeed
 #print axioms LibAccGoodSeed.lt_of_mul_lt
 #print axioms LibAccGoodSeed.mul_lt_right
 #print axioms LibAccGoodSeed.good_seed
+
+#print axioms LibAccGoodSeed.lt_irr

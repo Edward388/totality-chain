@@ -92,3 +92,4 @@ end Found
 #print axioms Found.Gt.repA_cov
 #print axioms Found.Gt.comp_sat
 #print axioms Found.Gt.tauN
+#print axioms Found.Gt.selA_lt

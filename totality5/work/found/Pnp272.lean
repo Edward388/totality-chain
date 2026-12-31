@@ -154,3 +154,7 @@ end Found.Pnp272
 #print axioms Found.Pnp272.cf_cmpl
 #print axioms Found.Pnp272.cf_decB
 #print axioms Found.Pnp272.cf_leftB
+#print axioms Found.Pnp272.cmpl_cons
+#print axioms Found.Pnp272.e_true
+#print axioms Found.Pnp272.e_false
+#print axioms Found.Pnp272.e_dec

@@ -49,3 +49,5 @@ end LibQRAnti
 
 #print axioms LibQRAnti.anti
 #print axioms LibQRAnti.anti_sqB
+
+#print axioms LibQRAnti.par_odd

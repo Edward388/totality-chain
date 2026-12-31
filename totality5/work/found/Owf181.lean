@@ -187,3 +187,12 @@ end Found.Owf181
 #print axioms Found.Owf181.h_le
 #print axioms Found.Owf181.e_le
 #print axioms Found.Owf181.cost_le
+#print axioms Found.Owf181.tl2_len
+#print axioms Found.Owf181.qpB_eq
+#print axioms Found.Owf181.callB_eq
+#print axioms Found.Owf181.epB_eq
+#print axioms Found.Owf181.e2B_eq
+#print axioms Found.Owf181.m_le
+#print axioms Found.Owf181.callB_le
+#print axioms Found.Owf181.eb_le
+#print axioms Found.Owf181.step_add

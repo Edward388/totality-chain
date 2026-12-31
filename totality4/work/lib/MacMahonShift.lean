@@ -82,3 +82,5 @@ end LibMacMahonShift
 
 #print axioms LibMacMahonShift.key_exp_s
 #print axioms LibMacMahonShift.shift_scaled
+
+#print axioms LibMacMahonShift.term_eq_s

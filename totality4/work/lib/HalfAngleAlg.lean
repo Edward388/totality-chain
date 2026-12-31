@@ -136,3 +136,9 @@ end LibHalfAngleAlg
 #print axioms LibHalfAngleAlg.half_sq
 #print axioms LibHalfAngleAlg.half_nrm
 #print axioms LibHalfAngleAlg.half_pow8
+
+#print axioms LibHalfAngleAlg.pair_eq
+#print axioms LibHalfAngleAlg.rmul_comm
+#print axioms LibHalfAngleAlg.rmul_one
+#print axioms LibHalfAngleAlg.hh
+#print axioms LibHalfAngleAlg.ss

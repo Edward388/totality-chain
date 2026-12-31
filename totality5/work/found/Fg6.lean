@@ -94,3 +94,9 @@ end Found
 
 #print axioms Found.Fg.defF_lexLt
 #print axioms Found.Fg.defF_tupSucc
+#print axioms Found.Fg.defF_isMin
+#print axioms Found.Fg.defF_isMax
+#print axioms Found.Fg.defF_succ1
+#print axioms Found.Fg.defF_tupEq
+#print axioms Found.Fg.defF_allMin
+#print axioms Found.Fg.defF_allMax

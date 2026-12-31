@@ -55,3 +55,5 @@ end LibNormCS
 #print axioms LibNormCS.polar
 #print axioms LibNormCS.cs_identity
 #print axioms LibNormCS.no_prime_norm
+
+#print axioms LibNormCS.nat_sq_prime

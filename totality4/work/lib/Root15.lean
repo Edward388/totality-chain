@@ -255,3 +255,16 @@ end LibRoot15
 #print axioms LibRoot15.no_root15
 #print axioms LibRoot15.inert15_f1
 #print axioms LibRoot15.inert15_f2
+
+#print axioms LibRoot15.chkMul_true
+#print axioms LibRoot15.chi15_mul
+#print axioms LibRoot15.chkZ_true
+#print axioms LibRoot15.chkP_true
+#print axioms LibRoot15.chkQ_true
+#print axioms LibRoot15.md_of_md_mul
+#print axioms LibRoot15.prime_to_15
+#print axioms LibRoot15.P2
+#print axioms LibRoot15.odd_of_neg
+#print axioms LibRoot15.beq_of_mk_ne
+#print axioms LibRoot15.mk3_ne
+#print axioms LibRoot15.two_ne_dvd

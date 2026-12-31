@@ -56,3 +56,5 @@ end LibNewtonTriAll
 
 #print axioms LibNewtonTriAll.esym_bridge
 #print axioms LibNewtonTriAll.newton_tri
+
+#print axioms LibNewtonTriAll.psum_bridge

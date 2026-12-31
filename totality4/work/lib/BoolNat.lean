@@ -59,3 +59,12 @@ end LibBoolNat
 #print axioms LibBoolNat.ble_gt
 #print axioms LibBoolNat.gt_ble
 #print axioms LibBoolNat.blt_ge
+
+#print axioms LibBoolNat.eq_beq
+#print axioms LibBoolNat.beq_ne
+#print axioms LibBoolNat.ble_le
+#print axioms LibBoolNat.le_ble
+#print axioms LibBoolNat.blt_lt
+#print axioms LibBoolNat.cond_t
+#print axioms LibBoolNat.cond_f
+#print axioms LibBoolNat.bool_cases

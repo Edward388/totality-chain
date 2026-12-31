@@ -77,3 +77,6 @@ end LibSU2PathTot
 #print axioms LibSU2PathTot.sum_ad_high
 #print axioms LibSU2PathTot.tot_refl
 #print axioms LibSU2PathTot.tot_check
+
+#print axioms LibSU2PathTot.succ_sub_succ'
+#print axioms LibSU2PathTot.ad_up

@@ -113,3 +113,20 @@ end LibExt3Four
 
 #print axioms LibExt3Four.tr_ext3
 #print axioms LibExt3Four.ext3_mul
+
+#print axioms LibExt3Four.mul_0_0
+#print axioms LibExt3Four.mul_0_1
+#print axioms LibExt3Four.mul_0_2
+#print axioms LibExt3Four.mul_0_3
+#print axioms LibExt3Four.mul_1_0
+#print axioms LibExt3Four.mul_1_1
+#print axioms LibExt3Four.mul_1_2
+#print axioms LibExt3Four.mul_1_3
+#print axioms LibExt3Four.mul_2_0
+#print axioms LibExt3Four.mul_2_1
+#print axioms LibExt3Four.mul_2_2
+#print axioms LibExt3Four.mul_2_3
+#print axioms LibExt3Four.mul_3_0
+#print axioms LibExt3Four.mul_3_1
+#print axioms LibExt3Four.mul_3_2
+#print axioms LibExt3Four.mul_3_3

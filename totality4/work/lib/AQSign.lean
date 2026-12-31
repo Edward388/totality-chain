@@ -179,3 +179,5 @@ end LibAQSign
 #print axioms LibAQSign.not_sq_inert
 #print axioms LibAQSign.aZ_qsq_neg
 #print axioms LibAQSign.aZ_rec_inert
+
+#print axioms LibAQSign.not_dvd_small

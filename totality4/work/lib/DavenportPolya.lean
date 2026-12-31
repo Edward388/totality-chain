@@ -261,3 +261,13 @@ end LibDavenportPolya
 #print axioms LibDavenportPolya.cross_lc
 #print axioms LibDavenportPolya.davenport_polya
 #print axioms LibDavenportPolya.davenport_polya_closed
+
+#print axioms LibDavenportPolya.bw_zero
+#print axioms LibDavenportPolya.cv_shift_g
+#print axioms LibDavenportPolya.bw_pascal
+#print axioms LibDavenportPolya.cv_pascal
+#print axioms LibDavenportPolya.bx_shift1
+#print axioms LibDavenportPolya.bx_shift2
+#print axioms LibDavenportPolya.w_inner
+#print axioms LibDavenportPolya.minor_rows_r
+#print axioms LibDavenportPolya.tz_col0

@@ -79,3 +79,5 @@ end LibRootUnity
 #print axioms LibRootUnity.geo_mul
 #print axioms LibRootUnity.pow_nontrivial
 #print axioms LibRootUnity.root_of_unity
+
+#print axioms LibRootUnity.e_pos

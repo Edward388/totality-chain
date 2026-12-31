@@ -205,3 +205,4 @@ end Found
 #print axioms Found.TP.fw_fix
 #print axioms Found.TP.fw_i
 #print axioms Found.TP.fw_lo
+#print axioms Found.TP.fw_hi

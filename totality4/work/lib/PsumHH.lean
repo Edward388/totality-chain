@@ -34,3 +34,5 @@ theorem psum_le_hh : ∀ l : List R, (∀ x, List.Mem x l → O.le K.zero x) →
 end LibPsumHH
 
 #print axioms LibPsumHH.psum_le_hh
+
+#print axioms LibPsumHH.pw_le_hstep

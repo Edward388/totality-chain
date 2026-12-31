@@ -299,3 +299,23 @@ end LibSplit40
 #print axioms LibSplit40.descend7
 #print axioms LibSplit40.descend10
 #print axioms LibSplit40.rep_of_root40
+
+#print axioms LibSplit40.dvd_sq
+#print axioms LibSplit40.P2
+#print axioms LibSplit40.P3
+#print axioms LibSplit40.P5
+#print axioms LibSplit40.P7
+#print axioms LibSplit40.n2_5
+#print axioms LibSplit40.n5_2
+#print axioms LibSplit40.res3
+#print axioms LibSplit40.chk3_true
+#print axioms LibSplit40.three_g1
+#print axioms LibSplit40.g1_dvd3
+#print axioms LibSplit40.descend2
+#print axioms LibSplit40.two_b
+#print axioms LibSplit40.descend4
+#print axioms LibSplit40.descend8
+#print axioms LibSplit40.descend5
+#print axioms LibSplit40.descend9
+#print axioms LibSplit40.descend3
+#print axioms LibSplit40.lt_eleven

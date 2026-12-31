@@ -117,3 +117,10 @@ end LibTheta15
 #print axioms LibTheta15.theta15
 #print axioms LibTheta15.theta15D
 #print axioms LibTheta15.r1_formula15
+
+#print axioms LibTheta15.vals
+#print axioms LibTheta15.prime_eq
+#print axioms LibTheta15.ndvd_small
+#print axioms LibTheta15.dec2
+#print axioms LibTheta15.RF1_one
+#print axioms LibTheta15.RF2_one

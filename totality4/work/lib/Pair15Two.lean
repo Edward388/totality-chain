@@ -134,3 +134,6 @@ end LibPair15Two
 #print axioms LibPair15Two.pairT12
 #print axioms LibPair15Two.pairT21
 #print axioms LibPair15Two.relT
+
+#print axioms LibPair15Two.hp
+#print axioms LibPair15Two.t2

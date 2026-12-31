@@ -142,3 +142,7 @@ end LibASymNQ
 #print axioms LibASymNQ.degE
 #print axioms LibASymNQ.degOQ
 #print axioms LibASymNQ.degEQ
+
+#print axioms LibASymNQ.poly2_deg
+#print axioms LibASymNQ.lin_deg
+#print axioms LibASymNQ.dl_deg

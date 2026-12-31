@@ -172,3 +172,8 @@ end Found.Pnp244
 #print axioms Found.Pnp244.tk_app
 #print axioms Found.Pnp244.write_val
 #print axioms Found.Pnp244.cf_write
+#print axioms Found.Pnp244.vals
+#print axioms Found.Pnp244.lenR
+#print axioms Found.Pnp244.kk_val
+#print axioms Found.Pnp244.wr_isE
+#print axioms Found.Pnp244.wr_isE2

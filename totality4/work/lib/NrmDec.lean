@@ -180,3 +180,8 @@ end LibNrmDec
 #print axioms LibNrmDec.sqB_complete
 #print axioms LibNrmDec.nrmB_iff
 #print axioms LibNrmDec.ex163
+
+#print axioms LibNrmDec.sub_cast
+#print axioms LibNrmDec.not_beq
+#print axioms LibNrmDec.small_zero
+#print axioms LibNrmDec.core

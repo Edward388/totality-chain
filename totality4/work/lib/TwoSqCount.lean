@@ -105,3 +105,7 @@ end LibTwoSqCount
 #print axioms LibTwoSqCount.jacobi_upto_60
 #print axioms LibTwoSqCount.sumsq_ne3
 #print axioms LibTwoSqCount.Q_three_mod4
+
+#print axioms LibTwoSqCount.sq4
+#print axioms LibTwoSqCount.cntB_three
+#print axioms LibTwoSqCount.cntA_three

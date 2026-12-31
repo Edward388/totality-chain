@@ -94,3 +94,8 @@ end LibDirBilin
 #print axioms LibDirBilin.dconv_smul_r
 #print axioms LibDirBilin.cof_self
 #print axioms LibDirBilin.dconv_unit_gen
+
+#print axioms LibDirBilin.dconv_add_r
+#print axioms LibDirBilin.dconv_smul_l
+#print axioms LibDirBilin.big_mul
+#print axioms LibDirBilin.cof_ge2

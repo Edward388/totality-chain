@@ -62,3 +62,8 @@ end LibCharDiagz
 
 #print axioms LibCharDiagz.c_dg
 #print axioms LibCharDiagz.c_diagz
+
+#print axioms LibCharDiagz.c_ext_all
+#print axioms LibCharDiagz.beq_self
+#print axioms LibCharDiagz.beq_ne
+#print axioms LibCharDiagz.dg_diag

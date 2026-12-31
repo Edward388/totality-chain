@@ -187,3 +187,4 @@ end Found
 #print axioms Found.Forcing.not_force_p
 #print axioms Found.Forcing.not_force_notp
 #print axioms Found.Forcing.force_lem
+#print axioms Found.Forcing.pre_refl

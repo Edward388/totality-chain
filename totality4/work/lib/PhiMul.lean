@@ -116,3 +116,12 @@ end LibPhiMul
 
 #print axioms LibPhiMul.ind_mul
 #print axioms LibPhiMul.phi_mul
+
+#print axioms LibPhiMul.dvd_cancel_add
+#print axioms LibPhiMul.gcd_shift
+#print axioms LibPhiMul.gcd_md
+#print axioms LibPhiMul.cop_left
+#print axioms LibPhiMul.cop_both
+#print axioms LibPhiMul.phi_sR
+#print axioms LibPhiMul.sR_mulC
+#print axioms LibPhiMul.inner

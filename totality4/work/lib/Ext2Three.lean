@@ -70,3 +70,13 @@ end LibExt2Three
 
 #print axioms LibExt2Three.tr_ext2
 #print axioms LibExt2Three.ext2_mul
+
+#print axioms LibExt2Three.mul_0_0
+#print axioms LibExt2Three.mul_0_1
+#print axioms LibExt2Three.mul_0_2
+#print axioms LibExt2Three.mul_1_0
+#print axioms LibExt2Three.mul_1_1
+#print axioms LibExt2Three.mul_1_2
+#print axioms LibExt2Three.mul_2_0
+#print axioms LibExt2Three.mul_2_1
+#print axioms LibExt2Three.mul_2_2

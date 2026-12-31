@@ -122,3 +122,9 @@ end LibDetRankOne
 #print axioms LibDetRankOne.det_one
 #print axioms LibDetRankOne.det_T
 #print axioms LibDetRankOne.det_rank_one
+
+#print axioms LibDetRankOne.sum_snoc
+#print axioms LibDetRankOne.T_ii
+#print axioms LibDetRankOne.T_in
+#print axioms LibDetRankOne.T_nj
+#print axioms LibDetRankOne.T_nn

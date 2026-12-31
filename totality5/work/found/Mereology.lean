@@ -65,3 +65,4 @@ end Found
 #print axioms Found.Mereo.strong_supp
 #print axioms Found.Mereo.fusion_ub
 #print axioms Found.Mereo.fusion_least
+#print axioms Found.Mereo.ov_refl

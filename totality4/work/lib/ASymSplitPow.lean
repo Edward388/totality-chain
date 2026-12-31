@@ -144,3 +144,5 @@ end LibASymSplitPow
 #print axioms LibASymSplitPow.split_core
 #print axioms LibASymSplitPow.symO_split_pow
 #print axioms LibASymSplitPow.symE_split_pow
+
+#print axioms LibASymSplitPow.comp0_one

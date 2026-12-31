@@ -119,3 +119,9 @@ end LibQuat11Ideals2
 #print axioms LibQuat11Ideals2.even_list
 #print axioms LibQuat11Ideals2.classify
 #print axioms LibQuat11Ideals2.distinct
+
+#print axioms LibQuat11Ideals2.two_left
+#print axioms LibQuat11Ideals2.mem_xs
+#print axioms LibQuat11Ideals2.or3
+#print axioms LibQuat11Ideals2.and3
+#print axioms LibQuat11Ideals2.not_mem

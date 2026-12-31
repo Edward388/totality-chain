@@ -150,3 +150,7 @@ end LibLind17Fin
 #print axioms LibLind17Fin.w_qr
 #print axioms LibLind17Fin.sq_mod17
 #print axioms LibLind17Fin.lind
+
+#print axioms LibLind17Fin.pos_of_mul
+#print axioms LibLind17Fin.lt_of_mul
+#print axioms LibLind17Fin.qr2

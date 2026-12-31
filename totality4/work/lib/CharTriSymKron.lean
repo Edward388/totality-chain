@@ -213,3 +213,18 @@ end LibCharTriSymKron
 #print axioms LibCharTriSymKron.c_tri_3_3
 #print axioms LibCharTriSymKron.c_trz_2_3
 #print axioms LibCharTriSymKron.c_trz_1_2
+
+#print axioms LibCharTriSymKron.t1_tri
+#print axioms LibCharTriSymKron.c_tri_1_2
+#print axioms LibCharTriSymKron.c_tri_1_3
+#print axioms LibCharTriSymKron.c_trz_1_3
+#print axioms LibCharTriSymKron.c_tri_2_1
+#print axioms LibCharTriSymKron.c_trz_2_1
+#print axioms LibCharTriSymKron.c_tri_2_2
+#print axioms LibCharTriSymKron.c_trz_2_2
+#print axioms LibCharTriSymKron.c_tri_2_3
+#print axioms LibCharTriSymKron.c_tri_3_1
+#print axioms LibCharTriSymKron.c_trz_3_1
+#print axioms LibCharTriSymKron.c_tri_3_2
+#print axioms LibCharTriSymKron.c_trz_3_2
+#print axioms LibCharTriSymKron.c_trz_3_3

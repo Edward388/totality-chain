@@ -140,3 +140,9 @@ end LibPermInv
 #print axioms LibPermInv.list_ext_nth
 #print axioms LibPermInv.invL_perm
 #print axioms LibPermInv.invL_invL
+
+#print axioms LibPermInv.idx_lt
+#print axioms LibPermInv.len_invL
+#print axioms LibPermInv.nth_invL
+#print axioms LibPermInv.nth_lt
+#print axioms LibPermInv.nth_invL_nth

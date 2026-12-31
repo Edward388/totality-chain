@@ -81,3 +81,16 @@ theorem bs {R : Type} (K : DetChain.CRing R) (O : YMChain.ORing K) (h10 : K.one 
 end LibBoxSplitDemo
 
 #print axioms LibBoxSplitDemo.bs
+
+#print axioms LibBoxSplitDemo.bs_t_n1_ok
+#print axioms LibBoxSplitDemo.bs_t_n1
+#print axioms LibBoxSplitDemo.bs_t_n2_ok
+#print axioms LibBoxSplitDemo.bs_t_n2
+#print axioms LibBoxSplitDemo.bs_t_n0_homog
+#print axioms LibBoxSplitDemo.bs_t_n0_c0
+#print axioms LibBoxSplitDemo.bs_t_n0_c1
+#print axioms LibBoxSplitDemo.bs_t_n0_deh
+#print axioms LibBoxSplitDemo.bs_t_n0
+#print axioms LibBoxSplitDemo.bs_homog
+#print axioms LibBoxSplitDemo.bs_deh
+#print axioms LibBoxSplitDemo.bs_q

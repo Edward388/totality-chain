@@ -51,3 +51,6 @@ end LibANo105
 
 #print axioms LibANo105.zeros_pm
 #print axioms LibANo105.no105
+
+#print axioms LibANo105.zeros_low
+#print axioms LibANo105.zeros_sg

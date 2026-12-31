@@ -63,3 +63,6 @@ end LibDirGL2
 #print axioms LibDirGL2.gl2_hecke0
 #print axioms LibDirGL2.gl1_pp
 #print axioms LibDirGL2.zeta_one
+
+#print axioms LibDirGL2.gl2_pp
+#print axioms LibDirGL2.Dm1

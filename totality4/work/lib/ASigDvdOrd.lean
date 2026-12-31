@@ -136,3 +136,8 @@ end LibASigDvdOrd
 #print axioms LibASigDvdOrd.sgN_md
 #print axioms LibASigDvdOrd.dvd_e_of_dvd_sig
 #print axioms LibASigDvdOrd.dvd_sig_of_dvd_e
+
+#print axioms LibASigDvdOrd.md_succ_of_dvd
+#print axioms LibASigDvdOrd.closed_eq
+#print axioms LibASigDvdOrd.prime13
+#print axioms LibASigDvdOrd.not13

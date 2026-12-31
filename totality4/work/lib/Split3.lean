@@ -192,3 +192,8 @@ end LibSplit3
 #print axioms LibSplit3.pi_of_root3
 #print axioms LibSplit3.norm_sq3
 #print axioms LibSplit3.inert3
+
+#print axioms LibSplit3.ieq_eq
+#print axioms LibSplit3.F3_mul
+#print axioms LibSplit3.chi3_mul
+#print axioms LibSplit3.lt_three

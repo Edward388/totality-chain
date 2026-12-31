@@ -157,3 +157,6 @@ end LibAFusion
 #print axioms LibAFusion.wt_odd
 #print axioms LibAFusion.wt_below
 #print axioms LibAFusion.wt_at
+
+#print axioms LibAFusion.lt_two
+#print axioms LibAFusion.ne_of_lt'

@@ -274,3 +274,12 @@ end LibAOmega4r11
 #print axioms LibAOmega4r11.case_s70
 #print axioms LibAOmega4r11.case_b1
 #print axioms LibAOmega4r11.no_3_5_11_s
+
+#print axioms LibAOmega4r11.mulA
+#print axioms LibAOmega4r11.four_le
+#print axioms LibAOmega4r11.pm_q4
+#print axioms LibAOmega4r11.sg_q4
+#print axioms LibAOmega4r11.p71
+#print axioms LibAOmega4r11.no3_sig71
+#print axioms LibAOmega4r11.p1093
+#print axioms LibAOmega4r11.not_prime99

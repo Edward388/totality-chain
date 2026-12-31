@@ -68,3 +68,5 @@ end Found
 #print axioms Found.QC.H_sq
 #print axioms Found.QC.XZ_anti
 #print axioms Found.QC.HXH
+#print axioms Found.QC.X_sq
+#print axioms Found.QC.Z_sq

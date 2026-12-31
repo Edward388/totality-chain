@@ -128,3 +128,5 @@ end Found
 #print axioms Found.NF.russell_comp_false
 #print axioms Found.NF.toNFU
 #print axioms Found.NF.nfu_univ
+#print axioms Found.NF.upd_same
+#print axioms Found.NF.upd_one

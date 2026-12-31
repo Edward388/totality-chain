@@ -275,3 +275,16 @@ end Found
 #print axioms Found.RZ.L1
 #print axioms Found.RZ.cut
 #print axioms Found.RZ.hs4_g
+#print axioms Found.RZ.sub_refl
+#print axioms Found.RZ.sub_cons
+#print axioms Found.RZ.sub_tl
+#print axioms Found.RZ.sub_trans
+#print axioms Found.RZ.sub_cons_of
+#print axioms Found.RZ.mem_bx
+#print axioms Found.RZ.bx_mem
+#print axioms Found.RZ.sub_bx
+#print axioms Found.RZ.bx_sub
+#print axioms Found.RZ.bx_bx
+#print axioms Found.RZ.sub_nil
+#print axioms Found.RZ.mem_inv
+#print axioms Found.RZ.idm

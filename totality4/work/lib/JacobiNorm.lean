@@ -124,3 +124,5 @@ end LibJacobiNorm
 #print axioms LibJacobiNorm.gauss_shift
 #print axioms LibJacobiNorm.gauss_sq
 #print axioms LibJacobiNorm.jacobi_norm
+
+#print axioms LibJacobiNorm.sq_neg_one

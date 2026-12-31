@@ -146,3 +146,10 @@ end LibAFrobCong
 #print axioms LibAFrobCong.aJ_cong
 #print axioms LibAFrobCong.prodS1_dvd
 #print axioms LibAFrobCong.symO_cong
+
+#print axioms LibAFrobCong.lucas_cong_pair
+#print axioms LibAFrobCong.v_cong_pair
+#print axioms LibAFrobCong.ser0
+#print axioms LibAFrobCong.prodS0
+#print axioms LibAFrobCong.cv1
+#print axioms LibAFrobCong.ser1

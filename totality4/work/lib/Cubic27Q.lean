@@ -56,3 +56,8 @@ theorem cubic_Y (hr : 1 ≤ r) :
 end LibCubic27Q
 
 #print axioms LibCubic27Q.cubic_Y
+
+#print axioms LibCubic27Q.ev_zs_pw
+#print axioms LibCubic27Q.ev_zs_pw1
+#print axioms LibCubic27Q.ev_sum_pw
+#print axioms LibCubic27Q.ev_S18

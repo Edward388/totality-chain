@@ -104,3 +104,7 @@ end LibNewtonK4Pos
 #print axioms LibNewtonK4Pos.h4_nonneg_of
 #print axioms LibNewtonK4Pos.pairs_nonneg
 #print axioms LibNewtonK4Pos.pairs_self_nonneg
+
+#print axioms LibNewtonK4Pos.p5_cat
+#print axioms LibNewtonK4Pos.p6_cat
+#print axioms LibNewtonK4Pos.inner_nonneg

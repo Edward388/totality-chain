@@ -81,3 +81,5 @@ end LibGaussSq
 #print axioms LibGaussSq.gauss_sq_zero
 #print axioms LibGaussSq.gauss_sq_ne
 #print axioms LibGaussSq.gauss_sq
+
+#print axioms LibGaussSq.leg_sq_one

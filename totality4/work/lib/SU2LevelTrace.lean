@@ -201,3 +201,11 @@ end LibSU2LevelTrace
 #print axioms LibSU2LevelTrace.two_points
 #print axioms LibSU2LevelTrace.trace_N
 #print axioms LibSU2LevelTrace.trace_formula
+
+#print axioms LibSU2LevelTrace.xy1
+#print axioms LibSU2LevelTrace.dbl_lt
+#print axioms LibSU2LevelTrace.half_lt
+#print axioms LibSU2LevelTrace.s0_at0
+#print axioms LibSU2LevelTrace.s0_half
+#print axioms LibSU2LevelTrace.Ev_zero
+#print axioms LibSU2LevelTrace.Ev_off

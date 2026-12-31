@@ -157,3 +157,11 @@ end LibTheta24D
 #print axioms LibTheta24D.eigD
 #print axioms LibTheta24D.thetaD
 #print axioms LibTheta24D.r1_formula
+
+#print axioms LibTheta24D.chkM3_true
+#print axioms LibTheta24D.chkM8_true
+#print axioms LibTheta24D.vals
+#print axioms LibTheta24D.swapD
+#print axioms LibTheta24D.swapD2
+#print axioms LibTheta24D.chkI_true
+#print axioms LibTheta24D.D_one

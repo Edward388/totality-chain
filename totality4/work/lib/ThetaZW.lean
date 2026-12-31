@@ -116,3 +116,5 @@ end LibThetaZW
 
 #print axioms LibThetaZW.prod_zw
 #print axioms LibThetaZW.theta_zw
+
+#print axioms LibThetaZW.term_zw

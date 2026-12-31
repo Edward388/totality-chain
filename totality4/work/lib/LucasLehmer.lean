@@ -83,3 +83,8 @@ end LibLucasLehmer
 #print axioms LibLucasLehmer.ll_root
 #print axioms LibLucasLehmer.ll_one
 #print axioms LibLucasLehmer.ll_after
+
+#print axioms LibLucasLehmer.om_add
+#print axioms LibLucasLehmer.om_mul
+#print axioms LibLucasLehmer.V_L3
+#print axioms LibLucasLehmer.ll_after1

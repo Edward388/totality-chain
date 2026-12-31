@@ -136,3 +136,6 @@ end LibAccFE1
 #print axioms LibAccFE1.sumV_smul
 #print axioms LibAccFE1.nn2
 #print axioms LibAccFE1.sumV_nonneg
+
+#print axioms LibAccFE1.six_pos
+#print axioms LibAccFE1.md_lt6

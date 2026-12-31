@@ -227,3 +227,15 @@ end Found
 #print axioms Found.FO.val_lindT
 #print axioms Found.FO.compactness
 #print axioms Found.FO.compactness_converse
+#print axioms Found.FO.complete_LS
+#print axioms Found.FO.mem_app_inv'
+#print axioms Found.FO.mem_app_l'
+#print axioms Found.FO.mem_app_r'
+#print axioms Found.FO.ctx_app
+#print axioms Found.FO.sub_l
+#print axioms Found.FO.sub_r
+#print axioms Found.FO.cutC
+#print axioms Found.FO.ctx_nil
+#print axioms Found.FO.ren_closed
+#print axioms Found.FO.mapF_closed
+#print axioms Found.FO.lindT_safe

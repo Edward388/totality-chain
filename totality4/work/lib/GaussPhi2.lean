@@ -32,3 +32,5 @@ end LibGaussPhi2
 
 #print axioms LibGaussPhi2.lsum_flip
 #print axioms LibGaussPhi2.gauss_phi'
+
+#print axioms LibGaussPhi2.cast_lsum

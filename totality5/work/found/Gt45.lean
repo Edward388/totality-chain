@@ -89,3 +89,4 @@ end Found
 #print axioms Found.Gt.u_valid
 #print axioms Found.Gt.UModel
 #print axioms Found.Gt.u_generic
+#print axioms Found.Gt.varV_lt

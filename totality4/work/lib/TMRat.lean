@@ -74,3 +74,7 @@ end LibTMRat
 #print axioms LibTMRat.ratAbs
 #print axioms LibTMRat.ev_bound_rat
 #print axioms LibTMRat.rep_bracket_rat
+
+#print axioms LibTMRat.abs_pm
+#print axioms LibTMRat.rep_mul_rat
+#print axioms LibTMRat.rep_trunc_rat

@@ -72,3 +72,5 @@ end LibTPNil
 #print axioms LibTPNil.CN_geom
 #print axioms LibTPNil.ev_ev
 #print axioms LibTPNil.ev_inv'
+
+#print axioms LibTPNil.geom_inv

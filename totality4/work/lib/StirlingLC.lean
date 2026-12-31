@@ -50,3 +50,5 @@ end LibStirlingLC
 #print axioms LibStirlingLC.s1_succ
 #print axioms LibStirlingLC.s1_nonneg
 #print axioms LibStirlingLC.s1_lc
+
+#print axioms LibStirlingLC.rl_nonneg

@@ -39,3 +39,5 @@ end LibTri2Satake
 
 #print axioms LibTri2Satake.s_tri
 #print axioms LibTri2Satake.u_tri
+
+#print axioms LibTri2Satake.det2_tri

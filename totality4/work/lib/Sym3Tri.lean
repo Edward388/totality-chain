@@ -60,3 +60,5 @@ end LibSym3Tri
 
 #print axioms LibSym3Tri.s3_tri
 #print axioms LibSym3Tri.sym3_tri_euler
+
+#print axioms LibSym3Tri.four

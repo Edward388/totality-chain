@@ -131,3 +131,4 @@ end Found
 #print axioms Found.IZ.def_Ind
 #print axioms Found.IZ.omega_exists
 #print axioms Found.IZ.omega_ord
+#print axioms Found.IZ.CG_ext

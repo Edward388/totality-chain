@@ -114,3 +114,13 @@ end LibChebPow
 #print axioms LibChebPow.cheb_id
 #print axioms LibChebPow.pw_mono
 #print axioms LibChebPow.cheb_pow
+
+#print axioms LibChebPow.pw_add
+#print axioms LibChebPow.pab_eq
+#print axioms LibChebPow.ci_eq
+#print axioms LibChebPow.nn_add0
+#print axioms LibChebPow.pw_nonneg
+#print axioms LibChebPow.sub_nn
+#print axioms LibChebPow.term_nonneg
+#print axioms LibChebPow.ci_nonneg
+#print axioms LibChebPow.cd_nonneg

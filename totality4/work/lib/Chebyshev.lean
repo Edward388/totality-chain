@@ -145,3 +145,11 @@ end LibCheb
 #print axioms LibCheb.chebyshev
 #print axioms LibCheb.variance
 #print axioms LibCheb.linearity
+
+#print axioms LibCheb.cross_eq
+#print axioms LibCheb.sim_w
+#print axioms LibCheb.nn_cross
+#print axioms LibCheb.nn_pairs
+#print axioms LibCheb.mem_diag
+#print axioms LibCheb.sim_diag
+#print axioms LibCheb.sG_diag

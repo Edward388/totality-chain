@@ -210,3 +210,4 @@ end Found
 #print axioms Found.ETB.ETCS.nodes_lift
 #print axioms Found.ETB.ETCS.tr_ok
 #print axioms Found.ETB.ETCS.separation
+#print axioms Found.ETB.ETCS.eqv_r

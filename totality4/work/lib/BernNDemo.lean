@@ -20,3 +20,5 @@ theorem bern4 {R : Type} (K : DetChain.CRing R) (O : YMChain.ORing K) (h10 : K.o
 end LibBernNDemo
 
 #print axioms LibBernNDemo.bern4
+
+#print axioms LibBernNDemo.bern4_ok

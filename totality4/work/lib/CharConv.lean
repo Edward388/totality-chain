@@ -102,3 +102,7 @@ end LibCharConv
 #print axioms LibCharConv.conv_chr_expand
 #print axioms LibCharConv.conv_chr_zero
 #print axioms LibCharConv.conv_chr_self
+
+#print axioms LibCharConv.indK_symm
+#print axioms LibCharConv.sum_zero_of
+#print axioms LibCharConv.shuf

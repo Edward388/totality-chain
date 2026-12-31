@@ -123,3 +123,11 @@ end LibDsumPow
 #print axioms LibDsumPow.dsum_mul
 #print axioms LibDsumPow.dsum_pow
 #print axioms LibDsumPow.tr_dsum_pow
+
+#print axioms LibDsumPow.split_nm
+#print axioms LibDsumPow.dsum_lo
+#print axioms LibDsumPow.dsum_hi
+#print axioms LibDsumPow.dsum_lohi
+#print axioms LibDsumPow.dsum_hilo
+#print axioms LibDsumPow.lt_or_add
+#print axioms LibDsumPow.tr_dsum

@@ -61,3 +61,6 @@ end LibDirInverse
 
 #print axioms LibDirInverse.ed_mult
 #print axioms LibDirInverse.inv_euler
+
+#print axioms LibDirInverse.ed_big
+#print axioms LibDirInverse.ed_pow

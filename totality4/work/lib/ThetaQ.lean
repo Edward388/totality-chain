@@ -214,3 +214,10 @@ end LibThetaQ
 #print axioms LibThetaQ.prime_dataQ
 #print axioms LibThetaQ.thetaQ_half
 #print axioms LibThetaQ.thetaQ
+
+#print axioms LibThetaQ.legB_sq
+#print axioms LibThetaQ.mk_ne_of
+#print axioms LibThetaQ.md_mul_zero_l
+#print axioms LibThetaQ.md_mul_zero_r
+#print axioms LibThetaQ.md_mul_ne
+#print axioms LibThetaQ.chiQ_one

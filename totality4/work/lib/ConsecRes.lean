@@ -111,3 +111,6 @@ end LibConsecRes
 #print axioms LibConsecRes.total
 #print axioms LibConsecRes.pt
 #print axioms LibConsecRes.consec
+
+#print axioms LibConsecRes.smul
+#print axioms LibConsecRes.chi_zero

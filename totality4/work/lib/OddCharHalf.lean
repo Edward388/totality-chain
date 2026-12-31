@@ -252,3 +252,14 @@ end LibOddCharHalf
 #print axioms LibOddCharHalf.s_rel
 #print axioms LibOddCharHalf.h_parity
 #print axioms LibOddCharHalf.quad_ne
+
+#print axioms LibOddCharHalf.sm_ext
+#print axioms LibOddCharHalf.sm_lin
+#print axioms LibOddCharHalf.sm_add
+#print axioms LibOddCharHalf.sm_shift
+#print axioms LibOddCharHalf.castN_add
+#print axioms LibOddCharHalf.idx1
+#print axioms LibOddCharHalf.idx2
+#print axioms LibOddCharHalf.castN_int
+#print axioms LibOddCharHalf.ev_dbl
+#print axioms LibOddCharHalf.odd_ne_dbl

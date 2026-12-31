@@ -175,3 +175,6 @@ end LibSplit20
 #print axioms LibSplit20.descend4
 #print axioms LibSplit20.descend5
 #print axioms LibSplit20.rep_of_root20
+
+#print axioms LibSplit20.two_dvd_sub
+#print axioms LibSplit20.lt_six

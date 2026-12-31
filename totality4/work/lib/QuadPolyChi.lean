@@ -99,3 +99,6 @@ end LibQuadPolyChi
 #print axioms LibQuadPolyChi.sum_chi_sq
 #print axioms LibQuadPolyChi.quad_poly_ne
 #print axioms LibQuadPolyChi.quad_poly_zero
+
+#print axioms LibQuadPolyChi.sum_one_int
+#print axioms LibQuadPolyChi.pull

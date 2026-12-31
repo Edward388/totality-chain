@@ -115,3 +115,16 @@ end LibTPTwist
 
 #print axioms LibTPTwist.sc_mul
 #print axioms LibTPTwist.coeff_inv_twist
+
+#print axioms LibTPTwist.cv_scale
+#print axioms LibTPTwist.coeff_sc
+#print axioms LibTPTwist.sc_add
+#print axioms LibTPTwist.sc_neg
+#print axioms LibTPTwist.sc_zero
+#print axioms LibTPTwist.sc_dl
+#print axioms LibTPTwist.sc_one
+#print axioms LibTPTwist.sc_iota
+#print axioms LibTPTwist.sc_X
+#print axioms LibTPTwist.sc_idM
+#print axioms LibTPTwist.sc_Dm
+#print axioms LibTPTwist.inv_twist

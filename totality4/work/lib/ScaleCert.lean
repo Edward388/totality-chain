@@ -67,3 +67,5 @@ end LibScaleCert
 #print axioms LibScaleCert.scaledSF_sound
 #print axioms LibScaleCert.farkas_ok
 #print axioms LibScaleCert.scaled_demo
+
+#print axioms LibScaleCert.scaled_ok

@@ -58,3 +58,4 @@ end Found
 #print axioms Found.Gt.hitS
 #print axioms Found.Gt.covT_resp
 #print axioms Found.Gt.covT_top
+#print axioms Found.Gt.id_hits

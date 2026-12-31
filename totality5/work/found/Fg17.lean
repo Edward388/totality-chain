@@ -203,3 +203,8 @@ end Found
 #print axioms Found.Fg.TabP.lay_ok
 #print axioms Found.Fg.TabP.bp_rhs
 #print axioms Found.Fg.TabP.num_lay
+#print axioms Found.Fg.TabP.subOneAdd
+#print axioms Found.Fg.TabP.subOneLe
+#print axioms Found.Fg.TabP.tup_of
+#print axioms Found.Fg.TabP.sp0_num
+#print axioms Found.Fg.TabP.spS_num

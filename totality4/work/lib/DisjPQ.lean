@@ -152,3 +152,15 @@ end LibDisjPQ
 #print axioms LibDisjPQ.disj23
 #print axioms LibDisjPQ.disj31
 #print axioms LibDisjPQ.disj59
+
+#print axioms LibDisjPQ.compA
+#print axioms LibDisjPQ.compB
+#print axioms LibDisjPQ.finalPQ
+#print axioms LibDisjPQ.nat_eq31
+#print axioms LibDisjPQ.sixteen_le
+#print axioms LibDisjPQ.nat_eq59
+#print axioms LibDisjPQ.ne23
+#print axioms LibDisjPQ.ne31
+#print axioms LibDisjPQ.ne59
+#print axioms LibDisjPQ.ndv
+#print axioms LibDisjPQ.p0

@@ -128,3 +128,6 @@ end LibQuat11N3
 #print axioms LibQuat11N3.nat_three
 #print axioms LibQuat11N3.side
 #print axioms LibQuat11N3.en_three
+
+#print axioms LibQuat11N3.nat_le_one'
+#print axioms LibQuat11N3.nat_le_three

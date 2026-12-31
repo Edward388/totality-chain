@@ -64,3 +64,11 @@ end LibSchur1
 
 #print axioms LibSchur1.schur_sorted
 #print axioms LibSchur1.schur1
+
+#print axioms LibSchur1.sub_nonneg_of_le
+#print axioms LibSchur1.nn_add'
+#print axioms LibSchur1.S_perm1
+#print axioms LibSchur1.S_perm2
+#print axioms LibSchur1.S_perm3
+#print axioms LibSchur1.S_perm4
+#print axioms LibSchur1.S_perm5

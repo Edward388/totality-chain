@@ -78,3 +78,9 @@ end LibLLBound
 #print axioms LibLLBound.len_pairs
 #print axioms LibLLBound.mem_pairs
 #print axioms LibLLBound.ll_bound
+
+#print axioms LibLLBound.len_app
+#print axioms LibLLBound.len_row
+#print axioms LibLLBound.mem_app_l
+#print axioms LibLLBound.mem_app_r
+#print axioms LibLLBound.mem_row

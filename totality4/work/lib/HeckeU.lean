@@ -49,3 +49,5 @@ theorem u_add (m n : Nat) :
 end LibHeckeU
 
 #print axioms LibHeckeU.u_add
+
+#print axioms LibHeckeU.u_add_aux

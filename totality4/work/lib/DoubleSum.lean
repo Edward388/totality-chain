@@ -48,3 +48,5 @@ end LibDSum
 #print axioms LibDSum.sR_mul
 #print axioms LibDSum.sR_swap
 #print axioms LibDSum.affine_sum
+
+#print axioms LibDSum.sR_eq_sumTo

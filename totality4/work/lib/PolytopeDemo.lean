@@ -33,3 +33,6 @@ end LibPolytopeDemo
 
 #print axioms LibPolytopeDemo.pt1
 #print axioms LibPolytopeDemo.pt2
+
+#print axioms LibPolytopeDemo.pt1_ok
+#print axioms LibPolytopeDemo.pt2_ok

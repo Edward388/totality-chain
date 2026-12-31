@@ -71,3 +71,6 @@ end LibTriKronDet
 #print axioms LibTriKronDet.kron_tri_det
 #print axioms LibTriKronDet.sym2_tri_c1
 #print axioms LibTriKronDet.sym2_tri_c3
+
+#print axioms LibTriKronDet.prodN_const
+#print axioms LibTriKronDet.prodN_pw

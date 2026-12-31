@@ -112,3 +112,8 @@ example : LibMat.mpow LibSemi.natS 2 (fun i j => if i = 0 ∧ j = 0 then 0 else 
 #print axioms LibMat.trace_comm
 #print axioms LibMat.mmul_ident_l
 #print axioms LibMat.mpow_add
+
+#print axioms LibMat.mvec_mmul
+#print axioms LibMat.mmul_ident_r
+#print axioms LibMat.mmul_add_r
+#print axioms LibMat.trans_mmul

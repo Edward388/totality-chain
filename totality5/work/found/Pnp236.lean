@@ -297,3 +297,13 @@ end Found.Pnp236
 #print axioms Found.Pnp236.to_formula
 #print axioms Found.Pnp236.to_protocol
 #print axioms Found.Pnp236.kw
+#print axioms Found.Pnp236.mem_filt
+#print axioms Found.Pnp236.filt_sub
+#print axioms Found.Pnp236.filt_prop
+#print axioms Found.Pnp236.lit_vals
+#print axioms Found.Pnp236.lit_vals0
+#print axioms Found.Pnp236.isNil_false
+#print axioms Found.Pnp236.head_mem
+#print axioms Found.Pnp236.ptD_tp
+#print axioms Found.Pnp236.and_t
+#print axioms Found.Pnp236.or_f

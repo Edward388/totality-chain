@@ -47,3 +47,10 @@ theorem sign_all : allSign 7 c7 = true ∧ allSign 11 c11 = true ∧ allSign 19 
 end LibCMSignAll
 
 #print axioms LibCMSignAll.sign_all
+
+#print axioms LibCMSignAll.s7
+#print axioms LibCMSignAll.s11
+#print axioms LibCMSignAll.s19
+#print axioms LibCMSignAll.s43
+#print axioms LibCMSignAll.s67
+#print axioms LibCMSignAll.s163

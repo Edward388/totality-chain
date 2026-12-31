@@ -201,3 +201,9 @@ end Found
 #print axioms Found.LM.haltF_eval
 #print axioms Found.LM.gsearch_spec
 #print axioms Found.LM.lambda_to_mu
+#print axioms Found.LM.miter_succ'
+#print axioms Found.LM.done_stays
+#print axioms Found.LM.iterP_eval
+#print axioms Found.LM.churchP_eval
+#print axioms Found.LM.initT_eval
+#print axioms Found.LM.miter_add

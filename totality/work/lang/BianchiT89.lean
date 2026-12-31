@@ -125,3 +125,20 @@ end BianchiT89
 #print axioms BianchiT89.tors11a_ne
 #print axioms BianchiT89.tors11b
 #print axioms BianchiT89.tors11b_ne
+
+#print axioms BianchiT89.t11a_0
+#print axioms BianchiT89.t11a_1
+#print axioms BianchiT89.t11a_2
+#print axioms BianchiT89.t11a_3
+#print axioms BianchiT89.t11a_4
+#print axioms BianchiT89.t11a_5
+#print axioms BianchiT89.t11a_6
+#print axioms BianchiT89.t11a_7
+#print axioms BianchiT89.t11b_0
+#print axioms BianchiT89.t11b_1
+#print axioms BianchiT89.t11b_2
+#print axioms BianchiT89.t11b_3
+#print axioms BianchiT89.t11b_4
+#print axioms BianchiT89.t11b_5
+#print axioms BianchiT89.t11b_6
+#print axioms BianchiT89.t11b_7

@@ -52,3 +52,6 @@ end LibCovShift
 
 #print axioms LibCovShift.covPair_shift
 #print axioms LibCovShift.covPair_scale
+
+#print axioms LibCovShift.covRow_shift
+#print axioms LibCovShift.covRow_scale

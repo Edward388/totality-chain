@@ -139,3 +139,10 @@ end LibHeckeOp
 #print axioms LibHeckeOp.hk_mul
 #print axioms LibHeckeOp.hk_nd
 #print axioms LibHeckeOp.hk_comm
+
+#print axioms LibHeckeOp.md_ne_of_not_dvd
+#print axioms LibHeckeOp.not_dvd_of_md
+#print axioms LibHeckeOp.dvd_mul_left'
+#print axioms LibHeckeOp.nd_mul
+#print axioms LibHeckeOp.not_dvd_prime
+#print axioms LibHeckeOp.split

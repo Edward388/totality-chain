@@ -88,3 +88,5 @@ end LibIntORing
 #print axioms LibIntORing.newton_int
 #print axioms LibIntORing.strict_int
 #print axioms LibIntORing.maclaurin_int
+
+#print axioms LibIntORing.nn_eq

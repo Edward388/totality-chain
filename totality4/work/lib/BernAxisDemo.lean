@@ -33,3 +33,6 @@ end LibBernAxisDemo
 
 #print axioms LibBernAxisDemo.ax1
 #print axioms LibBernAxisDemo.ax2
+
+#print axioms LibBernAxisDemo.ax1_ok
+#print axioms LibBernAxisDemo.ax2_ok

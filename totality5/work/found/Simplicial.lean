@@ -117,3 +117,4 @@ end Found
 #print axioms Found.Simp.fill
 #print axioms Found.Simp.fill_d2
 #print axioms Found.Simp.fill_d0
+#print axioms Found.Simp.lt_two

@@ -274,3 +274,4 @@ end Found.Pnp112
 #print axioms Found.Pnp112.colB_agree
 #print axioms Found.Pnp112.separate_clique
 #print axioms Found.Pnp112.separate_colour
+#print axioms Found.Pnp112.add_cancel_l_eq'

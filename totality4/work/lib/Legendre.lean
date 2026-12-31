@@ -152,3 +152,11 @@ end LibLeg
 #print axioms LibLeg.leg_mul
 #print axioms LibLeg.leg_sq
 #print axioms LibLeg.leg_one_iff
+
+#print axioms LibLeg.ite_t
+#print axioms LibLeg.ite_f
+#print axioms LibLeg.leg_cases
+#print axioms LibLeg.leg_zero
+#print axioms LibLeg.leg_one
+#print axioms LibLeg.neg_one_ne
+#print axioms LibLeg.leg_neg

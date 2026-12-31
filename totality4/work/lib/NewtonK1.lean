@@ -108,3 +108,5 @@ end LibNewtonK1
 #print axioms LibNewtonK1.dd_identity
 #print axioms LibNewtonK1.dd_nonneg
 #print axioms LibNewtonK1.newton_k1
+
+#print axioms LibNewtonK1.dx_nonneg

@@ -123,3 +123,7 @@ end LibBinomTrunc3
 
 #print axioms LibBinomTrunc3.tr3_le
 #print axioms LibBinomTrunc3.conc_nonneg
+
+#print axioms LibBinomTrunc3.tr3_succ
+#print axioms LibBinomTrunc3.conc_id
+#print axioms LibBinomTrunc3.le_of_add_nn

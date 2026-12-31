@@ -37,3 +37,6 @@ theorem four_row (n i r s t : Nat) (hi : i < n) (hr : r < n) (hs : s < n) (ht : 
 end LibZPerm4
 
 #print axioms LibZPerm4.four_row
+
+#print axioms LibZPerm4.sr_congr
+#print axioms LibZPerm4.base_eq

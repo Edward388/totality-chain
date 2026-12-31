@@ -156,3 +156,20 @@ end BianchiT113H
 #print axioms BianchiT113H.hecke2_1_7
 #print axioms BianchiT113H.hecke2_1m_7
 #print axioms BianchiT113H.hecke3_0_7
+
+#print axioms BianchiT113H.h1_1_7_0
+#print axioms BianchiT113H.h1_1_7_1
+#print axioms BianchiT113H.h1_1_7_2
+#print axioms BianchiT113H.h1_1_7_3
+#print axioms BianchiT113H.h2_1_7_0
+#print axioms BianchiT113H.h2_1_7_1
+#print axioms BianchiT113H.h2_1_7_2
+#print axioms BianchiT113H.h2_1_7_3
+#print axioms BianchiT113H.h2_1m_7_0
+#print axioms BianchiT113H.h2_1m_7_1
+#print axioms BianchiT113H.h2_1m_7_2
+#print axioms BianchiT113H.h2_1m_7_3
+#print axioms BianchiT113H.h3_0_7_0
+#print axioms BianchiT113H.h3_0_7_1
+#print axioms BianchiT113H.h3_0_7_2
+#print axioms BianchiT113H.h3_0_7_3

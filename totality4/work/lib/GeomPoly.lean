@@ -113,3 +113,5 @@ end LibGeomPoly
 #print axioms LibGeomPoly.geom0
 #print axioms LibGeomPoly.shift
 #print axioms LibGeomPoly.geom_poly
+
+#print axioms LibGeomPoly.nn_pw

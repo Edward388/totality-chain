@@ -73,3 +73,12 @@ end LibEllSym3RS
 
 #print axioms LibEllSym3RS.ell_s3_rec
 #print axioms LibEllSym3RS.ell_rs_rec
+
+#print axioms LibEllSym3RS.ell_s3_c1
+#print axioms LibEllSym3RS.ell_s3_c2
+#print axioms LibEllSym3RS.ell_s3_c3
+#print axioms LibEllSym3RS.ell_s3_c4
+#print axioms LibEllSym3RS.ell_rs_c1
+#print axioms LibEllSym3RS.ell_rs_c2
+#print axioms LibEllSym3RS.ell_rs_c3
+#print axioms LibEllSym3RS.ell_rs_c4

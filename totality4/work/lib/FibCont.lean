@@ -47,3 +47,5 @@ end LibFibCont
 
 #print axioms LibFibCont.cont_fib
 #print axioms LibFibCont.det_fib
+
+#print axioms LibFibCont.castN_add

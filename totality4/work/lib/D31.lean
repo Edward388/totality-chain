@@ -118,3 +118,9 @@ end LibD31
 #print axioms LibD31.D_f1
 #print axioms LibD31.D_inert
 #print axioms LibD31.D_31
+
+#print axioms LibD31.D_one
+#print axioms LibD31.cI
+#print axioms LibD31.nd1
+#print axioms LibD31.D_splitP
+#print axioms LibD31.D_splitC

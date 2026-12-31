@@ -77,3 +77,7 @@ end LibHeckeRelSplit
 
 #print axioms LibHeckeRelSplit.fgcd_mul
 #print axioms LibHeckeRelSplit.hs_split
+
+#print axioms LibHeckeRelSplit.dvd_self'
+#print axioms LibHeckeRelSplit.dvd_mul_r
+#print axioms LibHeckeRelSplit.dvd_mul_l

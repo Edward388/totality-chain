@@ -64,3 +64,6 @@ end LibE3Sim
 
 #print axioms LibE3Sim.tr_cube_conj
 #print axioms LibE3Sim.e3_conj6
+
+#print axioms LibE3Sim.cube_mpow
+#print axioms LibE3Sim.tr_cube

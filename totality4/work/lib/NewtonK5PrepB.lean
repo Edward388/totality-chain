@@ -97,3 +97,11 @@ end LibNewtonK5PrepB
 #print axioms LibNewtonK5PrepB.T2_id
 #print axioms LibNewtonK5PrepB.T3_id
 #print axioms LibNewtonK5PrepB.T3_nonneg
+
+#print axioms LibNewtonK5PrepB.J2_id
+#print axioms LibNewtonK5PrepB.L3_id
+#print axioms LibNewtonK5PrepB.K3_id
+#print axioms LibNewtonK5PrepB.J2_nonneg
+#print axioms LibNewtonK5PrepB.T2_nonneg
+#print axioms LibNewtonK5PrepB.L3_nonneg
+#print axioms LibNewtonK5PrepB.K3_nonneg

@@ -69,3 +69,5 @@ end LibTPLocal
 #print axioms LibTPLocal.coeff_fac0
 #print axioms LibTPLocal.det_trz
 #print axioms LibTPLocal.local_inv
+
+#print axioms LibTPLocal.prod_inv

@@ -197,3 +197,6 @@ end Found
 #print axioms Found.AFA.unfold_hd
 #print axioms Found.AFA.unfold_tl
 #print axioms Found.AFA.unfold_unique
+#print axioms Found.AFA.eqv_at
+#print axioms Found.AFA.child_mem
+#print axioms Found.AFA.dec_is_decoration

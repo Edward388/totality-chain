@@ -52,3 +52,5 @@ end LibPsumRemoveIneq
 #print axioms LibPsumRemoveIneq.R1_psum'
 #print axioms LibPsumRemoveIneq.psum_remove_le
 #print axioms LibPsumRemoveIneq.psum_remove_ge
+
+#print axioms LibPsumRemoveIneq.Rw_psum'

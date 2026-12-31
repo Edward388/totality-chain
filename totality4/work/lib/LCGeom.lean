@@ -65,3 +65,7 @@ end LibLCGeom
 #print axioms LibLCGeom.cv_pos_ord
 #print axioms LibLCGeom.geom_lc
 #print axioms LibLCGeom.hs_lc
+
+#print axioms LibLCGeom.add_ne_zero_of_pos
+#print axioms LibLCGeom.cv_nonneg
+#print axioms LibLCGeom.mul_pos

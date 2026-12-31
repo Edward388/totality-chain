@@ -235,3 +235,11 @@ end Found.Pnp263
 #print axioms Found.Pnp263.cf_accF
 #print axioms Found.Pnp263.sel_acc
 #print axioms Found.Pnp263.acc_val
+#print axioms Found.Pnp263.sum_eqU
+#print axioms Found.Pnp263.tU_val
+#print axioms Found.Pnp263.cU_val
+#print axioms Found.Pnp263.yU_val
+#print axioms Found.Pnp263.len_cU
+#print axioms Found.Pnp263.ur2_isE
+#print axioms Found.Pnp263.ur2_isE2
+#print axioms Found.Pnp263.rl_st0U

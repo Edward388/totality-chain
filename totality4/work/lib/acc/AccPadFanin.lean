@@ -95,3 +95,9 @@ end LibAccPadFanin
 #print axioms LibAccPadFanin.anyT_pad
 #print axioms LibAccPadFanin.andT_pad
 #print axioms LibAccPadFanin.len_pad
+
+#print axioms LibAccPadFanin.app_nil'
+#print axioms LibAccPadFanin.anyT_rep
+#print axioms LibAccPadFanin.andT_rep
+#print axioms LibAccPadFanin.len_rep
+#print axioms LibAccPadFanin.len_app'

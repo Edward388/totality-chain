@@ -207,3 +207,12 @@ end Found
 #print axioms Found.TP.gap0
 #print axioms Found.TP.gap1
 #print axioms Found.TP.no_PQ
+#print axioms Found.TP.pos_from_end
+#print axioms Found.TP.neg_from_end
+#print axioms Found.TP.X_aff
+#print axioms Found.TP.X_lo
+#print axioms Found.TP.in_open
+#print axioms Found.TP.keepP
+#print axioms Found.TP.keepQ
+#print axioms Found.TP.keepP1
+#print axioms Found.TP.keepQ1

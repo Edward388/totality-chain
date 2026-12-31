@@ -59,3 +59,5 @@ theorem newton_k5 (h10 : K.one ≠ K.zero) (m : Nat) (l : List R) (hl : l.length
 end LibNewtonK5
 
 #print axioms LibNewtonK5.newton_k5
+
+#print axioms LibNewtonK5.add_zero0

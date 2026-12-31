@@ -247,3 +247,8 @@ end LibSplit7
 #print axioms LibSplit7.pi_of_root7
 #print axioms LibSplit7.norm_sq7
 #print axioms LibSplit7.inert7
+
+#print axioms LibSplit7.tab3_true
+#print axioms LibSplit7.chkMul_true
+#print axioms LibSplit7.chi7_mul
+#print axioms LibSplit7.lt_four

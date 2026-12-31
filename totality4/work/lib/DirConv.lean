@@ -66,3 +66,5 @@ end LibDirConv
 #print axioms LibDirConv.dconv_comm
 #print axioms LibDirConv.cof_mul
 #print axioms LibDirConv.dconv_mult
+
+#print axioms LibDirConv.cop_dvd

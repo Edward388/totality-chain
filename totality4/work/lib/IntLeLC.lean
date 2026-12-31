@@ -39,3 +39,7 @@ end LibIntLeLC
 #print axioms LibIntLeLC.t1
 #print axioms LibIntLeLC.t2
 #print axioms LibIntLeLC.t3
+
+#print axioms LibIntLeLC.step
+#print axioms LibIntLeLC.fin
+#print axioms LibIntLeLC.start

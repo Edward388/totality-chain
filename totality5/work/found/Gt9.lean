@@ -66,3 +66,4 @@ end Gt
 end Found
 
 #print axioms Found.Gt.eqP_sheaf
+#print axioms Found.Gt.evP

@@ -90,3 +90,8 @@ end LibAccDegI
 #print axioms LibAccDegI.degLe_prodI
 #print axioms LibAccDegI.degLe_substI
 #print axioms LibAccDegI.degLe_foldI
+
+#print axioms LibAccDegI.degLe_app
+#print axioms LibAccDegI.degLe_scI
+#print axioms LibAccDegI.degLe_mulC
+#print axioms LibAccDegI.degLe_constI

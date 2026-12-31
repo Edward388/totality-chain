@@ -67,3 +67,6 @@ end LibALogConcave
 #print axioms LibALogConcave.alc_identity
 #print axioms LibALogConcave.alc_of_lc
 #print axioms LibALogConcave.lc_of_alc
+
+#print axioms LibALogConcave.alc_poly
+#print axioms LibALogConcave.w_nonneg

@@ -260,3 +260,12 @@ end LibPair31A
 #print axioms LibPair31A.a_ndvd
 #print axioms LibPair31A.pair00
 #print axioms LibPair31A.pair11
+
+#print axioms LibPair31A.f0_s
+#print axioms LibPair31A.f1_s
+#print axioms LibPair31A.dB_t
+#print axioms LibPair31A.ab_both
+#print axioms LibPair31A.sq_ne
+#print axioms LibPair31A.eight_ndvd
+#print axioms LibPair31A.b_ndvd
+#print axioms LibPair31A.s_ndvd

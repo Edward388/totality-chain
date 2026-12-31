@@ -121,3 +121,7 @@ end LibFinFourier
 #print axioms LibFinFourier.pw_inj_lt
 #print axioms LibFinFourier.orth
 #print axioms LibFinFourier.inversion
+
+#print axioms LibFinFourier.pw_one
+#print axioms LibFinFourier.pw_add_r
+#print axioms LibFinFourier.pw_ne_zero

@@ -42,3 +42,5 @@ end LibSortBridge
 #print axioms LibSortBridge.isort_bridge
 #print axioms LibSortBridge.fta_isort_sorted
 #print axioms LibSortBridge.fta_isort_cnt
+
+#print axioms LibSortBridge.ins_bridge

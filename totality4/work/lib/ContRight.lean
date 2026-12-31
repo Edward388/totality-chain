@@ -60,3 +60,5 @@ end LibContRight
 
 #print axioms LibContRight.right_rec
 #print axioms LibContRight.det_right
+
+#print axioms LibContRight.right_aux

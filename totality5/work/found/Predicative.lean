@@ -80,3 +80,6 @@ end Found
 #print axioms Found.Pred.ext_ex
 #print axioms Found.Pred.weyl
 #print axioms Found.Pred.all_pred
+#print axioms Found.Pred.iter_id
+#print axioms Found.Pred.imp_to_pred
+#print axioms Found.Pred.pred_to_imp

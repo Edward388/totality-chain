@@ -76,3 +76,5 @@ end LibBadFactor
 #print axioms LibBadFactor.bad_factor
 #print axioms LibBadFactor.two_class
 #print axioms LibBadFactor.not_one_factor_Pr
+
+#print axioms LibBadFactor.not_one_factor

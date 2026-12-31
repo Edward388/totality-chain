@@ -283,3 +283,9 @@ end LibR2Quad
 #print axioms LibR2Quad.split4
 #print axioms LibR2Quad.r2_eq_4q
 #print axioms LibR2Quad.jacobi_r2
+
+#print axioms LibR2Quad.sub_of_add
+#print axioms LibR2Quad.le_of_sum
+#print axioms LibR2Quad.le_of_sum'
+#print axioms LibR2Quad.blt_le
+#print axioms LibR2Quad.ble_le

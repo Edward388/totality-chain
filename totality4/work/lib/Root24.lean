@@ -326,3 +326,24 @@ end LibRoot24
 #print axioms LibRoot24.no_root24
 #print axioms LibRoot24.inert24_g1
 #print axioms LibRoot24.inert24_g2
+
+#print axioms LibRoot24.chkMul_true
+#print axioms LibRoot24.chi24_mul
+#print axioms LibRoot24.chkZ_true
+#print axioms LibRoot24.chkP_true
+#print axioms LibRoot24.chkQ_true
+#print axioms LibRoot24.prime_to_6
+#print axioms LibRoot24.md8_of_md24
+#print axioms LibRoot24.md4_of_md24
+#print axioms LibRoot24.leg3_md
+#print axioms LibRoot24.neg_ne_one
+#print axioms LibRoot24.pw_m2_neg
+#print axioms LibRoot24.pw_zero_succ
+#print axioms LibRoot24.neg_one_ne_zero
+#print axioms LibRoot24.legB_m2_true
+#print axioms LibRoot24.mk_m2_ne
+#print axioms LibRoot24.legB_m2_false
+#print axioms LibRoot24.mk_m2_ne_pos
+#print axioms LibRoot24.mk_m2_ne'
+#print axioms LibRoot24.bx_solve
+#print axioms LibRoot24.mk3_ne

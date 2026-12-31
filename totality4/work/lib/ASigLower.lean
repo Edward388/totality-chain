@@ -164,3 +164,6 @@ end LibASigLower
 #print axioms LibASigLower.sig_lower
 #print axioms LibASigLower.not_perfect_lower
 #print axioms LibASigLower.no_357s
+
+#print axioms LibASigLower.le_of_add_eq
+#print axioms LibASigLower.even_pos

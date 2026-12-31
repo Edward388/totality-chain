@@ -89,3 +89,5 @@ end Found
 #print axioms Found.Gt.valM
 #print axioms Found.Gt.gluedN
 #print axioms Found.Gt.dirP_sheaf
+#print axioms Found.Gt.glued_spec
+#print axioms Found.Gt.glued_lift

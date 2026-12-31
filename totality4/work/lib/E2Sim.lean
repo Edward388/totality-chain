@@ -54,3 +54,7 @@ end LibE2Sim
 
 #print axioms LibE2Sim.tr_sq_conj
 #print axioms LibE2Sim.e2_conj2
+
+#print axioms LibE2Sim.sq_mpow
+#print axioms LibE2Sim.tr_sq
+#print axioms LibE2Sim.two_e2

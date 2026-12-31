@@ -32,3 +32,5 @@ end LibSqFactor
 
 #print axioms LibSqFactor.legB_of_dvd
 #print axioms LibSqFactor.legB_of_dvd_sub
+
+#print axioms LibSqFactor.legB_of_md

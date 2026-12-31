@@ -105,3 +105,7 @@ end LibEsymPieri
 #print axioms LibEsymPieri.tw_map
 #print axioms LibEsymPieri.sym_std_all
 #print axioms LibEsymPieri.sym0_std
+
+#print axioms LibEsymPieri.ee_refl
+#print axioms LibEsymPieri.ee_trans
+#print axioms LibEsymPieri.ee_cons

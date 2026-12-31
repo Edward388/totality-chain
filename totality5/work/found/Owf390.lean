@@ -268,3 +268,16 @@ end Found.Owf390
 #print axioms Found.Owf390.ja_iter
 #print axioms Found.Owf390.ja_traj
 #print axioms Found.Owf390.cf_JAT
+#print axioms Found.Owf390.q0
+#print axioms Found.Owf390.q1
+#print axioms Found.Owf390.q2
+#print axioms Found.Owf390.q3
+#print axioms Found.Owf390.a0
+#print axioms Found.Owf390.a1
+#print axioms Found.Owf390.a2
+#print axioms Found.Owf390.a3
+#print axioms Found.Owf390.a4
+#print axioms Found.Owf390.cf_pkA
+#print axioms Found.Owf390.ax0_val
+#print axioms Found.Owf390.aIn_len
+#print axioms Found.Owf390.ab_atom

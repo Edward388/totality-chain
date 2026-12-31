@@ -67,3 +67,6 @@ end LibVarSum
 
 #print axioms LibVarSum.pairSq_sum
 #print axioms LibVarSum.pairSq_diff
+
+#print axioms LibVarSum.rowSq_sum
+#print axioms LibVarSum.rowSq_diff

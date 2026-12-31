@@ -78,3 +78,7 @@ end LibDirPow
 
 #print axioms LibDirPow.kron_id_euler
 #print axioms LibDirPow.mu_dsum
+
+#print axioms LibDirPow.dpow_mult
+#print axioms LibDirPow.dpow_local
+#print axioms LibDirPow.Dm_dsum

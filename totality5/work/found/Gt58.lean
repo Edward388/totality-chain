@@ -169,3 +169,10 @@ end Found
 #print axioms Found.Gt.leq_mem
 #print axioms Found.Gt.leq_of_mem
 #print axioms Found.Gt.kl_atom
+#print axioms Found.Gt.revIdx_top
+#print axioms Found.Gt.revIdx_ne
+#print axioms Found.Gt.lmapG_congr
+#print axioms Found.Gt.allLt_mem
+#print axioms Found.Gt.lmap_lmap
+#print axioms Found.Gt.kl_atom_r
+#print axioms Found.Gt.kl_atom_l

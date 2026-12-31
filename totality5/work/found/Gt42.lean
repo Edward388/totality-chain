@@ -122,3 +122,5 @@ end Found
 #print axioms Found.Gt.sem_img
 #print axioms Found.Gt.img_hit
 #print axioms Found.Gt.tl_sup
+#print axioms Found.Gt.sem_res
+#print axioms Found.Gt.tl_sup_r

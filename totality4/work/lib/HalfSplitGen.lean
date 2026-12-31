@@ -84,3 +84,5 @@ end LibHalfSplit
 #print axioms LibHalfSplit.all_mem
 #print axioms LibHalfSplit.unit_odd
 #print axioms LibHalfSplit.half_split
+
+#print axioms LibHalfSplit.all_of_mem

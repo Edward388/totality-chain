@@ -122,3 +122,5 @@ end Found
 #print axioms Found.IC.kan_left
 #print axioms Found.IC.kan_right
 #print axioms Found.IC.kan_infGpd
+#print axioms Found.IC.ne10
+#print axioms Found.IC.ne20

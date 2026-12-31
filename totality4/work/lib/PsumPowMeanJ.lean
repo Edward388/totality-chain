@@ -53,3 +53,6 @@ end LibPsumPowMeanJ
 #print axioms LibPsumPowMeanJ.psum_map_pw
 #print axioms LibPsumPowMeanJ.map_pw_nn
 #print axioms LibPsumPowMeanJ.psum_powmeanJ
+
+#print axioms LibPsumPowMeanJ.length_map_
+#print axioms LibPsumPowMeanJ.mul_one_

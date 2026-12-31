@@ -175,3 +175,14 @@ end Found
 #print axioms Found.Eff.refl_r
 #print axioms Found.Eff.idF
 #print axioms Found.Eff.compF
+#print axioms Found.Eff.and_comm'
+#print axioms Found.Eff.and_dup
+#print axioms Found.Eff.ent_and2
+#print axioms Found.Eff.sym'
+#print axioms Found.Eff.tr'
+#print axioms Found.Eff.feq_refl
+#print axioms Found.Eff.feq_symm
+#print axioms Found.Eff.feq_trans
+#print axioms Found.Eff.ent_of
+#print axioms Found.Eff.compR_ex
+#print axioms Found.Eff.ex_compR

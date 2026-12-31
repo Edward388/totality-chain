@@ -102,3 +102,5 @@ end Found
 #print axioms Found.Gt.val_θ
 #print axioms Found.Gt.val_η
 #print axioms Found.Gt.force_body
+#print axioms Found.Gt.subN_add
+#print axioms Found.Gt.not_lt_split

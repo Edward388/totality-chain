@@ -43,3 +43,5 @@ theorem psum_mul (r : Nat) :
 end LibPsumMul
 
 #print axioms LibPsumMul.psum_mul
+
+#print axioms LibPsumMul.aux

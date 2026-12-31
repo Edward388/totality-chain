@@ -154,3 +154,4 @@ end Found
 #print axioms Found.FZ.defθ
 #print axioms Found.FZ.repl_s
 #print axioms Found.FZ.found_s
+#print axioms Found.FZ.σid_eq

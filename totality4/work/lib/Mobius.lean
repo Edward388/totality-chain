@@ -99,3 +99,10 @@ end LibMobius
 #print axioms LibMobius.mu_rec
 #print axioms LibMobius.mu_sum
 #print axioms LibMobius.mu_sum_one
+
+#print axioms LibMobius.beq_ne
+#print axioms LibMobius.mem_lt
+#print axioms LibMobius.muF_stable
+#print axioms LibMobius.muF_eq_mu
+#print axioms LibMobius.mu_one
+#print axioms LibMobius.divs_snoc

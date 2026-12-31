@@ -245,3 +245,19 @@ end LibTheta59
 #print axioms LibTheta59.data59
 #print axioms LibTheta59.theta59
 #print axioms LibTheta59.cusp59
+
+#print axioms LibTheta59.P59'
+#print axioms LibTheta59.P59
+#print axioms LibTheta59.chi59_cmult
+#print axioms LibTheta59.c59
+#print axioms LibTheta59.f1_bound
+#print axioms LibTheta59.f1_s
+#print axioms LibTheta59.f0_nf
+#print axioms LibTheta59.chi_of_rep
+#print axioms LibTheta59.no_root59
+#print axioms LibTheta59.inert59_f0
+#print axioms LibTheta59.odd_of_chi
+#print axioms LibTheta59.ne59
+#print axioms LibTheta59.ne6
+#print axioms LibTheta59.RF0_one
+#print axioms LibTheta59.RF1_one

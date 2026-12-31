@@ -80,3 +80,6 @@ end LibKronTri
 #print axioms LibKronTri.prodN_flat
 #print axioms LibKronTri.fl_tri
 #print axioms LibKronTri.kron_tri_euler
+
+#print axioms LibKronTri.prodN_add
+#print axioms LibKronTri.prodN_ext

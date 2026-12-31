@@ -232,3 +232,17 @@ end Found
 #print axioms Found.GM.beta_den
 #print axioms Found.GM.den_sub
 #print axioms Found.GM.sound
+#print axioms Found.GM.den_mono
+#print axioms Found.GM.den_ext
+#print axioms Found.GM.mem_app_l
+#print axioms Found.GM.mem_app_r
+#print axioms Found.GM.mem_app_inv
+#print axioms Found.GM.funion_le
+#print axioms Found.GM.sub_union_l
+#print axioms Found.GM.sub_union_r
+#print axioms Found.GM.decV_refl
+#print axioms Found.GM.decV_eq
+#print axioms Found.GM.single1_le
+#print axioms Found.GM.single1_mem
+#print axioms Found.GM.cont
+#print axioms Found.GM.den_ren

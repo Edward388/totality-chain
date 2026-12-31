@@ -103,3 +103,4 @@ end Found
 #print axioms Found.NFLi.lact_eq
 #print axioms Found.NFLi.allowable_off
 #print axioms Found.NFLi.lift
+#print axioms Found.NFLi.g_of_f

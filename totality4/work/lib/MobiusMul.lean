@@ -96,3 +96,8 @@ theorem mu_mul : ∀ (N m n : Nat), m * n < N → 0 < m → 0 < n → cop m n �
 end LibMobiusMul
 
 #print axioms LibMobiusMul.mu_mul
+
+#print axioms LibMobiusMul.mulS'
+#print axioms LibMobiusMul.sum_addK'
+#print axioms LibMobiusMul.lt_prod
+#print axioms LibMobiusMul.one_lt

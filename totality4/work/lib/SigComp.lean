@@ -87,3 +87,7 @@ end LibSigComp
 #print axioms LibSigComp.sig_one
 #print axioms LibSigComp.sig_comp
 #print axioms LibSigComp.sig_period
+
+#print axioms LibSigComp.sig_const
+#print axioms LibSigComp.sig_t
+#print axioms LibSigComp.id_hom

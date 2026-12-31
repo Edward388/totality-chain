@@ -194,3 +194,12 @@ end LibE4Dsum
 #print axioms LibE4Dsum.q_hi
 #print axioms LibE4Dsum.Q3_dsum
 #print axioms LibE4Dsum.e4_dsum
+
+#print axioms LibE4Dsum.hlo
+#print axioms LibE4Dsum.hhi
+#print axioms LibE4Dsum.hlohi
+#print axioms LibE4Dsum.hhilo
+#print axioms LibE4Dsum.add_lt_l
+#print axioms LibE4Dsum.add_lt_r
+#print axioms LibE4Dsum.Q3_ext
+#print axioms LibE4Dsum.e4_ext

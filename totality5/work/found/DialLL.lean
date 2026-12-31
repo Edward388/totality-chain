@@ -302,3 +302,10 @@ end Found
 #print axioms Found.DialLL.comonad_assoc
 #print axioms Found.DialLL.copy
 #print axioms Found.DialLL.discard
+#print axioms Found.DialLL.app_nil
+#print axioms Found.DialLL.app_assoc
+#print axioms Found.DialLL.lmap_id
+#print axioms Found.DialLL.lmap_comp
+#print axioms Found.DialLL.join_single
+#print axioms Found.DialLL.join_join
+#print axioms Found.DialLL.copy_counit

@@ -140,3 +140,9 @@ end LibResultant
 #print axioms LibResultant.prodX_flip
 #print axioms LibResultant.pr_swap
 #print axioms LibResultant.dprod_swap
+
+#print axioms LibResultant.pr_mul
+#print axioms LibResultant.pr_const
+#print axioms LibResultant.pr_ext
+#print axioms LibResultant.prodX_pr
+#print axioms LibResultant.dprod_pr

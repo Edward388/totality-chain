@@ -146,3 +146,13 @@ end LibSU2Walks
 #print axioms LibSU2Walks.shift_sum
 #print axioms LibSU2Walks.walk_expand
 #print axioms LibSU2Walks.W_table
+
+#print axioms LibSU2Walks.ble_t
+#print axioms LibSU2Walks.ble_f
+#print axioms LibSU2Walks.W_succ0
+#print axioms LibSU2Walks.chi1
+#print axioms LibSU2Walks.rec1'
+#print axioms LibSU2Walks.sS_congr_lt
+#print axioms LibSU2Walks.cadd
+#print axioms LibSU2Walks.wp_W
+#print axioms LibSU2Walks.base_sum

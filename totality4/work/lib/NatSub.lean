@@ -92,3 +92,8 @@ end LibNatSub
 #print axioms LibNatSub.mul_sub
 #print axioms LibNatSub.le_sub_of_add_le
 #print axioms LibNatSub.sub_lt_self'
+
+#print axioms LibNatSub.add_sub_l
+#print axioms LibNatSub.add_sub_of_le
+#print axioms LibNatSub.sub_mul
+#print axioms LibNatSub.add_le_of_le_sub

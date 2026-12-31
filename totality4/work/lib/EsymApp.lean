@@ -47,3 +47,7 @@ theorem esym_app (l2 : List R) : ∀ (l1 : List R) (k : Nat), esym K (l1 ++ l2) 
 end LibEsymApp
 
 #print axioms LibEsymApp.esym_app
+
+#print axioms LibEsymApp.cv_smul_l
+#print axioms LibEsymApp.cv_sh_l'
+#print axioms LibEsymApp.esym_nil_cv

@@ -195,3 +195,12 @@ end LibSU2Level
 #print axioms LibSU2Level.ising_11
 #print axioms LibSU2Level.ising_12
 #print axioms LibSU2Level.ising_22
+
+#print axioms LibSU2Level.pw_one
+#print axioms LibSU2Level.chi_one
+#print axioms LibSU2Level.rec1
+#print axioms LibSU2Level.refl_pair
+#print axioms LibSU2Level.anti_pair
+#print axioms LibSU2Level.cgS_succ
+#print axioms LibSU2Level.cgS_front
+#print axioms LibSU2Level.block_pair

@@ -181,3 +181,5 @@ end Found
 #print axioms Found.TT.g_inc1
 #print axioms Found.TT.g_dec0
 #print axioms Found.TT.g_dec1
+#print axioms Found.TT.rule
+#print axioms Found.TT.ltlit8

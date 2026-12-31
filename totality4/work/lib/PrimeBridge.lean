@@ -44,3 +44,8 @@ end LibPrimeB
 #print axioms LibPrimeB.prime_of_Pr
 #print axioms LibPrimeB.Pr_of_prime
 #print axioms LibPrimeB.prime_of_prime1
+
+#print axioms LibPrimeB.prime1_of_prime
+#print axioms LibPrimeB.prime_of_isPrimeB
+#print axioms LibPrimeB.Pr_of_isPrimeB
+#print axioms LibPrimeB.prime1_of_isPrimeB

@@ -76,3 +76,5 @@ theorem coeff_unique (c c' : Nat → R) (n : Nat)
 end LibPsumDetermine
 
 #print axioms LibPsumDetermine.coeff_unique
+
+#print axioms LibPsumDetermine.coeff_aux

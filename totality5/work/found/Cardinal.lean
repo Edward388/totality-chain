@@ -114,3 +114,6 @@ end Found
 #print axioms Found.Card.wf
 #print axioms Found.Card.F_inj
 #print axioms Found.Card.comparable
+#print axioms Found.Card.some_ne_none
+#print axioms Found.Card.good_ex
+#print axioms Found.Card.F_good

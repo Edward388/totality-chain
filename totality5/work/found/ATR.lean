@@ -115,3 +115,4 @@ end Found
 #print axioms Found.ATR.hier_unique
 #print axioms Found.ATR.atr_comp
 #print axioms Found.ATR.atr_aca
+#print axioms Found.ATR.wf_empty

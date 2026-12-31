@@ -150,3 +150,14 @@ end Found
 #print axioms Found.Fg.wAt_enc_sep
 #print axioms Found.Fg.wAt_enc_bit
 #print axioms Found.Fg.wAt_enc_end
+#print axioms Found.Fg.len_appG
+#print axioms Found.Fg.wAt_app_lt
+#print axioms Found.Fg.wAt_repl
+#print axioms Found.Fg.wAt_beyond
+#print axioms Found.Fg.len_upFrom
+#print axioms Found.Fg.wAt_map_up
+#print axioms Found.Fg.relBits_eq
+#print axioms Found.Fg.len_relBits
+#print axioms Found.Fg.len_relsEnc_mono
+#print axioms Found.Fg.relsEnc_block
+#print axioms Found.Fg.wAt_enc_shift

@@ -87,3 +87,7 @@ end LibIdMinor
 #print axioms LibIdMinor.im2_entry
 #print axioms LibIdMinor.det_im2_same
 #print axioms LibIdMinor.det_im2_diff
+
+#print axioms LibIdMinor.fi_succ
+#print axioms LibIdMinor.fi_inj
+#print axioms LibIdMinor.fi_ne

@@ -103,3 +103,9 @@ end Found
 #print axioms Found.ETCSZF2.prod_iso
 #print axioms Found.ETCSZF2.graph_eq_iff
 #print axioms Found.ETCSZF2.exp_iso
+#print axioms Found.ETCSZF2.in_pair_l
+#print axioms Found.ETCSZF2.in_pair_r
+#print axioms Found.ETCSZF2.of_eq_pair
+#print axioms Found.ETCSZF2.single_eq
+#print axioms Found.ETCSZF2.eq_single
+#print axioms Found.ETCSZF2.pair_resp

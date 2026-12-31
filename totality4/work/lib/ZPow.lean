@@ -125,3 +125,14 @@ end LibZPow
 #print axioms LibZPow.sg_two
 #print axioms LibZPow.sg_neg
 #print axioms LibZPow.pz_add
+
+#print axioms LibZPow.zp_succ
+#print axioms LibZPow.zp_pred
+#print axioms LibZPow.zp_add_ofNat
+#print axioms LibZPow.zp_add_negSucc
+#print axioms LibZPow.zp_zero
+#print axioms LibZPow.negone_sq
+#print axioms LibZPow.sgn_sq'
+#print axioms LibZPow.sg_sq
+#print axioms LibZPow.pz_ofNat
+#print axioms LibZPow.pz_eq

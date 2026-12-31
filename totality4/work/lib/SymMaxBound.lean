@@ -30,3 +30,5 @@ end LibSymMaxBound
 
 #print axioms LibSymMaxBound.esym_max
 #print axioms LibSymMaxBound.hh_max
+
+#print axioms LibSymMaxBound.LeL_rep

@@ -110,3 +110,5 @@ end LibAQn
 #print axioms LibAQn.scal_cancel
 #print axioms LibAQn.qqn_mem
 #print axioms LibAQn.a_qqn
+
+#print axioms LibAQn.neg_cancel

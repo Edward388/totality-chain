@@ -113,3 +113,7 @@ end LibMersExp
 
 #print axioms LibMersExp.mers_exp
 #print axioms LibMersExp.base_two
+
+#print axioms LibMersExp.geo_pow
+#print axioms LibMersExp.npow_mul
+#print axioms LibMersExp.pow2_lt

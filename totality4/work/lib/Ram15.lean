@@ -91,3 +91,7 @@ end LibRam15
 
 #print axioms LibRam15.ram3
 #print axioms LibRam15.ram5
+
+#print axioms LibRam15.c3
+#print axioms LibRam15.c5
+#print axioms LibRam15.nd

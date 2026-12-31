@@ -115,3 +115,9 @@ end Found
 #print axioms Found.Kripke.transparent
 #print axioms Found.Kripke.consistent
 #print axioms Found.Kripke.liar_gap
+#print axioms Found.Kripke.tv_mono
+#print axioms Found.Kripke.jump_mono
+#print axioms Found.Kripke.lfp_le
+#print axioms Found.Kripke.lfp_pre
+#print axioms Found.Kripke.lfp_post
+#print axioms Found.Kripke.no_clash

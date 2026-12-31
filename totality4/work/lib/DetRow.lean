@@ -87,3 +87,5 @@ end LibDetRow
 #print axioms LibDetRow.det_row_zero
 #print axioms LibDetRow.det_row_smul
 #print axioms LibDetRow.det_row_add
+
+#print axioms LibDetRow.sum_addK

@@ -56,3 +56,15 @@ theorem cert_ok : checkH LibAOmega6Q5RHoles.holes [⟨2, (some 2), 1, none⟩, �
 end LibAOmega6Q5R73Box
 
 #print axioms LibAOmega6Q5R73Box.cert_ok
+
+#print axioms LibAOmega6Q5R73Box.hok1
+#print axioms LibAOmega6Q5R73Box.hok3
+#print axioms LibAOmega6Q5R73Box.hok5
+#print axioms LibAOmega6Q5R73Box.hok10
+#print axioms LibAOmega6Q5R73Box.hok9
+#print axioms LibAOmega6Q5R73Box.hok8
+#print axioms LibAOmega6Q5R73Box.hok7
+#print axioms LibAOmega6Q5R73Box.hok6
+#print axioms LibAOmega6Q5R73Box.hok4
+#print axioms LibAOmega6Q5R73Box.hok2
+#print axioms LibAOmega6Q5R73Box.hok0

@@ -218,3 +218,12 @@ end Found
 #print axioms Found.NFPO.kappa_lt_mu
 #print axioms Found.NFPO.mu_cof
 #print axioms Found.NFPO.params
+#print axioms Found.NFPO.lt_trans
+#print axioms Found.NFPO.lt_irrefl
+#print axioms Found.NFPO.chain_step
+#print axioms Found.NFPO.chain_lt
+#print axioms Found.NFPO.le_ex
+#print axioms Found.NFPO.lt_ex
+#print axioms Found.NFPO.lex_acc
+#print axioms Found.NFPO.sing_eq
+#print axioms Found.NFPO.seg_below

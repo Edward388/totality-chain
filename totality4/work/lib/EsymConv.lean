@@ -89,3 +89,10 @@ theorem esym_conv (m : Nat) : ∀ (n k : Nat) (d : Nat → R),
 end LibEsymConv
 
 #print axioms LibEsymConv.esym_conv
+
+#print axioms LibEsymConv.rconv_ext
+#print axioms LibEsymConv.rconv_add
+#print axioms LibEsymConv.rconv_mul
+#print axioms LibEsymConv.rconv_zero_left
+#print axioms LibEsymConv.rconv_extg
+#print axioms LibEsymConv.rconv_one

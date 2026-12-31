@@ -111,3 +111,7 @@ end LibConvEuler
 #print axioms LibConvEuler.eFrom_append
 #print axioms LibConvEuler.euler15
 #print axioms LibConvEuler.euler_coef
+
+#print axioms LibConvEuler.nth_spikeL
+#print axioms LibConvEuler.nth_addL
+#print axioms LibConvEuler.allGt_eFrom

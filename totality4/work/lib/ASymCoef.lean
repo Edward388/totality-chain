@@ -126,3 +126,6 @@ end LibASymCoef
 #print axioms LibASymCoef.symE_cong
 #print axioms LibASymCoef.not_dvd_pow
 #print axioms LibASymCoef.aZ_pow_ord
+
+#print axioms LibASymCoef.prodSE0
+#print axioms LibASymCoef.prodSE1_dvd

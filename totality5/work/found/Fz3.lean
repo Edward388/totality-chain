@@ -153,3 +153,10 @@ end Found
 #print axioms Found.FZ.memS_l
 #print axioms Found.FZ.memS_r
 #print axioms Found.FZ.memS_ext
+#print axioms Found.FZ.def_rel
+#print axioms Found.FZ.def_bis
+#print axioms Found.FZ.sim_l
+#print axioms Found.FZ.sim_r
+#print axioms Found.FZ.tsup1
+#print axioms Found.FZ.def_memS
+#print axioms Found.FZ.memS_of_mem

@@ -49,3 +49,5 @@ end LibCircChar
 
 #print axioms LibCircChar.c_circ_mid
 #print axioms LibCircChar.circ_char
+
+#print axioms LibCircChar.c_circ_top

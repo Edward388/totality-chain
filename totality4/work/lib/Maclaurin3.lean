@@ -36,3 +36,5 @@ end LibMaclaurin3
 
 #print axioms LibMaclaurin3.mac3_23
 #print axioms LibMaclaurin3.mac3_13
+
+#print axioms LibMaclaurin3.mac3_12

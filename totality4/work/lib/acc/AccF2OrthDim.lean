@@ -210,3 +210,5 @@ end LibAccF2OrthDim
 #print axioms LibAccF2OrthDim.two_pow_pos
 #print axioms LibAccF2OrthDim.pow_le_inv
 #print axioms LibAccF2OrthDim.orth_dim2
+
+#print axioms LibAccF2OrthDim.dot_zero_l

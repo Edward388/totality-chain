@@ -124,3 +124,10 @@ end LibAOddOmega4q5
 #print axioms LibAOddOmega4q5.case_7_11
 #print axioms LibAOddOmega4q5.case_7_13
 #print axioms LibAOddOmega4q5.four_q5
+
+#print axioms LibAOddOmega4q5.lt2
+#print axioms LibAOddOmega4q5.np9
+#print axioms LibAOddOmega4q5.np15
+#print axioms LibAOddOmega4q5.np21
+#print axioms LibAOddOmega4q5.np25
+#print axioms LibAOddOmega4q5.np27

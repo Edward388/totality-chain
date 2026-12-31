@@ -97,3 +97,6 @@ end Found
 #print axioms Found.Gt.fv_ren
 #print axioms Found.Gt.fv_eqBlock
 #print axioms Found.Gt.id_arr
+#print axioms Found.Gt.allLt_ren
+#print axioms Found.Gt.fv_conjG
+#print axioms Found.Gt.shift_val

@@ -87,3 +87,8 @@ end LibHeckeSigma
 #print axioms LibHeckeSigma.hecke_geom
 #print axioms LibHeckeSigma.mult_unique_P
 #print axioms LibHeckeSigma.sigma_of_hecke
+
+#print axioms LibHeckeSigma.gs_zero
+#print axioms LibHeckeSigma.gs_succ
+#print axioms LibHeckeSigma.castN_pow
+#print axioms LibHeckeSigma.sig1_pp

@@ -83,3 +83,5 @@ end Found
 #print axioms Found.Gt.exN_of
 #print axioms Found.Gt.exN_local
 #print axioms Found.Gt.exN_wit
+#print axioms Found.Gt.len_lmapG
+#print axioms Found.Gt.extLV_eqv

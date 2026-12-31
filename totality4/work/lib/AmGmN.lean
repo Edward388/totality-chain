@@ -127,3 +127,9 @@ end LibAmGmN
 #print axioms LibAmGmN.hb_id
 #print axioms LibAmGmN.hbern
 #print axioms LibAmGmN.amgm_n
+
+#print axioms LibAmGmN.pw_mul
+#print axioms LibAmGmN.G_nonneg
+#print axioms LibAmGmN.prod_nonneg
+#print axioms LibAmGmN.s1_nn
+#print axioms LibAmGmN.pw_ne_zero

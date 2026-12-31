@@ -188,3 +188,9 @@ end LibKumNorm
 #print axioms LibKumNorm.nm_zero
 #print axioms LibKumNorm.kum_nozd
 #print axioms LibKumNorm.wr_of
+
+#print axioms LibKumNorm.pw_one
+#print axioms LibKumNorm.mono0_zero
+#print axioms LibKumNorm.T_eq
+#print axioms LibKumNorm.nm_mul
+#print axioms LibKumNorm.nm_zero_el

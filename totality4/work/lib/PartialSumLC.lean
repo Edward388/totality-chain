@@ -38,3 +38,5 @@ end LibPartialSumLC
 
 #print axioms LibPartialSumLC.psum_succ
 #print axioms LibPartialSumLC.psum_lc
+
+#print axioms LibPartialSumLC.cv_one_succ

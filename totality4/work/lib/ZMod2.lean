@@ -38,3 +38,5 @@ theorem zs_mod2 (G : Int → R) (n : Nat) (hS : Supp K G (2 * n)) :
 end LibZMod2
 
 #print axioms LibZMod2.zs_mod2
+
+#print axioms LibZMod2.sum_two

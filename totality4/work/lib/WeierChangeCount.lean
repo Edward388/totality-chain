@@ -53,3 +53,5 @@ end LibWeierChangeCount
 
 #print axioms LibWeierChangeCount.change_back
 #print axioms LibWeierChangeCount.count_change
+
+#print axioms LibWeierChangeCount.sum_affine

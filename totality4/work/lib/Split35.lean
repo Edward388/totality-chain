@@ -170,3 +170,10 @@ end LibSplit35
 #print axioms LibSplit35.two_inert
 #print axioms LibSplit35.halve
 #print axioms LibSplit35.rep_of_root35
+
+#print axioms LibSplit35.Q3
+#print axioms LibSplit35.odd_contra
+#print axioms LibSplit35.P3
+#print axioms LibSplit35.P5
+#print axioms LibSplit35.P7
+#print axioms LibSplit35.lt_eleven

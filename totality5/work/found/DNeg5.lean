@@ -85,3 +85,4 @@ end Found
 #print axioms Found.DN.ren_imp_pf
 #print axioms Found.DN.exists_E
 #print axioms Found.DN.zfe_izfe
+#print axioms Found.DN.gg_cloT

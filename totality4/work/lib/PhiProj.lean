@@ -148,3 +148,6 @@ end LibPhiProj
 #print axioms LibPhiProj.t_pow_phi
 #print axioms LibPhiProj.proj_hom
 #print axioms LibPhiProj.red_proj
+
+#print axioms LibPhiProj.trunc_lt
+#print axioms LibPhiProj.evS_congr

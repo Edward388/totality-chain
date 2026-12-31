@@ -91,3 +91,7 @@ end LibCharDsumDiag
 
 #print axioms LibCharDsumDiag.dsum_dg
 #print axioms LibCharDsumDiag.c_dsum_diag
+
+#print axioms LibCharDsumDiag.sub_add_c
+#print axioms LibCharDsumDiag.lt_sub
+#print axioms LibCharDsumDiag.idM_ne

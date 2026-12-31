@@ -87,3 +87,6 @@ end LibE2Dsum
 #print axioms LibE2Dsum.e2_ext
 #print axioms LibE2Dsum.sh_dsum
 #print axioms LibE2Dsum.e2_dsum
+
+#print axioms LibE2Dsum.tr_ext
+#print axioms LibE2Dsum.cross_sum

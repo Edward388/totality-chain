@@ -129,3 +129,9 @@ end LibTPEval
 #print axioms LibTPEval.ev_add
 #print axioms LibTPEval.ev_X_mul
 #print axioms LibTPEval.ev_mul
+
+#print axioms LibTPEval.ev_iota_mul
+#print axioms LibTPEval.coeff_X_mul0
+#print axioms LibTPEval.coeff_X_mulS
+#print axioms LibTPEval.ev_Xpow_mul
+#print axioms LibTPEval.ev_sum

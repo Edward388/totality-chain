@@ -62,3 +62,7 @@ end LibCvAlg
 
 #print axioms LibCvAlg.cv_comm
 #print axioms LibCvAlg.cv_assoc
+
+#print axioms LibCvAlg.cv_dl_r
+#print axioms LibCvAlg.split_g
+#print axioms LibCvAlg.cv_smul_l

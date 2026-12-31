@@ -55,3 +55,4 @@ end InfCat
 end Found
 
 #print axioms Found.InfCat.nerve_inner2
+#print axioms Found.InfCat.le_one

@@ -95,3 +95,6 @@ end LibKumTower
 #print axioms LibKumTower.pow_pow
 #print axioms LibKumTower.len_units
 #print axioms LibKumTower.kum_step
+
+#print axioms LibKumTower.len_eq
+#print axioms LibKumTower.ne_of_mem_erase

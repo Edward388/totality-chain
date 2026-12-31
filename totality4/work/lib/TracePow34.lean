@@ -52,3 +52,7 @@ end LibTracePow34
 #print axioms LibTracePow34.tr_sq3
 #print axioms LibTracePow34.tr_cube3
 #print axioms LibTracePow34.tr_sq4
+
+#print axioms LibTracePow34.mpow2
+#print axioms LibTracePow34.mpow3
+#print axioms LibTracePow34.trace_congr

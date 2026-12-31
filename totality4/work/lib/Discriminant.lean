@@ -118,3 +118,11 @@ end LibDisc
 #print axioms LibDisc.res_deriv
 #print axioms LibDisc.disc_ne_zero
 #print axioms LibDisc.sep_res
+
+#print axioms LibDisc.prodX_root
+#print axioms LibDisc.evD_lin
+#print axioms LibDisc.res_tail
+#print axioms LibDisc.neg_one_sq'
+#print axioms LibDisc.sub_ne
+#print axioms LibDisc.prodX_ne
+#print axioms LibDisc.mul_ne

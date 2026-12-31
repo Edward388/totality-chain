@@ -190,3 +190,17 @@ end LibAccRSCount
 #print axioms LibAccRSCount.cntV_sumN
 #print axioms LibAccRSCount.cnt_dot
 #print axioms LibAccRSCount.cnt_dot_zero
+
+#print axioms LibAccRSCount.sumN_congr
+#print axioms LibAccRSCount.sumN_congr_lt
+#print axioms LibAccRSCount.sumN_add
+#print axioms LibAccRSCount.sumN_const
+#print axioms LibAccRSCount.sumN_succ
+#print axioms LibAccRSCount.add_cancel_r
+#print axioms LibAccRSCount.ne_beq
+#print axioms LibAccRSCount.sum_eq_lo
+#print axioms LibAccRSCount.sum_eq_hi
+#print axioms LibAccRSCount.cntV_congr
+#print axioms LibAccRSCount.cntV_add
+#print axioms LibAccRSCount.cntV_const
+#print axioms LibAccRSCount.dot_zero

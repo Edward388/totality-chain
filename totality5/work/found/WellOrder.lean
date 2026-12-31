@@ -167,3 +167,12 @@ end Found
 #print axioms Found.WO.le_antisymm
 #print axioms Found.WO.le_total
 #print axioms Found.WO.least
+#print axioms Found.WO.T_closed
+#print axioms Found.WO.T_ind
+#print axioms Found.WO.sub_nxt
+#print axioms Found.WO.nxt_ext
+#print axioms Found.WO.below_T
+#print axioms Found.WO.below_not
+#print axioms Found.WO.nxt_new
+#print axioms Found.WO.below_succ
+#print axioms Found.WO.le_trans

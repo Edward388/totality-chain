@@ -100,3 +100,8 @@ end LibMuEll
 #print axioms LibMuEll.chi_root
 #print axioms LibMuEll.chi_of_pow
 #print axioms LibMuEll.pow_of_chi
+
+#print axioms LibMuEll.pw_mul'
+#print axioms LibMuEll.M_pos
+#print axioms LibMuEll.lt_mul_left
+#print axioms LibMuEll.fer_FD

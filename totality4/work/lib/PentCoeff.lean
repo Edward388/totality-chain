@@ -121,3 +121,9 @@ end LibPentCoeff
 #print axioms LibPentCoeff.diagM_scaled
 #print axioms LibPentCoeff.diagP_tp
 #print axioms LibPentCoeff.diagM_tp
+
+#print axioms LibPentCoeff.trunc_aP
+#print axioms LibPentCoeff.trunc_bP
+#print axioms LibPentCoeff.trunc_diagM
+#print axioms LibPentCoeff.trunc_rP
+#print axioms LibPentCoeff.trunc_rM

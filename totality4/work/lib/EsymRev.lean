@@ -121,3 +121,12 @@ end LibEsymRev
 #print axioms LibEsymRev.esym_smul
 #print axioms LibEsymRev.esym_top
 #print axioms LibEsymRev.esym_uu
+
+#print axioms LibEsymRev.esym_cons'
+#print axioms LibEsymRev.esym_zero
+#print axioms LibEsymRev.s1_esym
+#print axioms LibEsymRev.e2_esym
+#print axioms LibEsymRev.e3_esym
+#print axioms LibEsymRev.e4_esym
+#print axioms LibEsymRev.e5_esym
+#print axioms LibEsymRev.pw_mul2

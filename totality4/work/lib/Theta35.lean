@@ -109,3 +109,13 @@ end LibTheta35
 #print axioms LibTheta35.theta35
 #print axioms LibTheta35.theta35D
 #print axioms LibTheta35.r1_formula35
+
+#print axioms LibTheta35.vals
+#print axioms LibTheta35.dec3
+#print axioms LibTheta35.nidv
+#print axioms LibTheta35.f1q_bound2
+#print axioms LibTheta35.f2q_bound2
+#print axioms LibTheta35.f1q_s2
+#print axioms LibTheta35.f2q_s2
+#print axioms LibTheta35.RF1_one
+#print axioms LibTheta35.RF2_one

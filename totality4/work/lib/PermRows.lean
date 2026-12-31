@@ -213,3 +213,7 @@ end LibPermRows
 #print axioms LibPermRows.perm1
 #print axioms LibPermRows.perm2
 #print axioms LibPermRows.perm3
+
+#print axioms LibPermRows.restore
+#print axioms LibPermRows.dup
+#print axioms LibPermRows.srv

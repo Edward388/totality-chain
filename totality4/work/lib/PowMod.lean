@@ -131,3 +131,10 @@ end test
 #print axioms LibPowMod.cong_mul
 #print axioms LibPowMod.powL_cong
 #print axioms LibPowMod.powF_cong
+
+#print axioms LibPowMod.cong_refl
+#print axioms LibPowMod.cong_trans
+#print axioms LibPowMod.cong_rem
+#print axioms LibPowMod.cong_mulRem
+#print axioms LibPowMod.cong_xpow_succ
+#print axioms LibPowMod.cong_xpow_add

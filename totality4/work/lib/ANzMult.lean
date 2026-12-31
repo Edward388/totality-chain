@@ -99,3 +99,5 @@ end LibANzMult
 #print axioms LibANzMult.mult_eq_nat
 #print axioms LibANzMult.cv_one_left
 #print axioms LibANzMult.alt_sum
+
+#print axioms LibANzMult.nzI_zero

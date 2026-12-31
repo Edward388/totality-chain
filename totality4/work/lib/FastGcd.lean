@@ -99,3 +99,9 @@ end LibFastGcd
 #print axioms LibFastGcd.fgcd_spec
 #print axioms LibFastGcd.fgcd_pos
 #print axioms LibFastGcd.fgcd_eq
+
+#print axioms LibFastGcd.ok_spec
+#print axioms LibFastGcd.dvd_of_bezout
+#print axioms LibFastGcd.fgcd_dvd_left
+#print axioms LibFastGcd.fgcd_dvd_right
+#print axioms LibFastGcd.dvd_fgcd

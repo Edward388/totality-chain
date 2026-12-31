@@ -47,3 +47,5 @@ end LibRootNewton
 
 #print axioms LibRootNewton.vieta_cn
 #print axioms LibRootNewton.root_newton
+
+#print axioms LibRootNewton.ptr_roots

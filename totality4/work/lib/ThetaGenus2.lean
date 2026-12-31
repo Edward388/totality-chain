@@ -195,3 +195,6 @@ end LibThetaGenus2
 #print axioms LibThetaGenus2.theta_sum
 #print axioms LibThetaGenus2.theta_diff
 #print axioms LibThetaGenus2.r1_formula
+
+#print axioms LibThetaGenus2.split_same
+#print axioms LibThetaGenus2.split_cross

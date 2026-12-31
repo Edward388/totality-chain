@@ -190,3 +190,5 @@ end LibThetaGenus3
 #print axioms LibThetaGenus3.eigD
 #print axioms LibThetaGenus3.theta_sum3
 #print axioms LibThetaGenus3.cusp_eig
+
+#print axioms LibThetaGenus3.cI

@@ -66,3 +66,5 @@ end LibNewtonK2Dual
 #print axioms LibNewtonK2Dual.e3_uu
 #print axioms LibNewtonK2Dual.sq_ne_zero
 #print axioms LibNewtonK2Dual.newton_dual2
+
+#print axioms LibNewtonK2Dual.e3_smul

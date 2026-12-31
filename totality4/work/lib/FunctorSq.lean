@@ -68,3 +68,11 @@ end LibFunctorSq
 
 #print axioms LibFunctorSq.ext2_sq_tr
 #print axioms LibFunctorSq.sym2_sq_tr3
+
+#print axioms LibFunctorSq.d_0
+#print axioms LibFunctorSq.d_1
+#print axioms LibFunctorSq.d_2
+#print axioms LibFunctorSq.d_3
+#print axioms LibFunctorSq.d_4
+#print axioms LibFunctorSq.d_5
+#print axioms LibFunctorSq.diag_eq

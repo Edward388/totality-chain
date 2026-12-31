@@ -265,3 +265,12 @@ end LibPair23A
 #print axioms LibPair23A.a_ndvd
 #print axioms LibPair23A.pair00
 #print axioms LibPair23A.pair11
+
+#print axioms LibPair23A.f0_s
+#print axioms LibPair23A.f1_s
+#print axioms LibPair23A.dB_t
+#print axioms LibPair23A.ab_both
+#print axioms LibPair23A.sq_ne
+#print axioms LibPair23A.six_ndvd
+#print axioms LibPair23A.b_ndvd
+#print axioms LibPair23A.s_ndvd

@@ -134,3 +134,9 @@ end Found.Pnp1585
 #print axioms Found.Pnp1585.sy
 #print axioms Found.Pnp1585.frG
 #print axioms Found.Pnp1585.copre_run
+#print axioms Found.Pnp1585.le4_0
+#print axioms Found.Pnp1585.le4_1
+#print axioms Found.Pnp1585.le4_2
+#print axioms Found.Pnp1585.le4_3
+#print axioms Found.Pnp1585.le4_4
+#print axioms Found.Pnp1585.lt2_abs

@@ -50,3 +50,5 @@ end LibSU2
 
 #print axioms LibSU2.s_u
 #print axioms LibSU2.s_zero
+
+#print axioms LibSU2.s_u_aux

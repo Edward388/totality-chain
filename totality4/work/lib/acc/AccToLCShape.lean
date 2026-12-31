@@ -234,3 +234,15 @@ end LibAccToLCShape
 #print axioms LibAccToLCShape.pieces_prime
 #print axioms LibAccToLCShape.prime_F
 #print axioms LibAccToLCShape.layer_prime
+
+#print axioms LibAccToLCShape.allSl_single
+#print axioms LibAccToLCShape.allSl_nil
+#print axioms LibAccToLCShape.mul_succ'
+#print axioms LibAccToLCShape.width_L
+#print axioms LibAccToLCShape.len_pwires
+#print axioms LibAccToLCShape.pieces_fan
+#print axioms LibAccToLCShape.fanin_L
+#print axioms LibAccToLCShape.primeOK_notmod
+#print axioms LibAccToLCShape.expLe_nth
+#print axioms LibAccToLCShape.prime_L
+#print axioms LibAccToLCShape.varSlots_prime

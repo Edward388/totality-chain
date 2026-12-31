@@ -122,3 +122,6 @@ end Found
 #print axioms Found.Fan.child
 #print axioms Found.Fan.branch_avoids
 #print axioms Found.Fan.fan
+#print axioms Found.Fan.upd_lt
+#print axioms Found.Fan.upd_eq
+#print axioms Found.Fan.approx_stable

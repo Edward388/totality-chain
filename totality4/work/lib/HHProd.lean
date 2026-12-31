@@ -49,3 +49,5 @@ theorem hh_prod : ∀ l : List R, (∀ x, List.Mem x l → O.le K.zero x) → �
 end LibHHProd
 
 #print axioms LibHHProd.hh_prod
+
+#print axioms LibHHProd.hstep_prod

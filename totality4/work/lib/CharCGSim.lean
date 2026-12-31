@@ -77,3 +77,6 @@ end LibCharCGSim
 
 #print axioms LibCharCGSim.c_cg_sim
 #print axioms LibCharCGSim.c_dsum_sim
+
+#print axioms LibCharCGSim.iota_dsum
+#print axioms LibCharCGSim.dsum_congr

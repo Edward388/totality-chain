@@ -111,3 +111,8 @@ end Found
 #print axioms Found.SQ.toD
 #print axioms Found.SQ.toEnd
 #print axioms Found.SQ.move_end
+#print axioms Found.SQ.app_assocN
+#print axioms Found.SQ.app_nilN
+#print axioms Found.SQ.mapF_app
+#print axioms Found.SQ.split_mem
+#print axioms Found.SQ.mem_app_iff

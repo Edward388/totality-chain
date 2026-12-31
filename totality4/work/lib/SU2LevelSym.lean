@@ -217,3 +217,9 @@ end LibSU2LevelSym
 #print axioms LibSU2LevelSym.wp_V
 #print axioms LibSU2LevelSym.V_expand
 #print axioms LibSU2LevelSym.sym_check
+
+#print axioms LibSU2LevelSym.gs_zero
+#print axioms LibSU2LevelSym.mask_0
+#print axioms LibSU2LevelSym.masked_top
+#print axioms LibSU2LevelSym.le_of_sum
+#print axioms LibSU2LevelSym.le_of_sum'

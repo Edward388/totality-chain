@@ -198,3 +198,12 @@ end Found.Pnp255
 #print axioms Found.Pnp255.rdL
 #print axioms Found.Pnp255.wrL
 #print axioms Found.Pnp255.cf_stepL
+#print axioms Found.Pnp255.sl_isE
+#print axioms Found.Pnp255.sl_isE2
+#print axioms Found.Pnp255.cf_pcL
+#print axioms Found.Pnp255.cf_sL
+#print axioms Found.Pnp255.cf_pL
+#print axioms Found.Pnp255.cf_rL
+#print axioms Found.Pnp255.cf_lfL
+#print axioms Found.Pnp255.sh_w
+#print axioms Found.Pnp255.sh_r

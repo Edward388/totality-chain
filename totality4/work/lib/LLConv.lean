@@ -150,3 +150,9 @@ end LibLLConv
 #print axioms LibLLConv.frob_gen
 #print axioms LibLLConv.om_half
 #print axioms LibLLConv.ll_zero_of
+
+#print axioms LibLLConv.castN_Q
+#print axioms LibLLConv.pw_embQ
+#print axioms LibLLConv.pw_rt_even
+#print axioms LibLLConv.pw_rt_odd
+#print axioms LibLLConv.sig_sq

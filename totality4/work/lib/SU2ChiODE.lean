@@ -198,3 +198,7 @@ end LibSU2ChiODE
 #print axioms LibSU2ChiODE.ode
 #print axioms LibSU2ChiODE.chi_at2
 #print axioms LibSU2ChiODE.dchi_at2
+
+#print axioms LibSU2ChiODE.d_pair
+#print axioms LibSU2ChiODE.ode_pair
+#print axioms LibSU2ChiODE.at2_pair

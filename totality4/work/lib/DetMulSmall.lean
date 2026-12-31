@@ -47,3 +47,6 @@ end LibDetMulSmall
 #print axioms LibDetMulSmall.det3_mul
 #print axioms LibDetMulSmall.det2_trans
 #print axioms LibDetMulSmall.det3_trans
+
+#print axioms LibDetMulSmall.mm2
+#print axioms LibDetMulSmall.mm3

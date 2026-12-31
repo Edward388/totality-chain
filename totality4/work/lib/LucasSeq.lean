@@ -137,3 +137,11 @@ end LibLucasSeq
 #print axioms LibLucasSeq.V_add
 #print axioms LibLucasSeq.cassini
 #print axioms LibLucasSeq.U_dbl
+
+#print axioms LibLucasSeq.rec_U
+#print axioms LibLucasSeq.rec_V
+#print axioms LibLucasSeq.rec_shift
+#print axioms LibLucasSeq.rec_lin
+#print axioms LibLucasSeq.uniq2
+#print axioms LibLucasSeq.uniq
+#print axioms LibLucasSeq.rec_pw

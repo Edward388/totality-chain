@@ -603,3 +603,16 @@ end Found
 #print axioms Found.DE.addc
 #print axioms Found.DE.len_snoc
 #print axioms Found.DE.ts_congr
+#print axioms Found.DE.app_assoc''
+#print axioms Found.DE.app_nil'
+#print axioms Found.DE.len_app
+#print axioms Found.DE.get_app_l
+#print axioms Found.DE.get_app_r
+#print axioms Found.DE.args_all
+#print axioms Found.DE.args_init
+#print axioms Found.DE.args_second
+#print axioms Found.DE.sb_allK
+#print axioms Found.DE.sb_eqs
+#print axioms Found.DE.sat_imp'
+#print axioms Found.DE.ag_trans
+#print axioms Found.DE.jk_congr

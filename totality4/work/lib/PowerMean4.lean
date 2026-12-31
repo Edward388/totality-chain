@@ -106,3 +106,10 @@ end LibPowerMean4
 #print axioms LibPowerMean4.cheb4
 #print axioms LibPowerMean4.pm4
 #print axioms LibPowerMean4.sq_pm
+
+#print axioms LibPowerMean4.i4_eq
+#print axioms LibPowerMean4.i4_nonneg
+#print axioms LibPowerMean4.d4_nonneg
+#print axioms LibPowerMean4.sql_len
+#print axioms LibPowerMean4.s1_sql
+#print axioms LibPowerMean4.p2_sql

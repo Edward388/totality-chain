@@ -163,3 +163,12 @@ end LibQuat11Enum
 #print axioms LibQuat11Enum.sound
 #print axioms LibQuat11Enum.r2
 #print axioms LibQuat11Enum.r3
+
+#print axioms LibQuat11Enum.twelve_en
+#print axioms LibQuat11Enum.abs_eq
+#print axioms LibQuat11Enum.mem_appL
+#print axioms LibQuat11Enum.mem_appR
+#print axioms LibQuat11Enum.mem_row
+#print axioms LibQuat11Enum.split12
+#print axioms LibQuat11Enum.bound2
+#print axioms LibQuat11Enum.bound3

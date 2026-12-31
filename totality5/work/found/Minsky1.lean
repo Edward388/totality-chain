@@ -192,3 +192,9 @@ end Found
 #print axioms Found.Mk.E_dvd
 #print axioms Found.Mk.div_ex
 #print axioms Found.Mk.uniq
+#print axioms Found.Mk.le_cases
+#print axioms Found.Mk.add_cancel'
+#print axioms Found.Mk.mo_two
+#print axioms Found.Mk.mo_ne_one
+#print axioms Found.Mk.cop_mul
+#print axioms Found.Mk.E_congr

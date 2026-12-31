@@ -103,3 +103,6 @@ end LibTlatTpSplit
 #print axioms LibTlatTpSplit.ne_last
 #print axioms LibTlatTpSplit.rng_ext
 #print axioms LibTlatTpSplit.tp_split
+
+#print axioms LibTlatTpSplit.phi_lt
+#print axioms LibTlatTpSplit.phi_last

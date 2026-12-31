@@ -114,3 +114,6 @@ end LibDetPoly
 #print axioms LibDetPoly.D_split
 #print axioms LibDetPoly.det_poly_N
 #print axioms LibDetPoly.det_poly
+
+#print axioms LibDetPoly.D_zero
+#print axioms LibDetPoly.D_vanish

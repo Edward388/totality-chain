@@ -58,3 +58,5 @@ end LibCastZ
 #print axioms LibCastZ.castZ_mul
 #print axioms LibCastZ.castZ_neg
 #print axioms LibCastZ.castZ_sum
+
+#print axioms LibCastZ.castZ_repr

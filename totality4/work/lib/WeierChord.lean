@@ -60,3 +60,6 @@ end LibWeierChord
 #print axioms LibWeierChord.chord_third
 #print axioms LibWeierChord.chord_on
 #print axioms LibWeierChord.tangent_on
+
+#print axioms LibWeierChord.neg_on
+#print axioms LibWeierChord.tangent_third

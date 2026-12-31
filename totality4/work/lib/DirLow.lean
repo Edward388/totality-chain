@@ -71,3 +71,5 @@ end LibDirLow
 #print axioms LibDirLow.a_one
 #print axioms LibDirLow.a_two
 #print axioms LibDirLow.sym2_a1
+
+#print axioms LibDirLow.sym2_a2

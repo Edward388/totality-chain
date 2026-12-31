@@ -69,3 +69,4 @@ end Found
 #print axioms Found.InfN.ofType
 #print axioms Found.InfN.inv_bnd
 #print axioms Found.InfN.collapse
+#print axioms Found.InfN.bnd_eq

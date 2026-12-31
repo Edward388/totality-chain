@@ -77,3 +77,6 @@ end Found
 #print axioms Found.Gt.eqMF
 #print axioms Found.Gt.geomD
 #print axioms Found.Gt.geomD_eq
+#print axioms Found.Gt.locEq_ev
+#print axioms Found.Gt.eqzW_ex
+#print axioms Found.Gt.pickEq_spec

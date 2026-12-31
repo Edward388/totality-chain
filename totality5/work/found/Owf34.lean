@@ -170,3 +170,5 @@ end Found.Owf34
 #print axioms Found.Owf34.cs_sub
 #print axioms Found.Owf34.sG_prs
 #print axioms Found.Owf34.lhl
+#print axioms Found.Owf34.sG_row
+#print axioms Found.Owf34.sum_all

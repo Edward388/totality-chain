@@ -52,3 +52,5 @@ theorem tri_e2 (m : Nat) : ∀ (n : Nat) (M : Nat → Nat → R), (∀ i j, n �
 end LibTriE2
 
 #print axioms LibTriE2.tri_e2
+
+#print axioms LibTriE2.tr_split

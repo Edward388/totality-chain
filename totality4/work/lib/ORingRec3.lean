@@ -88,3 +88,6 @@ end LibORingRec3
 #print axioms LibORingRec3.maj_nn
 #print axioms LibORingRec3.chi_bnd
 #print axioms LibORingRec3.qchi_bnd
+
+#print axioms LibORingRec3.maj_zero
+#print axioms LibORingRec3.maj_one

@@ -239,3 +239,14 @@ end LibSplit23
 #print axioms LibSplit23.d3_1
 #print axioms LibSplit23.inert0
 #print axioms LibSplit23.rep_of_root23
+
+#print axioms LibSplit23.P2
+#print axioms LibSplit23.P3
+#print axioms LibSplit23.P5
+#print axioms LibSplit23.P7
+#print axioms LibSplit23.tab5
+#print axioms LibSplit23.tab7
+#print axioms LibSplit23.cast_g0N
+#print axioms LibSplit23.contra0
+#print axioms LibSplit23.not_dvd_root
+#print axioms LibSplit23.lt_8

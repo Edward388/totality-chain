@@ -72,3 +72,6 @@ end LibEsym2Var
 #print axioms LibEsym2Var.pairSq_nn
 #print axioms LibEsym2Var.e2_var_eq
 #print axioms LibEsym2Var.e2_var
+
+#print axioms LibEsym2Var.esym_zero_
+#print axioms LibEsym2Var.rowSq_nn

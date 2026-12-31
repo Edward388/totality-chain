@@ -146,3 +146,15 @@ end Found
 #print axioms Found.FZ.unionE
 #print axioms Found.FZ.wpowE
 #print axioms Found.FZ.infE
+#print axioms Found.FZ.def_mem
+#print axioms Found.FZ.def_congr
+#print axioms Found.FZ.def_and
+#print axioms Found.FZ.def_or
+#print axioms Found.FZ.def_imp
+#print axioms Found.FZ.def_false
+#print axioms Found.FZ.def_true
+#print axioms Found.FZ.def_not
+#print axioms Found.FZ.def_iff
+#print axioms Found.FZ.def_all
+#print axioms Found.FZ.def_ex
+#print axioms Found.FZ.def_ren

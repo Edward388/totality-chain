@@ -121,3 +121,7 @@ end LibLLIff
 #print axioms LibLLIff.q_mod3
 #print axioms LibLLIff.ll_conv
 #print axioms LibLLIff.ll_iff
+
+#print axioms LibLLIff.md3_pow
+#print axioms LibLLIff.castN_pow
+#print axioms LibLLIff.b_pos

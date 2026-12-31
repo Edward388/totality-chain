@@ -90,3 +90,5 @@ end LibSU2Adams
 #print axioms LibSU2Adams.chi_twist
 #print axioms LibSU2Adams.sym2_euler_chi
 #print axioms LibSU2Adams.sym3_euler_chi
+
+#print axioms LibSU2Adams.s_one

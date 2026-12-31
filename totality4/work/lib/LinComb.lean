@@ -94,3 +94,5 @@ end LibLC
 #print axioms LibLC.close
 #print axioms LibLC.ex1
 #print axioms LibLC.ex2
+
+#print axioms LibLC.sub_zero_of

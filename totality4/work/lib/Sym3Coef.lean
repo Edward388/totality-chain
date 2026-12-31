@@ -73,3 +73,5 @@ end LibSym3Coef
 #print axioms LibSym3Coef.b3_two
 #print axioms LibSym3Coef.hecke_b3_one
 #print axioms LibSym3Coef.hecke_b3_two
+
+#print axioms LibSym3Coef.U3

@@ -82,3 +82,5 @@ end test
 
 #print axioms LibPolyCop.ev_trim
 #print axioms LibPolyCop.no_common_root
+
+#print axioms LibPolyCop.listEqB_spec

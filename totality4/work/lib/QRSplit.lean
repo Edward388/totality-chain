@@ -79,3 +79,6 @@ end LibQRSplit
 
 #print axioms LibQRSplit.l_mod_p
 #print axioms LibQRSplit.p_star_square
+
+#print axioms LibQRSplit.leg_one_one
+#print axioms LibQRSplit.p_lt_l

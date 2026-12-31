@@ -164,3 +164,14 @@ end Found
 #print axioms Found.Ord.lt_add_pos
 #print axioms Found.Ord.add_mono
 #print axioms Found.Ord.omega_add_lt
+#print axioms Found.Ord.cmpN_trans_lt
+#print axioms Found.Ord.cmpN_eq_lt
+#print axioms Found.Ord.cmpN_lt_eq
+#print axioms Found.Ord.cmpN_of_lt
+#print axioms Found.Ord.lt_of_exp
+#print axioms Found.Ord.lt_of_coef
+#print axioms Found.Ord.lt_of_tail
+#print axioms Found.Ord.add_eq_lt
+#print axioms Found.Ord.add_eq_eq
+#print axioms Found.Ord.add_eq_gt
+#print axioms Found.Ord.gt_iff

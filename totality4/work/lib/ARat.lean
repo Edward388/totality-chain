@@ -130,3 +130,6 @@ end LibARat
 #print axioms LibARat.aZ_rec
 #print axioms LibARat.ramanujan
 #print axioms LibARat.aZ_inert
+
+#print axioms LibARat.mem_mapC
+#print axioms LibARat.cj_add

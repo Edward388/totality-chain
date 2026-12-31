@@ -64,3 +64,16 @@ end LibCoefMult
 #print axioms LibCoefMult.c_tri4
 #print axioms LibCoefMult.c_sc4
 #print axioms LibCoefMult.e4_small
+
+#print axioms LibCoefMult.c_dsum1
+#print axioms LibCoefMult.c_dsum2
+#print axioms LibCoefMult.c_dsum3
+#print axioms LibCoefMult.c_tri1
+#print axioms LibCoefMult.c_tri2
+#print axioms LibCoefMult.c_tri3
+#print axioms LibCoefMult.c_sc1
+#print axioms LibCoefMult.c_sc2
+#print axioms LibCoefMult.c_sc3
+#print axioms LibCoefMult.c_vanish
+#print axioms LibCoefMult.e2_small
+#print axioms LibCoefMult.e3_small

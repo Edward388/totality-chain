@@ -159,3 +159,6 @@ end Found
 #print axioms Found.NBGc.fvB_ok
 #print axioms Found.NBGc.base_B0
 #print axioms Found.NBGc.nbg_zf
+#print axioms Found.NBGc.pairB_ok
+#print axioms Found.NBGc.ltB_ok
+#print axioms Found.NBGc.sentence_ok

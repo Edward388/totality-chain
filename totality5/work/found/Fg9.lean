@@ -73,3 +73,5 @@ end Found
 #print axioms Found.Fg.extW_range
 #print axioms Found.Fg.defF_allT
 #print axioms Found.Fg.defF_exT
+#print axioms Found.Fg.extW_off
+#print axioms Found.Fg.extW_congr

@@ -167,3 +167,10 @@ end Found.Pnp241
 #print axioms Found.Pnp241.skip_sel
 #print axioms Found.Pnp241.cf_r4
 #print axioms Found.Pnp241.cf_skip
+#print axioms Found.Pnp241.tk0
+#print axioms Found.Pnp241.tk_self
+#print axioms Found.Pnp241.dp_nil
+#print axioms Found.Pnp241.l1
+#print axioms Found.Pnp241.l2
+#print axioms Found.Pnp241.l3
+#print axioms Found.Pnp241.l4

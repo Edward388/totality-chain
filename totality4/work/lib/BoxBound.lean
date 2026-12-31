@@ -94,3 +94,5 @@ end LibBoxBound
 #print axioms LibBoxBound.box_y
 #print axioms LibBoxBound.box_t
 #print axioms LibBoxBound.box_x
+
+#print axioms LibBoxBound.fourK_norm

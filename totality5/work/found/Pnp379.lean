@@ -141,3 +141,6 @@ end Found.Pnp379
 #print axioms Found.Pnp379.max_mono
 #print axioms Found.Pnp379.max_succ
 #print axioms Found.Pnp379.depth_rst
+#print axioms Found.Pnp379.evOr_rst
+#print axioms Found.Pnp379.evAnd_rst
+#print axioms Found.Pnp379.depthL_rst

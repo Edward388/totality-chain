@@ -141,3 +141,5 @@ end LibCharQuad
 #print axioms LibCharQuad.colQ_val
 #print axioms LibCharQuad.rest_sum
 #print axioms LibCharQuad.quad_coeff
+
+#print axioms LibCharQuad.rest_term

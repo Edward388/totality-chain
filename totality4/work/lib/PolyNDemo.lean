@@ -42,3 +42,7 @@ end LibPolyNDemo
 #print axioms LibPolyNDemo.pairs4
 #print axioms LibPolyNDemo.big9
 #print axioms LibPolyNDemo.handel_demo
+
+#print axioms LibPolyNDemo.pairs_ok
+#print axioms LibPolyNDemo.big_ok
+#print axioms LibPolyNDemo.handel_ok

@@ -120,3 +120,4 @@ end Found
 #print axioms Found.IC.liftE1
 #print axioms Found.IC.liftE2
 #print axioms Found.IC.slice_quasi
+#print axioms Found.IC.ne_back

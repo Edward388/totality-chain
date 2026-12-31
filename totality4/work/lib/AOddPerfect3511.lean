@@ -105,3 +105,5 @@ end LibAOddPerfect3511
 
 #print axioms LibAOddPerfect3511.no4
 #print axioms LibAOddPerfect3511.not_perfect_3511
+
+#print axioms LibAOddPerfect3511.p11

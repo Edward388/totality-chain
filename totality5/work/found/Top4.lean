@@ -136,3 +136,6 @@ end Found
 #print axioms Found.TP.py_lin
 #print axioms Found.TP.X_lin
 #print axioms Found.TP.lt_keep_at
+#print axioms Found.TP.lin_const
+#print axioms Found.TP.lin_comp
+#print axioms Found.TP.le_mul_le

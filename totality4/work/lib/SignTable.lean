@@ -195,3 +195,11 @@ end LibSignTable
 #print axioms LibSignTable.exactly_one
 #print axioms LibSignTable.zero_branch
 
+
+#print axioms LibSignTable.or_split
+#print axioms LibSignTable.and_split
+#print axioms LibSignTable.dvd_mod
+#print axioms LibSignTable.mod_dvd
+#print axioms LibSignTable.le_of_dvd'
+#print axioms LibSignTable.sq_branch
+#print axioms LibSignTable.neg_branch

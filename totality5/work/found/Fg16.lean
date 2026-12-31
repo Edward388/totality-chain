@@ -171,3 +171,11 @@ end Found
 #print axioms Found.Fg.TabP.sc_iff
 #print axioms Found.Fg.TabP.unary_iff
 #print axioms Found.Fg.TabP.unaryLast_iff
+#print axioms Found.Fg.lmap_id'
+#print axioms Found.Fg.pow_pos1
+#print axioms Found.Fg.digits_prefix
+#print axioms Found.Fg.TabP.mn_iff
+#print axioms Found.Fg.TabP.mx_iff
+#print axioms Found.Fg.TabP.eqt_iff
+#print axioms Found.Fg.TabP.one_tuple
+#print axioms Found.Fg.TabP.num_single

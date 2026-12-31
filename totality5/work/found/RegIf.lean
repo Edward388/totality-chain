@@ -225,3 +225,7 @@ end Found
 #print axioms Found.RC.halve_loop
 #print axioms Found.RC.dbl_loop
 #print axioms Found.RC.dbl_spec
+#print axioms Found.RC.out_ne
+#print axioms Found.RC.SD_t
+#print axioms Found.RC.SD_x
+#print axioms Found.RC.SD_o

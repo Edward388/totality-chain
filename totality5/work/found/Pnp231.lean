@@ -195,3 +195,9 @@ end Found.Pnp231
 #print axioms Found.Pnp231.seg_diff
 #print axioms Found.Pnp231.ed_false
 #print axioms Found.Pnp231.ed_true
+#print axioms Found.Pnp231.len_bitsOf
+#print axioms Found.Pnp231.half_lt
+#print axioms Found.Pnp231.seg_eq
+#print axioms Found.Pnp231.bounded
+#print axioms Found.Pnp231.nin_false
+#print axioms Found.Pnp231.nin_true

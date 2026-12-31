@@ -311,3 +311,16 @@ end Found.Pnp232
 #print axioms Found.Pnp232.pw_mapS
 #print axioms Found.Pnp232.ed_lower
 #print axioms Found.Pnp232.ed_lower_t
+#print axioms Found.Pnp232.len_read
+#print axioms Found.Pnp232.len_W
+#print axioms Found.Pnp232.Yb_in
+#print axioms Found.Pnp232.bo_spec
+#print axioms Found.Pnp232.s_val
+#print axioms Found.Pnp232.read_congr
+#print axioms Found.Pnp232.blk_self
+#print axioms Found.Pnp232.app_eq
+#print axioms Found.Pnp232.tag_ne
+#print axioms Found.Pnp232.ne_of_beq
+#print axioms Found.Pnp232.len_mapS
+#print axioms Found.Pnp232.mem_mapS
+#print axioms Found.Pnp232.pow2_t

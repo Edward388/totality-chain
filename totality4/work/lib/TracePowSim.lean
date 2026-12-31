@@ -114,3 +114,7 @@ end LibTracePowSim
 #print axioms LibTracePowSim.pow_conj
 #print axioms LibTracePowSim.dg_pow
 #print axioms LibTracePowSim.tr_pow_diag
+
+#print axioms LibTracePowSim.mmul_assoc'
+#print axioms LibTracePowSim.mpow_congr
+#print axioms LibTracePowSim.tr_dg

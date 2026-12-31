@@ -51,3 +51,6 @@ theorem jacobi_subst (hr : 1 ≤ r) :
 end LibJacobiSubst
 
 #print axioms LibJacobiSubst.jacobi_subst
+
+#print axioms LibJacobiSubst.ev_castN
+#print axioms LibJacobiSubst.ev_jterm

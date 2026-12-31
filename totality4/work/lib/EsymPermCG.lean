@@ -121,3 +121,7 @@ end LibEsymPermCG
 #print axioms LibEsymPermCG.prod_perm_right
 #print axioms LibEsymPermCG.prod_map_left
 #print axioms LibEsymPermCG.prod_assoc
+
+#print axioms LibEsymPermCG.perm_refl'
+#print axioms LibEsymPermCG.perm_app_left'
+#print axioms LibEsymPermCG.map_mul_mul

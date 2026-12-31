@@ -163,3 +163,12 @@ end LibASFixed
 #print axioms LibASFixed.ev_xj
 #print axioms LibASFixed.distU_xs
 #print axioms LibASFixed.fixed_scalar
+
+#print axioms LibASFixed.mono0_addA
+#print axioms LibASFixed.mono0_mulA
+#print axioms LibASFixed.xj_zero
+#print axioms LibASFixed.len_xs
+#print axioms LibASFixed.len_clL
+#print axioms LibASFixed.mem_xs
+#print axioms LibASFixed.xj_shift
+#print axioms LibASFixed.allZ_clL

@@ -64,3 +64,7 @@ end LibE5More
 #print axioms LibE5More.e5_five
 #print axioms LibE5More.e5_sc
 #print axioms LibE5More.c_sc5
+
+#print axioms LibE5More.e5_small
+#print axioms LibE5More.q4_sc
+#print axioms LibE5More.Q4_sc

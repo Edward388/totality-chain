@@ -152,3 +152,7 @@ end Found
 #print axioms Found.TP.xv_inc
 #print axioms Found.TP.good_c
 #print axioms Found.TP.ov_none
+#print axioms Found.TP.xv_some
+#print axioms Found.TP.loc_some
+#print axioms Found.TP.hic_some
+#print axioms Found.TP.xic_box

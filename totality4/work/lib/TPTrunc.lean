@@ -82,3 +82,9 @@ end LibTPTrunc
 #print axioms LibTPTrunc.trunc_sum
 #print axioms LibTPTrunc.trunc_gb
 #print axioms LibTPTrunc.trunc_eq_of_coeff
+
+#print axioms LibTPTrunc.coeff_trunc
+#print axioms LibTPTrunc.trunc_add
+#print axioms LibTPTrunc.trunc_one
+#print axioms LibTPTrunc.trunc_zero
+#print axioms LibTPTrunc.trunc_X

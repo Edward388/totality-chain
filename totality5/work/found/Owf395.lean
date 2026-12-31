@@ -161,3 +161,10 @@ end Found.Owf395
 #print axioms Found.Owf395.gf_smp
 #print axioms Found.Owf395.sub_self'
 #print axioms Found.Owf395.hh_G
+#print axioms Found.Owf395.w1
+#print axioms Found.Owf395.w2
+#print axioms Found.Owf395.s0
+#print axioms Found.Owf395.s1
+#print axioms Found.Owf395.s2'
+#print axioms Found.Owf395.s3
+#print axioms Found.Owf395.s4

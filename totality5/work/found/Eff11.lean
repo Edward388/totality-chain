@@ -120,3 +120,6 @@ end Found
 #print axioms Found.Eff.iff_bwd
 #print axioms Found.Eff.chi_pb
 #print axioms Found.Eff.chi_uniq
+#print axioms Found.Eff.mem_at
+#print axioms Found.Eff.iff_fwd
+#print axioms Found.Eff.good_str

@@ -193,3 +193,7 @@ end Found
 #print axioms Found.TP.c6
 #print axioms Found.TP.c7
 #print axioms Found.TP.c8
+#print axioms Found.TP.xhi0
+#print axioms Found.TP.xt1
+#print axioms Found.TP.xs1
+#print axioms Found.TP.xhi1

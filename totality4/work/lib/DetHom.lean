@@ -85,3 +85,9 @@ end LibDetHom
 
 #print axioms LibDetHom.det_map
 #print axioms LibDetHom.c_map
+
+#print axioms LibDetHom.sum_map
+#print axioms LibDetHom.pw_map
+#print axioms LibDetHom.sg_map
+#print axioms LibDetHom.Dn_map
+#print axioms LibDetHom.idM_map

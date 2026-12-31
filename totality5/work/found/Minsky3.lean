@@ -185,3 +185,7 @@ end Found
 #print axioms Found.Mk.minsky
 #print axioms Found.Mk.run_stays
 #print axioms Found.Mk.register_to_mu
+#print axioms Found.Mk.reach_eq
+#print axioms Found.Mk.fetch_mid
+#print axioms Found.Mk.app_assoc'
+#print axioms Found.Mk.haltNum_zero

@@ -90,3 +90,4 @@ end Found
 #print axioms Found.IC.rpt_in
 #print axioms Found.IC.hornR
 #print axioms Found.IC.fun_quasi
+#print axioms Found.IC.pos_of_ne0

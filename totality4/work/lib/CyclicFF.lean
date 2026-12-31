@@ -99,3 +99,7 @@ end LibCyclicFF
 #print axioms LibCyclicFF.psi_eq_phi
 #print axioms LibCyclicFF.phi_pos
 #print axioms LibCyclicFF.generator
+
+#print axioms LibCyclicFF.castN_lsum_int
+#print axioms LibCyclicFF.lsum_eq_sum
+#print axioms LibCyclicFF.cnt_mono

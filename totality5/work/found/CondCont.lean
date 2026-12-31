@@ -247,3 +247,11 @@ end Found
 #print axioms Found.CC.r_on
 #print axioms Found.CC.r_agree
 #print axioms Found.CC.factorC
+#print axioms Found.CC.agree_symm
+#print axioms Found.CC.agree_trans
+#print axioms Found.CC.agree_le
+#print axioms Found.CC.len_pre
+#print axioms Found.CC.pr_succ
+#print axioms Found.CC.rpre_r
+#print axioms Found.CC.pr_on
+#print axioms Found.CC.pr_agree

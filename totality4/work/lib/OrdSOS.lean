@@ -36,3 +36,8 @@ end LibOrdSOS
 
 #print axioms LibOrdSOS.t1
 #print axioms LibOrdSOS.t2
+
+#print axioms LibOrdSOS.start
+#print axioms LibOrdSOS.acc_sq
+#print axioms LibOrdSOS.acc_nn
+#print axioms LibOrdSOS.fin

@@ -96,3 +96,5 @@ end LibAccNatListCnt
 #print axioms LibAccNatListCnt.len_length
 #print axioms LibAccNatListCnt.allG
 #print axioms LibAccNatListCnt.allG_get
+
+#print axioms LibAccNatListCnt.cnt_cons

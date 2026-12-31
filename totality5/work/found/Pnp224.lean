@@ -168,3 +168,9 @@ end Found.Pnp224
 #print axioms Found.Pnp224.ev_toFm
 #print axioms Found.Pnp224.gates_toFm
 #print axioms Found.Pnp224.parL_change
+#print axioms Found.Pnp224.ev_sbL
+#print axioms Found.Pnp224.lv_sbL
+#print axioms Found.Pnp224.gates_lit
+#print axioms Found.Pnp224.gates_nc
+#print axioms Found.Pnp224.xr_assoc
+#print axioms Found.Pnp224.parL_same

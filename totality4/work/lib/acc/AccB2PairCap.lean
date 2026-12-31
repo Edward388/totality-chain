@@ -282,3 +282,8 @@ end LibAccB2PairCap
 #print axioms LibAccB2PairCap.nq_pair
 #print axioms LibAccB2PairCap.pt_eq
 #print axioms LibAccB2PairCap.b2_pair_cap
+
+#print axioms LibAccB2PairCap.h0
+#print axioms LibAccB2PairCap.h1
+#print axioms LibAccB2PairCap.h2
+#print axioms LibAccB2PairCap.h3

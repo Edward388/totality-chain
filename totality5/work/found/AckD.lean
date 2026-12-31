@@ -252,3 +252,4 @@ end Found
 #print axioms Found.AKD.found_AD
 #print axioms Found.AKD.ack_AD
 #print axioms Found.AKD.ack_zf
+#print axioms Found.AKD.l0_trA

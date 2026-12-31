@@ -198,3 +198,12 @@ end Found
 #print axioms Found.TP.fa2_app
 #print axioms Found.TP.adjacent
 #print axioms Found.TP.swapA_reads
+#print axioms Found.TP.fa2_join
+#print axioms Found.TP.istep_pre
+#print axioms Found.TP.split_nat
+#print axioms Found.TP.incr_app_inv
+#print axioms Found.TP.fa2_mono
+#print axioms Found.TP.nd_swap
+#print axioms Found.TP.mem_swap
+#print axioms Found.TP.nd_notin
+#print axioms Found.TP.nd_notin2

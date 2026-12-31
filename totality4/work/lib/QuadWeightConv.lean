@@ -74,3 +74,5 @@ end LibQuadWeightConv
 
 #print axioms LibQuadWeightConv.tri_add
 #print axioms LibQuadWeightConv.quad_conv
+
+#print axioms LibQuadWeightConv.castN_tri_add

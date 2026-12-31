@@ -62,3 +62,5 @@ end LibDqRows
 
 #print axioms LibDqRows.dq_rows
 #print axioms LibDqRows.dq_zero_row
+
+#print axioms LibDqRows.beq_self

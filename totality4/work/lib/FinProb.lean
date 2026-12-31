@@ -73,3 +73,5 @@ end LibFinProb
 #print axioms LibFinProb.markov
 #print axioms LibFinProb.chebyshev
 #print axioms LibFinProb.var_identity
+
+#print axioms LibFinProb.sum_le'

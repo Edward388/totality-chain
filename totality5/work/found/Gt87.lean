@@ -74,3 +74,4 @@ end Found
 #print axioms Found.Gt.fiso_fnf
 #print axioms Found.Gt.dirP_fiso
 #print axioms Found.Gt.dirP_fiso_inv
+#print axioms Found.Gt.toT_nat

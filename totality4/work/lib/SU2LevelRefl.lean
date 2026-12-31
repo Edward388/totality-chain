@@ -106,3 +106,6 @@ end LibSU2LevelRefl
 #print axioms LibSU2LevelRefl.level_refl_Bf
 #print axioms LibSU2LevelRefl.level_Fr
 #print axioms LibSU2LevelRefl.lrefl_check
+
+#print axioms LibSU2LevelRefl.W_zero_eq
+#print axioms LibSU2LevelRefl.no_r0

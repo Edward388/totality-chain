@@ -84,3 +84,6 @@ end LibZYZAlg
 #print axioms LibZYZAlg.chart_fst
 #print axioms LibZYZAlg.chart_snd
 #print axioms LibZYZAlg.zyz_point
+
+#print axioms LibZYZAlg.rmul_real
+#print axioms LibZYZAlg.one_rmul

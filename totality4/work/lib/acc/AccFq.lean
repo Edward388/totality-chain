@@ -98,3 +98,5 @@ end LibAccFq
 #print axioms LibAccFq.kq_big
 #print axioms LibAccFq.kq_small
 #print axioms LibAccFq.kq_spec
+
+#print axioms LibAccFq.pow_mono_r

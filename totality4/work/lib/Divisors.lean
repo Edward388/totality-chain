@@ -59,3 +59,6 @@ end LibDivs
 
 #print axioms LibDivs.mem_divs
 #print axioms LibDivs.divs_of
+
+#print axioms LibDivs.mem_divsUpTo
+#print axioms LibDivs.divsUpTo_of

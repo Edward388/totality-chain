@@ -135,3 +135,7 @@ end LibCharOrth
 #print axioms LibCharOrth.sum_dist_eq
 #print axioms LibCharOrth.gS_zero
 #print axioms LibCharOrth.char_orth
+
+#print axioms LibCharOrth.onehot_of_dist
+#print axioms LibCharOrth.geom
+#print axioms LibCharOrth.sum_chi_pl

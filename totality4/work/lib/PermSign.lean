@@ -98,3 +98,6 @@ end LibPermSign
 #print axioms LibPermSign.dist_swap
 #print axioms LibPermSign.sign_pm
 #print axioms LibPermSign.sign_inv
+
+#print axioms LibPermSign.swap_perm
+#print axioms LibPermSign.fuel_ok

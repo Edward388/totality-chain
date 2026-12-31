@@ -136,3 +136,22 @@ end BianchiT101
 #print axioms BianchiT101.tors5_ne
 #print axioms BianchiT101.tors17
 #print axioms BianchiT101.tors17_ne
+
+#print axioms BianchiT101.t5_0
+#print axioms BianchiT101.t5_1
+#print axioms BianchiT101.t5_2
+#print axioms BianchiT101.t5_3
+#print axioms BianchiT101.t5_4
+#print axioms BianchiT101.t5_5
+#print axioms BianchiT101.t5_6
+#print axioms BianchiT101.t5_7
+#print axioms BianchiT101.t5_8
+#print axioms BianchiT101.t17_0
+#print axioms BianchiT101.t17_1
+#print axioms BianchiT101.t17_2
+#print axioms BianchiT101.t17_3
+#print axioms BianchiT101.t17_4
+#print axioms BianchiT101.t17_5
+#print axioms BianchiT101.t17_6
+#print axioms BianchiT101.t17_7
+#print axioms BianchiT101.t17_8

@@ -92,3 +92,7 @@ end LibTriCH
 #print axioms LibTriCH.tri_ch
 #print axioms LibTriCH.unip_ch
 #print axioms LibTriCH.nil_pow
+
+#print axioms LibTriCH.sum_zero_of
+#print axioms LibTriCH.Pk_cols
+#print axioms LibTriCH.Pk_pow

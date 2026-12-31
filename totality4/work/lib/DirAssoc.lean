@@ -73,3 +73,6 @@ end LibDirAssoc
 #print axioms LibDirAssoc.dconv_assoc
 #print axioms LibDirAssoc.sig_mobius
 #print axioms LibDirAssoc.sig_p
+
+#print axioms LibDirAssoc.dconv_unit
+#print axioms LibDirAssoc.one_mobius

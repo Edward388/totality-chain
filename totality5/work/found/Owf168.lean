@@ -258,3 +258,8 @@ end Found.Owf168
 #print axioms Found.Owf168.first_ok
 #print axioms Found.Owf168.mem_prodL
 #print axioms Found.Owf168.gl_stream
+#print axioms Found.Owf168.two_add
+#print axioms Found.Owf168.it2_bv
+#print axioms Found.Owf168.mem_appP_l
+#print axioms Found.Owf168.mem_appP_r
+#print axioms Found.Owf168.mem_mapP

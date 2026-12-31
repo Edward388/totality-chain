@@ -84,3 +84,8 @@ end LibMixCert
 #print axioms LibMixCert.mix_gens
 #print axioms LibMixCert.mix_sound
 #print axioms LibMixCert.mix_demo
+
+#print axioms LibMixCert.var_nn
+#print axioms LibMixCert.comp_shift
+#print axioms LibMixCert.one_sub_nn
+#print axioms LibMixCert.pm_ok

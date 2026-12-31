@@ -149,3 +149,13 @@ theorem two_row (v w : Nat → R) :
 end LibTwoRowDet
 
 #print axioms LibTwoRowDet.two_row
+
+#print axioms LibTwoRowDet.comb_id
+#print axioms LibTwoRowDet.row_expand
+#print axioms LibTwoRowDet.cr_lt
+#print axioms LibTwoRowDet.cr_ne0
+#print axioms LibTwoRowDet.G_cr
+#print axioms LibTwoRowDet.G_other
+#print axioms LibTwoRowDet.G_e0
+#print axioms LibTwoRowDet.col_pick
+#print axioms LibTwoRowDet.G_zero

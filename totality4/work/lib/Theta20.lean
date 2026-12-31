@@ -260,3 +260,14 @@ end LibTheta20
 #print axioms LibTheta20.eig20
 #print axioms LibTheta20.R_one
 #print axioms LibTheta20.theta20
+
+#print axioms LibTheta20.eig_of
+#print axioms LibTheta20.cast2
+#print axioms LibTheta20.five_P
+#print axioms LibTheta20.two_P
+#print axioms LibTheta20.three_P
+#print axioms LibTheta20.n5_2
+#print axioms LibTheta20.n2_3
+#print axioms LibTheta20.chkC_true
+#print axioms LibTheta20.RF1_one
+#print axioms LibTheta20.RF2_one

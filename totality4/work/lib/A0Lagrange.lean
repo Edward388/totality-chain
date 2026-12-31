@@ -78,3 +78,7 @@ end LibA0Lagrange
 #print axioms LibA0Lagrange.lagrange_D
 #print axioms LibA0Lagrange.S2_closed
 #print axioms LibA0Lagrange.xz_eq
+
+#print axioms LibA0Lagrange.ssum_S
+#print axioms LibA0Lagrange.D_split2
+#print axioms LibA0Lagrange.S2_eq

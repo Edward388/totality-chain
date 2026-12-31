@@ -95,3 +95,8 @@ end LibGcdF
 #print axioms LibGcdF.gcd_dvd_left
 #print axioms LibGcdF.dvd_gcd
 #print axioms LibGcdF.gcd_pos
+
+#print axioms LibGcdF.beq_zero_true
+#print axioms LibGcdF.beq_zero_false
+#print axioms LibGcdF.gcd_spec
+#print axioms LibGcdF.gcd_dvd_right

@@ -89,3 +89,7 @@ end LibQuintCancel
 #print axioms LibQuintCancel.coeff0_qp4
 #print axioms LibQuintCancel.two_cancel
 #print axioms LibQuintCancel.eta27_cancel
+
+#print axioms LibQuintCancel.coeff0_mul
+#print axioms LibQuintCancel.coeff0_one
+#print axioms LibQuintCancel.Y_nil

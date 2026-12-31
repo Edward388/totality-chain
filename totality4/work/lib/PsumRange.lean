@@ -29,3 +29,5 @@ theorem psum_range (m M : R) (hm : O.le K.zero m) (l : List R) (h : ∀ x, List.
 end LibPsumRange
 
 #print axioms LibPsumRange.psum_range
+
+#print axioms LibPsumRange.psum_rep

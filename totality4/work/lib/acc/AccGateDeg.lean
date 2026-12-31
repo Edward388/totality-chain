@@ -100,3 +100,11 @@ end LibAccGateDeg
 #print axioms LibAccGateDeg.degLe_esymI
 #print axioms LibAccGateDeg.degLe_prodE
 #print axioms LibAccGateDeg.degLe_modPeI
+
+#print axioms LibAccGateDeg.degLe_varI
+#print axioms LibAccGateDeg.degLe_one_sub
+#print axioms LibAccGateDeg.degLe_linI
+#print axioms LibAccGateDeg.degLe_linN
+#print axioms LibAccGateDeg.degLe_round
+#print axioms LibAccGateDeg.degLe_prodR
+#print axioms LibAccGateDeg.degLe_factI

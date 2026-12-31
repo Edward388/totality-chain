@@ -144,3 +144,7 @@ end LibConvTrunc
 #print axioms LibConvTrunc.conv_binom_hi
 #print axioms LibConvTrunc.conv_binom_lo
 #print axioms LibConvTrunc.prodF_stable
+
+#print axioms LibConvTrunc.swap_form
+#print axioms LibConvTrunc.spike_or
+#print axioms LibConvTrunc.spike_at

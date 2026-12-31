@@ -46,3 +46,6 @@ end LibCovSym
 
 #print axioms LibCovSym.covPair_swap
 #print axioms LibCovSym.covPair_diag
+
+#print axioms LibCovSym.covRow_swap
+#print axioms LibCovSym.covRow_diag

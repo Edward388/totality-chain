@@ -39,3 +39,5 @@ end LibSep
 
 #print axioms LibSep.double_root_zero
 #print axioms LibSep.no_double_root
+
+#print axioms LibSep.ev_lin

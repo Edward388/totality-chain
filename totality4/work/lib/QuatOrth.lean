@@ -173,3 +173,5 @@ end LibQuatOrth
 #print axioms LibQuatOrth.orth_L
 #print axioms LibQuatOrth.orth_R
 #print axioms LibQuatOrth.four_squares
+
+#print axioms LibQuatOrth.lt4

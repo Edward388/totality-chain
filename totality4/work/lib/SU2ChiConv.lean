@@ -162,3 +162,9 @@ end LibSU2ChiConv
 #print axioms LibSU2ChiConv.ddchi_conv
 #print axioms LibSU2ChiConv.conv_at2
 #print axioms LibSU2ChiConv.ddchi_at2
+
+#print axioms LibSU2ChiConv.cv_succ
+#print axioms LibSU2ChiConv.dconv_pair
+#print axioms LibSU2ChiConv.ddconv_pair
+#print axioms LibSU2ChiConv.cadd
+#print axioms LibSU2ChiConv.dd_at2_pair

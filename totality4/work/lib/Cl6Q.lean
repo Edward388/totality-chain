@@ -39,3 +39,5 @@ theorem cl6_Y (r0 : Nat) (h1 : 1 ≤ r0) (M' : Nat) (Y : TP R M') (hY : pw (tpR 
 end LibCl6Q
 
 #print axioms LibCl6Q.cl6_Y
+
+#print axioms LibCl6Q.ev_S6

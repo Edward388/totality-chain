@@ -297,3 +297,7 @@ end Found.Pnp26
 #print axioms Found.Pnp26.body_run
 #print axioms Found.Pnp26.loop_inv
 #print axioms Found.Pnp26.iter_spec
+#print axioms Found.Pnp26.in4
+#print axioms Found.Pnp26.in5
+#print axioms Found.Pnp26.in6
+#print axioms Found.Pnp26.in7

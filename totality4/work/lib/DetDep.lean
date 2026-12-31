@@ -62,3 +62,6 @@ end LibDetDep
 
 #print axioms LibDetDep.det_sub_comb
 #print axioms LibDetDep.det_dep
+
+#print axioms LibDetDep.setRow_k
+#print axioms LibDetDep.setRow_o

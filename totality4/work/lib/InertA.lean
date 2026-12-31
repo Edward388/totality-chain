@@ -136,3 +136,7 @@ end LibInertA
 #print axioms LibInertA.norm_qq
 #print axioms LibInertA.single_list
 #print axioms LibInertA.a_inert_sq
+
+#print axioms LibInertA.split_q
+#print axioms LibInertA.nil_of_empty
+#print axioms LibInertA.norm_q0

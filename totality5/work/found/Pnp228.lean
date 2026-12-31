@@ -261,3 +261,9 @@ end Found.Pnp228
 #print axioms Found.Pnp228.len_labs
 #print axioms Found.Pnp228.slC_le
 #print axioms Found.Pnp228.lY_le
+#print axioms Found.Pnp228.app_cmp1
+#print axioms Found.Pnp228.app_cmp2
+#print axioms Found.Pnp228.app_id
+#print axioms Found.Pnp228.tk_app
+#print axioms Found.Pnp228.dr_app
+#print axioms Found.Pnp228.rep_core

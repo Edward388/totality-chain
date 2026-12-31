@@ -52,3 +52,5 @@ end LibContRev
 
 #print axioms LibContRev.cont_rev
 #print axioms LibContRev.det_rev
+
+#print axioms LibContRev.rev_aux

@@ -184,3 +184,12 @@ end LibTheta8
 #print axioms LibTheta8.prime_data
 #print axioms LibTheta8.RH_one
 #print axioms LibTheta8.theta8
+
+#print axioms LibTheta8.chkMul_true
+#print axioms LibTheta8.F8_mul
+#print axioms LibTheta8.chi8_mul
+#print axioms LibTheta8.chkCases_true
+#print axioms LibTheta8.chkNorm_true
+#print axioms LibTheta8.ndvd8
+#print axioms LibTheta8.h_mod4
+#print axioms LibTheta8.theta8_half

@@ -117,3 +117,8 @@ end LibQuintW
 #print axioms LibQuintW.thB_zero
 #print axioms LibQuintW.wB_eq
 #print axioms LibQuintW.dbl_eq
+
+#print axioms LibQuintW.sg_negS
+#print axioms LibQuintW.sqN_negS
+#print axioms LibQuintW.prN_negS
+#print axioms LibQuintW.castZ_negS

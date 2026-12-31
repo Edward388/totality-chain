@@ -164,3 +164,4 @@ end Found
 #print axioms Found.ND.no_closed_ne
 #print axioms Found.ND.no_closed_atom
 #print axioms Found.ND.closed_arr_intro
+#print axioms Found.ND.arr_nf

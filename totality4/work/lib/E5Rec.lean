@@ -177,3 +177,11 @@ end LibE5Rec
 #print axioms LibE5Rec.pt4
 #print axioms LibE5Rec.D4_Z
 #print axioms LibE5Rec.c5_e5
+
+#print axioms LibE5Rec.mB_entry
+#print axioms LibE5Rec.mB0
+#print axioms LibE5Rec.I_lt
+#print axioms LibE5Rec.I_ge
+#print axioms LibE5Rec.q4_neg
+#print axioms LibE5Rec.Q4_neg
+#print axioms LibE5Rec.D5_e5

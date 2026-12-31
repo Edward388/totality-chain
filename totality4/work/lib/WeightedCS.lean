@@ -155,3 +155,13 @@ end LibWCS
 #print axioms LibWCS.weighted_cs
 #print axioms LibWCS.log_convex
 #print axioms LibWCS.mom_cs
+
+#print axioms LibWCS.wcross_eq
+#print axioms LibWCS.nn_wcross
+#print axioms LibWCS.nn_wlag
+#print axioms LibWCS.nn_pw
+#print axioms LibWCS.nn_one
+#print axioms LibWCS.nn_map
+#print axioms LibWCS.trip_A
+#print axioms LibWCS.trip_B
+#print axioms LibWCS.trip_C

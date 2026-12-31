@@ -83,3 +83,6 @@ end LibCMatEqv
 #print axioms LibCMatEqv.cent_mul
 #print axioms LibCMatEqv.ceq_mul
 #print axioms LibCMatEqv.ceq_trans
+
+#print axioms LibCMatEqv.ceq_refl
+#print axioms LibCMatEqv.ceq_symm

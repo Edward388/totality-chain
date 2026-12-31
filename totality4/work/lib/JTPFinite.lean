@@ -85,3 +85,6 @@ end LibJTPFinite
 #print axioms LibJTPFinite.tri_sq
 #print axioms LibJTPFinite.half_prod
 #print axioms LibJTPFinite.jtp_two
+
+#print axioms LibJTPFinite.prodF_ext
+#print axioms LibJTPFinite.prodF_mul

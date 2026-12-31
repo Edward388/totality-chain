@@ -72,3 +72,6 @@ end LibDisjGen
 #print axioms LibDisjGen.big
 #print axioms LibDisjGen.ne_one_gen
 #print axioms LibDisjGen.disjGen
+
+#print axioms LibDisjGen.nat_y
+#print axioms LibDisjGen.nat_x

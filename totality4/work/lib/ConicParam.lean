@@ -121,3 +121,7 @@ end LibConicParam
 #print axioms LibConicParam.to_quartic
 #print axioms LibConicParam.ex5_mu
 #print axioms LibConicParam.ex5
+
+#print axioms LibConicParam.phi_on_id
+#print axioms LibConicParam.Q_shift
+#print axioms LibConicParam.B_shift

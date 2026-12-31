@@ -209,3 +209,10 @@ end Found.Pnp218
 #print axioms Found.Pnp218.expand_cnt
 #print axioms Found.Pnp218.level_sum
 #print axioms Found.Pnp218.level_cnt
+#print axioms Found.Pnp218.sG_app
+#print axioms Found.Pnp218.allP_app
+#print axioms Found.Pnp218.allP_bind
+#print axioms Found.Pnp218.sG_nat
+#print axioms Found.Pnp218.sG_le
+#print axioms Found.Pnp218.allP_mem
+#print axioms Found.Pnp218.sG_pair

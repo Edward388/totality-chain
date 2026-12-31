@@ -78,3 +78,5 @@ end LibJTPTrunc
 #print axioms LibJTPTrunc.trunc_corr
 #print axioms LibJTPTrunc.nil_sq
 #print axioms LibJTPTrunc.jtp_trunc
+
+#print axioms LibJTPTrunc.trunc_rhs

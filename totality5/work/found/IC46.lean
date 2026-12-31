@@ -214,3 +214,7 @@ end Found
 #print axioms Found.IC.sFill_face
 #print axioms Found.IC.sFill_fills
 #print axioms Found.IC.sp_quasi
+#print axioms Found.IC.phiB_spec
+#print axioms Found.IC.canS_ex
+#print axioms Found.IC.phiS_spec
+#print axioms Found.IC.kanXv

@@ -243,3 +243,16 @@ end LibAccBMod
 #print axioms LibAccBMod.bmod_negSucc
 #print axioms LibAccBMod.bmod_range
 #print axioms LibAccBMod.bmod_bmod
+
+#print axioms LibAccBMod.ble_true
+#print axioms LibAccBMod.ble_false
+#print axioms LibAccBMod.ble_of_le
+#print axioms LibAccBMod.ble_false_of_lt
+#print axioms LibAccBMod.le_of_ble
+#print axioms LibAccBMod.lt_of_ble_false
+#print axioms LibAccBMod.add_cancel_r
+#print axioms LibAccBMod.sub_cancel
+#print axioms LibAccBMod.sub_eq_of
+#print axioms LibAccBMod.lt_of_two
+#print axioms LibAccBMod.emd_lt
+#print axioms LibAccBMod.bmod_add_mul

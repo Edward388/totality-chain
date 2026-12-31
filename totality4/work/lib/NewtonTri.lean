@@ -72,3 +72,5 @@ end LibNewtonTri
 
 #print axioms LibNewtonTri.newton_gen
 #print axioms LibNewtonTri.tri_newton
+
+#print axioms LibNewtonTri.ps_sum

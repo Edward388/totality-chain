@@ -177,3 +177,6 @@ end LibFFSum
 #print axioms LibFFSum.exists_nontriv
 #print axioms LibFFSum.powsum_div
 
+
+#print axioms LibFFSum.onehot_dist_K
+#print axioms LibFFSum.len_units

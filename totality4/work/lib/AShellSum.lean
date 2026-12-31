@@ -307,3 +307,21 @@ end LibAShellSum
 #print axioms LibAShellSum.prod_one_add
 #print axioms LibAShellSum.len_subs
 #print axioms LibAShellSum.expand_through
+
+#print axioms LibAShellSum.ip
+#print axioms LibAShellSum.ineg
+#print axioms LibAShellSum.memL_app
+#print axioms LibAShellSum.len_erase
+#print axioms LibAShellSum.mem_erase
+#print axioms LibAShellSum.sum_zero
+#print axioms LibAShellSum.sumK_app
+#print axioms LibAShellSum.sumK_map'
+#print axioms LibAShellSum.sumK_ext_mem
+#print axioms LibAShellSum.uniq_neg
+#print axioms LibAShellSum.neg_add'
+#print axioms LibAShellSum.mem_rng
+#print axioms LibAShellSum.len_tI
+#print axioms LibAShellSum.mem_tI
+#print axioms LibAShellSum.bnd_add
+#print axioms LibAShellSum.len_app'
+#print axioms LibAShellSum.len_map''

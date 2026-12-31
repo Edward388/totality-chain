@@ -133,3 +133,6 @@ end Found.Pnp246
 #print axioms Found.Pnp246.w_len
 #print axioms Found.Pnp246.sr_rr
 #print axioms Found.Pnp246.sr_wr
+#print axioms Found.Pnp246.sr_isE
+#print axioms Found.Pnp246.sr_isE2
+#print axioms Found.Pnp246.cf_s1

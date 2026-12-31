@@ -186,3 +186,17 @@ end Found
 #print axioms Found.TP.real_ok
 #print axioms Found.TP.good_lin
 #print axioms Found.TP.hmove_col
+#print axioms Found.TP.natF_step
+#print axioms Found.TP.hh_std
+#print axioms Found.TP.le_of_sub0
+#print axioms Found.TP.add_nn
+#print axioms Found.TP.lin_le
+#print axioms Found.TP.lin_lt_le
+#print axioms Found.TP.ncase_lin
+#print axioms Found.TP.ncase_congr
+#print axioms Found.TP.ix_src
+#print axioms Found.TP.ox_snk
+#print axioms Found.TP.mix_px
+#print axioms Found.TP.mix_wd
+#print axioms Found.TP.mix_ox
+#print axioms Found.TP.mix_ix

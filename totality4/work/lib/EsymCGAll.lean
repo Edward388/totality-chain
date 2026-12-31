@@ -132,3 +132,6 @@ end LibEsymCGAll
 #print axioms LibEsymCGAll.cgl_key
 #print axioms LibEsymCGAll.cg_perm
 #print axioms LibEsymCGAll.cg_all
+
+#print axioms LibEsymCGAll.map_c
+#print axioms LibEsymCGAll.rts_idx

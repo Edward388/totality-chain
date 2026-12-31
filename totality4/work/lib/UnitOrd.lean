@@ -82,3 +82,5 @@ end LibUnitOrd
 #print axioms LibUnitOrd.search
 #print axioms LibUnitOrd.unit_ord
 #print axioms LibUnitOrd.pepin
+
+#print axioms LibUnitOrd.pw_unit

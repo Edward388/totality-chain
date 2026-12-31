@@ -132,3 +132,5 @@ end Found
 #print axioms Found.Eff.s_law
 #print axioms Found.Eff.k_law
 #print axioms Found.Eff.lam_beta
+#print axioms Found.Eff.k_def
+#print axioms Found.Eff.s_def2

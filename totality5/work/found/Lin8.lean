@@ -375,3 +375,17 @@ end Found
 #print axioms Found.Lind.sPres
 #print axioms Found.Lind.sCh
 #print axioms Found.Lind.sTheta
+#print axioms Found.Lind.eq_down
+#print axioms Found.Lind.eq_le
+#print axioms Found.Lind.le_split
+#print axioms Found.Lind.pos
+#print axioms Found.Lind.two_inj
+#print axioms Found.Lind.two_ne
+#print axioms Found.Lind.lmap_inj
+#print axioms Found.Lind.inj1
+#print axioms Found.Lind.inj2
+#print axioms Found.Lind.inj3
+#print axioms Found.Lind.sNA
+#print axioms Found.Lind.sNB
+#print axioms Found.Lind.unwrap
+#print axioms Found.Lind.chain_at

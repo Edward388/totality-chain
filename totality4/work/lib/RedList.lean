@@ -149,3 +149,8 @@ end LibRedList
 #print axioms LibRedList.out_list
 #print axioms LibRedList.split_gen
 #print axioms LibRedList.split23
+
+#print axioms LibRedList.sq_lt
+#print axioms LibRedList.le_cancel_r
+#print axioms LibRedList.bounds
+#print axioms LibRedList.chk23

@@ -121,3 +121,13 @@ end LibComp15
 #print axioms LibComp15.gen1
 #print axioms LibComp15.gen2
 #print axioms LibComp15.not_both
+
+#print axioms LibComp15.res15
+#print axioms LibComp15.md3_of_md15
+#print axioms LibComp15.md5_of_md15
+#print axioms LibComp15.inL2_spec
+#print axioms LibComp15.conclude
+#print axioms LibComp15.sh1
+#print axioms LibComp15.sh2
+#print axioms LibComp15.c4
+#print axioms LibComp15.c15

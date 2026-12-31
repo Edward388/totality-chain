@@ -163,3 +163,12 @@ end LibSU2SMatrix
 #print axioms LibSU2SMatrix.inv_ne
 #print axioms LibSU2SMatrix.s_orth
 #print axioms LibSU2SMatrix.s_diag
+
+#print axioms LibSU2SMatrix.sS_add
+#print axioms LibSU2SMatrix.sS_neg
+#print axioms LibSU2SMatrix.sS_gS
+#print axioms LibSU2SMatrix.pw_add
+#print axioms LibSU2SMatrix.mul_pw
+#print axioms LibSU2SMatrix.pw_one'
+#print axioms LibSU2SMatrix.gS_root
+#print axioms LibSU2SMatrix.gS_one

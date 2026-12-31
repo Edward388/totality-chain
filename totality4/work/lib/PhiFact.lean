@@ -100,3 +100,10 @@ end LibPhiFact
 
 #print axioms LibPhiFact.phi_pp
 #print axioms LibPhiFact.phi_fact
+
+#print axioms LibPhiFact.prime_dvd_pow
+#print axioms LibPhiFact.nF_pos
+#print axioms LibPhiFact.not_dvd_nF
+#print axioms LibPhiFact.add_cancel
+#print axioms LibPhiFact.mem_map_fst
+#print axioms LibPhiFact.prime_of_isPrimeB

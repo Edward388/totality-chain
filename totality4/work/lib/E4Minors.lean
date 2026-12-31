@@ -195,3 +195,9 @@ end LibE4Minors
 #print axioms LibE4Minors.m4_split
 #print axioms LibE4Minors.reindex3
 #print axioms LibE4Minors.e4_minors
+
+#print axioms LibE4Minors.q_eq1
+#print axioms LibE4Minors.q_eq2
+#print axioms LibE4Minors.perm_outer
+#print axioms LibE4Minors.perm_inner
+#print axioms LibE4Minors.sum3_add

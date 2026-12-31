@@ -252,3 +252,7 @@ end Found
 #print axioms Found.graph_single
 #print axioms Found.rel_is_graph
 #print axioms Found.graph_witness_roundtrip
+#print axioms Found.join_id
+#print axioms Found.id_join
+#print axioms Found.join_rev
+#print axioms Found.ap_join

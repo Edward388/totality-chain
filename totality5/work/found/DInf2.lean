@@ -198,3 +198,15 @@ end Found
 #print axioms Found.DI.iota_pi
 #print axioms Found.DI.iota_chain
 #print axioms Found.DI.sup_iota
+#print axioms Found.DI.eqv_map
+#print axioms Found.DI.eqv_fn
+#print axioms Found.DI.th0
+#print axioms Found.DI.ht0
+#print axioms Found.DI.pbot
+#print axioms Found.DI.sup_eqv
+#print axioms Found.DI.iota_mono
+#print axioms Found.DI.pi_iota
+#print axioms Found.DI.total
+#print axioms Found.DI.ep_compat
+#print axioms Found.DI.down_eq
+#print axioms Found.DI.up_le

@@ -148,3 +148,15 @@ end Found
 #print axioms Found.IC.J_resp
 #print axioms Found.IC.J_id
 #print axioms Found.IC.J_comp
+#print axioms Found.IC.jf_front
+#print axioms Found.IC.jf_back
+#print axioms Found.IC.split_ic
+#print axioms Found.IC.not_back_lt
+#print axioms Found.IC.le_cancel_r
+#print axioms Found.IC.add_cancel_r
+#print axioms Found.IC.back_le
+#print axioms Found.IC.back_lt
+#print axioms Found.IC.jmap_front
+#print axioms Found.IC.jmap_back
+#print axioms Found.IC.front_le_back
+#print axioms Found.IC.jmap_bound

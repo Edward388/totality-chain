@@ -111,3 +111,4 @@ end Found
 #print axioms Found.NbE.eval_good
 #print axioms Found.NbE.nf_normal
 #print axioms Found.NbE.ex_nf
+#print axioms Found.NbE.lookup_good

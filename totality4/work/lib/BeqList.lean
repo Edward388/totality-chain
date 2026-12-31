@@ -121,3 +121,6 @@ end LibBeqList
 #print axioms LibBeqList.beqLN_eq
 #print axioms LibBeqList.beqLB_eq
 #print axioms LibBeqList.ex_mem
+
+#print axioms LibBeqList.and_split
+#print axioms LibBeqList.or_split

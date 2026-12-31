@@ -1,0 +1,77 @@
+/-
+  T330 generated piece Sn3567 (gen_seedless.py from found/Nc3567, seedless count of Pnp3613/Pnp3614). found/Sn3567 -- H67 route (i), step 8f-5c-4: the decider's yes and no answers.
+  Take the points allBits (n + 1), the default point d of length n + 1 and the empty start list. If the table f agrees
+  with a good vote circuit V of size s0 on every point, the decider's output after N rounds is [true] (out_yes, by
+  gap_yes of Pnp2793 and out_dec of Pnp3566). For the parameters of the gap argument, every seed list g (with the seed
+  lengths the decider needs; the seedless count does not use it) and every table f with no small circuit and no good vote circuit of
+  size L, the output is [false] (out_no, by gap_noPhi of Pnp3613).
+    * pts_len, out_yes, out_no.
+  CIC dependence: none.
+-/
+import found.Sn3566
+import found.Pnp2824
+import found.Pnp2812
+import found.Sl3585
+import found.Pnp3614
+namespace Found.Sn3567
+set_option autoImplicit false
+open Found.Pnp4 (enc)
+open Found.Pnp20 (revApp)
+open Found.Pnp8 (allBits)
+open Found.Pnp9 (pow2)
+open Found.Pnp3366 (foldS)
+open Found.Sn3415 (itG)
+open Found.Sl3436 (stepH6)
+open Found.Sl3440 (h2)
+open Found.Sn3455 (srcF v0F)
+open Found.Pnp2673 (pairsOf)
+open Found.Sl3562 (hPf)
+open Found.Sn3565 (hOq)
+open Found.Pnp2512 (NG runN WFC)
+open Found.Pnp2600 (votes)
+open Found.Pnp2603 (GoodR)
+open Found.Pnp679 (rdW)
+
+theorem pts_len (n : Nat) (y : List Bool) (h : List.Mem y (allBits (n + 1))) : y.length = n + 1 :=
+  Found.Pnp8.allBits_len (n + 1) y (Found.Pnp2673.mem_InL y _ h)
+
+/-- **yes: a table with a good vote circuit gives output true.** -/
+theorem out_yes (n L l M c hh s0 : Nat) (g : Nat -> List (List Bool)) (f : List Bool -> Bool) (d : List Bool)
+    (hd : d.length = n + 1)
+    (hg : forall m, m < M -> forall z, List.Mem z (g m) -> m * (l * L + 1) <= z.length) (N : Nat)
+    (hL : (2 * s0 + 1) * (n + 1 + s0) <= L)
+    (V : Prod (List NG) Nat) (hV : GoodR (n + 1) s0 V) (hf : forall y : List Bool, y.length = n + 1 -> votes y V = f y) :
+    revApp (hOq d (false :: foldS (Found.Sl3557.hFs d)
+        (hPf (false :: itG stepH6 h2 (srcF d.length f) N (v0F n L l M hh g d.length (pairsOf f []))))
+        (srcF d.length f))) [] = [true] := by
+  rw [Found.Sn3566.out_dec n L l M c hh g f d hg [] N, hd]
+  rw [Found.Pnp2793.gap_yes n s0 L hL f V hV hf _ (Found.Pnp2812.qpts_len n _ d hd (allBits (n + 1)) (pts_len n) N _
+    (Found.Pnp2812.firstD_len f _ d (n + 1) hd (allBits (n + 1)) (pts_len n)))]
+
+/-- **no: for every seed list, every hard table gives output false (seedless count).** -/
+theorem out_no (n k h E s0 L : Nat) (hkh : k + 1 = (h + 1) + (h + 1)) (hN : (allBits (n + 1)).length * 2 ^ k < (E + 1) ^ (h + 1))
+    (l c M hh N : Nat) (hc : 1 <= c)
+    (hcM : forall m, m < M -> (Found.Pnp3610.lwF l L m + 1) * Found.Pnp3610.lwF l L m + 1 < 2 ^ c)
+    (hM : ((2 ^ L) ^ l + 1) * pow2 c <= pow2 M)
+    (hb : 2 * (pow2 c * pow2 c * 2) * E ^ l <= (E + 1) ^ l) (d : List Bool)
+    (hRl : (2 ^ L) ^ l <= 2 ^ N) (hl : 2 * (pow2 c * pow2 c * 2) + 1 <= 2 ^ l)
+    (hd : d.length = n + 1) (_hL : (2 * s0 + 1) * (n + 1 + s0) <= L) :
+    forall g : Nat -> List (List Bool), (forall m, m < M -> forall z, List.Mem z (g m) -> z.length = m * (l * L + 1) + m) ->
+      forall f : List Bool -> Bool,
+      (forall (C : List NG) (o : Nat), WFC (n + 1) 0 C -> o < n + 1 + C.length -> C.length <= 3 + k * L + 3 * (h + 1) * k ->
+        Exists fun y => List.Mem y (allBits (n + 1)) /\ rdW (runN y C) o ≠ f y) ->
+      (forall V, GoodR (n + 1) L V -> Exists fun y => List.Mem y (allBits (n + 1)) /\ votes y V ≠ f y) ->
+      revApp (hOq d (false :: foldS (Found.Sl3557.hFs d)
+        (hPf (false :: itG stepH6 h2 (srcF d.length f) N (v0F n L l M hh g d.length (pairsOf f []))))
+        (srcF d.length f))) [] = [false] :=
+  fun g hT f hno hno2 => by
+      have hg' : forall m, m < M -> forall z, List.Mem z (g m) -> m * (l * L + 1) <= z.length := fun m hm z hz => by
+        rw [hT m hm z hz]; exact Nat.le_add_right _ _
+      rw [Found.Sn3566.out_dec n L l M c hh g f d hg' [] N, hd,
+        Found.Pnp3613.gap_noPhi n k h E L (allBits (n + 1)) (pts_len n) hkh hN l c M hh N hc hcM hM hb d d hRl hl g f hno hno2]
+
+end Found.Sn3567
+
+#print axioms Found.Sn3567.pts_len
+#print axioms Found.Sn3567.out_yes
+#print axioms Found.Sn3567.out_no

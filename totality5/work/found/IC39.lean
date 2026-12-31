@@ -257,3 +257,15 @@ end Found
 #print axioms Found.IC.cm_right
 #print axioms Found.IC.cm_left
 #print axioms Found.IC.CubeS
+#print axioms Found.IC.bor_le1
+#print axioms Found.IC.bor_mono
+#print axioms Found.IC.bor_congr
+#print axioms Found.IC.le_bor
+#print axioms Found.IC.selC_in
+#print axioms Found.IC.selC_le
+#print axioms Found.IC.selC_mono
+#print axioms Found.IC.cmH_le1
+#print axioms Found.IC.cm_one
+#print axioms Found.IC.one_cm
+#print axioms Found.IC.cm_le1
+#print axioms Found.IC.cm_at

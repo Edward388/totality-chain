@@ -191,3 +191,9 @@ end Found
 #print axioms Found.IZ.fin_in
 #print axioms Found.IZ.fine_base
 #print axioms Found.IZ.fine_mem
+#print axioms Found.IZ.sat_FinF
+#print axioms Found.IZ.adj_exists
+#print axioms Found.IZ.empty_exists
+#print axioms Found.IZ.empty_ceq
+#print axioms Found.IZ.fin_resp
+#print axioms Found.IZ.fin_empty

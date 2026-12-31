@@ -74,3 +74,7 @@ end LibHeckePowComm
 #print axioms LibHeckePowComm.hkr_ext
 #print axioms LibHeckePowComm.hkr_comb
 #print axioms LibHeckePowComm.hkr_comm_pp
+
+#print axioms LibHeckePowComm.hkr_ext2
+#print axioms LibHeckePowComm.hkr_comb2
+#print axioms LibHeckePowComm.hkr_comm_pp2

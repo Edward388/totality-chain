@@ -62,3 +62,6 @@ end LibCubic83
 #print axioms LibCubic83.disj83
 #print axioms LibCubic83.disj107
 #print axioms LibCubic83.disj139
+
+#print axioms LibCubic83.ndvG
+#print axioms LibCubic83.p0'

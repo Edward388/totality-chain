@@ -62,3 +62,9 @@ theorem amgm_w (h10 : K.one ≠ K.zero) (a b : R) (ha : O.le K.zero a) (hb : O.l
 end LibAmGmW
 
 #print axioms LibAmGmW.amgm_w
+
+#print axioms LibAmGmW.rp_len
+#print axioms LibAmGmW.rp_s1
+#print axioms LibAmGmW.rp_prod
+#print axioms LibAmGmW.rp_mem
+#print axioms LibAmGmW.castN_add2

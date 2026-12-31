@@ -363,3 +363,10 @@ end Found.Pnp212
 #print axioms Found.Pnp212.men_mkOr
 #print axioms Found.Pnp212.men_rst
 #print axioms Found.Pnp212.cnt_zero
+#print axioms Found.Pnp212.isC_some
+#print axioms Found.Pnp212.lv_cond
+#print axioms Found.Pnp212.add4
+#print axioms Found.Pnp212.or_true_cases
+#print axioms Found.Pnp212.men_cond
+#print axioms Found.Pnp212.or_intro_l
+#print axioms Found.Pnp212.or_intro_r

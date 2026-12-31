@@ -154,3 +154,6 @@ end Found
 #print axioms Found.Eff.prodO
 #print axioms Found.Eff.pi1
 #print axioms Found.Eff.pi2
+#print axioms Found.Eff.pE
+#print axioms Found.Eff.Ep
+#print axioms Found.Eff.ex_into

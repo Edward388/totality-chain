@@ -36,3 +36,6 @@ end LibWeierComm
 
 #print axioms LibWeierComm.add_comm_pt
 #print axioms LibWeierComm.ny_ny
+
+#print axioms LibWeierComm.third_x_comm
+#print axioms LibWeierComm.line_comm

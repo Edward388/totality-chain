@@ -48,3 +48,7 @@ end LibDirMobius
 
 #print axioms LibDirMobius.mobius_local
 #print axioms LibDirMobius.zeta_mobius
+
+#print axioms LibDirMobius.mu_mult
+#print axioms LibDirMobius.pow1
+#print axioms LibDirMobius.mu_pp

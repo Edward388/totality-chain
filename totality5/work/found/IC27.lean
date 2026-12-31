@@ -118,3 +118,6 @@ end Found
 #print axioms Found.IC.ELS
 #print axioms Found.IC.piL
 #print axioms Found.IC.ext_of_sec
+#print axioms Found.IC.lam_map
+#print axioms Found.IC.lam_eqv
+#print axioms Found.IC.pt_comp

@@ -108,3 +108,8 @@ end LibAccAmpDepth
 #print axioms LibAccAmpDepth.pow2_le_sqNat
 #print axioms LibAccAmpDepth.fold_depth
 #print axioms LibAccAmpDepth.fold_auto
+
+#print axioms LibAccAmpDepth.depthAux_spec
+#print axioms LibAccAmpDepth.depthAux_le
+#print axioms LibAccAmpDepth.pow3_le
+#print axioms LibAccAmpDepth.two_le_sqNat

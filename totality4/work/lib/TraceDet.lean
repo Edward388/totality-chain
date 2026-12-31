@@ -68,3 +68,5 @@ end LibTraceDet
 
 #print axioms LibTraceDet.cv_congr_le
 #print axioms LibTraceDet.trace_det
+
+#print axioms LibTraceDet.c_zero_any

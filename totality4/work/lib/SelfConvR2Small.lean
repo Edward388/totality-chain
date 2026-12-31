@@ -143,3 +143,6 @@ end LibSelfConvR2Small
 #print axioms LibSelfConvR2Small.r2_small5
 #print axioms LibSelfConvR2Small.r2_identity6
 #print axioms LibSelfConvR2Small.r2_small6
+
+#print axioms LibSelfConvR2Small.castN_nonneg
+#print axioms LibSelfConvR2Small.add_nn

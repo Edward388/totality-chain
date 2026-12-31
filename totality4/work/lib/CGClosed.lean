@@ -176,3 +176,18 @@ end LibCGClosed
 #print axioms LibCGClosed.diag
 #print axioms LibCGClosed.step
 #print axioms LibCGClosed.cg_fast
+
+#print axioms LibCGClosed.ble_refl
+#print axioms LibCGClosed.ble_true_of_le
+#print axioms LibCGClosed.le_of_ble_true
+#print axioms LibCGClosed.gt_of_ble_false
+#print axioms LibCGClosed.ble_false_of_gt
+#print axioms LibCGClosed.antisymm_beq
+#print axioms LibCGClosed.ne_succ
+#print axioms LibCGClosed.ne_add_succ
+#print axioms LibCGClosed.dk_self
+#print axioms LibCGClosed.dk_ne
+#print axioms LibCGClosed.mod2_add2
+#print axioms LibCGClosed.mod2_dbl
+#print axioms LibCGClosed.mod2_dbl1
+#print axioms LibCGClosed.dist_le

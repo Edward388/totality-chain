@@ -273,3 +273,4 @@ end Found
 #print axioms Found.MR.proj
 #print axioms Found.MR.sound
 #print axioms Found.MR.interpret
+#print axioms Found.MR.mrH_ext

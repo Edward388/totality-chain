@@ -101,3 +101,6 @@ end LibOrdCount
 #print axioms LibOrdCount.ordG_iff
 #print axioms LibOrdCount.one_order
 #print axioms LibOrdCount.count_by_order
+
+#print axioms LibOrdCount.pos_of_mem_divs
+#print axioms LibOrdCount.no_order

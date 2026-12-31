@@ -330,3 +330,9 @@ end Found
 
 #print axioms Found.TP.valid_col
 #print axioms Found.TP.generic_col
+#print axioms Found.TP.le_sub0
+#print axioms Found.TP.le_subs
+#print axioms Found.TP.ne_of_inc
+#print axioms Found.TP.X_op
+#print axioms Found.TP.inc_ne
+#print axioms Found.TP.xr_box

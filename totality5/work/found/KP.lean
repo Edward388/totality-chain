@@ -90,3 +90,7 @@ end Found
 
 #print axioms Found.KP.sat_resp
 #print axioms Found.KP.d0_separation
+#print axioms Found.KP.envEq_cons
+#print axioms Found.KP.envEq_symm
+#print axioms Found.KP.ball_tr
+#print axioms Found.KP.bex_tr

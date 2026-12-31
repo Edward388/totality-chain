@@ -203,3 +203,20 @@ end Found.Pnp1166
 
 #print axioms Found.Pnp1166.lin_B
 #print axioms Found.Pnp1166.diag_lin
+#print axioms Found.Pnp1166.e_cf
+#print axioms Found.Pnp1166.e_cF
+#print axioms Found.Pnp1166.e_sB
+#print axioms Found.Pnp1166.e_full
+#print axioms Found.Pnp1166.e_sx
+#print axioms Found.Pnp1166.e_Ug
+#print axioms Found.Pnp1166.e_U
+#print axioms Found.Pnp1166.e_B
+#print axioms Found.Pnp1166.lin3
+#print axioms Found.Pnp1166.lin4
+#print axioms Found.Pnp1166.lin_T
+#print axioms Found.Pnp1166.lin_cf
+#print axioms Found.Pnp1166.lin_F
+#print axioms Found.Pnp1166.lin_M
+#print axioms Found.Pnp1166.lin_Ful
+#print axioms Found.Pnp1166.lin_Sx
+#print axioms Found.Pnp1166.lin_U

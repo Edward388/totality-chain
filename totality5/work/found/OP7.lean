@@ -134,3 +134,5 @@ end Found
 #print axioms Found.OP.elIso_start
 #print axioms Found.OP.elIso_end
 #print axioms Found.OP.uaU_beta
+#print axioms Found.OP.bdU_0
+#print axioms Found.OP.bdU_1

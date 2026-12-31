@@ -184,3 +184,7 @@ end LibTwoSqPi
 #print axioms LibTwoSqPi.sigp_spec
 #print axioms LibTwoSqPi.pos_of_mul
 #print axioms LibTwoSqPi.taup_spec
+
+#print axioms LibTwoSqPi.nat_eq
+#print axioms LibTwoSqPi.dv_mul
+#print axioms LibTwoSqPi.cancel_p

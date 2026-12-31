@@ -215,3 +215,9 @@ end Found
 #print axioms Found.DN.ind_gg
 #print axioms Found.DN.coll_gg
 #print axioms Found.DN.ax_gg
+#print axioms Found.DN.st_atom
+#print axioms Found.DN.st_bot
+#print axioms Found.DN.st_neg
+#print axioms Found.DN.st_conj
+#print axioms Found.DN.st_imp
+#print axioms Found.DN.st_all

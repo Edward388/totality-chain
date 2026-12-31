@@ -88,3 +88,8 @@ end LibAntiSym
 #print axioms LibAntiSym.prod_ssum
 #print axioms LibAntiSym.cauchy_trunc
 #print axioms LibAntiSym.anti_eq_ssum
+
+#print axioms LibAntiSym.ssum_mul_r
+#print axioms LibAntiSym.ssum_mul_l
+#print axioms LibAntiSym.ssum_ext
+#print axioms LibAntiSym.succ_sub_succ'

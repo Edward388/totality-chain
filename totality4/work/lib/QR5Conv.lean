@@ -33,3 +33,5 @@ theorem five_square_iff (g : Nat) (hq : FTAChain.Pr (g + g + 1)) (hne : 2 ≠ g)
 end LibQR5Conv
 
 #print axioms LibQR5Conv.five_square_iff
+
+#print axioms LibQR5Conv.five_square_of_mod

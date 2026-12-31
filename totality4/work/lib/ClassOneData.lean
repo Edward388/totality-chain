@@ -69,3 +69,5 @@ end LibClassOneData
 #print axioms LibClassOneData.split_of
 #print axioms LibClassOneData.not_prime_of
 #print axioms LibClassOneData.data_of_dataB
+
+#print axioms LibClassOneData.or4

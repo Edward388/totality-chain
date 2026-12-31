@@ -73,3 +73,5 @@ end LibAccSubstM
 #print axioms LibAccSubstM.evalM_substM
 #print axioms LibAccSubstM.lenM_prodQ
 #print axioms LibAccSubstM.lenM_substM
+
+#print axioms LibAccSubstM.evalM_oneM

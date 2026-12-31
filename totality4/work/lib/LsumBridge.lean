@@ -21,3 +21,5 @@ theorem gauss_phi_ym {n : Nat} (hn : 0 < n) : YMChain.lsum phi (divs n) = n := b
 end LibLsumB
 
 #print axioms LibLsumB.gauss_phi_ym
+
+#print axioms LibLsumB.lsum_eq

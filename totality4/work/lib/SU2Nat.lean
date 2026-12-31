@@ -55,3 +55,5 @@ end LibSU2Nat
 #print axioms LibSU2Nat.pcN_top
 #print axioms LibSU2Nat.pc_cast
 #print axioms LibSU2Nat.pow_chi_nat
+
+#print axioms LibSU2Nat.ev_congr

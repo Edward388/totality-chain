@@ -190,3 +190,16 @@ end Found
 #print axioms Found.BethS.strong_stage
 #print axioms Found.BethS.below_stage
 #print axioms Found.BethS.strong_limit
+#print axioms Found.BethS.acc_back
+#print axioms Found.BethS.wfW
+#print axioms Found.BethS.B_eq
+#print axioms Found.BethS.cast_inj
+#print axioms Found.BethS.up_inj
+#print axioms Found.BethS.stage_inj
+#print axioms Found.BethS.sub_eq
+#print axioms Found.BethS.ospec_ex
+#print axioms Found.BethS.onat_inj
+#print axioms Found.BethS.upto_countable
+#print axioms Found.BethS.low_inj
+#print axioms Found.BethS.nat_pn_inj
+#print axioms Found.BethS.w1_ne

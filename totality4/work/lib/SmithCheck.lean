@@ -146,3 +146,9 @@ end LibSmithCheck
 #print axioms LibSmithCheck.smith_check_unit
 #print axioms LibSmithCheck.test3
 #print axioms LibSmithCheck.test3_ne
+
+#print axioms LibSmithCheck.and_split
+#print axioms LibSmithCheck.or_split
+#print axioms LibSmithCheck.of_eqB
+#print axioms LibSmithCheck.entry_of
+#print axioms LibSmithCheck.ne_of_not_eqB

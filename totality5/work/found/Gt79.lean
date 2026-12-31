@@ -64,3 +64,4 @@ end Gt
 end Found
 
 #print axioms Found.Gt.locEq_pair
+#print axioms Found.Gt.assoc3

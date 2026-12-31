@@ -104,3 +104,6 @@ end LibSym2
 #print axioms LibSym2.s2_mul
 #print axioms LibSym2.s2_pow
 #print axioms LibSym2.tr_s2_pow
+
+#print axioms LibSym2.three
+#print axioms LibSym2.s2_congr

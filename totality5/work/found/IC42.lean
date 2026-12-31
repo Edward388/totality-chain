@@ -144,3 +144,5 @@ end Found
 #print axioms Found.IC.dval_mp
 #print axioms Found.IC.desc_mp
 #print axioms Found.IC.desc_ex
+#print axioms Found.IC.sk_le_sk
+#print axioms Found.IC.dval_eqv

@@ -59,3 +59,5 @@ end LibQR5
 
 #print axioms LibQR5.sq_mod5
 #print axioms LibQR5.five_square_mod
+
+#print axioms LibQR5.par_double

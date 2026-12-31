@@ -193,3 +193,5 @@ end Found.Pnp132
 #print axioms Found.Pnp132.sat_cons
 #print axioms Found.Pnp132.sound
 #print axioms Found.Pnp132.refute_unsat
+#print axioms Found.Pnp132.evOr_dual
+#print axioms Found.Pnp132.evAnd_dual

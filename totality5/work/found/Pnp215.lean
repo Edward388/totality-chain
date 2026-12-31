@@ -206,3 +206,11 @@ end Found.Pnp215
 #print axioms Found.Pnp215.cubic
 #print axioms Found.Pnp215.stepG
 #print axioms Found.Pnp215.step1
+#print axioms Found.Pnp215.sumV_add
+#print axioms Found.Pnp215.sumV_zero
+#print axioms Found.Pnp215.sumV_le
+#print axioms Found.Pnp215.sumV_const
+#print axioms Found.Pnp215.sumV_tri
+#print axioms Found.Pnp215.min2
+#print axioms Found.Pnp215.add_cancel_r
+#print axioms Found.Pnp215.lit_free

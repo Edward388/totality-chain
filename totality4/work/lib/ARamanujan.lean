@@ -117,3 +117,5 @@ end LibARamanujan
 #print axioms LibARamanujan.powZ_cast
 #print axioms LibARamanujan.w_bound
 #print axioms LibARamanujan.v_ram
+
+#print axioms LibARamanujan.natAbs_mul_self'

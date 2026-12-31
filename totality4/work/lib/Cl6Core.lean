@@ -229,3 +229,8 @@ end LibCl6Core
 #print axioms LibCl6Core.dbl2
 #print axioms LibCl6Core.T_diff2
 #print axioms LibCl6Core.cl6_core
+
+#print axioms LibCl6Core.D1_neg
+#print axioms LibCl6Core.D2_neg
+#print axioms LibCl6Core.trN_negS
+#print axioms LibCl6Core.C0_neg

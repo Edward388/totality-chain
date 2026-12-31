@@ -89,3 +89,5 @@ end LibJTPSum
 #print axioms LibJTPSum.trunc_qp
 #print axioms LibJTPSum.jtp_fixed
 #print axioms LibJTPSum.jtp_weighted
+
+#print axioms LibJTPSum.trunc_neg

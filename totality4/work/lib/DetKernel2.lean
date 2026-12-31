@@ -151,3 +151,7 @@ theorem det_ne_iff (n : Nat) (A : Nat → Nat → R) :
 end LibDetKernel2
 #print axioms LibDetKernel2.ker
 #print axioms LibDetKernel2.det_ne_iff
+
+#print axioms LibDetKernel2.find_nz
+#print axioms LibDetKernel2.sg_sq
+#print axioms LibDetKernel2.sg_ne

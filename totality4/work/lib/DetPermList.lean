@@ -127,3 +127,8 @@ end LibDetPermList
 #print axioms LibDetPermList.wsum_swap
 #print axioms LibDetPermList.wsum_le
 #print axioms LibDetPermList.incr_id
+
+#print axioms LibDetPermList.len_swap
+#print axioms LibDetPermList.nth_swap_i
+#print axioms LibDetPermList.nth_swap_i1
+#print axioms LibDetPermList.nth_mem

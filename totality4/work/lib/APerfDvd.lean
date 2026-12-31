@@ -137,3 +137,13 @@ end LibAPerfDvd
 #print axioms LibAPerfDvd.odd_prime_in
 #print axioms LibAPerfDvd.a_ne2_35_11
 #print axioms LibAPerfDvd.c_ne2
+
+#print axioms LibAPerfDvd.prime_dvd_pow
+#print axioms LibAPerfDvd.not_dvd_one
+#print axioms LibAPerfDvd.sig_eq_of_closed
+#print axioms LibAPerfDvd.p5
+#print axioms LibAPerfDvd.p7
+#print axioms LibAPerfDvd.p13
+#print axioms LibAPerfDvd.p19
+#print axioms LibAPerfDvd.memQ4
+#print axioms LibAPerfDvd.c_ne2_35_11

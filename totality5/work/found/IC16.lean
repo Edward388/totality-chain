@@ -148,3 +148,7 @@ end Found
 #print axioms Found.IC.EWS
 #print axioms Found.IC.piW
 #print axioms Found.IC.liftV
+#print axioms Found.IC.pick_front
+#print axioms Found.IC.pick_back
+#print axioms Found.IC.mp_ceq'
+#print axioms Found.IC.pickL

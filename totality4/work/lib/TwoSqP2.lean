@@ -208,3 +208,14 @@ end LibTwoSqP2
 #print axioms LibTwoSqP2.tau_spec
 #print axioms LibTwoSqP2.Qb_QP
 #print axioms LibTwoSqP2.Q_two
+
+#print axioms LibTwoSqP2.le_sq
+#print axioms LibTwoSqP2.blt_true
+#print axioms LibTwoSqP2.blt_false
+#print axioms LibTwoSqP2.ble_true
+#print axioms LibTwoSqP2.ble_false
+#print axioms LibTwoSqP2.P_true
+#print axioms LibTwoSqP2.dec
+#print axioms LibTwoSqP2.P_mk
+#print axioms LibTwoSqP2.enc_lt
+#print axioms LibTwoSqP2.lt_of_sq

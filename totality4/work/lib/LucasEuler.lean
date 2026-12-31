@@ -191,3 +191,14 @@ end LibLucasEuler
 #print axioms LibLucasEuler.U_euler
 #print axioms LibLucasEuler.U_succ_p
 #print axioms LibLucasEuler.V_succ_p
+
+#print axioms LibLucasEuler.al_sq
+#print axioms LibLucasEuler.al_rec
+#print axioms LibLucasEuler.rec_snd
+#print axioms LibLucasEuler.rec_fst2
+#print axioms LibLucasEuler.castN_embL
+#print axioms LibLucasEuler.pw_embL
+#print axioms LibLucasEuler.pw_x_even
+#print axioms LibLucasEuler.pw_x_odd
+#print axioms LibLucasEuler.alpha_p
+#print axioms LibLucasEuler.U_euler2

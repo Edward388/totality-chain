@@ -188,3 +188,5 @@ end Found.Pnp779
 #print axioms Found.Pnp779.inc_down
 #print axioms Found.Pnp779.ar6
 #print axioms Found.Pnp779.inc_run
+#print axioms Found.Pnp779.keep_upd_r
+#print axioms Found.Pnp779.keep_upd_t

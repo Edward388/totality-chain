@@ -109,3 +109,5 @@ end LibEsymHermite2
 #print axioms LibEsymHermite2.H_tr
 #print axioms LibEsymHermite2.P_rec
 #print axioms LibEsymHermite2.hermite2
+
+#print axioms LibEsymHermite2.S_idx

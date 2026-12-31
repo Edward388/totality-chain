@@ -51,3 +51,4 @@ end Gt
 end Found
 
 #print axioms Found.Gt.force_agree
+#print axioms Found.Gt.leq_map_lt

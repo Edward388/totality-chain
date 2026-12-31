@@ -50,3 +50,5 @@ end LibHomogChange
 #print axioms LibHomogChange.rel_sc
 #print axioms LibHomogChange.homog_ratio
 #print axioms LibHomogChange.ratio_demo
+
+#print axioms LibHomogChange.homog_ok

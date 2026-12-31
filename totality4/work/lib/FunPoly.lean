@@ -47,3 +47,5 @@ end LibFunPoly
 #print axioms LibFunPoly.nodes_graph
 #print axioms LibFunPoly.fun_poly
 #print axioms LibFunPoly.poly_unique
+
+#print axioms LibFunPoly.mem_graph

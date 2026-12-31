@@ -67,3 +67,8 @@ end LibFastRat
 #print axioms LibFastRat.numF_eq
 #print axioms LibFastRat.denF_eq
 #print axioms LibFastRat.add_num
+
+#print axioms LibFastRat.divIF_eq
+#print axioms LibFastRat.add_den
+#print axioms LibFastRat.mul_num
+#print axioms LibFastRat.mul_den

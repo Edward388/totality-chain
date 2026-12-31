@@ -109,3 +109,6 @@ end LibDetSel
 
 #print axioms LibDetSel.search_desc
 #print axioms LibDetSel.det_sel
+
+#print axioms LibDetSel.mem_swap
+#print axioms LibDetSel.sel_swap

@@ -34,3 +34,5 @@ end LibPsumBasic
 
 #print axioms LibPsumBasic.psum_app
 #print axioms LibPsumBasic.psum_mono
+
+#print axioms LibPsumBasic.psum_nn

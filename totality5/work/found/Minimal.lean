@@ -314,3 +314,6 @@ end Found
 #print axioms Found.Prp.Three.HA3
 #print axioms Found.Prp.int_not_lem
 #print axioms Found.Prp.int_not_dne
+#print axioms Found.Prp.ext_mono
+#print axioms Found.Prp.hasEFQ_ext
+#print axioms Found.Prp.here

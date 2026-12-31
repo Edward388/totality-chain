@@ -246,3 +246,7 @@ end Found
 #print axioms Found.IL.soundness
 #print axioms Found.IL.consistent
 #print axioms Found.IL.ex_all_ex
+#print axioms Found.IL.envEqv_symm
+#print axioms Found.IL.envEqv_cons
+#print axioms Found.IL.env_lift
+#print axioms Found.IL.env_inst

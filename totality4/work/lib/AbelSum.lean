@@ -84,3 +84,9 @@ end LibAbelSum
 #print axioms LibAbelSum.abel_id
 #print axioms LibAbelSum.abel_upper
 #print axioms LibAbelSum.abel_lower
+
+#print axioms LibAbelSum.tele_b
+#print axioms LibAbelSum.ab_congr_le
+#print axioms LibAbelSum.sub_nn
+#print axioms LibAbelSum.ssum_le
+#print axioms LibAbelSum.ssum_mul_l

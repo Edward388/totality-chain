@@ -72,3 +72,7 @@ end LibUnitGen
 
 #print axioms LibUnitGen.sq_one
 #print axioms LibUnitGen.unit_gen
+
+#print axioms LibUnitGen.big
+#print axioms LibUnitGen.nat_y
+#print axioms LibUnitGen.nat_one

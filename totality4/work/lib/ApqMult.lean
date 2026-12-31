@@ -267,3 +267,8 @@ end LibApq
 #print axioms LibApq.sum_eq
 #print axioms LibApq.hard_ne
 #print axioms LibApq.a_mult
+
+#print axioms LibApq.nm_cj
+#print axioms LibApq.dv_norm
+#print axioms LibApq.mem_cons3
+#print axioms LibApq.mem_of4

@@ -337,3 +337,19 @@ end LibThetaFullTel
 #print axioms LibThetaFullTel.cert6
 #print axioms LibThetaFullTel.qk_nonneg
 #print axioms LibThetaFullTel.fullsum_lower
+
+#print axioms LibThetaFullTel.e_a
+#print axioms LibThetaFullTel.e_b
+#print axioms LibThetaFullTel.e_c
+#print axioms LibThetaFullTel.stepF
+#print axioms LibThetaFullTel.castN_4m8
+#print axioms LibThetaFullTel.D6_DD6
+#print axioms LibThetaFullTel.cert4
+#print axioms LibThetaFullTel.cert2
+#print axioms LibThetaFullTel.upg
+#print axioms LibThetaFullTel.q6
+#print axioms LibThetaFullTel.q4
+#print axioms LibThetaFullTel.q2
+#print axioms LibThetaFullTel.qk_odd
+#print axioms LibThetaFullTel.par2
+#print axioms LibThetaFullTel.qk3

@@ -229,3 +229,6 @@ end Found
 #print axioms Found.IZ.attP_uniq
 #print axioms Found.IZ.attP_exists
 #print axioms Found.IZ.valP_exists
+#print axioms Found.IZ.GP_resp
+#print axioms Found.IZ.def_GP
+#print axioms Found.IZ.valP_uniq

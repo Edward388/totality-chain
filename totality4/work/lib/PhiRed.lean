@@ -102,3 +102,7 @@ end LibPhiRed
 #print axioms LibPhiRed.phi_root
 #print axioms LibPhiRed.redP_hom
 #print axioms LibPhiRed.redP_ex
+
+#print axioms LibPhiRed.phig_supp
+#print axioms LibPhiRed.phig_one
+#print axioms LibPhiRed.evS_ext_lt

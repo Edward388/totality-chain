@@ -138,3 +138,6 @@ end LibAdj
 #print axioms LibAdj.adjL_left
 #print axioms LibAdj.left_eq_right
 #print axioms LibAdj.adj_left
+
+#print axioms LibAdj.mmul_congr_r
+#print axioms LibAdj.mmul_congr_l

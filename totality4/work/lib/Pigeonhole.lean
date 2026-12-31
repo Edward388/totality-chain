@@ -93,3 +93,6 @@ end LibPigeonhole
 #print axioms LibPigeonhole.inj_le
 #print axioms LibPigeonhole.search
 #print axioms LibPigeonhole.collide
+
+#print axioms LibPigeonhole.ne_of_beq_false
+#print axioms LibPigeonhole.lt_of_le_ne

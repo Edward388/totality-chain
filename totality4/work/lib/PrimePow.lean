@@ -175,3 +175,9 @@ end LibPrimePow
 #print axioms LibPrimePow.split_q
 #print axioms LibPrimePow.cop_pow
 #print axioms LibPrimePow.pp_witness
+
+#print axioms LibPrimePow.dvd_dec
+#print axioms LibPrimePow.pos_of_dvd
+#print axioms LibPrimePow.search
+#print axioms LibPrimePow.le_of_dvd
+#print axioms LibPrimePow.pow_pos

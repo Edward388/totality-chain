@@ -251,3 +251,16 @@ end Found
 #print axioms Found.Nom.swap_inter
 #print axioms Found.Nom.glue_inter
 #print axioms Found.Nom.swap_mono
+#print axioms Found.Nom.beq_true
+#print axioms Found.Nom.beq_false
+#print axioms Found.Nom.beq_refl
+#print axioms Found.Nom.swf_a
+#print axioms Found.Nom.swf_b
+#print axioms Found.Nom.swf_other
+#print axioms Found.Nom.memb_true
+#print axioms Found.Nom.memb_false
+#print axioms Found.Nom.mem_inter
+#print axioms Found.Nom.le_sumL
+#print axioms Found.Nom.fresh_not
+#print axioms Found.Nom.swap_comm
+#print axioms Found.Nom.inter_sub

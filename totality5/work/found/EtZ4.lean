@@ -160,3 +160,4 @@ end Found
 #print axioms Found.IZ.funset_ex
 #print axioms Found.IZ.ev_ex
 #print axioms Found.IZ.transpose_ex
+#print axioms Found.IZ.fn_sub

@@ -149,3 +149,7 @@ end LibJacobiCube
 #print axioms LibJacobiCube.termM
 #print axioms LibJacobiCube.cube_main
 #print axioms LibJacobiCube.jacobi_cube
+
+#print axioms LibJacobiCube.sgn_sq
+#print axioms LibJacobiCube.cubeM'
+#print axioms LibJacobiCube.qpr

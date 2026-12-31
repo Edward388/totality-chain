@@ -32,3 +32,8 @@ end LibWeierShort
 
 #print axioms LibWeierShort.short_c4
 #print axioms LibWeierShort.short_disc
+
+#print axioms LibWeierShort.short_b2
+#print axioms LibWeierShort.short_b4
+#print axioms LibWeierShort.short_b6
+#print axioms LibWeierShort.short_b8

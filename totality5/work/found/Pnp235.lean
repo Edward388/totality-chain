@@ -167,3 +167,7 @@ end Found.Pnp235
 #print axioms Found.Pnp235.shrink3
 #print axioms Found.Pnp235.balance
 #print axioms Found.Pnp235.spira
+#print axioms Found.Pnp235.dG_neg
+#print axioms Found.Pnp235.mx_le
+#print axioms Found.Pnp235.nc_pos
+#print axioms Found.Pnp235.small

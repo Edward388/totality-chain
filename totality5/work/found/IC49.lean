@@ -103,3 +103,4 @@ end Found
 #print axioms Found.IC.full_fill
 #print axioms Found.IC.quasi_full
 #print axioms Found.IC.kan_full
+#print axioms Found.IC.dg_le_of

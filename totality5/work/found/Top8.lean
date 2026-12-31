@@ -182,3 +182,14 @@ end Found
 #print axioms Found.TP.pq_before
 #print axioms Found.TP.qp_after
 #print axioms Found.TP.xpq
+#print axioms Found.TP.mul_in
+#print axioms Found.TP.after_in
+#print axioms Found.TP.openFt
+#print axioms Found.TP.pass_open
+#print axioms Found.TP.meet_X
+#print axioms Found.TP.XF0
+#print axioms Found.TP.XF1
+#print axioms Found.TP.openF0
+#print axioms Found.TP.openF1
+#print axioms Found.TP.segs0
+#print axioms Found.TP.segs1

@@ -88,3 +88,5 @@ end LibQBinomSym
 #print axioms LibQBinomSym.gb_diag
 #print axioms LibQBinomSym.pascal2
 #print axioms LibQBinomSym.gb_symm
+
+#print axioms LibQBinomSym.gb_one_col

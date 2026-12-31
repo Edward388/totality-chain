@@ -53,3 +53,5 @@ end LibContinuant
 
 #print axioms LibContinuant.det_cont
 #print axioms LibContinuant.transfer
+
+#print axioms LibContinuant.det_cont_aux

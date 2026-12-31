@@ -184,3 +184,8 @@ end LibSU2LevelStart
 #print axioms LibSU2LevelStart.start_images
 #print axioms LibSU2LevelStart.start_exact
 #print axioms LibSU2LevelStart.start_check
+
+#print axioms LibSU2LevelStart.mask_t
+#print axioms LibSU2LevelStart.mask_f
+#print axioms LibSU2LevelStart.Pw_up
+#print axioms LibSU2LevelStart.no_J0

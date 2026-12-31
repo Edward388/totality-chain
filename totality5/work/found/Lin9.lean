@@ -88,3 +88,5 @@ end Found
 #print axioms Found.Lind.Iso.symm'
 #print axioms Found.Lind.isoA
 #print axioms Found.Lind.isoB
+#print axioms Found.Lind.lmap_comp
+#print axioms Found.Lind.lmap_id

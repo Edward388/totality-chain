@@ -173,3 +173,6 @@ end LibHandelman
 #print axioms LibHandelman.all_sub_sound
 #print axioms LibHandelman.demo1
 #print axioms LibHandelman.demo2
+
+#print axioms LibHandelman.nn_add
+#print axioms LibHandelman.split_nn

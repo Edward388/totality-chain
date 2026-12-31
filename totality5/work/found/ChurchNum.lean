@@ -225,3 +225,8 @@ end Found
 #print axioms Found.UL.mul_church
 #print axioms Found.UL.iszero_church
 #print axioms Found.UL.theta_fix
+#print axioms Found.UL.ren_iter
+#print axioms Found.UL.star_lam
+#print axioms Found.UL.star_appR
+#print axioms Found.UL.star_appL
+#print axioms Found.UL.church_app1

@@ -45,3 +45,6 @@ theorem pent_subst (hr : 1 ≤ r) :
 end LibPentSubst
 
 #print axioms LibPentSubst.pent_subst
+
+#print axioms LibPentSubst.ev_qp
+#print axioms LibPentSubst.ev_sgn

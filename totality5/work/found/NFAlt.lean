@@ -118,3 +118,4 @@ end Found
 #print axioms Found.NFA.alt_resp
 #print axioms Found.NFA.setAct_resp
 #print axioms Found.NFA.alt_equivariant
+#print axioms Found.NFA.litterOf_spec

@@ -179,3 +179,36 @@ end LibRegionSplitDemo
 
 #print axioms LibRegionSplitDemo.rs1_n0
 #print axioms LibRegionSplitDemo.rs2_n0
+
+#print axioms LibRegionSplitDemo.rs1_n1_id
+#print axioms LibRegionSplitDemo.rs1_n1_r
+#print axioms LibRegionSplitDemo.rs1_n1_s0
+#print axioms LibRegionSplitDemo.rs1_n1
+#print axioms LibRegionSplitDemo.rs1_n2_id
+#print axioms LibRegionSplitDemo.rs1_n2_r
+#print axioms LibRegionSplitDemo.rs1_n2_s0
+#print axioms LibRegionSplitDemo.rs1_n2
+#print axioms LibRegionSplitDemo.rs1_n0_homog
+#print axioms LibRegionSplitDemo.rs1_n0_deh
+#print axioms LibRegionSplitDemo.rs1_n0_c0
+#print axioms LibRegionSplitDemo.rs1_n0_c1
+#print axioms LibRegionSplitDemo.rs1_n0_g0_homog
+#print axioms LibRegionSplitDemo.rs1_n0_g0_deh
+#print axioms LibRegionSplitDemo.rs1_n0_g0_c0
+#print axioms LibRegionSplitDemo.rs1_n0_g0_c1
+#print axioms LibRegionSplitDemo.rs2_n1_id
+#print axioms LibRegionSplitDemo.rs2_n1_r
+#print axioms LibRegionSplitDemo.rs2_n1_s0
+#print axioms LibRegionSplitDemo.rs2_n1
+#print axioms LibRegionSplitDemo.rs2_n2_id
+#print axioms LibRegionSplitDemo.rs2_n2_r
+#print axioms LibRegionSplitDemo.rs2_n2_s0
+#print axioms LibRegionSplitDemo.rs2_n2
+#print axioms LibRegionSplitDemo.rs2_n0_homog
+#print axioms LibRegionSplitDemo.rs2_n0_deh
+#print axioms LibRegionSplitDemo.rs2_n0_c0
+#print axioms LibRegionSplitDemo.rs2_n0_c1
+#print axioms LibRegionSplitDemo.rs2_n0_g0_homog
+#print axioms LibRegionSplitDemo.rs2_n0_g0_deh
+#print axioms LibRegionSplitDemo.rs2_n0_g0_c0
+#print axioms LibRegionSplitDemo.rs2_n0_g0_c1

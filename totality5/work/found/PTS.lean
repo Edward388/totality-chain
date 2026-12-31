@@ -116,3 +116,5 @@ end Found
 #print axioms Found.PTS.cube_sub
 #print axioms Found.PTS.into_CoC
 #print axioms Found.PTS.from_arrow
+#print axioms Found.PTS.bottom_le
+#print axioms Found.PTS.le_top

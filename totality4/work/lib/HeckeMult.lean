@@ -101,3 +101,9 @@ theorem hecke_mult (c l : Nat → R) (a : Nat → R)
 end LibHeckeMult
 
 #print axioms LibHeckeMult.hecke_mult
+
+#print axioms LibHeckeMult.pp_pow
+#print axioms LibHeckeMult.pow_pos'
+#print axioms LibHeckeMult.dvd_trans'
+#print axioms LibHeckeMult.dvd_mul_l
+#print axioms LibHeckeMult.hecke_mult_aux

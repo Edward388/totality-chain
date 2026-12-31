@@ -86,3 +86,8 @@ end LibPowerMean3
 #print axioms LibPowerMean3.d3_id
 #print axioms LibPowerMean3.cheb3
 #print axioms LibPowerMean3.pm3
+
+#print axioms LibPowerMean3.i3_eq
+#print axioms LibPowerMean3.i3_nonneg
+#print axioms LibPowerMean3.d3_nonneg
+#print axioms LibPowerMean3.s1_nonneg

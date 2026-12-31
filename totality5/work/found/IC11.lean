@@ -117,3 +117,5 @@ end Found
 #print axioms Found.IC.sk_dg
 #print axioms Found.IC.surj_strict_id
 #print axioms Found.IC.gen_all
+#print axioms Found.IC.pred_succ_of_pos
+#print axioms Found.IC.surj_strict_dim

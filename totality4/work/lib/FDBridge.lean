@@ -72,3 +72,6 @@ end LibFDBridge
 #print axioms LibFDBridge.coeff_top_FD
 #print axioms LibFDBridge.beta_FD
 #print axioms LibFDBridge.jacobi_FD
+
+#print axioms LibFDBridge.els_len
+#print axioms LibFDBridge.fer_n

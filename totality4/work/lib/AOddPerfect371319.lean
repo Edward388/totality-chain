@@ -105,3 +105,8 @@ end LibAOddPerfect371319
 #print axioms LibAOddPerfect371319.last_even
 #print axioms LibAOddPerfect371319.d_zero
 #print axioms LibAOddPerfect371319.not_perfect_371319
+
+#print axioms LibAOddPerfect371319.p19
+#print axioms LibAOddPerfect371319.no7_sig19
+#print axioms LibAOddPerfect371319.no13_sig19
+#print axioms LibAOddPerfect371319.nvalK

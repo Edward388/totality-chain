@@ -75,3 +75,8 @@ end LibSplit3159Unique
 #print axioms LibSplit3159Unique.unique59
 #print axioms LibSplit3159Unique.D31_four_iff
 #print axioms LibSplit3159Unique.D31_mtwo_iff
+
+#print axioms LibSplit3159Unique.f0_31
+#print axioms LibSplit3159Unique.f1_31
+#print axioms LibSplit3159Unique.f0_59
+#print axioms LibSplit3159Unique.f1_59

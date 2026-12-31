@@ -71,3 +71,6 @@ end LibZSplit
 
 #print axioms LibZSplit.zs_halves
 #print axioms LibZSplit.zs_mod3
+
+#print axioms LibZSplit.zs_succ
+#print axioms LibZSplit.sum_three

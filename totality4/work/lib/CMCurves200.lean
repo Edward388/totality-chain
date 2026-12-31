@@ -113,3 +113,28 @@ theorem cm_all200 : allCMl 7 c7 [61, 67, 71, 73, 79, 83, 89, 97] = true ∧
 end LibCMCurves200
 
 #print axioms LibCMCurves200.cm_all200
+
+#print axioms LibCMCurves200.cm7_0
+#print axioms LibCMCurves200.cm7_1
+#print axioms LibCMCurves200.cm7_2
+#print axioms LibCMCurves200.cm7_3
+#print axioms LibCMCurves200.cm11_0
+#print axioms LibCMCurves200.cm11_1
+#print axioms LibCMCurves200.cm11_2
+#print axioms LibCMCurves200.cm11_3
+#print axioms LibCMCurves200.cm19_0
+#print axioms LibCMCurves200.cm19_1
+#print axioms LibCMCurves200.cm19_2
+#print axioms LibCMCurves200.cm19_3
+#print axioms LibCMCurves200.cm43_0
+#print axioms LibCMCurves200.cm43_1
+#print axioms LibCMCurves200.cm43_2
+#print axioms LibCMCurves200.cm43_3
+#print axioms LibCMCurves200.cm67_0
+#print axioms LibCMCurves200.cm67_1
+#print axioms LibCMCurves200.cm67_2
+#print axioms LibCMCurves200.cm67_3
+#print axioms LibCMCurves200.cm163_0
+#print axioms LibCMCurves200.cm163_1
+#print axioms LibCMCurves200.cm163_2
+#print axioms LibCMCurves200.cm163_3

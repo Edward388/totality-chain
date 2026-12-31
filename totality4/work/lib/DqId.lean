@@ -83,3 +83,6 @@ end LibDqId
 
 #print axioms LibDqId.dq_ext
 #print axioms LibDqId.dq_id
+
+#print axioms LibDqId.skip_lt
+#print axioms LibDqId.det_col0

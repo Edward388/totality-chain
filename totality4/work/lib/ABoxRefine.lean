@@ -62,3 +62,5 @@ end LibABoxRefine
 #print axioms LibABoxRefine.refine_holes
 #print axioms LibABoxRefine.perfect_refine
 #print axioms LibABoxRefine.test_refine
+
+#print axioms LibABoxRefine.checkAll_nil

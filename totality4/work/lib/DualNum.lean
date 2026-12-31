@@ -150,3 +150,12 @@ end LibDualNum
 #print axioms LibDualNum.eps_dn
 #print axioms LibDualNum.dn_iota
 #print axioms LibDualNum.dn_prodF
+
+#print axioms LibDualNum.eps_sq
+#print axioms LibDualNum.dn_fst
+#print axioms LibDualNum.dn_snd
+#print axioms LibDualNum.dn_add
+#print axioms LibDualNum.dn_neg
+#print axioms LibDualNum.dn_one
+#print axioms LibDualNum.dn_zero
+#print axioms LibDualNum.eps_eq

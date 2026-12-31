@@ -92,3 +92,5 @@ end LibTPHecke
 #print axioms LibTPHecke.coeff_char_all
 #print axioms LibTPHecke.hecke2
 #print axioms LibTPHecke.coeff_hecke2
+
+#print axioms LibTPHecke.cv_s2chi

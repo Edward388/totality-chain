@@ -336,3 +336,6 @@ end LibAccFull1Sem
 #print axioms LibAccFull1Sem.uni_ok
 #print axioms LibAccFull1Sem.not_tf
 #print axioms LibAccFull1Sem.full1
+
+#print axioms LibAccFull1Sem.four_pos
+#print axioms LibAccFull1Sem.twelve_pos

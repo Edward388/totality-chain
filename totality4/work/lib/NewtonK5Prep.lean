@@ -151,3 +151,5 @@ end LibNewtonK5Prep
 #print axioms LibNewtonK5Prep.E4sq_id
 #print axioms LibNewtonK5Prep.T1_id
 #print axioms LibNewtonK5Prep.T1_nonneg
+
+#print axioms LibNewtonK5Prep.E4sq_nonneg

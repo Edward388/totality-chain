@@ -118,3 +118,8 @@ end LibZSum
 #print axioms LibZSum.zs_shift_neg
 #print axioms LibZSum.zs_neg
 #print axioms LibZSum.zs_swap
+
+#print axioms LibZSum.sum_zero_of
+#print axioms LibZSum.sum_shift_zero
+#print axioms LibZSum.ofNat_sub
+#print axioms LibZSum.supp_mono

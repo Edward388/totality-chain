@@ -239,3 +239,22 @@ end LibMod
 #print axioms LibMod.md_zero_of_dvd
 #print axioms LibMod.dvd_of_md_zero
 #print axioms LibMod.znR
+
+#print axioms LibMod.beq_true
+#print axioms LibMod.beq_self
+#print axioms LibMod.le_add_l
+#print axioms LibMod.not_lt_self
+#print axioms LibMod.lt_of_le_ne
+#print axioms LibMod.md_lt
+#print axioms LibMod.ge_of_succ
+#print axioms LibMod.div_unique
+#print axioms LibMod.md_of_lt
+#print axioms LibMod.md_md
+#print axioms LibMod.md_add_mul
+#print axioms LibMod.md_add_l
+#print axioms LibMod.md_add_r
+#print axioms LibMod.md_mul_l
+#print axioms LibMod.md_mul_r
+#print axioms LibMod.pos
+#print axioms LibMod.ext
+#print axioms LibMod.mk_val

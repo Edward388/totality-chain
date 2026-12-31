@@ -108,3 +108,6 @@ end LibISqrt
 #print axioms LibISqrt.bs_spec
 #print axioms LibISqrt.isqrt_spec
 #print axioms LibISqrt.isqrt_unique
+
+#print axioms LibISqrt.ble_false
+#print axioms LibISqrt.sq_lt_sq

@@ -81,3 +81,5 @@ end LibQuat11Box
 #print axioms LibQuat11Box.box
 #print axioms LibQuat11Box.nat_two
 #print axioms LibQuat11Box.en_two
+
+#print axioms LibQuat11Box.nat_le_two

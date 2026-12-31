@@ -90,3 +90,11 @@ end LibCopDiv
 #print axioms LibCopDiv.gcd_prod_left
 #print axioms LibCopDiv.gcd_prod_right
 #print axioms LibCopDiv.split_dvd
+
+#print axioms LibCopDiv.dvd_antisymm'
+#print axioms LibCopDiv.mul_dvd_mul'
+#print axioms LibCopDiv.dvd_mul_right''
+#print axioms LibCopDiv.dvd_mul_left''
+#print axioms LibCopDiv.cop_sub
+#print axioms LibCopDiv.cop_symm
+#print axioms LibCopDiv.fgcd_eq_bez

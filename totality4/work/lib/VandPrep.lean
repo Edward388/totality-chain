@@ -116,3 +116,8 @@ end LibVandPrep
 #print axioms LibVandPrep.ev_snoc
 #print axioms LibVandPrep.ev_cl
 #print axioms LibVandPrep.poly_roots
+
+#print axioms LibVandPrep.len_addP_eq
+#print axioms LibVandPrep.mulC_snoc
+#print axioms LibVandPrep.len_cl
+#print axioms LibVandPrep.cl_succ

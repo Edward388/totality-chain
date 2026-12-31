@@ -41,3 +41,5 @@ end LibE2Kron
 
 #print axioms LibE2Kron.tr_sq_kron
 #print axioms LibE2Kron.e2_kron2
+
+#print axioms LibE2Kron.tr_sq_e2

@@ -189,3 +189,10 @@ end Found
 #print axioms Found.IC.canMap
 #print axioms Found.IC.miss_or_A
 #print axioms Found.IC.liftEL
+#print axioms Found.IC.unsk_spec
+#print axioms Found.IC.pt_face
+#print axioms Found.IC.can_F
+#print axioms Found.IC.can_eqv
+#print axioms Found.IC.can_map
+#print axioms Found.IC.can_ex
+#print axioms Found.IC.canMap_spec

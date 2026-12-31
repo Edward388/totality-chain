@@ -91,3 +91,5 @@ end LibCircInvCirc
 #print axioms LibCircInvCirc.lam_dinv
 #print axioms LibCircInvCirc.circ_one
 #print axioms LibCircInvCirc.circ_inv_circ
+
+#print axioms LibCircInvCirc.zeta'_N

@@ -76,3 +76,5 @@ end LibEsymProdL
 #print axioms LibEsymProdL.prod_len
 #print axioms LibEsymProdL.esym1_app
 #print axioms LibEsymProdL.esym1_prod
+
+#print axioms LibEsymProdL.map_len

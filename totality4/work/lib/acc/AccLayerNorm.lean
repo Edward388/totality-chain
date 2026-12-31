@@ -221,3 +221,13 @@ end LibAccLayerNorm
 #print axioms LibAccLayerNorm.gate_norm
 #print axioms LibAccLayerNorm.gQ_norm
 #print axioms LibAccLayerNorm.layer_bd
+
+#print axioms LibAccLayerNorm.hd_le
+#print axioms LibAccLayerNorm.ent_tl
+#print axioms LibAccLayerNorm.pow_succ'
+#print axioms LibAccLayerNorm.pow_le_exp
+#print axioms LibAccLayerNorm.one_le_X
+#print axioms LibAccLayerNorm.le_X_t
+#print axioms LibAccLayerNorm.fk2_le
+#print axioms LibAccLayerNorm.twoF_le
+#print axioms LibAccLayerNorm.one_le_Bq

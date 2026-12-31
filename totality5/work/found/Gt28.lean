@@ -74,3 +74,5 @@ end Found
 
 #print axioms Found.Gt.disj_iff
 #print axioms Found.Gt.fv_glF
+#print axioms Found.Gt.fv_rF
+#print axioms Found.Gt.fv_rM

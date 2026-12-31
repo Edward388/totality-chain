@@ -54,3 +54,5 @@ theorem c_kron_sim (n' m' k : Nat) (A P Q B P' Q' : LibMat.Mat R)
 end LibCharKron
 
 #print axioms LibCharKron.c_kron_sim
+
+#print axioms LibCharKron.mmul3_map

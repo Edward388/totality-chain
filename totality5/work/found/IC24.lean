@@ -237,3 +237,14 @@ end Found
 #print axioms Found.IC.sgm_hornOut
 #print axioms Found.IC.inclS
 #print axioms Found.IC.stepS
+#print axioms Found.IC.ne_of_lt'
+#print axioms Found.IC.ne_succ_self'
+#print axioms Found.IC.sk_ne
+#print axioms Found.IC.sk0_pos
+#print axioms Found.IC.uW_pos
+#print axioms Found.IC.missV
+#print axioms Found.IC.nmemS0
+#print axioms Found.IC.nmemS1
+#print axioms Found.IC.memS_pred
+#print axioms Found.IC.next_a
+#print axioms Found.IC.next_b

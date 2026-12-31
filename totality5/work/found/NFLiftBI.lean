@@ -44,3 +44,4 @@ end Found
 
 #print axioms Found.NFLB.act_off
 #print axioms Found.NFLB.lift_botIndep
+#print axioms Found.NFLB.lact_off

@@ -45,3 +45,5 @@ theorem psi_subst (hr : 1 ≤ r) (h2 : ∀ a : R, K.add a a = K.zero → a = K.z
 end LibPsiProd
 
 #print axioms LibPsiProd.psi_subst
+
+#print axioms LibPsiProd.pw_one''

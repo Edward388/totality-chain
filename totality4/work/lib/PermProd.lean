@@ -57,3 +57,5 @@ end LibPermProd
 
 #print axioms LibPermProd.prodA_rng
 #print axioms LibPermProd.prod_perm_inv
+
+#print axioms LibPermProd.prodI_rng

@@ -52,3 +52,5 @@ end LibDPGeom
 #print axioms LibDPGeom.pw_pos
 #print axioms LibDPGeom.geom_lc
 #print axioms LibDPGeom.dp_geom
+
+#print axioms LibDPGeom.geom_pos

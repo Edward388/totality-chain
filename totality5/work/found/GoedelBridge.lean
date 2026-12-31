@@ -12,7 +12,7 @@
   found/NoSelfVerify.lean is the axiom-free version of the user's file (same
   statements; Classical.em in cantor_inj replaced by the constructive
   diagonal, simp by Bool case splits); the verbatim copy is kept, unbuilt, in
-  work/imported/NoSelfVerify.lean.
+  work/open/axiom_ref/NoSelfVerify.lean.
 
   Lean 4 core only, hand-written proofs, no axioms.
 -/

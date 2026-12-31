@@ -109,3 +109,5 @@ end Found
 #print axioms Found.Model.lift_of_iso_left
 #print axioms Found.Model.lift_of_iso_right
 #print axioms Found.Model.trivialModel
+#print axioms Found.Model.iso_id
+#print axioms Found.Model.iso_inv_left

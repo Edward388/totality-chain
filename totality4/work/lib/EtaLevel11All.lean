@@ -61,3 +61,6 @@ end LibEtaLevel11All
 
 #print axioms LibEtaLevel11All.eStep_append
 #print axioms LibEtaLevel11All.level11_all
+
+#print axioms LibEtaLevel11All.append_assoc'
+#print axioms LibEtaLevel11All.allGt_app

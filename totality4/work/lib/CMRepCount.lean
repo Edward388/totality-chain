@@ -41,3 +41,10 @@ theorem rep_all : repOK 7 = true ∧ repOK 11 = true ∧ repOK 19 = true ∧ rep
 end LibCMRepCount
 
 #print axioms LibCMRepCount.rep_all
+
+#print axioms LibCMRepCount.r7
+#print axioms LibCMRepCount.r11
+#print axioms LibCMRepCount.r19
+#print axioms LibCMRepCount.r43
+#print axioms LibCMRepCount.r67
+#print axioms LibCMRepCount.r163

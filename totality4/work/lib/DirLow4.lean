@@ -72,3 +72,5 @@ end LibDirLow4
 #print axioms LibDirLow4.a_four
 #print axioms LibDirLow4.ell_s2_c1
 #print axioms LibDirLow4.ell_s2_c3
+
+#print axioms LibDirLow4.ell_s2_c2

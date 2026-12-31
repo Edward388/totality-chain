@@ -76,3 +76,7 @@ end LibCompanionTr2
 #print axioms LibCompanionTr2.sq_diag_lo
 #print axioms LibCompanionTr2.sq_diag_top
 #print axioms LibCompanionTr2.tr_sq
+
+#print axioms LibCompanionTr2.col_lo
+#print axioms LibCompanionTr2.sq_lo
+#print axioms LibCompanionTr2.sq_diag_m

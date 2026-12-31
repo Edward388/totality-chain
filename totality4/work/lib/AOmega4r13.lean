@@ -284,3 +284,10 @@ end LibAOmega4r13
 #print axioms LibAOmega4r13.a8_case
 #print axioms LibAOmega4r13.a10_case
 #print axioms LibAOmega4r13.no_3_5_13_s
+
+#print axioms LibAOmega4r13.all_even_entry
+#print axioms LibAOmega4r13.memR4
+#print axioms LibAOmega4r13.p31
+#print axioms LibAOmega4r13.p757
+#print axioms LibAOmega4r13.p11
+#print axioms LibAOmega4r13.forced

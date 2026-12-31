@@ -154,3 +154,10 @@ end LibAccMaskBridge
 #print axioms LibAccMaskBridge.mem_lt
 #print axioms LibAccMaskBridge.allT_mask
 #print axioms LibAccMaskBridge.cnt_mask
+
+#print axioms LibAccMaskBridge.and_true_l
+#print axioms LibAccMaskBridge.and_true_r
+#print axioms LibAccMaskBridge.beq_self
+#print axioms LibAccMaskBridge.eq_of_beq
+#print axioms LibAccMaskBridge.or_true_cases
+#print axioms LibAccMaskBridge.ind_match

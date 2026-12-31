@@ -118,3 +118,10 @@ end LibProth
 #print axioms LibProth.sq_gt
 #print axioms LibProth.pepin_test
 #print axioms LibProth.f4
+
+#print axioms LibProth.pow2_pos
+#print axioms LibProth.sq_val
+#print axioms LibProth.pepin_calc
+#print axioms LibProth.f1
+#print axioms LibProth.f2
+#print axioms LibProth.f3

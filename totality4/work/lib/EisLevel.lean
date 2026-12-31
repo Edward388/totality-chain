@@ -140,3 +140,6 @@ end LibEisLevel
 #print axioms LibEisLevel.s_mul_prime
 #print axioms LibEisLevel.s_eig
 #print axioms LibEisLevel.eis_unique
+
+#print axioms LibEisLevel.gq_cmult
+#print axioms LibEisLevel.s_zero

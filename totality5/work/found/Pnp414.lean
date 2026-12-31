@@ -287,3 +287,5 @@ end Found.Pnp414
 #print axioms Found.Pnp414.last_not_sens
 #print axioms Found.Pnp414.par_sens
 #print axioms Found.Pnp414.ac0_parity
+#print axioms Found.Pnp414.beq_t
+#print axioms Found.Pnp414.beq_f

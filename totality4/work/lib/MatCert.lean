@@ -83,3 +83,5 @@ end test
 #print axioms LibMatCert.mvec_ident
 #print axioms LibMatCert.inj_of_left_inv
 #print axioms LibMatCert.leftInvB_sound
+
+#print axioms LibMatCert.allB_spec

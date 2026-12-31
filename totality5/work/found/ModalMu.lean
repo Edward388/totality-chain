@@ -82,3 +82,4 @@ end Found
 #print axioms Found.Mu.gfp_le_f
 #print axioms Found.Mu.f_le_gfp
 #print axioms Found.Mu.ef_eq_reach
+#print axioms Found.Mu.efOp_mono

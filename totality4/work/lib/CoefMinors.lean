@@ -68,3 +68,5 @@ end LibCoefMinors
 #print axioms LibCoefMinors.det_neg
 #print axioms LibCoefMinors.SG_congr_cnt
 #print axioms LibCoefMinors.c_minors
+
+#print axioms LibCoefMinors.cnt_cons

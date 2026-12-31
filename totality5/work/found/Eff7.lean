@@ -144,3 +144,6 @@ end Found
 #print axioms Found.Eff.incl
 #print axioms Found.Eff.swapFG
 #print axioms Found.Eff.incl_eq
+#print axioms Found.Eff.eqE
+#print axioms Found.Eff.Eeq
+#print axioms Found.Eff.agree_symm

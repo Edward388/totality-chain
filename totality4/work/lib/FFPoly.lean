@@ -89,3 +89,5 @@ end LibFFPoly
 #print axioms LibFFPoly.sum_ev
 #print axioms LibFFPoly.sum_low
 #print axioms LibFFPoly.coeff_top
+
+#print axioms LibFFPoly.powsum_low

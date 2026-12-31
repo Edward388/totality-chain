@@ -120,3 +120,5 @@ end LibAccSubstI
 #print axioms LibAccSubstI.pow_mono
 #print axioms LibAccSubstI.nP_le
 #print axioms LibAccSubstI.norm_substI_le
+
+#print axioms LibAccSubstI.one_le_pow

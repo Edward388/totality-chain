@@ -162,3 +162,10 @@ end LibPratt2
 #print axioms LibPratt2.pow_ne
 #print axioms LibPratt2.covers
 #print axioms LibPratt2.prime_of_ord
+
+#print axioms LibPratt2.pw_ZN
+#print axioms LibPratt2.one_ne_zero
+#print axioms LibPratt2.pow_nz
+#print axioms LibPratt2.mem_pl_of
+#print axioms LibPratt2.dist_pows
+#print axioms LibPratt2.mem_nzL

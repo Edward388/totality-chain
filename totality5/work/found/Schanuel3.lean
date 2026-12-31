@@ -120,3 +120,9 @@ end Found
 #print axioms Found.Nom.gact_resp
 #print axioms Found.Nom.glue_nominal
 #print axioms Found.Nom.roundtrip
+#print axioms Found.Nom.sub_refl
+#print axioms Found.Nom.sub_trans
+#print axioms Found.Nom.mem_image_inv
+#print axioms Found.Nom.image_mono
+#print axioms Found.Nom.image_fixed
+#print axioms Found.Nom.subtype_eq

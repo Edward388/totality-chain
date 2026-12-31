@@ -118,3 +118,6 @@ end LibScaleTp
 #print axioms LibScaleTp.e3_sc
 #print axioms LibScaleTp.e2_tp
 #print axioms LibScaleTp.e3_tp
+
+#print axioms LibScaleTp.tr_sc
+#print axioms LibScaleTp.sum_sc2

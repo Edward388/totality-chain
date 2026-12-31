@@ -104,3 +104,7 @@ end Found
 #print axioms Found.OP.ua
 #print axioms Found.OP.glued_iso_at
 #print axioms Found.OP.ua_beta_iso
+#print axioms Found.OP.cof_bd
+#print axioms Found.OP.bdPart_0
+#print axioms Found.OP.bdPart_1
+#print axioms Found.OP.sig_to

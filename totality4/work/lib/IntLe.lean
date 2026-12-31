@@ -139,3 +139,21 @@ end LibIntLe
 #print axioms LibIntLe.mul_le_mul_left'
 #print axioms LibIntLe.lt_irrefl'
 #print axioms LibIntLe.le_of_ofNat_le
+
+#print axioms LibIntLe.le_mk
+#print axioms LibIntLe.le_ex
+#print axioms LibIntLe.le_refl'
+#print axioms LibIntLe.ofNat_add_eq_zero
+#print axioms LibIntLe.add_le_add'
+#print axioms LibIntLe.add_le_add_left'
+#print axioms LibIntLe.add_le_add_right'
+#print axioms LibIntLe.neg_le_neg'
+#print axioms LibIntLe.sub_nonneg_of_le
+#print axioms LibIntLe.le_of_sub_nonneg
+#print axioms LibIntLe.mul_nonneg'
+#print axioms LibIntLe.mul_le_mul_right'
+#print axioms LibIntLe.lt_iff_add_one
+#print axioms LibIntLe.le_of_lt'
+#print axioms LibIntLe.lt_of_le_of_lt'
+#print axioms LibIntLe.lt_of_lt_of_le'
+#print axioms LibIntLe.ofNat_le_of

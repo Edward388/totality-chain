@@ -79,3 +79,5 @@ end LibWeierTwoCount
 
 #print axioms LibWeierTwoCount.sum_eta
 #print axioms LibWeierTwoCount.count_two
+
+#print axioms LibWeierTwoCount.sum_ind_eq

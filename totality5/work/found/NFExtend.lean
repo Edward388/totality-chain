@@ -142,3 +142,5 @@ end Found
 #print axioms Found.NFE.extend
 #print axioms Found.NFE.extend_kappa
 #print axioms Found.NFE.extend_mu
+#print axioms Found.NFE.bcase_false
+#print axioms Found.NFE.bool_false

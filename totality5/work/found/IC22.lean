@@ -163,3 +163,5 @@ end Found
 #print axioms Found.IC.extP_ex
 #print axioms Found.IC.extMap
 #print axioms Found.IC.attach
+#print axioms Found.IC.faceVal_spec
+#print axioms Found.IC.extA_spec

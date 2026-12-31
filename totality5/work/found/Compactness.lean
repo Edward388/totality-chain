@@ -121,3 +121,6 @@ end Found
 #print axioms Found.Prp.finite_hyps
 #print axioms Found.Prp.strong_completeness
 #print axioms Found.Prp.compactness
+#print axioms Found.Prp.mem_app_l
+#print axioms Found.Prp.mem_app_r
+#print axioms Found.Prp.mem_app_inv

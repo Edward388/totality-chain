@@ -155,3 +155,12 @@ end Found
 #print axioms Found.TP.bw_agree
 #print axioms Found.TP.lev_agree
 #print axioms Found.TP.tau_tau
+#print axioms Found.TP.lget_pre
+#print axioms Found.TP.ldrop_post
+#print axioms Found.TP.len_app
+#print axioms Found.TP.bwStep_congr
+#print axioms Found.TP.tau_s
+#print axioms Found.TP.tau_s1
+#print axioms Found.TP.tau_o
+#print axioms Found.TP.tau_lt
+#print axioms Found.TP.tau_gt

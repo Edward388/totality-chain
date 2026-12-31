@@ -163,3 +163,13 @@ end LibNewtonGen3
 #print axioms LibNewtonGen3.tr3_succ
 #print axioms LibNewtonGen3.newton3
 #print axioms LibNewtonGen3.newton3_c
+
+#print axioms LibNewtonGen3.pp_00
+#print axioms LibNewtonGen3.pp_0m
+#print axioms LibNewtonGen3.pp_i0
+#print axioms LibNewtonGen3.pp_im
+#print axioms LibNewtonGen3.swap1
+#print axioms LibNewtonGen3.swap2
+#print axioms LibNewtonGen3.swap3
+#print axioms LibNewtonGen3.sbc_comm
+#print axioms LibNewtonGen3.ey

@@ -104,3 +104,7 @@ end Found
 #print axioms Found.IZ.ord_succ
 #print axioms Found.IZ.ord_union
 #print axioms Found.IZ.ord_sub
+#print axioms Found.IZ.op_exists
+#print axioms Found.IZ.op_inj'
+#print axioms Found.IZ.sing_exists
+#print axioms Found.IZ.ord_mem_sub

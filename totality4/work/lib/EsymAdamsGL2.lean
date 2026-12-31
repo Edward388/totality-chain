@@ -88,3 +88,5 @@ end LibEsymAdamsGL2
 #print axioms LibEsymAdamsGL2.adams3
 #print axioms LibEsymAdamsGL2.su2_adams2
 #print axioms LibEsymAdamsGL2.su2_adams3
+
+#print axioms LibEsymAdamsGL2.pw_one'

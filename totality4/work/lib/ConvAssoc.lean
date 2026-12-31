@@ -128,3 +128,11 @@ end LibConvAssoc
 #print axioms LibConvAssoc.prodF_move
 #print axioms LibConvAssoc.prodF_block
 #print axioms LibConvAssoc.prodF_mid
+
+#print axioms LibConvAssoc.anti_ext
+#print axioms LibConvAssoc.conv_ext_l
+#print axioms LibConvAssoc.conv_sR_l
+#print axioms LibConvAssoc.conv_sR_l0
+#print axioms LibConvAssoc.conv_swap
+#print axioms LibConvAssoc.prodF_front
+#print axioms LibConvAssoc.append_nil'

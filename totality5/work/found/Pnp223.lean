@@ -108,3 +108,4 @@ end Found.Pnp223
 #print axioms Found.Pnp223.mem_expand
 #print axioms Found.Pnp223.mix_del
 #print axioms Found.Pnp223.lvl_sem
+#print axioms Found.Pnp223.mem_app

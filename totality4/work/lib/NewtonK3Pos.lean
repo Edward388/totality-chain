@@ -130,3 +130,11 @@ end LibNewtonK3Pos
 #print axioms LibNewtonK3Pos.h_nonneg_of
 #print axioms LibNewtonK3Pos.pairs_nonneg
 #print axioms LibNewtonK3Pos.pairs_self_nonneg
+
+#print axioms LibNewtonK3Pos.s1_cat
+#print axioms LibNewtonK3Pos.p2_cat
+#print axioms LibNewtonK3Pos.p3_cat
+#print axioms LibNewtonK3Pos.p4_cat
+#print axioms LibNewtonK3Pos.qq_nonneg
+#print axioms LibNewtonK3Pos.uT_nonneg
+#print axioms LibNewtonK3Pos.inner_nonneg

@@ -70,3 +70,5 @@ end LibBlockPow
 
 #print axioms LibBlockPow.block_pow
 #print axioms LibBlockPow.tr_block_pow
+
+#print axioms LibBlockPow.zsum

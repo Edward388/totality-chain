@@ -197,3 +197,17 @@ end test
 #print axioms LibNewton.cv_rho
 #print axioms LibNewton.newton
 #print axioms LibNewton.newton_field
+
+#print axioms LibNewton.cv_ext
+#print axioms LibNewton.cv_add_l
+#print axioms LibNewton.cv_add_r
+#print axioms LibNewton.cv_smul_r
+#print axioms LibNewton.cv_zero_l
+#print axioms LibNewton.cv_sh_r
+#print axioms LibNewton.cv_sh_r0
+#print axioms LibNewton.cv_sh_l
+#print axioms LibNewton.cv_sh_l0
+#print axioms LibNewton.pw_neg
+#print axioms LibNewton.esym_cons
+#print axioms LibNewton.esym_nil_succ
+#print axioms LibNewton.aux1

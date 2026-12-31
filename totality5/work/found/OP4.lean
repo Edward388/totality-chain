@@ -146,3 +146,7 @@ end Found
 #print axioms Found.OP.fibSigma
 #print axioms Found.OP.pathComp
 #print axioms Found.OP.fibPath
+#print axioms Found.OP.sigFE
+#print axioms Found.OP.sigFS
+#print axioms Found.OP.sigHv
+#print axioms Found.OP.cof_ends

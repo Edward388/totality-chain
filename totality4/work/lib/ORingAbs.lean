@@ -84,3 +84,5 @@ end LibORAbs
 #print axioms LibORAbs.abs_neg_one
 #print axioms LibORAbs.abs_neg
 #print axioms LibORAbs.absOf
+
+#print axioms LibORAbs.total_O

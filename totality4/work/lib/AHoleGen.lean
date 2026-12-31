@@ -244,3 +244,7 @@ end LibAHoleGen
 #print axioms LibAHoleGen.ivCert_ok
 #print axioms LibAHoleGen.no_sqrt50
 #print axioms LibAHoleGen.iv_hole
+
+#print axioms LibAHoleGen.and_split
+#print axioms LibAHoleGen.or_split
+#print axioms LibAHoleGen.sq_le

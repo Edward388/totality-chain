@@ -83,3 +83,6 @@ end Found
 
 #print axioms Found.Lind.mem_zip_ix
 #print axioms Found.Lind.sat_presL
+#print axioms Found.Lind.fst_zip
+#print axioms Found.Lind.snd_zip
+#print axioms Found.Lind.len_zip

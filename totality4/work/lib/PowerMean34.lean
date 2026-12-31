@@ -32,3 +32,5 @@ theorem pm34 (l : List R) :
 end LibPowerMean34
 
 #print axioms LibPowerMean34.pm34
+
+#print axioms LibPowerMean34.p4_nonneg

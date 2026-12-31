@@ -225,3 +225,18 @@ end LibAccGateI
 #print axioms LibAccGateI.modPe_val
 #print axioms LibAccGateI.notI_var
 #print axioms LibAccGateI.var_val
+
+#print axioms LibAccGateI.evalI_constI
+#print axioms LibAccGateI.evalI_varI
+#print axioms LibAccGateI.evalI_app
+#print axioms LibAccGateI.evalI_scI
+#print axioms LibAccGateI.monI_app
+#print axioms LibAccGateI.evalI_mulC
+#print axioms LibAccGateI.ofNat_pow
+#print axioms LibAccGateI.vB01
+#print axioms LibAccGateI.ofNat_bI
+#print axioms LibAccGateI.cong_md
+#print axioms LibAccGateI.bnot_or
+#print axioms LibAccGateI.one_sub_bnot
+#print axioms LibAccGateI.fact_cong
+#print axioms LibAccGateI.bmod_bInt

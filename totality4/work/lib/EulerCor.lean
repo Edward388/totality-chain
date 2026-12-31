@@ -38,3 +38,5 @@ end LibEulerCor
 
 #print axioms LibEulerCor.ord_dvd_phi
 #print axioms LibEulerCor.md_pow_reduce
+
+#print axioms LibEulerCor.pow_reduce

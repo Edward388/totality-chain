@@ -56,3 +56,6 @@ end LibTPGeom
 #print axioms LibTPGeom.fac_geom
 #print axioms LibTPGeom.tinv_fac
 #print axioms LibTPGeom.coeff_tinv_fac
+
+#print axioms LibTPGeom.coeff_fac
+#print axioms LibTPGeom.cv_sfac

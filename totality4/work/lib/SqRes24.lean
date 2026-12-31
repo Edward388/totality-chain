@@ -44,3 +44,5 @@ end LibSqRes24
 #print axioms LibSqRes24.md_div
 #print axioms LibSqRes24.odd_sq8
 #print axioms LibSqRes24.sq24
+
+#print axioms LibSqRes24.sq_mod_red

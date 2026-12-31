@@ -72,3 +72,7 @@ end LibLLNum
 
 #print axioms LibLLNum.three_nonsq
 #print axioms LibLLNum.three_pow
+
+#print axioms LibLLNum.pr_of_prime1
+#print axioms LibLLNum.q_eq
+#print axioms LibLLNum.three_val

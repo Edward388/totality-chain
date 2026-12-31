@@ -131,3 +131,4 @@ end Found.Pnp234
 #print axioms Found.Pnp234.lv_rep
 #print axioms Found.Pnp234.walk
 #print axioms Found.Pnp234.middle
+#print axioms Found.Pnp234.big_child

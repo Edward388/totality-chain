@@ -86,3 +86,5 @@ end LibAccAndRS
 #print axioms LibAccAndRS.andRS_cong
 #print axioms LibAccAndRS.andRS_val
 #print axioms LibAccAndRS.andRS_true
+
+#print axioms LibAccAndRS.roundN_cong

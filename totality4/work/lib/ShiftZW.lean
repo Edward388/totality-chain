@@ -108,3 +108,7 @@ end LibShiftZW
 
 #print axioms LibShiftZW.prod_shift
 #print axioms LibShiftZW.shift_zw
+
+#print axioms LibShiftZW.zw_pow
+#print axioms LibShiftZW.termS
+#print axioms LibShiftZW.termSM

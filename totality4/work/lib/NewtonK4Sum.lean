@@ -88,3 +88,8 @@ end LibNewtonK4Sum
 #print axioms LibNewtonK4Sum.inner_eq
 #print axioms LibNewtonK4Sum.full_eq
 #print axioms LibNewtonK4Sum.pairs_full
+
+#print axioms LibNewtonK4Sum.h4_symm
+#print axioms LibNewtonK4Sum.h4_diag
+#print axioms LibNewtonK4Sum.col_eq
+#print axioms LibNewtonK4Sum.full_cons_right

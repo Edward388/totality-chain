@@ -186,3 +186,10 @@ end LibTheta20D
 #print axioms LibTheta20D.eigD
 #print axioms LibTheta20D.thetaD
 #print axioms LibTheta20D.r1_formula
+
+#print axioms LibTheta20D.chkM4_true
+#print axioms LibTheta20D.chkM5_true
+#print axioms LibTheta20D.vals
+#print axioms LibTheta20D.eig_of2
+#print axioms LibTheta20D.chkI_true
+#print axioms LibTheta20D.D_one

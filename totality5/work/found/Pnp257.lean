@@ -208,3 +208,4 @@ end Found.Pnp257
 #print axioms Found.Pnp257.gapL
 #print axioms Found.Pnp257.len_boundL
 #print axioms Found.Pnp257.cf_runL
+#print axioms Found.Pnp257.rl_isE

@@ -196,3 +196,5 @@ end Found.Pnp253
 #print axioms Found.Pnp253.cf_fin
 #print axioms Found.Pnp253.cf_uOut
 #print axioms Found.Pnp253.rm_link
+#print axioms Found.Pnp253.ur_isE
+#print axioms Found.Pnp253.ur_isE2

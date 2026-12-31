@@ -165,3 +165,5 @@ end LibTwoSqP3
 #print axioms LibTwoSqP3.beq_cancel
 #print axioms LibTwoSqP3.Q_p3_scale
 #print axioms LibTwoSqP3.Q_p3_zero
+
+#print axioms LibTwoSqP3.beq_false_of_ne

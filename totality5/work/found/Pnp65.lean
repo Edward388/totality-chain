@@ -265,3 +265,6 @@ end Found.Pnp65
 #print axioms Found.Pnp65.minU_step_le
 #print axioms Found.Pnp65.minU_le
 #print axioms Found.Pnp65.minU_mono
+#print axioms Found.Pnp65.not_lt_ge
+#print axioms Found.Pnp65.or_true_r
+#print axioms Found.Pnp65.bv_le

@@ -79,3 +79,7 @@ end LibDivSum
 
 #print axioms LibDivSum.cof_inv
 #print axioms LibDivSum.divsum_flip
+
+#print axioms LibDivSum.cof_spec
+#print axioms LibDivSum.cof_pos
+#print axioms LibDivSum.cof_dvd

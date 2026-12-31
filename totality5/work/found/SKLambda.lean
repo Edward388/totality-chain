@@ -161,3 +161,10 @@ end Found
 #print axioms Found.SKL.abs_lam
 #print axioms Found.SKL.roundtrip
 #print axioms Found.SKL.K_back
+#print axioms Found.SKL.wstar_appL
+#print axioms Found.SKL.wstar_appR
+#print axioms Found.SKL.wstar_app
+#print axioms Found.SKL.I_red
+#print axioms Found.SKL.single_lift
+#print axioms Found.SKL.shift_lam_z
+#print axioms Found.SKL.St_open

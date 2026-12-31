@@ -162,3 +162,7 @@ end Found
 #print axioms Found.TT.walkL
 #print axioms Found.TT.go_at
 #print axioms Found.TT.dl
+#print axioms Found.TT.sR
+#print axioms Found.TT.sL
+#print axioms Found.TT.rcast
+#print axioms Found.TT.ones_one

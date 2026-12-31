@@ -83,3 +83,6 @@ end LibPowRecover
 #print axioms LibPowRecover.rec3
 #print axioms LibPowRecover.rec4
 #print axioms LibPowRecover.conj4
+
+#print axioms LibPowRecover.quad_mpow
+#print axioms LibPowRecover.tr4_conj

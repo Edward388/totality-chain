@@ -215,3 +215,6 @@ end LibClassOne
 #print axioms LibClassOne.lt_of_mul_lt
 #print axioms LibClassOne.descent_all
 #print axioms LibClassOne.norm_of_root
+
+#print axioms LibClassOne.allB_ext
+#print axioms LibClassOne.lt_c

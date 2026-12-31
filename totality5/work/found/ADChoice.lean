@@ -244,3 +244,16 @@ end Found
 #print axioms Found.ADC.stages
 #print axioms Found.ADC.distinct
 #print axioms Found.ADC.not_determined
+#print axioms Found.ADC.pre_ext
+#print axioms Found.ADC.opp
+#print axioms Found.ADC.len_enc
+#print axioms Found.ADC.decF_enc
+#print axioms Found.ADC.triLt
+#print axioms Found.ADC.code_ex
+#print axioms Found.ADC.plays_eq
+#print axioms Found.ADC.opp_seq
+#print axioms Found.ADC.peq_symm
+#print axioms Found.ADC.peq_trans
+#print axioms Found.ADC.fresh_later
+#print axioms Found.ADC.stCode_of
+#print axioms Found.ADC.playC_ceq

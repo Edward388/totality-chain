@@ -119,3 +119,6 @@ end LibSelfConvR3Small
 #print axioms LibSelfConvR3Small.r2_small3
 #print axioms LibSelfConvR3Small.r2_identity4
 #print axioms LibSelfConvR3Small.r2_small4
+
+#print axioms LibSelfConvR3Small.castN_nonneg
+#print axioms LibSelfConvR3Small.add_nn

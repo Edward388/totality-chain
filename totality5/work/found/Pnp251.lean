@@ -96,3 +96,4 @@ end Found.Pnp251
 #print axioms Found.Pnp251.run_val
 #print axioms Found.Pnp251.se_len
 #print axioms Found.Pnp251.cf_runF
+#print axioms Found.Pnp251.run_isE

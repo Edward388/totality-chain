@@ -53,3 +53,6 @@ end Gt
 end Found
 
 #print axioms Found.Gt.dg_onto
+#print axioms Found.Gt.dg_succ_zero
+#print axioms Found.Gt.dg_succ_succ
+#print axioms Found.Gt.dg_onto_aux

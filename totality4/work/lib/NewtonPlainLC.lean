@@ -82,3 +82,10 @@ end LibNewtonPlainLC
 #print axioms LibNewtonPlainLC.plain_lc1
 #print axioms LibNewtonPlainLC.plain_lc3
 #print axioms LibNewtonPlainLC.plain_lc5
+
+#print axioms LibNewtonPlainLC.lc_of
+#print axioms LibNewtonPlainLC.coef_nonneg
+#print axioms LibNewtonPlainLC.coef_ne_zero
+#print axioms LibNewtonPlainLC.coef_le
+#print axioms LibNewtonPlainLC.plain_lc2
+#print axioms LibNewtonPlainLC.plain_lc4

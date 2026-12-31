@@ -235,3 +235,20 @@ end LibRoot88
 #print axioms LibRoot88.no_root88
 #print axioms LibRoot88.inert88_g1
 #print axioms LibRoot88.inert88_g2
+
+#print axioms LibRoot88.gen_modD
+#print axioms LibRoot88.cast_g2N
+#print axioms LibRoot88.sh1
+#print axioms LibRoot88.sh2
+#print axioms LibRoot88.t18_true
+#print axioms LibRoot88.t111_true
+#print axioms LibRoot88.t28_true
+#print axioms LibRoot88.t211_true
+#print axioms LibRoot88.md2_8
+#print axioms LibRoot88.md11_11
+#print axioms LibRoot88.chkZ8_true
+#print axioms LibRoot88.P11
+#print axioms LibRoot88.leg11_md
+#print axioms LibRoot88.par5
+#print axioms LibRoot88.mk11_ne
+#print axioms LibRoot88.chkQ_true

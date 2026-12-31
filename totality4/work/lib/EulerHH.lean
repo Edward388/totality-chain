@@ -52,3 +52,5 @@ theorem euler_hh : ∀ (l : List R) (k : Nat),
 end LibEulerHH
 
 #print axioms LibEulerHH.euler_hh
+
+#print axioms LibEulerHH.Rw_cv

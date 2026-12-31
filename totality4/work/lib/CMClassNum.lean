@@ -41,3 +41,10 @@ end LibCMClassNum
 
 #print axioms LibCMClassNum.classNum
 #print axioms LibCMClassNum.normCount
+
+#print axioms LibCMClassNum.n7
+#print axioms LibCMClassNum.n11
+#print axioms LibCMClassNum.n19
+#print axioms LibCMClassNum.n43
+#print axioms LibCMClassNum.n67
+#print axioms LibCMClassNum.n163

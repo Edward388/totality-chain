@@ -70,3 +70,8 @@ end LibTlatRSRoots
 #print axioms LibTlatRSRoots.rs_e2
 #print axioms LibTlatRSRoots.rs_e3
 #print axioms LibTlatRSRoots.rs_e4
+
+#print axioms LibTlatRSRoots.cons_succ
+#print axioms LibTlatRSRoots.cons_zero
+#print axioms LibTlatRSRoots.nil_zero
+#print axioms LibTlatRSRoots.nil_succ

@@ -76,3 +76,6 @@ end Found
 #print axioms Found.Gt.extN
 #print axioms Found.Gt.ext_unit
 #print axioms Found.Gt.ext_uniq
+#print axioms Found.Gt.ext_ex
+#print axioms Found.Gt.extA_spec
+#print axioms Found.Gt.amalg_eq

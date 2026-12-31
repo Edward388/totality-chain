@@ -172,3 +172,8 @@ end LibSU2LevelPer
 #print axioms LibSU2LevelPer.pow_all
 #print axioms LibSU2LevelPer.trace_all
 #print axioms LibSU2LevelPer.per_check
+
+#print axioms LibSU2LevelPer.P_last
+#print axioms LibSU2LevelPer.P_base0
+#print axioms LibSU2LevelPer.P_base1
+#print axioms LibSU2LevelPer.lt_pred

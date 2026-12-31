@@ -200,3 +200,6 @@ end Found.RootMeasure
 #print axioms Found.RootMeasure.prob_univ
 #print axioms Found.RootMeasure.prob_compl
 #print axioms Found.RootMeasure.coin_half
+#print axioms Found.RootMeasure.runsum_congr
+#print axioms Found.RootMeasure.ind_union_inter
+#print axioms Found.RootMeasure.ind_compl

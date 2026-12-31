@@ -160,3 +160,5 @@ end Found
 #print axioms Found.NFD.pathCode_inj
 #print axioms Found.NFD.addrCode_inj
 #print axioms Found.NFD.suppCode_inj
+#print axioms Found.NFD.fold_inj
+#print axioms Found.NFD.mapL_inj

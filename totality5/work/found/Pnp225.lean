@@ -233,3 +233,8 @@ end Found.Pnp225
 #print axioms Found.Pnp225.read_off
 #print axioms Found.Pnp225.men_sub
 #print axioms Found.Pnp225.fix_table
+#print axioms Found.Pnp225.dif_add
+#print axioms Found.Pnp225.blt_add
+#print axioms Found.Pnp225.tau0_v
+#print axioms Found.Pnp225.val_lo
+#print axioms Found.Pnp225.val_hi

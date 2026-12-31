@@ -238,3 +238,20 @@ end Tests
 
 #print axioms LibRingZ.soundZ
 #print axioms LibRingZ.test_big
+
+#print axioms LibRingZ.castN_add'
+#print axioms LibRingZ.castN_mul'
+#print axioms LibRingZ.evalC_cadd
+#print axioms LibRingZ.evalC_cmul
+#print axioms LibRingZ.can_aux
+#print axioms LibRingZ.evalC_ccan
+#print axioms LibRingZ.evalPZ_ins
+#print axioms LibRingZ.evalPZ_add
+#print axioms LibRingZ.evalPZ_mulTZ
+#print axioms LibRingZ.evalPZ_mul
+#print axioms LibRingZ.evalPZ_neg
+#print axioms LibRingZ.evalPZ_const
+#print axioms LibRingZ.evalPZ_pow
+#print axioms LibRingZ.evalPZ_clean
+#print axioms LibRingZ.eval_nfz0
+#print axioms LibRingZ.eval_nfz

@@ -58,3 +58,5 @@ end LibHHRep
 
 #print axioms LibHHRep.hockey
 #print axioms LibHHRep.hh_rep
+
+#print axioms LibHHRep.cv_pw_scaled

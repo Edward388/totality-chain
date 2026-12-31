@@ -158,3 +158,14 @@ end Found
 #print axioms Found.Bishop.neg_neg
 #print axioms Found.Bishop.ofInt
 #print axioms Found.Bishop.ofInt_neg
+#print axioms Found.Bishop.le_refl'
+#print axioms Found.Bishop.le_trans'
+#print axioms Found.Bishop.le_add'
+#print axioms Found.Bishop.le_mulN
+#print axioms Found.Bishop.le_neg'
+#print axioms Found.Bishop.le_eq
+#print axioms Found.Bishop.le_eq'
+#print axioms Found.Bishop.bnd_neg
+#print axioms Found.Bishop.bnd_eq
+#print axioms Found.Bishop.eqv_refl
+#print axioms Found.Bishop.eqv_symm

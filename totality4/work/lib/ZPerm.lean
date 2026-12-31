@@ -103,3 +103,12 @@ theorem three_row (n i r s : Nat) (hi : i < n) (hr : r < n) (hs : s < n) (hir : 
 end LibZPerm
 
 #print axioms LibZPerm.three_row
+
+#print axioms LibZPerm.zp_i
+#print axioms LibZPerm.zp_o
+#print axioms LibZPerm.hW
+#print axioms LibZPerm.cr_inj
+#print axioms LibZPerm.zp_lt
+#print axioms LibZPerm.zp_inj
+#print axioms LibZPerm.zp_surj
+#print axioms LibZPerm.det_zW

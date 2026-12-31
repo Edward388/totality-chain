@@ -147,3 +147,4 @@ end Found
 #print axioms Found.IC.gc1
 #print axioms Found.IC.gcB
 #print axioms Found.IC.lam_ext
+#print axioms Found.IC.lam_of_A0

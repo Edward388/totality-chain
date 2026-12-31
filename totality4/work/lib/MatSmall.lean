@@ -97,3 +97,6 @@ end LibMatSmall
 #print axioms LibMatSmall.det3_mul
 #print axioms LibMatSmall.cayley2
 #print axioms LibMatSmall.adj3_mul
+
+#print axioms LibMatSmall.det2_mul
+#print axioms LibMatSmall.lt3

@@ -64,3 +64,9 @@ end LibEllL
 #print axioms LibEllL.ell_p3
 #print axioms LibEllL.ell_rec
 #print axioms LibEllL.ell_bad
+
+#print axioms LibEllL.comp_tr
+#print axioms LibEllL.comp_det
+#print axioms LibEllL.chi2
+#print axioms LibEllL.chi3
+#print axioms LibEllL.ell_p2

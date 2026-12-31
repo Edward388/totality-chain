@@ -93,3 +93,5 @@ end LibLiggettULC1
 #print axioms LibLiggettULC1.lig_identity
 #print axioms LibLiggettULC1.lig_core
 #print axioms LibLiggettULC1.ulc1
+
+#print axioms LibLiggettULC1.sq_nonneg'

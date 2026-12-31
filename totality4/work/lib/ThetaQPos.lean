@@ -351,3 +351,24 @@ end LibThetaQPos
 #print axioms LibThetaQPos.cert3
 #print axioms LibThetaQPos.q_nonneg
 #print axioms LibThetaQPos.oddsum_lower
+
+#print axioms LibThetaQPos.tr3_D6
+#print axioms LibThetaQPos.D6_eq
+#print axioms LibThetaQPos.pw_one'
+#print axioms LibThetaQPos.add_nn
+#print axioms LibThetaQPos.mul_nn
+#print axioms LibThetaQPos.cast_nn
+#print axioms LibThetaQPos.one_le_add
+#print axioms LibThetaQPos.ne_zero_of_one_le
+#print axioms LibThetaQPos.one_le_six
+#print axioms LibThetaQPos.sub_nn
+#print axioms LibThetaQPos.cancel_r
+#print axioms LibThetaQPos.D6_ge
+#print axioms LibThetaQPos.core
+#print axioms LibThetaQPos.castN_4m6
+#print axioms LibThetaQPos.D6_DD
+#print axioms LibThetaQPos.one_le_cast
+#print axioms LibThetaQPos.pw_nn'
+#print axioms LibThetaQPos.sq_nn
+#print axioms LibThetaQPos.q5
+#print axioms LibThetaQPos.q3

@@ -45,3 +45,5 @@ end LibBaseChangeTw
 
 #print axioms LibBaseChangeTw.bc_twist
 #print axioms LibBaseChangeTw.bc_kron
+
+#print axioms LibBaseChangeTw.bc2_sym

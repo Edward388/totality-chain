@@ -117,3 +117,8 @@ end LibAntiHalf
 #print axioms LibAntiHalf.anti_odd
 #print axioms LibAntiHalf.anti_nn
 #print axioms LibAntiHalf.anti_le
+
+#print axioms LibAntiHalf.ssum_ext_lt
+#print axioms LibAntiHalf.succ_sub'
+#print axioms LibAntiHalf.le_mm
+#print axioms LibAntiHalf.idx1

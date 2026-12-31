@@ -298,3 +298,14 @@ end Found
 #print axioms Found.IST.funion
 #print axioms Found.IST.chainFin
 #print axioms Found.IST.ideal_U
+#print axioms Found.IST.wmix_sim
+#print axioms Found.IST.wmix_agree
+#print axioms Found.IST.ext_const
+#print axioms Found.IST.ext_at'
+#print axioms Found.IST.sim_const
+#print axioms Found.IST.ext_sim0
+#print axioms Found.IST.mem_std
+#print axioms Found.IST.mem_mapH
+#print axioms Found.IST.sat_mix2
+#print axioms Found.IST.uus_lt
+#print axioms Found.IST.eB_gen

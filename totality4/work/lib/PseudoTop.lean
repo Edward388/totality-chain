@@ -136,3 +136,8 @@ end LibPseudoTop
 #print axioms LibPseudoTop.apply_other
 #print axioms LibPseudoTop.killed
 #print axioms LibPseudoTop.top_cobd
+
+#print axioms LibPseudoTop.cob_zero
+#print axioms LibPseudoTop.zero_of_in
+#print axioms LibPseudoTop.ev_zero_on
+#print axioms LibPseudoTop.alle_imp

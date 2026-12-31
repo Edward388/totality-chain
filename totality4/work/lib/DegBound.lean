@@ -256,3 +256,7 @@ end LibDegBound
 #print axioms LibDegBound.eval_nat
 #print axioms LibDegBound.nat_ident
 #print axioms LibDegBound.nat_demo
+
+#print axioms LibDegBound.and_l
+#print axioms LibDegBound.and_r
+#print axioms LibDegBound.homog_ok

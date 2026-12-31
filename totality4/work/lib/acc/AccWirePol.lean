@@ -119,3 +119,7 @@ end LibAccWirePol
 #print axioms LibAccWirePol.degLe_wirePol
 #print axioms LibAccWirePol.norm_wireQ
 #print axioms LibAccWirePol.degLe_wireQ
+
+#print axioms LibAccWirePol.monI_ext
+#print axioms LibAccWirePol.norm_wireQ_i
+#print axioms LibAccWirePol.degLe_wireQ_i

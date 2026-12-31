@@ -138,3 +138,7 @@ end LibLegSum
 #print axioms LibLegSum.reindex_bij
 #print axioms LibLegSum.onehot_allZN
 #print axioms LibLegSum.leg_sum_zero
+
+#print axioms LibLegSum.indK_mul
+#print axioms LibLegSum.pickK
+#print axioms LibLegSum.onehot_rng

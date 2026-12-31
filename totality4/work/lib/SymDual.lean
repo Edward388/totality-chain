@@ -41,3 +41,5 @@ end LibSymDual
 #print axioms LibSymDual.dual_sym3
 #print axioms LibSymDual.dual_sym4a
 #print axioms LibSymDual.dual_sym4b
+
+#print axioms LibSymDual.e3_five

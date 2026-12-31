@@ -41,3 +41,5 @@ end LibHSumGe
 
 #print axioms LibHSumGe.hsumTo_mono
 #print axioms LibHSumGe.hsum_ge
+
+#print axioms LibHSumGe.zero_add_

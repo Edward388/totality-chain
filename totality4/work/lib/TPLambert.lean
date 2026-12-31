@@ -94,3 +94,12 @@ end LibTPLambert
 
 #print axioms LibTPLambert.cv_geom_m
 #print axioms LibTPLambert.coeff_tinv_geom_m
+
+#print axioms LibTPLambert.cv_shN_hi
+#print axioms LibTPLambert.cv_shN_lo
+#print axioms LibTPLambert.gm_shift
+#print axioms LibTPLambert.gm_zero
+#print axioms LibTPLambert.gm_low
+#print axioms LibTPLambert.cv_dl1
+#print axioms LibTPLambert.um_zero
+#print axioms LibTPLambert.tinv_geom_m

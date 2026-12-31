@@ -289,3 +289,16 @@ end LibE5Minors
 #print axioms LibE5Minors.reindex4
 #print axioms LibE5Minors.e5_minors
 #print axioms LibE5Minors.c_tp5
+
+#print axioms LibE5Minors.q4_eq1
+#print axioms LibE5Minors.q4_eq2
+#print axioms LibE5Minors.q4_eq3
+#print axioms LibE5Minors.I_chain
+#print axioms LibE5Minors.S4_ext
+#print axioms LibE5Minors.S4_add
+#print axioms LibE5Minors.S4_sw12
+#print axioms LibE5Minors.S4_sw23
+#print axioms LibE5Minors.S4_sw34
+#print axioms LibE5Minors.drop0
+#print axioms LibE5Minors.m5_tp
+#print axioms LibE5Minors.e5_tp

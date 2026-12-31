@@ -179,3 +179,11 @@ end LibDetExpand
 #print axioms LibDetExpand.len_choices
 #print axioms LibDetExpand.expand
 #print axioms LibDetExpand.det_mul_expand
+
+#print axioms LibDetExpand.nth_app_lt
+#print axioms LibDetExpand.nth_app_eq
+#print axioms LibDetExpand.mem_app_or
+#print axioms LibDetExpand.mem_bindL
+#print axioms LibDetExpand.sum_bindL
+#print axioms LibDetExpand.det_setRow_lin
+#print axioms LibDetExpand.prodI_snoc

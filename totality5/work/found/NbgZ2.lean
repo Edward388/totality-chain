@@ -192,3 +192,7 @@ end Found
 #print axioms Found.NBGc.trS_sat
 #print axioms Found.NBGc.cons_ext
 #print axioms Found.NBGc.truth
+#print axioms Found.NBGc.l0_extF
+#print axioms Found.NBGc.l0_coF
+#print axioms Found.NBGc.extF_sh1
+#print axioms Found.NBGc.extF_sh2

@@ -215,3 +215,13 @@ end LibDist
 #print axioms LibDist.sub_len
 #print axioms LibDist.dist_map
 #print axioms LibDist.pigeon
+
+#print axioms LibDist.mem_filt
+#print axioms LibDist.filt_mem
+#print axioms LibDist.dist_filt
+#print axioms LibDist.cnt_pos
+#print axioms LibDist.atmost_dist
+#print axioms LibDist.len_filt_le
+#print axioms LibDist.len_filt_lt
+#print axioms LibDist.mem_map'
+#print axioms LibDist.len_map''

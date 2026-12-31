@@ -76,3 +76,7 @@ end LibDescPrime
 
 #print axioms LibDescPrime.desc_fuel
 #print axioms LibDescPrime.desc_prime
+
+#print axioms LibDescPrime.sq_zero
+#print axioms LibDescPrime.step_le
+#print axioms LibDescPrime.dvd_of_sq

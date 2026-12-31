@@ -248,3 +248,16 @@ end Found
 #print axioms Found.CT.star_pair
 #print axioms Found.CT.sub_church
 #print axioms Found.CT.sub_pair
+#print axioms Found.CT.star_trans
+#print axioms Found.CT.star_ren
+#print axioms Found.CT.star_app
+#print axioms Found.CT.inst_ren
+#print axioms Found.CT.tru_ab
+#print axioms Found.CT.fls_ab
+#print axioms Found.CT.pair_sel
+#print axioms Found.CT.sub_succT
+#print axioms Found.CT.sub_tru
+#print axioms Found.CT.sub_fls
+#print axioms Found.CT.nth_nil
+#print axioms Found.CT.len_evalList
+#print axioms Found.CT.correctL

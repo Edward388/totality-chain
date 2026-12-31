@@ -30,3 +30,5 @@ theorem ell_s2_glob (k : Nat) :
 end LibEllSym2Global
 
 #print axioms LibEllSym2Global.ell_s2_glob
+
+#print axioms LibEllSym2Global.ell_s2_pp1

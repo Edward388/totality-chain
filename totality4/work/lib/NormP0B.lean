@@ -113,3 +113,5 @@ end LibNormP0B
 #print axioms LibNormP0B.mulO_smul_2
 #print axioms LibNormP0B.N0_smul
 #print axioms LibNormP0B.count_pi
+
+#print axioms LibNormP0B.and_split

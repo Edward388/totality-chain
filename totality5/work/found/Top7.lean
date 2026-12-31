@@ -205,3 +205,14 @@ end Found
 #print axioms Found.TP.atQ0
 #print axioms Found.TP.atQ1
 #print axioms Found.TP.atP1
+#print axioms Found.TP.g0P
+#print axioms Found.TP.g0Q
+#print axioms Found.TP.hi_lt
+#print axioms Found.TP.prog0
+#print axioms Found.TP.hi_lt1
+#print axioms Found.TP.prog1
+#print axioms Found.TP.g1P
+#print axioms Found.TP.g1Q
+#print axioms Found.TP.hiN1
+#print axioms Found.TP.seg1'
+#print axioms Found.TP.pass1

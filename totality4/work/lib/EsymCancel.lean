@@ -76,3 +76,5 @@ end LibEsymCancel
 #print axioms LibEsymCancel.esym_zero'
 #print axioms LibEsymCancel.ee_cancel_right
 #print axioms LibEsymCancel.ee_cancel_left
+
+#print axioms LibEsymCancel.le_succ'

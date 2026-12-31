@@ -105,3 +105,4 @@ end Found
 #print axioms Found.Gt.relT_uniq
 #print axioms Found.Gt.WitT
 #print axioms Found.Gt.witT_cov
+#print axioms Found.Gt.tv_list

@@ -94,3 +94,14 @@ end LibCayley3c
 
 #print axioms LibCayley3c.cayley3c
 #print axioms LibCayley3c.tr_pow4_3
+
+#print axioms LibCayley3c.mpow4
+#print axioms LibCayley3c.ch00
+#print axioms LibCayley3c.ch01
+#print axioms LibCayley3c.ch02
+#print axioms LibCayley3c.ch10
+#print axioms LibCayley3c.ch11
+#print axioms LibCayley3c.ch12
+#print axioms LibCayley3c.ch20
+#print axioms LibCayley3c.ch21
+#print axioms LibCayley3c.ch22

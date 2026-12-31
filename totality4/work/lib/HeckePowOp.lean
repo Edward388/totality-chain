@@ -75,3 +75,6 @@ end LibHeckePowOp
 #print axioms LibHeckePowOp.hk_comb
 #print axioms LibHeckePowOp.hkr_eig
 #print axioms LibHeckePowOp.hkr_comm
+
+#print axioms LibHeckePowOp.hkr_eig2
+#print axioms LibHeckePowOp.hkr_comm2

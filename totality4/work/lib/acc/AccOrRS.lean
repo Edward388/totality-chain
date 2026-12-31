@@ -127,3 +127,8 @@ end LibAccOrRS
 #print axioms LibAccOrRS.orRS_val
 #print axioms LibAccOrRS.allZ_anyR
 #print axioms LibAccOrRS.anyR_zero
+
+#print axioms LibAccOrRS.bnot_or'
+#print axioms LibAccOrRS.prodR_cong
+#print axioms LibAccOrRS.ib_beq_modB
+#print axioms LibAccOrRS.dotB_false

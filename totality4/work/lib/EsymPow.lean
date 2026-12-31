@@ -72,3 +72,5 @@ end LibEsymPow
 #print axioms LibEsymPow.gs_id
 #print axioms LibEsymPow.pw_le_cancel
 #print axioms LibEsymPow.esym_chain
+
+#print axioms LibEsymPow.gs_ge

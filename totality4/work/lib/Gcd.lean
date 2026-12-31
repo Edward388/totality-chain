@@ -188,3 +188,18 @@ end LibGcd
 #print axioms LibGcd.coprime_mul_dvd
 #print axioms LibGcd.euclid_prime
 #print axioms LibGcd.idv_nat
+
+#print axioms LibGcd.dvd_refl'
+#print axioms LibGcd.dvd_zero'
+#print axioms LibGcd.one_dvd'
+#print axioms LibGcd.dvd_add'
+#print axioms LibGcd.dvd_mul_right'
+#print axioms LibGcd.dvd_trans'
+#print axioms LibGcd.idv_of_nat
+#print axioms LibGcd.idv_lin
+#print axioms LibGcd.le_add'
+#print axioms LibGcd.le_dest
+#print axioms LibGcd.bez_swap
+#print axioms LibGcd.bez_step
+#print axioms LibGcd.bez_fuel
+#print axioms LibGcd.dvd_one'

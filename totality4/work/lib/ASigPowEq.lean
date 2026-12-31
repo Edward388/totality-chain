@@ -49,3 +49,5 @@ end LibASigPowEq
 
 #print axioms LibASigPowEq.sig_engine
 #print axioms LibASigPowEq.sig3_pow5
+
+#print axioms LibASigPowEq.p3

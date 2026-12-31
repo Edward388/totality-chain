@@ -55,3 +55,6 @@ end LibLucasFrob
 
 #print axioms LibLucasFrob.V_frob
 #print axioms LibLucasFrob.V_p
+
+#print axioms LibLucasFrob.castN_emb
+#print axioms LibLucasFrob.pw_mul'

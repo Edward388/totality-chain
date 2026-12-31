@@ -64,3 +64,7 @@ end LibProdId
 
 #print axioms LibProdId.qp_pm
 #print axioms LibProdId.psi_prod
+
+#print axioms LibProdId.tailY
+#print axioms LibProdId.tailY2
+#print axioms LibProdId.P_Y

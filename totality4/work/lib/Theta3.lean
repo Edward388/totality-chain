@@ -183,3 +183,9 @@ end LibTheta3
 #print axioms LibTheta3.RH_one
 #print axioms LibTheta3.theta3_half
 #print axioms LibTheta3.theta3
+
+#print axioms LibTheta3.chkLeg_true
+#print axioms LibTheta3.chkCases_true
+#print axioms LibTheta3.p3_eq
+#print axioms LibTheta3.ndvd3
+#print axioms LibTheta3.n3_2

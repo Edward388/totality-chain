@@ -87,3 +87,6 @@ end LibTern2
 
 #print axioms LibTern2.zsum
 #print axioms LibTern2.cnt_eq
+
+#print axioms LibTern2.sR_ext
+#print axioms LibTern2.sR_mul

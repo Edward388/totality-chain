@@ -257,3 +257,9 @@ end Found
 #print axioms Found.IZ.zval
 #print axioms Found.IZ.z_exhaust
 #print axioms Found.IZ.zermelo
+#print axioms Found.IZ.def_RestZ
+#print axioms Found.IZ.def_GoodZ
+#print axioms Found.IZ.def_MainZ
+#print axioms Found.IZ.rest_ex
+#print axioms Found.IZ.rest_loc
+#print axioms Found.IZ.def_RestV

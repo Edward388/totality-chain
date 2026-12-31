@@ -68,3 +68,4 @@ end Found
 
 #print axioms Found.NFP.smaller_trans
 #print axioms Found.NFP.cantor
+#print axioms Found.NFP.smaller_irrefl

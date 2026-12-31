@@ -117,3 +117,10 @@ end LibLCConv
 #print axioms LibLCConv.minor_rows
 #print axioms LibLCConv.minor_cols
 #print axioms LibLCConv.conv_logconcave
+
+#print axioms LibLCConv.le_of_sub_nonneg
+#print axioms LibLCConv.sub_nonneg_of_le
+#print axioms LibLCConv.sum_nonneg
+#print axioms LibLCConv.tz_nonneg
+#print axioms LibLCConv.tz_eval
+#print axioms LibLCConv.tz_zero

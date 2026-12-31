@@ -88,3 +88,7 @@ end LibTPDirichlet
 #print axioms LibTPDirichlet.rec_unique
 #print axioms LibTPDirichlet.coeff_inv_dsum
 #print axioms LibTPDirichlet.inv_kron_id
+
+#print axioms LibTPDirichlet.D0
+#print axioms LibTPDirichlet.inv_dsum
+#print axioms LibTPDirichlet.inv_pow

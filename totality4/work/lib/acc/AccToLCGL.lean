@@ -206,3 +206,6 @@ end LibAccToLCGL
 #print axioms LibAccToLCGL.fanS_app
 #print axioms LibAccToLCGL.fanS_of_allSl
 #print axioms LibAccToLCGL.acc_majority
+
+#print axioms LibAccToLCGL.blt_true
+#print axioms LibAccToLCGL.lt_of_blt

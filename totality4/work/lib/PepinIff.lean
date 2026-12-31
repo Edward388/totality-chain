@@ -129,3 +129,9 @@ end LibPepinIff
 #print axioms LibPepinIff.pepin_conv
 #print axioms LibPepinIff.pepin_iff
 #print axioms LibPepinIff.f5_not_prime
+
+#print axioms LibPepinIff.md3_even
+#print axioms LibPepinIff.F_eq
+#print axioms LibPepinIff.F_mod3
+#print axioms LibPepinIff.three_valF
+#print axioms LibPepinIff.neg_one_val

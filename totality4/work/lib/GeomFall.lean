@@ -235,3 +235,12 @@ end LibGeomFall
 #print axioms LibGeomFall.mom1_le
 #print axioms LibGeomFall.mom2_le
 #print axioms LibGeomFall.quad_le
+
+#print axioms LibGeomFall.M0_eq
+#print axioms LibGeomFall.M1_eq
+#print axioms LibGeomFall.castN_mul
+#print axioms LibGeomFall.Tf_nn
+#print axioms LibGeomFall.Tf_mono
+#print axioms LibGeomFall.pw_one'
+#print axioms LibGeomFall.pw_two'
+#print axioms LibGeomFall.pw_three'

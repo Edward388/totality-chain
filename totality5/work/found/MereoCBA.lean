@@ -116,3 +116,7 @@ end Found
 #print axioms Found.MCBA.pos_supp
 #print axioms Found.MCBA.fusion_least
 #print axioms Found.MCBA.fusion_ov
+#print axioms Found.MCBA.pos_antisymm
+#print axioms Found.MCBA.le_of_eq'
+#print axioms Found.MCBA.fusion_ub
+#print axioms Found.MCBA.le_neg_of_disj

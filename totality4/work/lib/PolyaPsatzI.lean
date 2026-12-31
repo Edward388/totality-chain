@@ -49,3 +49,5 @@ end LibPolyaPsatzI
 
 #print axioms LibPolyaPsatzI.polyaPsatzI_sound
 #print axioms LibPolyaPsatzI.polyaPsatzI_demo
+
+#print axioms LibPolyaPsatzI.pe_ok

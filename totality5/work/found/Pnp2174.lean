@@ -150,3 +150,6 @@ end Found.Pnp2174
 #print axioms Found.Pnp2174.obL_len
 #print axioms Found.Pnp2174.FrontL
 #print axioms Found.Pnp2174.front_of_code
+#print axioms Found.Pnp2174.fld_len
+#print axioms Found.Pnp2174.clr_len
+#print axioms Found.Pnp2174.bu_len

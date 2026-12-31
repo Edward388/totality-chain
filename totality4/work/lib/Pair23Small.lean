@@ -216,3 +216,8 @@ end LibPair23Small
 #print axioms LibPair23Small.trip_2
 #print axioms LibPair23Small.pair01_3
 #print axioms LibPair23Small.trip_3
+
+#print axioms LibPair23Small.e2
+#print axioms LibPair23Small.e3
+#print axioms LibPair23Small.c2
+#print axioms LibPair23Small.c3

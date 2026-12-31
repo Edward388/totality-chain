@@ -58,3 +58,5 @@ end LibResClassify
 #print axioms LibResClassify.classify
 #print axioms LibResClassify.combine24
 #print axioms LibResClassify.combine_8_12
+
+#print axioms LibResClassify.or_beq

@@ -89,3 +89,6 @@ end Found
 #print axioms Found.BProb.rearr
 #print axioms Found.BProb.incl_excl
 #print axioms Found.BProb.complement
+#print axioms Found.BProb.eqC_of
+#print axioms Found.BProb.add_comm'
+#print axioms Found.BProb.zero_add'

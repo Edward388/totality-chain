@@ -80,3 +80,6 @@ end LibPockCalc
 #print axioms LibPockCalc.pmB_val
 #print axioms LibPockCalc.pock_calc
 #print axioms LibPockCalc.n119903836479112085453
+
+#print axioms LibPockCalc.n917519
+#print axioms LibPockCalc.n98784247763

@@ -97,3 +97,6 @@ end Found
 #print axioms Found.Meta.mmt_compose
 #print axioms Found.Meta.metamath_subst
 #print axioms Found.Meta.mizar
+#print axioms Found.Meta.pure_imp_intro
+#print axioms Found.Meta.pure_imp_elim
+#print axioms Found.Meta.pure_all_intro

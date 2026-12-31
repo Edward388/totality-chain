@@ -103,3 +103,4 @@ end Found
 #print axioms Found.Gt.shTerminal
 #print axioms Found.Gt.prodP_sheaf
 #print axioms Found.Gt.shProduct
+#print axioms Found.Gt.oneP_sheaf

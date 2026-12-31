@@ -109,3 +109,13 @@ end Found
 #print axioms Found.Fg.sat_ren
 #print axioms Found.Fg.defF_ren
 #print axioms Found.Fg.defF_imp
+#print axioms Found.Fg.defF_congr
+#print axioms Found.Fg.defF_rel
+#print axioms Found.Fg.defF_eq
+#print axioms Found.Fg.defF_true
+#print axioms Found.Fg.defF_false
+#print axioms Found.Fg.defF_neg
+#print axioms Found.Fg.defF_and
+#print axioms Found.Fg.defF_or
+#print axioms Found.Fg.defF_ex
+#print axioms Found.Fg.defF_all

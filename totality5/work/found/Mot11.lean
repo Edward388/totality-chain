@@ -264,3 +264,12 @@ end Found.Mot11
 #print axioms Found.Mot11.eval_sumD
 #print axioms Found.Mot11.cov_exps
 #print axioms Found.Mot11.peq_eval
+#print axioms Found.Mot11.beqR
+#print axioms Found.Mot11.or_true_l
+#print axioms Found.Mot11.or_true_r
+#print axioms Found.Mot11.memB_ddc
+#print axioms Found.Mot11.dist_ddc
+#print axioms Found.Mot11.sel_mul
+#print axioms Found.Mot11.cov_app_l
+#print axioms Found.Mot11.cov_app_r
+#print axioms Found.Mot11.cov_cons

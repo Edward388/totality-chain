@@ -55,3 +55,6 @@ end LibPow2Ord
 
 #print axioms LibPow2Ord.parity
 #print axioms LibPow2Ord.ord2
+
+#print axioms LibPow2Ord.pw_m1_even
+#print axioms LibPow2Ord.not_odd

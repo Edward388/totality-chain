@@ -212,3 +212,12 @@ end Found
 #print axioms Found.IST.satU_psat
 #print axioms Found.IST.los_U
 #print axioms Found.IST.los_const
+#print axioms Found.IST.hh_ext
+#print axioms Found.IST.sim_refl
+#print axioms Found.IST.sim_symm
+#print axioms Found.IST.sim_trans
+#print axioms Found.IST.simL_mapD
+#print axioms Found.IST.ext_sim
+#print axioms Found.IST.lsat_sat
+#print axioms Found.IST.mem_const
+#print axioms Found.IST.std_const

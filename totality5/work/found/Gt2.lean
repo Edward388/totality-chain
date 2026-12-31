@@ -101,3 +101,9 @@ end Found
 #print axioms Found.Gt.peq_trans
 #print axioms Found.Gt.Plus
 #print axioms Found.Gt.eta
+#print axioms Found.Gt.peq_refl
+#print axioms Found.Gt.peq_symm
+#print axioms Found.Gt.plus_map_eqv
+#print axioms Found.Gt.plus_map_resp
+#print axioms Found.Gt.plus_map_id
+#print axioms Found.Gt.plus_map_comp

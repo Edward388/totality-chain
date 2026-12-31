@@ -174,3 +174,9 @@ end LibJac
 #print axioms LibJac.count_uv
 #print axioms LibJac.count_conic
 #print axioms LibJac.jacobsthal
+
+#print axioms LibJac.sum_prodL'
+#print axioms LibJac.sum_prodL
+#print axioms LibJac.indK_and
+#print axioms LibJac.one_minus
+#print axioms LibJac.len_allZN

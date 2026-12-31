@@ -42,3 +42,5 @@ end LibWeierShortForm
 
 #print axioms LibWeierShortForm.short_map
 #print axioms LibWeierShortForm.short_back
+
+#print axioms LibWeierShortForm.key

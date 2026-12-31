@@ -60,3 +60,5 @@ end LibPhiPP
 
 #print axioms LibPhiPP.S_split
 #print axioms LibPhiPP.phi_prime_pow
+
+#print axioms LibPhiPP.S_one

@@ -92,3 +92,6 @@ end LibG61R2Field
 
 #print axioms LibG61R2Field.inv_nn
 #print axioms LibG61R2Field.g61_r2_field
+
+#print axioms LibG61R2Field.nn_neg
+#print axioms LibG61R2Field.zero_le_one'

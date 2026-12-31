@@ -150,3 +150,8 @@ end LibPentTrunc
 #print axioms LibPentTrunc.termPP
 #print axioms LibPentTrunc.termMM
 #print axioms LibPentTrunc.pent_trunc
+
+#print axioms LibPentTrunc.x_nil
+#print axioms LibPentTrunc.le_cancel_l
+#print axioms LibPentTrunc.big_gap
+#print axioms LibPentTrunc.Xz

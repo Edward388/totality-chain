@@ -134,3 +134,4 @@ end Found.Pnp248
 #print axioms Found.Pnp248.cf_popO
 #print axioms Found.Pnp248.pop_core
 #print axioms Found.Pnp248.pop_val
+#print axioms Found.Pnp248.wE_bound

@@ -89,3 +89,7 @@ end LibHHLCnn
 #print axioms LibHHLCnn.hh_allzero
 #print axioms LibHHLCnn.hh_pos_of
 #print axioms LibHHLCnn.hh_lc_nn
+
+#print axioms LibHHLCnn.hstep_zero
+#print axioms LibHHLCnn.hstep_pos
+#print axioms LibHHLCnn.zero_or_exists

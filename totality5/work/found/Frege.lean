@@ -128,3 +128,4 @@ end Found
 #print axioms Found.Frege.nat_ind
 #print axioms Found.Frege.num_eq
 #print axioms Found.Frege.num_ne_zero
+#print axioms Found.Frege.zero_nat

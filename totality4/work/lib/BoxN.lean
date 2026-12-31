@@ -49,3 +49,7 @@ end LibBoxN
 
 #print axioms LibBoxN.box_change
 #print axioms LibBoxN.box_demo
+
+#print axioms LibBoxN.P1h_homog
+#print axioms LibBoxN.P1_deh
+#print axioms LibBoxN.Q1_nn

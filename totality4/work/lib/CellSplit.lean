@@ -93,3 +93,9 @@ end LibCellSplit
 #print axioms LibCellSplit.split_change
 #print axioms LibCellSplit.halves
 #print axioms LibCellSplit.split_demo
+
+#print axioms LibCellSplit.P2h_homog
+#print axioms LibCellSplit.P2_deh
+#print axioms LibCellSplit.full_fails
+#print axioms LibCellSplit.left_ok
+#print axioms LibCellSplit.right_ok

@@ -112,3 +112,11 @@ end LibTTSum
 #print axioms LibTTSum.G_nil
 #print axioms LibTTSum.SS_TT
 #print axioms LibTTSum.PS_TT
+
+#print axioms LibTTSum.SS_zero
+#print axioms LibTTSum.SS_TT0
+#print axioms LibTTSum.SS_TT0'
+#print axioms LibTTSum.PS_zero
+#print axioms LibTTSum.F_left0
+#print axioms LibTTSum.F_right0
+#print axioms LibTTSum.F_nil

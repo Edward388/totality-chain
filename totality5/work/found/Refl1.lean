@@ -69,3 +69,5 @@ end Found
 #print axioms Found.RF.child_sub
 #print axioms Found.RF.sub_Vlev
 #print axioms Found.RF.mem_sgl_lev
+#print axioms Found.RF.subs_resp
+#print axioms Found.RF.lev_resp

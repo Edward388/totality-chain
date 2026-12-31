@@ -165,3 +165,6 @@ end Found
 #print axioms Found.Enr.base
 #print axioms Found.Enr.isZero
 #print axioms Found.Enr.spec_preorder
+#print axioms Found.Enr.le_zero
+#print axioms Found.Enr.zf_mono
+#print axioms Found.Enr.zf_ten

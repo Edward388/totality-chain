@@ -125,3 +125,8 @@ end Found
 #print axioms Found.DI.fn
 #print axioms Found.DI.pe
 #print axioms Found.DI.ep_le
+#print axioms Found.DI.eqv_refl
+#print axioms Found.DI.eqv_symm
+#print axioms Found.DI.eqv_trans
+#print axioms Found.DI.sup_mono
+#print axioms Found.DI.cmap_sup

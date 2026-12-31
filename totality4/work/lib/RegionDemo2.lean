@@ -39,3 +39,10 @@ end LibRegionDemo2
 
 #print axioms LibRegionDemo2.rq1
 #print axioms LibRegionDemo2.rq2
+
+#print axioms LibRegionDemo2.rq1_id
+#print axioms LibRegionDemo2.rq1_r
+#print axioms LibRegionDemo2.rq1_s0
+#print axioms LibRegionDemo2.rq2_id
+#print axioms LibRegionDemo2.rq2_r
+#print axioms LibRegionDemo2.rq2_s0

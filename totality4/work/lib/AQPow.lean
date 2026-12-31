@@ -44,3 +44,6 @@ end LibAQPow
 
 #print axioms LibAQPow.a_qpow_even
 #print axioms LibAQPow.a_qpow_odd
+
+#print axioms LibAQPow.one_mul'
+#print axioms LibAQPow.mul_zero'

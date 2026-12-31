@@ -66,3 +66,4 @@ theorem cI_eqv (xs : List (List Bool)) (k : Nat) (psK : Nat -> List Bool) (s W K
 end Found.Pnp1737
 
 #print axioms Found.Pnp1737.cI_eqv
+#print axioms Found.Pnp1737.gi_D

@@ -44,3 +44,9 @@ theorem h1 {R : Type} (K : DetChain.CRing R) (O : YMChain.ORing K) (h10 : K.one 
 end LibBDomCert
 
 #print axioms LibBDomCert.h1
+
+#print axioms LibBDomCert.h1_m_ok
+#print axioms LibBDomCert.h1_m
+#print axioms LibBDomCert.h1_homog
+#print axioms LibBDomCert.h1_deh
+#print axioms LibBDomCert.h1_q

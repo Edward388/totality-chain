@@ -16,3 +16,5 @@ def V : List Int := [0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, (-3 : Int), (-2 : Int), 0,
 theorem ker_ne : ColCert2.dot V V = 266 := rfl
 
 end BianchiW73s
+
+#print axioms BianchiW73s.ker_ne

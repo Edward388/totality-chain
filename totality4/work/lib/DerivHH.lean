@@ -59,3 +59,5 @@ end LibDerivHH
 
 #print axioms LibDerivHH.R1_cv
 #print axioms LibDerivHH.deriv_hh
+
+#print axioms LibDerivHH.R1_zero

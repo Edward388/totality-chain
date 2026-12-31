@@ -205,3 +205,6 @@ end Found
 #print axioms Found.Eff.ex_elim
 #print axioms Found.Eff.all_intro
 #print axioms Found.Eff.all_elim
+#print axioms Found.Eff.val_ex
+#print axioms Found.Eff.i_law
+#print axioms Found.Eff.pair_app

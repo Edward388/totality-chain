@@ -93,3 +93,6 @@ end LibTriUnip
 #print axioms LibTriUnip.jordan_euler
 #print axioms LibTriUnip.bc2_tri
 #print axioms LibTriUnip.bc2_tri3
+
+#print axioms LibTriUnip.prodN_one
+#print axioms LibTriUnip.tri2

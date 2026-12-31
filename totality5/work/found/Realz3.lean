@@ -308,3 +308,17 @@ end Found
 #print axioms Found.RZ.forget_r
 #print axioms Found.RZ.der_forget
 #print axioms Found.RZ.s4_iff_lp
+#print axioms Found.RZ.mem_japp_l
+#print axioms Found.RZ.mem_japp_r
+#print axioms Found.RZ.mem_japp_inv
+#print axioms Found.RZ.mem_RN
+#print axioms Found.RZ.mem_NP
+#print axioms Found.RZ.RN_inv
+#print axioms Found.RZ.mapF_japp
+#print axioms Found.RZ.mapF_RN
+#print axioms Found.RZ.mapF_NP
+#print axioms Found.RZ.tsub_U
+#print axioms Found.RZ.tsub_by_U
+#print axioms Found.RZ.xhyp_bx
+#print axioms Found.RZ.hs4_id
+#print axioms Found.RZ.lax_forget

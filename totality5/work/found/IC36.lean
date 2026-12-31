@@ -153,3 +153,7 @@ end Found
 #print axioms Found.IC.sje_hornOut
 #print axioms Found.IC.allJe
 #print axioms Found.IC.prism1e_ext
+#print axioms Found.IC.nmemJ0
+#print axioms Found.IC.memJ_prev
+#print axioms Found.IC.inclJe
+#print axioms Found.IC.cover1e

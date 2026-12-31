@@ -189,3 +189,5 @@ end Found.Pnp173
 #print axioms Found.Pnp173.php_depth
 #print axioms Found.Pnp173.rld_depth
 #print axioms Found.Pnp173.php_lower
+#print axioms Found.Pnp173.subsL_trans
+#print axioms Found.Pnp173.subsL_depth

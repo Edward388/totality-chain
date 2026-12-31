@@ -148,3 +148,11 @@ end LibSqClass
 #print axioms LibSqClass.int_sq_div
 #print axioms LibSqClass.sq_trans
 #print axioms LibSqClass.sq_mul
+
+#print axioms LibSqClass.absN_negOfNat'
+#print axioms LibSqClass.absN_mul
+#print axioms LibSqClass.sq_ofNat
+#print axioms LibSqClass.sq_refl
+#print axioms LibSqClass.sq_symm
+#print axioms LibSqClass.sq_sq_one
+#print axioms LibSqClass.sq_scale

@@ -254,3 +254,9 @@ end Found.Owf2
 #print axioms Found.Owf2.hitc_of
 #print axioms Found.Owf2.image_le
 #print axioms Found.Owf2.image_count
+#print axioms Found.Owf2.and_left
+#print axioms Found.Owf2.and_right
+#print axioms Found.Owf2.bv_le
+#print axioms Found.Owf2.bv_or
+#print axioms Found.Owf2.or_l
+#print axioms Found.Owf2.or_r

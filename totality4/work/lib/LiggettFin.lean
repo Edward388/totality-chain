@@ -122,3 +122,6 @@ end LibLiggettFin
 #print axioms LibLiggettFin.gg_lc
 #print axioms LibLiggettFin.gg_ne_zero
 #print axioms LibLiggettFin.gg_inner
+
+#print axioms LibLiggettFin.pos_mul'
+#print axioms LibLiggettFin.add_ne_zero'

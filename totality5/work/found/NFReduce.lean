@@ -113,3 +113,9 @@ end Found
 #print axioms Found.NFR.fmap_inj
 #print axioms Found.NFR.fmap_resp
 #print axioms Found.NFR.liftB
+#print axioms Found.NFR.gsel_spec
+#print axioms Found.NFR.supp_ex
+#print axioms Found.NFR.rep_eq
+#print axioms Found.NFR.gsel_transport
+#print axioms Found.NFR.supp_resp
+#print axioms Found.NFR.gsel_transport'

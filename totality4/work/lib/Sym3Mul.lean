@@ -98,3 +98,6 @@ end LibSym3Mul
 #print axioms LibSym3Mul.s3_mul
 #print axioms LibSym3Mul.s3_pow
 #print axioms LibSym3Mul.tr_s3_pow
+
+#print axioms LibSym3Mul.four
+#print axioms LibSym3Mul.s3_congr

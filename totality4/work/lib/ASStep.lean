@@ -107,3 +107,7 @@ theorem as_step {R : Type} (F : FFData R) :
 end LibASStep
 
 #print axioms LibASStep.as_step
+
+#print axioms LibASStep.ex_succ
+#print axioms LibASStep.ex_two
+#print axioms LibASStep.len_pos

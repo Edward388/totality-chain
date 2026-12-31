@@ -46,3 +46,4 @@ end Found
 
 #print axioms Found.Gt.oneMap
 #print axioms Found.Gt.inv_term
+#print axioms Found.Gt.one_loc

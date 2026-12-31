@@ -592,3 +592,15 @@ end LibABoxRange
 #print axioms LibABoxRange.checkR_sound
 #print axioms LibABoxRange.not_perfect_range
 #print axioms LibABoxRange.test_3_5_11_s
+
+#print axioms LibABoxRange.sg_horner
+#print axioms LibABoxRange.low_list
+#print axioms LibABoxRange.up_list
+#print axioms LibABoxRange.inR_nth
+#print axioms LibABoxRange.upd_in
+#print axioms LibABoxRange.len_R
+#print axioms LibABoxRange.chain_nth
+#print axioms LibABoxRange.firstDiv_spec
+#print axioms LibABoxRange.addSubCancel
+#print axioms LibABoxRange.le_of_blt_false
+#print axioms LibABoxRange.cert_3_5_11_ok

@@ -200,3 +200,10 @@ end LibNormUnique
 #print axioms LibNormUnique.unique_norm
 #print axioms LibNormUnique.prodL_app
 #print axioms LibNormUnique.bij163
+
+#print axioms LibNormUnique.rel_symm
+#print axioms LibNormUnique.rel_trans
+#print axioms LibNormUnique.sp_refl
+#print axioms LibNormUnique.sp_symm
+#print axioms LibNormUnique.sp_ap
+#print axioms LibNormUnique.sign_comb

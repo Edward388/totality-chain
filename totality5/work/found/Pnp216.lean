@@ -226,3 +226,11 @@ end Found.Pnp216
 #print axioms Found.Pnp216.mix_upd
 #print axioms Found.Pnp216.compose
 #print axioms Found.Pnp216.shrink
+#print axioms Found.Pnp216.or_cases
+#print axioms Found.Pnp216.evG_congr
+#print axioms Found.Pnp216.ne_of_beq_false
+#print axioms Found.Pnp216.beq_symm
+#print axioms Found.Pnp216.cntL_cons
+#print axioms Found.Pnp216.cntL_del_le
+#print axioms Found.Pnp216.cnt_of_mem
+#print axioms Found.Pnp216.mix_free

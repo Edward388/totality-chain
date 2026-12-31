@@ -157,3 +157,8 @@ end LibG61R2
 #print axioms LibG61R2.pdTerm_nn
 #print axioms LibG61R2.ddTerm_nn
 #print axioms LibG61R2.rhs_nn
+
+#print axioms LibG61R2.pw_nn
+#print axioms LibG61R2.add_nn
+#print axioms LibG61R2.ind_nn
+#print axioms LibG61R2.ind_mul_nn

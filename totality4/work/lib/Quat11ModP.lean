@@ -200,3 +200,13 @@ end LibQuat11ModP
 #print axioms LibQuat11ModP.not_memP
 #print axioms LibQuat11ModP.noNormP
 #print axioms LibQuat11ModP.classifyP
+
+#print axioms LibQuat11ModP.sc_coord
+#print axioms LibQuat11ModP.sc_fixed
+#print axioms LibQuat11ModP.sc_left
+#print axioms LibQuat11ModP.negOfNat_abs
+#print axioms LibQuat11ModP.abs_mul_nat
+#print axioms LibQuat11ModP.mem_digs
+#print axioms LibQuat11ModP.parM
+#print axioms LibQuat11ModP.split_yM
+#print axioms LibQuat11ModP.anyL_spec

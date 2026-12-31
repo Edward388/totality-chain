@@ -190,3 +190,16 @@ end LibANoSetCheck
 #print axioms LibANoSetCheck.test_357
 #print axioms LibANoSetCheck.test_3_5_11_23_29
 #print axioms LibANoSetCheck.test_3_5_13_17_19
+
+#print axioms LibANoSetCheck.pm_twos
+#print axioms LibANoSetCheck.sg_twos
+#print axioms LibANoSetCheck.pm_one
+#print axioms LibANoSetCheck.sg_one
+#print axioms LibANoSetCheck.sgL_app
+#print axioms LibANoSetCheck.len_twos
+#print axioms LibANoSetCheck.len_one
+#print axioms LibANoSetCheck.nth_fst
+#print axioms LibANoSetCheck.nth_out
+#print axioms LibANoSetCheck.lt_of_blt
+#print axioms LibANoSetCheck.and_split
+#print axioms LibANoSetCheck.or_split

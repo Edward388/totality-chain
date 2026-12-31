@@ -409,3 +409,15 @@ end LibPairDiag
 #print axioms LibPairDiag.pairA22
 #print axioms LibPairDiag.pairB12
 #print axioms LibPairDiag.pairB21
+
+#print axioms LibPairDiag.gd1_s
+#print axioms LibPairDiag.gd2_s
+#print axioms LibPairDiag.dB_t
+#print axioms LibPairDiag.two_ndvd
+#print axioms LibPairDiag.k_ndvd
+#print axioms LibPairDiag.twok_ndvd
+#print axioms LibPairDiag.of_two
+#print axioms LibPairDiag.of_twok
+#print axioms LibPairDiag.b_ndvd
+#print axioms LibPairDiag.a_ndvd
+#print axioms LibPairDiag.b_ndvd2

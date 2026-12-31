@@ -89,3 +89,13 @@ end BianchiT109
 
 #print axioms BianchiT109.tors3
 #print axioms BianchiT109.tors3_ne
+
+#print axioms BianchiT109.t3_0
+#print axioms BianchiT109.t3_1
+#print axioms BianchiT109.t3_2
+#print axioms BianchiT109.t3_3
+#print axioms BianchiT109.t3_4
+#print axioms BianchiT109.t3_5
+#print axioms BianchiT109.t3_6
+#print axioms BianchiT109.t3_7
+#print axioms BianchiT109.t3_8

@@ -16,3 +16,5 @@ theorem hk7a_2 : ColCert2.Rows0 V T7a_2 :=
   ColCert2.rows0_of (fun a b => decide (a = b)) (fun _ _ h => of_decide_eq_true h) V T7a_2 rfl
 
 end BianchiW73s
+
+#print axioms BianchiW73s.hk7a_2

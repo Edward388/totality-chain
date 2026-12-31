@@ -55,3 +55,7 @@ theorem euler_esym : ∀ (l : List R) (k : Nat), Rw K (fun o => esym K o k) l = 
 end LibEulerEsym
 
 #print axioms LibEulerEsym.euler_esym
+
+#print axioms LibEulerEsym.Rw_congr
+#print axioms LibEulerEsym.Rw_add
+#print axioms LibEulerEsym.Rw_smul

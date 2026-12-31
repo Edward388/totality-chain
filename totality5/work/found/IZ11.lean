@@ -91,3 +91,4 @@ end Found
 
 #print axioms Found.IZ.prod1_exists
 #print axioms Found.IZ.choice_fn
+#print axioms Found.IZ.ac_sem

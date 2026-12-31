@@ -70,3 +70,5 @@ end LibWilsonC
 
 #print axioms LibWilsonC.factMod_spec
 #print axioms LibWilsonC.wilson_conv
+
+#print axioms LibWilsonC.dvd_fact

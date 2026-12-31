@@ -181,3 +181,9 @@ end LibAccCertPos
 #print axioms LibAccCertPos.mods_mono
 #print axioms LibAccCertPos.layer_width_cert
 #print axioms LibAccCertPos.layer_value_cert
+
+#print axioms LibAccCertPos.beq_eq
+#print axioms LibAccCertPos.dvd_pp
+#print axioms LibAccCertPos.len_facPs
+#print axioms LibAccCertPos.mods_monoL
+#print axioms LibAccCertPos.certP_pieces

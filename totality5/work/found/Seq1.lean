@@ -219,3 +219,12 @@ end Found
 #print axioms Found.SQ.sumR_add
 #print axioms Found.SQ.sumR_single
 #print axioms Found.SQ.sumR_mem
+#print axioms Found.SQ.conn_trans
+#print axioms Found.SQ.sumR_congr
+#print axioms Found.SQ.sumR_zero
+#print axioms Found.SQ.eqB_self
+#print axioms Found.SQ.eqB_ne
+#print axioms Found.SQ.eqB_eq
+#print axioms Found.SQ.inl_of_mem
+#print axioms Found.SQ.mem_of_inl
+#print axioms Found.SQ.inl_false

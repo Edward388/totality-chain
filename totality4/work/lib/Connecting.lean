@@ -78,3 +78,5 @@ end LibConnecting
 #print axioms LibConnecting.delta_exists
 #print axioms LibConnecting.delta_cocyc
 #print axioms LibConnecting.delta_welldef
+
+#print axioms LibConnecting.eq_of_sub_zero

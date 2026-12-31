@@ -172,3 +172,10 @@ end Found
 #print axioms Found.MR.eqConst_spec
 #print axioms Found.MR.updT_spec
 #print axioms Found.MR.tT_spec
+#print axioms Found.MR.mk3_spec
+#print axioms Found.MR.recN_add
+#print axioms Found.MR.mulStep_spec
+#print axioms Found.MR.mul_rec
+#print axioms Found.MR.isZero_zero
+#print axioms Found.MR.isZero_succ
+#print axioms Found.MR.pred_succ

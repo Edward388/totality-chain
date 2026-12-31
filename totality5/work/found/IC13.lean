@@ -139,3 +139,8 @@ end Found
 #print axioms Found.IC.stg_eq
 #print axioms Found.IC.sec_deg
 #print axioms Found.IC.sec_nd
+#print axioms Found.IC.ezC_spec
+#print axioms Found.IC.inhE
+#print axioms Found.IC.chT_spec
+#print axioms Found.IC.stg_le
+#print axioms Found.IC.sec_zero

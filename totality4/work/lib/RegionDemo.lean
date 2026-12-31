@@ -35,3 +35,8 @@ end LibRegionDemo
 
 #print axioms LibRegionDemo.rg1
 #print axioms LibRegionDemo.rg2
+
+#print axioms LibRegionDemo.rg1_id
+#print axioms LibRegionDemo.rg1_r
+#print axioms LibRegionDemo.rg2_id
+#print axioms LibRegionDemo.rg2_r

@@ -85,3 +85,6 @@ end LibBurnside
 #print axioms LibBurnside.nat_cancel
 #print axioms LibBurnside.sum_stab_orbit
 #print axioms LibBurnside.burnside
+
+#print axioms LibBurnside.S_join
+#print axioms LibBurnside.len_pos

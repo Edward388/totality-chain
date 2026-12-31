@@ -78,3 +78,8 @@ end LibChebSim
 
 #print axioms LibChebSim.cs_id
 #print axioms LibChebSim.cheb_sim
+
+#print axioms LibChebSim.pi_eq
+#print axioms LibChebSim.nn_add0
+#print axioms LibChebSim.pi_nonneg
+#print axioms LibChebSim.pd_nonneg

@@ -142,3 +142,8 @@ end LibCharCount
 #print axioms LibCharCount.dvd_of_pow
 #print axioms LibCharCount.pow_of_dvd
 #print axioms LibCharCount.char_count
+
+#print axioms LibCharCount.filt_nil
+#print axioms LibCharCount.count_nonpow
+#print axioms LibCharCount.gS_one
+#print axioms LibCharCount.log_spec

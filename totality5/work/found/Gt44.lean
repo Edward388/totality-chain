@@ -135,3 +135,4 @@ end Found
 #print axioms Found.Gt.exO_hit
 #print axioms Found.Gt.tl_ex
 #print axioms Found.Gt.truth_lemma
+#print axioms Found.Gt.tl_ex_r

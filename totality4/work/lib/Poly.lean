@@ -156,3 +156,11 @@ end LibPoly
 #print axioms LibPoly.factor
 #print axioms LibPoly.allZ_of_roots
 #print axioms LibPoly.roots_lt
+
+#print axioms LibPoly.ev_nil
+#print axioms LibPoly.ev_cons
+#print axioms LibPoly.ev_addP
+#print axioms LibPoly.ev_mulC
+#print axioms LibPoly.len_quot'
+#print axioms LibPoly.allZ_of_quot
+#print axioms LibPoly.le_zero_nil

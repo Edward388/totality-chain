@@ -116,3 +116,9 @@ end LibLocalReal
 #print axioms LibLocalReal.def_binary
 #print axioms LibLocalReal.real_tern
 #print axioms LibLocalReal.real_pair
+
+#print axioms LibLocalReal.add_zero_r
+#print axioms LibLocalReal.natAbs_zero
+#print axioms LibLocalReal.cast_sq
+#print axioms LibLocalReal.sq_zero
+#print axioms LibLocalReal.zero_ne_one_int

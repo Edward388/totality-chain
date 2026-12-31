@@ -146,3 +146,7 @@ end Found
 #print axioms Found.Gt.fn_ne
 #print axioms Found.Gt.cat_sat
 #print axioms Found.Gt.fn_pair
+#print axioms Found.Gt.p1_arr
+#print axioms Found.Gt.p2_arr
+#print axioms Found.Gt.tup_congr
+#print axioms Found.Gt.catT_lt

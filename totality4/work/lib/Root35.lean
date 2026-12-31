@@ -200,3 +200,11 @@ end LibRoot35
 #print axioms LibRoot35.no_root35
 #print axioms LibRoot35.inert35_f1
 #print axioms LibRoot35.inert35_f2
+
+#print axioms LibRoot35.chkQ_true
+#print axioms LibRoot35.odd_of_ne
+#print axioms LibRoot35.leg7_md
+#print axioms LibRoot35.par3
+#print axioms LibRoot35.mk7_ne
+#print axioms LibRoot35.mk5x_ne
+#print axioms LibRoot35.root_t

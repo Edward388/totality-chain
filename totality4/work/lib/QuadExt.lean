@@ -158,3 +158,7 @@ end LibQuad
 #print axioms LibQuad.mul_conj
 #print axioms LibQuad.pw_root
 #print axioms LibQuad.frob_conj
+
+#print axioms LibQuad.pext
+#print axioms LibQuad.pw_base
+#print axioms LibQuad.castN_q

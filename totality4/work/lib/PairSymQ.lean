@@ -139,3 +139,5 @@ end LibPairSymQ
 
 #print axioms LibPairSymQ.pairQ12
 #print axioms LibPairSymQ.pairQ21
+
+#print axioms LibPairSymQ.qc

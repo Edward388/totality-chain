@@ -105,3 +105,9 @@ end LibProdPerm
 
 #print axioms LibProdPerm.prod_dist_eq
 #print axioms LibProdPerm.prod_map
+
+#print axioms LibProdPerm.prod_rem
+#print axioms LibProdPerm.mem_of_mem_rem
+#print axioms LibProdPerm.mem_rem
+#print axioms LibProdPerm.dist_rem
+#print axioms LibProdPerm.ne_of_mem_rem

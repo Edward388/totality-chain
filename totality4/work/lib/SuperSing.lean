@@ -90,3 +90,5 @@ end LibSuperSing
 #print axioms LibSuperSing.odd_count
 #print axioms LibSuperSing.pow_bij
 #print axioms LibSuperSing.cube_count
+
+#print axioms LibSuperSing.pw_fix

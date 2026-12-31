@@ -36,3 +36,5 @@ end LibGL2Inv
 
 #print axioms LibGL2Inv.euler2
 #print axioms LibGL2Inv.tr_sq2
+
+#print axioms LibGL2Inv.tr2

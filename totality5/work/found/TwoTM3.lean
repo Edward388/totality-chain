@@ -182,3 +182,11 @@ end Found
 #print axioms Found.TT.two_to_tm
 #print axioms Found.TT.u_comp
 #print axioms Found.TT.mu_to_tm
+#print axioms Found.TT.halted_of
+#print axioms Found.TT.le_split
+#print axioms Found.TT.lt_split
+#print axioms Found.TT.le_re
+#print axioms Found.TT.nthR_low
+#print axioms Found.TT.u_cp
+#print axioms Found.TT.low_tail
+#print axioms Found.TT.u_compL

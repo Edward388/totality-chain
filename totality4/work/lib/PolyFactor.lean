@@ -111,3 +111,5 @@ end LibPolyFactor
 #print axioms LibPolyFactor.lead_quot
 #print axioms LibPolyFactor.factor_all
 #print axioms LibPolyFactor.monic_eq_of_roots
+
+#print axioms LibPolyFactor.len_zero_nil

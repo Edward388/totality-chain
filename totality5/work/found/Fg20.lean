@@ -114,3 +114,11 @@ end Found
 #print axioms Found.Fg.TabP.row
 #print axioms Found.Fg.TabP.rowA_uniq
 #print axioms Found.Fg.TabP.rowHT_uniq
+#print axioms Found.Fg.step_resp
+#print axioms Found.Fg.chooseIf_spec
+#print axioms Found.Fg.TabP.tk_spec
+#print axioms Found.Fg.TabP.rowQ_spec
+#print axioms Found.Fg.TabP.rowQ_uniq
+#print axioms Found.Fg.TabP.rowHT_spec
+#print axioms Found.Fg.TabP.rowA_spec
+#print axioms Found.Fg.TabP.rowA_beyond

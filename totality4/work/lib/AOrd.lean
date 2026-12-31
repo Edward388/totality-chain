@@ -94,3 +94,5 @@ end LibAOrd
 #print axioms LibAOrd.dY_case
 #print axioms LibAOrd.core
 #print axioms LibAOrd.ordinary
+
+#print axioms LibAOrd.below

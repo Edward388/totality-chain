@@ -66,3 +66,6 @@ end LibLegJac
 #print axioms LibLegJac.leg_neg_one_even
 #print axioms LibLegJac.leg_neg_one_odd
 #print axioms LibLegJac.jacobi_leg
+
+#print axioms LibLegJac.neg_one_ne_zero
+#print axioms LibLegJac.pw_neg_one_odd

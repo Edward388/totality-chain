@@ -160,3 +160,12 @@ end LibPrimCount
 
 #print axioms LibPrimCount.ordB_iff
 #print axioms LibPrimCount.prim_count
+
+#print axioms LibPrimCount.mem_of_memB
+#print axioms LibPrimCount.not_mem_of_memB
+#print axioms LibPrimCount.sub_of_len
+#print axioms LibPrimCount.filt_len_eq
+#print axioms LibPrimCount.filt_map
+#print axioms LibPrimCount.len_map_eq
+#print axioms LibPrimCount.len_dn
+#print axioms LibPrimCount.pw_ne_zero

@@ -160,3 +160,8 @@ end LibSU2VerlindeGen
 #print axioms LibSU2VerlindeGen.tS_hit
 #print axioms LibSU2VerlindeGen.verlinde
 #print axioms LibSU2VerlindeGen.verlinde_zero
+
+#print axioms LibSU2VerlindeGen.lt_N
+#print axioms LibSU2VerlindeGen.k_le
+#print axioms LibSU2VerlindeGen.idx_lt
+#print axioms LibSU2VerlindeGen.pne

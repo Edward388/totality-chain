@@ -169,3 +169,14 @@ end Found
 #print axioms Found.Lind.common
 #print axioms Found.Lind.list_stage
 #print axioms Found.Lind.cantor
+#print axioms Found.Lind.stage_succ_sub
+#print axioms Found.Lind.forth_in
+#print axioms Found.Lind.back_in
+#print axioms Found.Lind.exA
+#print axioms Found.Lind.exB
+#print axioms Found.Lind.fM_spec
+#print axioms Found.Lind.gM_spec
+#print axioms Found.Lind.agree
+#print axioms Found.Lind.fst_pairs
+#print axioms Found.Lind.snd_pairs
+#print axioms Found.Lind.mem_pairs

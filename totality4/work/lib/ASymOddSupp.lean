@@ -243,3 +243,5 @@ end LibASymOddSupp
 #print axioms LibASymOddSupp.nonvanO
 #print axioms LibASymOddSupp.nonvanO7
 #print axioms LibASymOddSupp.nonvanO163
+
+#print axioms LibASymOddSupp.pos_add

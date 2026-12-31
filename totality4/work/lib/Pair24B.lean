@@ -199,3 +199,7 @@ end LibPair24B
 #print axioms LibPair24B.pairB12
 #print axioms LibPair24B.pairB21
 #print axioms LibPair24B.relB
+
+#print axioms LibPair24B.b_ndvd2
+#print axioms LibPair24B.of_two
+#print axioms LibPair24B.of_six

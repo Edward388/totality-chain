@@ -162,3 +162,15 @@ end LibGaussTwo2
 #print axioms LibGaussTwo2.two_pow
 #print axioms LibGaussTwo2.two_pow_even
 #print axioms LibGaussTwo2.two_pow_odd
+
+#print axioms LibGaussTwo2.prod_mul
+#print axioms LibGaussTwo2.prod_const
+#print axioms LibGaussTwo2.prod_app
+#print axioms LibGaussTwo2.prod_ext
+#print axioms LibGaussTwo2.map_map'
+#print axioms LibGaussTwo2.oneTo_split
+#print axioms LibGaussTwo2.cast_two_j
+#print axioms LibGaussTwo2.cast_ne
+#print axioms LibGaussTwo2.one_ne
+#print axioms LibGaussTwo2.prod_ne
+#print axioms LibGaussTwo2.len_rng'

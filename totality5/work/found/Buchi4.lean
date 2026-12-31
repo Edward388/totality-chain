@@ -202,3 +202,10 @@ end Found
 #print axioms Found.Bu.last_pt
 #print axioms Found.Bu.succ_pt
 #print axioms Found.Bu.body_meta
+#print axioms Found.Bu.sub_pt
+#print axioms Found.Bu.lab_pt
+#print axioms Found.Bu.empty_iff
+#print axioms Found.Bu.sat_cond
+#print axioms Found.Bu.nthO_some
+#print axioms Found.Bu.stab_lab
+#print axioms Found.Bu.stab_imp

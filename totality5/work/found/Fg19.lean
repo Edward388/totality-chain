@@ -124,3 +124,5 @@ end Fg
 end Found
 
 #print axioms Found.Fg.TabP.initSym_iff
+#print axioms Found.Fg.appG_nil
+#print axioms Found.Fg.bitOf_iff

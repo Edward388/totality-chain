@@ -208,3 +208,6 @@ end LibARSGlobal
 #print axioms LibARSGlobal.lin_shift
 #print axioms LibARSGlobal.lin_mul
 #print axioms LibARSGlobal.rs_inert
+
+#print axioms LibARSGlobal.nu_mult'
+#print axioms LibARSGlobal.poly2_congr

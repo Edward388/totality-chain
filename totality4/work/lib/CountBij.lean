@@ -103,3 +103,6 @@ end LibCountBij
 #print axioms LibCountBij.S1_hit
 #print axioms LibCountBij.count_bij
 #print axioms LibCountBij.S1_pair
+
+#print axioms LibCountBij.S1_add2
+#print axioms LibCountBij.S1_append'

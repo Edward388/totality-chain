@@ -93,3 +93,7 @@ end LibHeckeRelPP
 #print axioms LibHeckeRelPP.cof_cancel
 #print axioms LibHeckeRelPP.sum_G
 #print axioms LibHeckeRelPP.rel_pp
+
+#print axioms LibHeckeRelPP.cof_one
+#print axioms LibHeckeRelPP.pow_add'
+#print axioms LibHeckeRelPP.fgcd_pow

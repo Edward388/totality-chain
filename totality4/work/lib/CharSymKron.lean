@@ -165,3 +165,14 @@ end LibCharSymKron
 #print axioms LibCharSymKron.s3_dg
 #print axioms LibCharSymKron.c_sym_1_3
 #print axioms LibCharSymKron.c_sym_3_3
+
+#print axioms LibCharSymKron.s3_pq
+#print axioms LibCharSymKron.s3_conj4
+#print axioms LibCharSymKron.s2_D
+#print axioms LibCharSymKron.s3_D
+#print axioms LibCharSymKron.c_sym_1_2
+#print axioms LibCharSymKron.c_sym_2_1
+#print axioms LibCharSymKron.c_sym_2_2
+#print axioms LibCharSymKron.c_sym_2_3
+#print axioms LibCharSymKron.c_sym_3_1
+#print axioms LibCharSymKron.c_sym_3_2

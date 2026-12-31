@@ -69,3 +69,7 @@ end LibAccNormI
 #print axioms LibAccNormI.norm_scI
 #print axioms LibAccNormI.norm_mulI
 #print axioms LibAccNormI.norm_powI
+
+#print axioms LibAccNormI.norm_mulC
+#print axioms LibAccNormI.norm_constI
+#print axioms LibAccNormI.norm_varI

@@ -62,3 +62,6 @@ end LibTwistProd
 #print axioms LibTwistProd.pw_sq
 #print axioms LibTwistProd.twist_odd
 #print axioms LibTwistProd.twist_fin
+
+#print axioms LibTwistProd.pw_add2
+#print axioms LibTwistProd.neg_sq

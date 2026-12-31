@@ -66,3 +66,5 @@ end LibTorsCons
 #print axioms LibTorsCons.tau0_P
 #print axioms LibTorsCons.tau0_Ta
 #print axioms LibTorsCons.tauA_inv
+
+#print axioms LibTorsCons.tau_neg

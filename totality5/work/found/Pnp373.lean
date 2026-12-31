@@ -246,3 +246,5 @@ end Found.Pnp373
 #print axioms Found.Pnp373.eqT_eq
 #print axioms Found.Pnp373.eqT_refl
 #print axioms Found.Pnp373.bad_count
+#print axioms Found.Pnp373.eqBB_eq
+#print axioms Found.Pnp373.eqBB_refl

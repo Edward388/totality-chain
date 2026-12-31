@@ -16,3 +16,5 @@ theorem hk2_2 : ColCert2.Rows0 V T2_2 :=
   ColCert2.rows0_of (fun a b => decide (a = b)) (fun _ _ h => of_decide_eq_true h) V T2_2 rfl
 
 end Bianchi121
+
+#print axioms Bianchi121.hk2_2

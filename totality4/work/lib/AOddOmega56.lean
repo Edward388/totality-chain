@@ -59,3 +59,5 @@ end LibAOddOmega56
 #print axioms LibAOddOmega56.p_eq3
 #print axioms LibAOddOmega56.five_q
 #print axioms LibAOddOmega56.six_q
+
+#print axioms LibAOddOmega56.q_le

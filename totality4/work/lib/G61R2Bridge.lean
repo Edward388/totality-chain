@@ -97,3 +97,6 @@ end LibG61R2Bridge
 #print axioms LibG61R2Bridge.inner_trunc
 #print axioms LibG61R2Bridge.cv_trunc
 #print axioms LibG61R2Bridge.g61_r2_fin
+
+#print axioms LibG61R2Bridge.trunc_le
+#print axioms LibG61R2Bridge.trunc_gt

@@ -69,3 +69,5 @@ end Found
 #print axioms Found.Gt.incl_arr
 #print axioms Found.Gt.comp_incl
 #print axioms Found.Gt.fv_imgF
+#print axioms Found.Gt.witL_agree
+#print axioms Found.Gt.imgF_sub

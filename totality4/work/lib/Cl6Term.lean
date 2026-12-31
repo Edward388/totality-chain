@@ -228,3 +228,16 @@ end LibCl6Term
 #print axioms LibCl6Term.suppK2
 #print axioms LibCl6Term.suppM2
 #print axioms LibCl6Term.suppJ2
+
+#print axioms LibCl6Term.tri2
+#print axioms LibCl6Term.c2_trN
+#print axioms LibCl6Term.c2_C0
+#print axioms LibCl6Term.c2_C1
+#print axioms LibCl6Term.c2_C2
+#print axioms LibCl6Term.c_D0
+#print axioms LibCl6Term.c_D1
+#print axioms LibCl6Term.c_D2
+#print axioms LibCl6Term.cancel2
+#print axioms LibCl6Term.G_zero
+#print axioms LibCl6Term.trN_big
+#print axioms LibCl6Term.trN_big_neg

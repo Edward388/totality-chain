@@ -103,3 +103,5 @@ end LibEisGen
 #print axioms LibEisGen.e_prime
 #print axioms LibEisGen.e_eig
 #print axioms LibEisGen.eis_unique2
+
+#print axioms LibEisGen.e_zero

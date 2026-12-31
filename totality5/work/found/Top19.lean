@@ -157,3 +157,7 @@ end Found
 #print axioms Found.TP.tgtW_bw
 #print axioms Found.TP.birth
 #print axioms Found.TP.stays
+#print axioms Found.TP.tgtW_src
+#print axioms Found.TP.tgtW_box
+#print axioms Found.TP.fw_res'
+#print axioms Found.TP.stay

@@ -138,3 +138,9 @@ end LibAOddLowerK
 #print axioms LibAOddLowerK.perfect_ge_tab
 #print axioms LibAOddLowerK.odd_perfect_ge6
 #print axioms LibAOddLowerK.tab25
+
+#print axioms LibAOddLowerK.or_split
+#print axioms LibAOddLowerK.and_split
+#print axioms LibAOddLowerK.gapR_sound
+#print axioms LibAOddLowerK.covers_of_len
+#print axioms LibAOddLowerK.tab6

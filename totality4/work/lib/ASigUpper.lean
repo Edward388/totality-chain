@@ -132,3 +132,6 @@ end LibASigUpper
 #print axioms LibASigUpper.sig_exact
 #print axioms LibASigUpper.sig_upper
 #print axioms LibASigUpper.not_perfect_upper
+
+#print axioms LibASigUpper.step_le
+#print axioms LibASigUpper.sig_step

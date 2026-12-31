@@ -100,3 +100,12 @@ end LibTPPos
 #print axioms LibTPPos.CN_X
 #print axioms LibTPPos.le_mul
 #print axioms LibTPPos.CN_ev
+
+#print axioms LibTPPos.CN_all
+#print axioms LibTPPos.CN_add
+#print axioms LibTPPos.CN_iota
+#print axioms LibTPPos.CN_one
+#print axioms LibTPPos.CN_zero
+#print axioms LibTPPos.CN_pw
+#print axioms LibTPPos.CN_sum
+#print axioms LibTPPos.CN_prodF

@@ -158,3 +158,12 @@ end LibQVander
 #print axioms LibQVander.S_eval
 #print axioms LibQVander.rothe_iota
 #print axioms LibQVander.qvander
+
+#print axioms LibQVander.iota_pw
+#print axioms LibQVander.dj_self
+#print axioms LibQVander.dj_ne
+#print axioms LibQVander.S_low
+#print axioms LibQVander.S_high
+#print axioms LibQVander.coeff_poly
+#print axioms LibQVander.coef_vanish
+#print axioms LibQVander.pw_one

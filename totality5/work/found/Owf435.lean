@@ -229,3 +229,14 @@ end Found.Owf435
 #print axioms Found.Owf435.L_cr2
 #print axioms Found.Owf435.cf_GzT
 #print axioms Found.Owf435.comp_Gz
+#print axioms Found.Owf435.L_cn
+#print axioms Found.Owf435.L_cx
+#print axioms Found.Owf435.L_cs
+#print axioms Found.Owf435.L_cl
+#print axioms Found.Owf435.L_cIn
+#print axioms Found.Owf435.L_cd
+#print axioms Found.Owf435.L_cKn
+#print axioms Found.Owf435.L_cs2
+#print axioms Found.Owf435.L_cfx
+#print axioms Found.Owf435.L_cm
+#print axioms Found.Owf435.L_cpd

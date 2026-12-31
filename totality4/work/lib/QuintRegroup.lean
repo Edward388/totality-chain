@@ -117,3 +117,7 @@ end LibQuintRegroup
 #print axioms LibQuintRegroup.suppM
 #print axioms LibQuintRegroup.inner_shift
 #print axioms LibQuintRegroup.regroup_j
+
+#print axioms LibQuintRegroup.le_sq'
+#print axioms LibQuintRegroup.F_zero
+#print axioms LibQuintRegroup.le_cancel

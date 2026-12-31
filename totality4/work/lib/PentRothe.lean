@@ -48,3 +48,5 @@ end LibPentRothe
 #print axioms LibPentRothe.od_split
 #print axioms LibPentRothe.half2
 #print axioms LibPentRothe.half1
+
+#print axioms LibPentRothe.pw3

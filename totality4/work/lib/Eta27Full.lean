@@ -133,3 +133,5 @@ end LibEta27Full
 #print axioms LibEta27Full.tri_tail
 #print axioms LibEta27Full.psiN
 #print axioms LibEta27Full.phiN
+
+#print axioms LibEta27Full.sumN

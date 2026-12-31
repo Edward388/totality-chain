@@ -108,3 +108,5 @@ end Found
 
 #print axioms Found.Fg.sat_congr
 #print axioms Found.Fg.sat_iso
+#print axioms Found.Fg.lmap_comp_eq
+#print axioms Found.Fg.allLt_lmap

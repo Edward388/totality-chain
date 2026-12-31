@@ -130,3 +130,9 @@ end LibEtaQuotL
 #print axioms LibEtaQuotL.prodG_stable
 #print axioms LibEtaQuotL.parts9_coefs
 #print axioms LibEtaQuotL.partitions
+
+#print axioms LibEtaQuotL.facL_nth
+#print axioms LibEtaQuotL.conv_low_ext_r
+#print axioms LibEtaQuotL.prodGL_step
+#print axioms LibEtaQuotL.fac_lo
+#print axioms LibEtaQuotL.prodG_append

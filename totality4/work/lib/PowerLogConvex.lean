@@ -90,3 +90,10 @@ end LibPowerLogConvex
 
 #print axioms LibPowerLogConvex.lc_id
 #print axioms LibPowerLogConvex.p_logconvex
+
+#print axioms LibPowerLogConvex.li_eq
+#print axioms LibPowerLogConvex.q0_eq
+#print axioms LibPowerLogConvex.q1_eq
+#print axioms LibPowerLogConvex.q2_eq
+#print axioms LibPowerLogConvex.li_nonneg
+#print axioms LibPowerLogConvex.ld_nonneg

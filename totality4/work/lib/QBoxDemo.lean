@@ -66,3 +66,12 @@ end LibQBoxDemo
 
 #print axioms LibQBoxDemo.qb1_p0
 #print axioms LibQBoxDemo.qb2_p0
+
+#print axioms LibQBoxDemo.qb1_p1_ok
+#print axioms LibQBoxDemo.qb1_p1
+#print axioms LibQBoxDemo.qb1_p2_ok
+#print axioms LibQBoxDemo.qb1_p2
+#print axioms LibQBoxDemo.qb2_p1_ok
+#print axioms LibQBoxDemo.qb2_p1
+#print axioms LibQBoxDemo.qb2_p2_ok
+#print axioms LibQBoxDemo.qb2_p2

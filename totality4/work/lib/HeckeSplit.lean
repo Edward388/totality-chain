@@ -62,3 +62,6 @@ end LibHeckeSplit
 
 #print axioms LibHeckeSplit.hecke_split
 #print axioms LibHeckeSplit.split_global
+
+#print axioms LibHeckeSplit.hs_succ
+#print axioms LibHeckeSplit.hs_rec

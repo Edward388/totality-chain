@@ -73,3 +73,6 @@ end LibSym3CoefTP
 #print axioms LibSym3CoefTP.s3_c2
 #print axioms LibSym3CoefTP.s3_c3
 #print axioms LibSym3CoefTP.s3_c4
+
+#print axioms LibSym3CoefTP.Dm_s3
+#print axioms LibSym3CoefTP.sgc

@@ -93,3 +93,8 @@ end Found
 #print axioms Found.Eff.all_mono
 #print axioms Found.Eff.iff_trans
 #print axioms Found.Eff.powO
+#print axioms Found.Eff.imp_id
+#print axioms Found.Eff.all_at
+#print axioms Found.Eff.all_and
+#print axioms Found.Eff.iff_refl
+#print axioms Found.Eff.iff_symm

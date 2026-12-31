@@ -183,3 +183,7 @@ end LibSplit15
 #print axioms LibSplit15.five
 #print axioms LibSplit15.four
 #print axioms LibSplit15.rep_of_root15
+
+#print axioms LibSplit15.P3
+#print axioms LibSplit15.P5
+#print axioms LibSplit15.lt_six

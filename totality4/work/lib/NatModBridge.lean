@@ -98,3 +98,8 @@ end LibNatMod
 #print axioms LibNatMod.div_eq_dv
 #print axioms LibNatMod.div_add_mod'
 #print axioms LibNatMod.half_mul_odd
+
+#print axioms LibNatMod.md_sub
+#print axioms LibNatMod.dv_sub
+#print axioms LibNatMod.dv_small
+#print axioms LibNatMod.divgo_eq_dv

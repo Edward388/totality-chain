@@ -97,3 +97,8 @@ end LibCharFF
 #print axioms LibCharFF.orth1
 #print axioms LibCharFF.pw_swap
 #print axioms LibCharFF.orth2
+
+#print axioms LibCharFF.nz_dist
+#print axioms LibCharFF.nz_mem
+#print axioms LibCharFF.nz_ne
+#print axioms LibCharFF.pw_eq'

@@ -220,3 +220,8 @@ end Found.Pnp1049
 #print axioms Found.Pnp1049.cf_stG
 #print axioms Found.Pnp1049.cf_walk
 #print axioms Found.Pnp1049.walk_val
+#print axioms Found.Pnp1049.cf_tS
+#print axioms Found.Pnp1049.cf_pS
+#print axioms Found.Pnp1049.cf_qS
+#print axioms Found.Pnp1049.cf_x0W
+#print axioms Found.Pnp1049.cf_iterW

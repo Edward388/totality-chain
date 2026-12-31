@@ -109,3 +109,9 @@ end LibCRTList
 #print axioms LibCRTList.dvd_sub_of_md
 #print axioms LibCRTList.prodM_dvd
 #print axioms LibCRTList.crt_unique
+
+#print axioms LibCRTList.dvd_trans'
+#print axioms LibCRTList.cop_one
+#print axioms LibCRTList.dvd_prodM
+#print axioms LibCRTList.prodM_pos
+#print axioms LibCRTList.cop_prodM

@@ -129,3 +129,6 @@ end LibAPowCycle
 #print axioms LibAPowCycle.table_one
 #print axioms LibAPowCycle.order_of_table
 #print axioms LibAPowCycle.ord3_1331
+
+#print axioms LibAPowCycle.md_one
+#print axioms LibAPowCycle.peel_le

@@ -71,3 +71,7 @@ theorem coeff_inv_rs (N n' m' k : Nat) (hk : k ≤ N) (A P Q B P' Q' : Nat → N
 end LibTPRSHomog
 
 #print axioms LibTPRSHomog.coeff_inv_rs
+
+#print axioms LibTPRSHomog.hseq_ext
+#print axioms LibTPRSHomog.pq_big
+#print axioms LibTPRSHomog.conj_big

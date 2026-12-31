@@ -144,3 +144,4 @@ end Found
 #print axioms Found.IC.EWcS
 #print axioms Found.IC.hornVc
 #print axioms Found.IC.liftVc
+#print axioms Found.IC.one_add

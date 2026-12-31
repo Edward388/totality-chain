@@ -99,3 +99,5 @@ end LibTernaryZ
 
 #print axioms LibTernaryZ.binary_sum
 #print axioms LibTernaryZ.ternary_count
+
+#print axioms LibTernaryZ.inv_mul

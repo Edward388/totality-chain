@@ -90,3 +90,5 @@ end LibHeckePP
 #print axioms LibHeckePP.mem_map_rng
 #print axioms LibHeckePP.valid_repsP
 #print axioms LibHeckePP.sum_prime
+
+#print axioms LibHeckePP.ne_one

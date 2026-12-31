@@ -216,3 +216,10 @@ end LibPair23B
 #print axioms LibPair23B.a_ndvd1
 #print axioms LibPair23B.pair01
 #print axioms LibPair23B.trip
+
+#print axioms LibPair23B.ab_both
+#print axioms LibPair23B.six_of2
+#print axioms LibPair23B.six_of3
+#print axioms LibPair23B.apb_ndvd
+#print axioms LibPair23B.dB_t
+#print axioms LibPair23B.from23a

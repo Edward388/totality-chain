@@ -114,3 +114,8 @@ end LibCopDivSum
 
 #print axioms LibCopDivSum.dist_append
 #print axioms LibCopDivSum.divsum_mul
+
+#print axioms LibCopDivSum.mem_app_or'
+#print axioms LibCopDivSum.mem_bindN
+#print axioms LibCopDivSum.bindN_mem
+#print axioms LibCopDivSum.sum_bindN

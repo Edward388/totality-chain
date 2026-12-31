@@ -38,3 +38,5 @@ theorem pm_gen (l : List R) (h : ∀ y, y ∈ l → O.le K.zero y) : ∀ k,
 end LibPowerMeanGen
 
 #print axioms LibPowerMeanGen.pm_gen
+
+#print axioms LibPowerMeanGen.ps_nonneg

@@ -54,3 +54,6 @@ end LibE2KronFinal
 
 #print axioms LibE2KronFinal.sq_split
 #print axioms LibE2KronFinal.e2_kron
+
+#print axioms LibE2KronFinal.e2_DO
+#print axioms LibE2KronFinal.T2_split

@@ -175,3 +175,5 @@ end LibQuat11IdealsP11
 #print axioms LibQuat11IdealsP11.classify11
 #print axioms LibQuat11IdealsP11.distinct11
 #print axioms LibQuat11IdealsP11.prin0
+
+#print axioms LibQuat11IdealsP11.distB_ok

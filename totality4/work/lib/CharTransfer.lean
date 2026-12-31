@@ -51,3 +51,5 @@ end LibCharTransfer
 
 #print axioms LibCharTransfer.c_transfer
 #print axioms LibCharTransfer.c_trans
+
+#print axioms LibCharTransfer.idM_symm

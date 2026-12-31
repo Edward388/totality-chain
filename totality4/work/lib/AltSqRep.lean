@@ -74,3 +74,5 @@ end LibAltSqRep
 #print axioms LibAltSqRep.expand4
 #print axioms LibAltSqRep.altsq_hom
 #print axioms LibAltSqRep.altsq_trace
+
+#print axioms LibAltSqRep.final4

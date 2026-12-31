@@ -80,3 +80,21 @@ end LibExt3Pow
 
 #print axioms LibExt3Pow.ext3_pow
 #print axioms LibExt3Pow.ext3_lin
+
+#print axioms LibExt3Pow.eid_0_0
+#print axioms LibExt3Pow.eid_0_1
+#print axioms LibExt3Pow.eid_0_2
+#print axioms LibExt3Pow.eid_0_3
+#print axioms LibExt3Pow.eid_1_0
+#print axioms LibExt3Pow.eid_1_1
+#print axioms LibExt3Pow.eid_1_2
+#print axioms LibExt3Pow.eid_1_3
+#print axioms LibExt3Pow.eid_2_0
+#print axioms LibExt3Pow.eid_2_1
+#print axioms LibExt3Pow.eid_2_2
+#print axioms LibExt3Pow.eid_2_3
+#print axioms LibExt3Pow.eid_3_0
+#print axioms LibExt3Pow.eid_3_1
+#print axioms LibExt3Pow.eid_3_2
+#print axioms LibExt3Pow.eid_3_3
+#print axioms LibExt3Pow.ext3_id

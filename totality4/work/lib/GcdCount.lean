@@ -43,3 +43,5 @@ example : cntD (4 * 9) 4 = phi 9 := by decide
 end LibGcdCount
 
 #print axioms LibGcdCount.cntD_eq
+
+#print axioms LibGcdCount.phi_eq_S

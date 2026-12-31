@@ -142,3 +142,8 @@ end LibRat
 #print axioms LibRat.add_nn
 #print axioms LibRat.mul_nn
 #print axioms LibRat.ratR
+
+#print axioms LibRat.mul_pos'
+#print axioms LibRat.of_lin
+#print axioms LibRat.of_lin2
+#print axioms LibRat.neg_n

@@ -87,3 +87,9 @@ end LibPairSumL
 #print axioms LibPairSumL.SS_add
 #print axioms LibPairSumL.PS_smul
 #print axioms LibPairSumL.PS_nonneg
+
+#print axioms LibPairSumL.SS_congr
+#print axioms LibPairSumL.SS_smul
+#print axioms LibPairSumL.PS_congr
+#print axioms LibPairSumL.PS_add
+#print axioms LibPairSumL.SS_nonneg

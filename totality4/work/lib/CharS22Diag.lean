@@ -37,3 +37,6 @@ theorem c_s22_diag (k : Nat) (A P Q : Nat → Nat → R) (α : Nat → R)
 end LibCharS22Diag
 
 #print axioms LibCharS22Diag.c_s22_diag
+
+#print axioms LibCharS22Diag.s2_pq
+#print axioms LibCharS22Diag.s2_conj3

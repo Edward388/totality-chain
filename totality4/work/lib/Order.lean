@@ -182,3 +182,13 @@ end LibOrd
 #print axioms LibOrd.ord_unique
 #print axioms LibOrd.ord_exists
 #print axioms LibOrd.ord_mul_coprime
+
+#print axioms LibOrd.one_pw
+#print axioms LibOrd.pw_add
+#print axioms LibOrd.mul_pw
+#print axioms LibOrd.pos_of_ne_zero
+#print axioms LibOrd.le_of_dvd'
+#print axioms LibOrd.hit_false
+#print axioms LibOrd.ord_of_le
+#print axioms LibOrd.pos_mul
+#print axioms LibOrd.kill_right

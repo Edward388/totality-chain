@@ -76,3 +76,5 @@ end LibSymSqRep
 #print axioms LibSymSqRep.mul_add_add
 #print axioms LibSymSqRep.symsq_hom
 #print axioms LibSymSqRep.symsq_trace
+
+#print axioms LibSymSqRep.add4

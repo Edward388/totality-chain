@@ -278,3 +278,4 @@ end Found
 #print axioms Found.piF
 #print axioms Found.tr_resp
 #print axioms Found.pullPiAdj
+#print axioms Found.CCC.times_resp

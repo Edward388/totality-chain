@@ -161,3 +161,7 @@ end LibLegHasse
 #print axioms LibLegHasse.powsum_off
 #print axioms LibLegHasse.leg_hasse
 #print axioms LibLegHasse.leg_hasse_Fp
+
+#print axioms LibLegHasse.mulss
+#print axioms LibLegHasse.mulS
+#print axioms LibLegHasse.pw_zero_succ

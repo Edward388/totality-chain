@@ -52,3 +52,8 @@ theorem c_tri_pow (n k m : Nat) (T : Nat → Nat → R) (hT : ∀ i j, j < i →
 end LibCharTriPow
 
 #print axioms LibCharTriPow.c_tri_pow
+
+#print axioms LibCharTriPow.prodL_ext
+#print axioms LibCharTriPow.esym_ext_lt
+#print axioms LibCharTriPow.blt_true
+#print axioms LibCharTriPow.blt_false

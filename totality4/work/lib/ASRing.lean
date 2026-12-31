@@ -91,3 +91,7 @@ end LibASRing
 #print axioms LibASRing.mono_mulA
 #print axioms LibASRing.tpowA
 #print axioms LibASRing.t_rA
+
+#print axioms LibASRing.asg_supp
+#print axioms LibASRing.supp_mono
+#print axioms LibASRing.cv_mono

@@ -168,3 +168,5 @@ end LibPolyNFast2
 #print axioms LibPolyNFast2.nnG_sound
 #print axioms LibPolyNFast2.handelG_sound
 #print axioms LibPolyNFast2.pow8_nn
+
+#print axioms LibPolyNFast2.ev_mulG

@@ -114,3 +114,7 @@ end LibKerSpan
 #print axioms LibKerSpan.lin_zero
 #print axioms LibKerSpan.dots_sel
 #print axioms LibKerSpan.ker_eq
+
+#print axioms LibKerSpan.sumN_zero
+#print axioms LibKerSpan.dots_len
+#print axioms LibKerSpan.sel_len

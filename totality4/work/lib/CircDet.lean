@@ -71,3 +71,5 @@ end LibCircDet
 #print axioms LibCircDet.det_diag
 #print axioms LibCircDet.circ_F_eq
 #print axioms LibCircDet.det_circ
+
+#print axioms LibCircDet.diag_fun

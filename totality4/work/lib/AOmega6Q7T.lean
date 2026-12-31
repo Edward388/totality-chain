@@ -49,3 +49,5 @@ end LibAOmega6Q7T
 
 #print axioms LibAOmega6Q7T.via_holes
 #print axioms LibAOmega6Q7T.six_q7t
+
+#print axioms LibAOmega6Q7T.fix_of_in

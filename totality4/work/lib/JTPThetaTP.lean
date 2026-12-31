@@ -73,3 +73,6 @@ end LibJTPThetaTP
 
 #print axioms LibJTPThetaTP.corr_high
 #print axioms LibJTPThetaTP.theta_c
+
+#print axioms LibJTPThetaTP.sq_le_add
+#print axioms LibJTPThetaTP.sq_mono

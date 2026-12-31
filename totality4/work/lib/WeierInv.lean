@@ -74,3 +74,11 @@ end LibWeierInv
 
 #print axioms LibWeierInv.c4_change
 #print axioms LibWeierInv.c6_change
+
+#print axioms LibWeierInv.b8_rel
+#print axioms LibWeierInv.b2_change
+#print axioms LibWeierInv.b4_change
+#print axioms LibWeierInv.b6_change
+#print axioms LibWeierInv.c6_shift
+#print axioms LibWeierInv.c6_scale
+#print axioms LibWeierInv.c6_shift_scale

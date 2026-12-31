@@ -48,3 +48,5 @@ end LibSymSplitLB
 
 #print axioms LibSymSplitLB.esym_split
 #print axioms LibSymSplitLB.hh_split
+
+#print axioms LibSymSplitLB.cv_ends

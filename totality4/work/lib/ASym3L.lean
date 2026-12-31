@@ -127,3 +127,6 @@ end LibASym3L
 #print axioms LibASym3L.inv_prod
 #print axioms LibASym3L.poly4_coeffs
 #print axioms LibASym3L.sym3_local
+
+#print axioms LibASym3L.cv_zeroL
+#print axioms LibASym3L.dl_dl

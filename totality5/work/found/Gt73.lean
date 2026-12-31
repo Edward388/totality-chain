@@ -117,3 +117,7 @@ end Found
 #print axioms Found.Gt.locEq_trans
 #print axioms Found.Gt.TensP
 #print axioms Found.Gt.tensP_sep
+#print axioms Found.Gt.fcmp
+#print axioms Found.Gt.locEq_refl
+#print axioms Found.Gt.locEq_symm
+#print axioms Found.Gt.eqS_pull

@@ -87,3 +87,5 @@ end LibPrimeRepCount
 #print axioms LibPrimeRepCount.not_half
 #print axioms LibPrimeRepCount.four_distinct
 #print axioms LibPrimeRepCount.sqrt_of_prim
+
+#print axioms LibPrimeRepCount.two_ne_zero'

@@ -35,3 +35,5 @@ end LibHeckeChiBridge
 
 #print axioms LibHeckeChiBridge.us_chi
 #print axioms LibHeckeChiBridge.hkr_eig_chi
+
+#print axioms LibHeckeChiBridge.us_chi2

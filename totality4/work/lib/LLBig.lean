@@ -24,3 +24,6 @@ end LibLLBig
 
 #print axioms LibLLBig.m61
 #print axioms LibLLBig.m127
+
+#print axioms LibLLBig.m89
+#print axioms LibLLBig.m107

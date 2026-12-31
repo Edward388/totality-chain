@@ -170,3 +170,6 @@ end LibRepRed
 #print axioms LibRepRed.step
 #print axioms LibRepRed.red
 #print axioms LibRepRed.rep_red
+
+#print axioms LibRepRed.rep_shift
+#print axioms LibRepRed.neg_ne

@@ -99,3 +99,10 @@ theorem dist_choices (n : Nat) : ∀ r, Dist (choices n r)
 end LibChoices
 #print axioms LibChoices.mem_choices
 #print axioms LibChoices.dist_choices
+
+#print axioms LibChoices.snoc_decomp
+#print axioms LibChoices.snoc_inj
+#print axioms LibChoices.bindL_mem
+#print axioms LibChoices.mem_app_or
+#print axioms LibChoices.dist_append'
+#print axioms LibChoices.dist_map'

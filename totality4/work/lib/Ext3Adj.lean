@@ -97,3 +97,18 @@ end LibExt3Adj
 
 #print axioms LibExt3Adj.ea_0_0
 #print axioms LibExt3Adj.ea_2_1
+
+#print axioms LibExt3Adj.ea_0_1
+#print axioms LibExt3Adj.ea_0_2
+#print axioms LibExt3Adj.ea_0_3
+#print axioms LibExt3Adj.ea_1_0
+#print axioms LibExt3Adj.ea_1_1
+#print axioms LibExt3Adj.ea_1_2
+#print axioms LibExt3Adj.ea_1_3
+#print axioms LibExt3Adj.ea_2_0
+#print axioms LibExt3Adj.ea_2_2
+#print axioms LibExt3Adj.ea_2_3
+#print axioms LibExt3Adj.ea_3_0
+#print axioms LibExt3Adj.ea_3_1
+#print axioms LibExt3Adj.ea_3_2
+#print axioms LibExt3Adj.ea_3_3

@@ -423,3 +423,5 @@ end Found.Pnp2115
 #print axioms Found.Pnp2115.dZ2_cone
 #print axioms Found.Pnp2115.all_chk2
 #print axioms Found.Pnp2115.sound_accF4
+#print axioms Found.Pnp2115.app_nil'
+#print axioms Found.Pnp2115.rev_app

@@ -130,3 +130,9 @@ theorem e3_dsum (m : Nat) (B : Nat → Nat → R) : ∀ (n : Nat) (A : Nat → N
 end LibE3Dsum
 
 #print axioms LibE3Dsum.e3_dsum
+
+#print axioms LibE3Dsum.e3_ext
+#print axioms LibE3Dsum.dsum_0hi
+#print axioms LibE3Dsum.dsum_lohi'
+#print axioms LibE3Dsum.cross3
+#print axioms LibE3Dsum.split_X

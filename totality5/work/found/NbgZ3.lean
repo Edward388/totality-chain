@@ -198,3 +198,5 @@ end Found
 #print axioms Found.NBGc.ceq'_of
 #print axioms Found.NBGc.extAx_D'
 #print axioms Found.NBGc.setAx_D'
+#print axioms Found.NBGc.l0_top
+#print axioms Found.NBGc.ceq_inl_ext

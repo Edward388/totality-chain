@@ -162,3 +162,7 @@ end LibSqInd
 #print axioms LibSqInd.pow_odd_nsq
 #print axioms LibSqInd.nu_even
 #print axioms LibSqInd.nu_odd
+
+#print axioms LibSqInd.beq_refl'
+#print axioms LibSqInd.le_sq
+#print axioms LibSqInd.cop_symm

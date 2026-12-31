@@ -88,3 +88,5 @@ end LibLLMain
 
 #print axioms LibLLMain.small_factor
 #print axioms LibLLMain.ll_prime
+
+#print axioms LibLLMain.le_of_wit

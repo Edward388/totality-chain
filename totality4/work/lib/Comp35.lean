@@ -132,3 +132,17 @@ end LibComp35
 #print axioms LibComp35.gen1
 #print axioms LibComp35.gen2
 #print axioms LibComp35.prime_to_35
+
+#print axioms LibComp35.chkProd_true
+#print axioms LibComp35.chkZ_true
+#print axioms LibComp35.md5_of_md35
+#print axioms LibComp35.md7_of_md35
+#print axioms LibComp35.resN
+#print axioms LibComp35.t17_true
+#print axioms LibComp35.t15_true
+#print axioms LibComp35.t27_true
+#print axioms LibComp35.t25_true
+#print axioms LibComp35.cast1
+#print axioms LibComp35.cast2
+#print axioms LibComp35.sh1
+#print axioms LibComp35.sh2

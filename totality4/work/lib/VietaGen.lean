@@ -79,3 +79,6 @@ end LibVietaGen
 
 #print axioms LibVietaGen.esym_big
 #print axioms LibVietaGen.vieta_gen
+
+#print axioms LibVietaGen.esym_zero
+#print axioms LibVietaGen.sum_shift1

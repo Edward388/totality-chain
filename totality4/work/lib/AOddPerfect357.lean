@@ -184,3 +184,11 @@ end LibAOddPerfect357
 #print axioms LibAOddPerfect357.pow9_mod5
 #print axioms LibAOddPerfect357.pow9_mod7
 #print axioms LibAOddPerfect357.not_perfect_357
+
+#print axioms LibAOddPerfect357.odd_pow'
+#print axioms LibAOddPerfect357.odd_mul'
+#print axioms LibAOddPerfect357.not_dvd_of_mod
+#print axioms LibAOddPerfect357.p3
+#print axioms LibAOddPerfect357.p5
+#print axioms LibAOddPerfect357.p7
+#print axioms LibAOddPerfect357.cop_of_not_dvd

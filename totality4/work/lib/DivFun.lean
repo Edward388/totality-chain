@@ -62,3 +62,9 @@ end LibDivFun
 #print axioms LibDivFun.sig_mult
 #print axioms LibDivFun.tau_pp
 #print axioms LibDivFun.sig_lambert
+
+#print axioms LibDivFun.sig_eq
+#print axioms LibDivFun.idk_mult
+#print axioms LibDivFun.one1_mult
+#print axioms LibDivFun.sig_pp
+#print axioms LibDivFun.cv_ones_one

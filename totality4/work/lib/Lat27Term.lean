@@ -123,3 +123,9 @@ end LibLat27Term
 #print axioms LibLat27Term.L27_odd
 #print axioms LibLat27Term.toNat_big
 #print axioms LibLat27Term.L27_zero_x
+
+#print axioms LibLat27Term.sq_nonneg'
+#print axioms LibLat27Term.c_od27
+#print axioms LibLat27Term.even27
+#print axioms LibLat27Term.odd27
+#print axioms LibLat27Term.L27_zero_y

@@ -111,3 +111,10 @@ end LibNewtonRevZ
 #print axioms LibNewtonRevZ.zero_front
 #print axioms LibNewtonRevZ.ni_zero
 #print axioms LibNewtonRevZ.rev_all
+
+#print axioms LibNewtonRevZ.esym_cong
+#print axioms LibNewtonRevZ.esym_zero_cons
+#print axioms LibNewtonRevZ.mem_of_pr
+#print axioms LibNewtonRevZ.ni_transfer
+#print axioms LibNewtonRevZ.ni_top
+#print axioms LibNewtonRevZ.rev_step

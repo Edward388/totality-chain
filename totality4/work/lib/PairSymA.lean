@@ -244,3 +244,8 @@ end LibPairSymA
 #print axioms LibPairSymA.s_ndvd
 #print axioms LibPairSymA.pairA11
 #print axioms LibPairSymA.pairA22
+
+#print axioms LibPairSymA.f1q_s
+#print axioms LibPairSymA.f2q_s
+#print axioms LibPairSymA.dB_t
+#print axioms LibPairSymA.b_ndvd

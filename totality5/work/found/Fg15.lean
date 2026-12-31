@@ -75,3 +75,8 @@ end Found
 #print axioms Found.Fg.num_inj
 #print axioms Found.Fg.num_app1
 #print axioms Found.Fg.num_zero_iff
+#print axioms Found.Fg.addMulR
+#print axioms Found.Fg.mulAssoc
+#print axioms Found.Fg.addLeftCancel
+#print axioms Found.Fg.lt_mul_pow
+#print axioms Found.Fg.digits_app

@@ -146,3 +146,10 @@ end LibQNorm
 #print axioms LibQNorm.norm_mul
 #print axioms LibQNorm.norm_c
 #print axioms LibQNorm.norm_one
+
+#print axioms LibQNorm.coeff_cmul
+#print axioms LibQNorm.coeff_qsum
+#print axioms LibQNorm.shN_dl1
+#print axioms LibQNorm.sum_delta
+#print axioms LibQNorm.shN_dl_ind
+#print axioms LibQNorm.mat_c

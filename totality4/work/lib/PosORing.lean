@@ -77,3 +77,5 @@ end LibRatORing
 #print axioms LibRatORing.rat_dec
 #print axioms LibRatORing.newton_rat
 #print axioms LibRatORing.rat_one_ne
+
+#print axioms LibPosORing.nn_eq

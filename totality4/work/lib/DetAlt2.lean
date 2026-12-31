@@ -100,3 +100,5 @@ end LibDetAlt2
 #print axioms LibDetAlt2.antisym_sum
 #print axioms LibDetAlt2.inner_eq
 #print axioms LibDetAlt2.det_rows01
+
+#print axioms LibDetAlt2.sg_pred

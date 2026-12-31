@@ -65,3 +65,5 @@ end LibPentSq
 
 #print axioms LibPentSq.pent_zs
 #print axioms LibPentSq.pent_sq
+
+#print axioms LibPentSq.Y_nil'

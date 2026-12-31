@@ -203,3 +203,8 @@ end LibSU2LevelCount
 #print axioms LibSU2LevelCount.count_even
 #print axioms LibSU2LevelCount.count_odd
 #print axioms LibSU2LevelCount.count_check
+
+#print axioms LibSU2LevelCount.B_Fr
+#print axioms LibSU2LevelCount.sN_const
+#print axioms LibSU2LevelCount.reach
+#print axioms LibSU2LevelCount.reach'

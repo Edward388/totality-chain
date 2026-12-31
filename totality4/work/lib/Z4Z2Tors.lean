@@ -70,3 +70,5 @@ end LibZ4Z2Tors
 #print axioms LibZ4Z2Tors.dbl_P
 #print axioms LibZ4Z2Tors.P_plus_Ta
 #print axioms LibZ4Z2Tors.P_plus_T0
+
+#print axioms LibZ4Z2Tors.P_plus_Tb

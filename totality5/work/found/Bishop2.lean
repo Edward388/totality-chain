@@ -325,3 +325,16 @@ end Found
 #print axioms Found.Bishop2.bound
 #print axioms Found.Bishop2.mul
 #print axioms Found.Bishop2.mul_resp
+#print axioms Found.Bishop2.bnd_add
+#print axioms Found.Bishop2.bnd_mul
+#print axioms Found.Bishop2.bnd_eq2
+#print axioms Found.Bishop2.bnd_zero
+#print axioms Found.Bishop2.bnd_cancel
+#print axioms Found.Bishop2.eqC_refl
+#print axioms Found.Bishop2.eqC_symm
+#print axioms Found.Bishop2.le_max_l
+#print axioms Found.Bishop2.le_max_r
+#print axioms Found.Bishop2.D_add
+#print axioms Found.Bishop2.bnd_natAbs
+#print axioms Found.Bishop2.bnd_weaken
+#print axioms Found.Bishop2.D_mul

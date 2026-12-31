@@ -91,3 +91,11 @@ end LibCovCS
 #print axioms LibCovCS.sA_diffs
 #print axioms LibCovCS.sC_diffs
 #print axioms LibCovCS.cov_cs
+
+#print axioms LibCovCS.sA_app
+#print axioms LibCovCS.sB_app
+#print axioms LibCovCS.sC_app
+#print axioms LibCovCS.sA_dRow
+#print axioms LibCovCS.sB_dRow
+#print axioms LibCovCS.sC_dRow
+#print axioms LibCovCS.sB_diffs

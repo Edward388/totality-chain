@@ -137,3 +137,5 @@ end Found.Pnp2119
 #print axioms Found.Pnp2119.ut_lt
 #print axioms Found.Pnp2119.ut_ge
 #print axioms Found.Pnp2119.usel_run
+#print axioms Found.Pnp2119.e_st
+#print axioms Found.Pnp2119.e_add

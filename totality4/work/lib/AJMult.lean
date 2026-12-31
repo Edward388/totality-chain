@@ -142,3 +142,9 @@ end LibAJMult
 #print axioms LibAJMult.pw_mul_distrib
 #print axioms LibAJMult.sumPow_eq
 #print axioms LibAJMult.aJ_pmn
+
+#print axioms LibAJMult.add_left_comm'
+#print axioms LibAJMult.removeF
+#print axioms LibAJMult.add_assoc'
+#print axioms LibAJMult.sumF_app
+#print axioms LibAJMult.sumF_mapM

@@ -46,3 +46,5 @@ end LibEllGlobal34
 
 #print axioms LibEllGlobal34.ell_s3_glob
 #print axioms LibEllGlobal34.ell_rs_glob
+
+#print axioms LibEllGlobal34.glob4

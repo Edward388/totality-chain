@@ -120,3 +120,6 @@ end LibQuadCharFF
 
 #print axioms LibQuadCharFF.sqrt_count_Z
 #print axioms LibQuadCharFF.point_count_Z
+
+#print axioms LibQuadCharFF.len_eq_of
+#print axioms LibQuadCharFF.cast_sum

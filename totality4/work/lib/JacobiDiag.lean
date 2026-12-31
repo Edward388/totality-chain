@@ -118,3 +118,12 @@ end LibJacobiDiag
 #print axioms LibJacobiDiag.corrM_tp
 #print axioms LibJacobiDiag.cubeP
 #print axioms LibJacobiDiag.cubeM
+
+#print axioms LibJacobiDiag.corrS_tp
+#print axioms LibJacobiDiag.trunc_corrM
+#print axioms LibJacobiDiag.corrM_scaled
+#print axioms LibJacobiDiag.collapseX
+#print axioms LibJacobiDiag.tri_ge
+#print axioms LibJacobiDiag.gap2
+#print axioms LibJacobiDiag.big_tri
+#print axioms LibJacobiDiag.col_or_zero

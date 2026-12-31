@@ -136,3 +136,5 @@ end Found.Pnp237
 #print axioms Found.Pnp237.readV_loc
 #print axioms Found.Pnp237.wc_mem
 #print axioms Found.Pnp237.scl_local
+#print axioms Found.Pnp237.mem_app_l
+#print axioms Found.Pnp237.mem_app_r

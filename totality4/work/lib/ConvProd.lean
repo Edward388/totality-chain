@@ -97,3 +97,7 @@ end LibConvProd
 #print axioms LibConvProd.geo_hi
 #print axioms LibConvProd.geo_lo
 #print axioms LibConvProd.geo1_eq
+
+#print axioms LibConvProd.conv_sR
+#print axioms LibConvProd.conv_sR_zero
+#print axioms LibConvProd.conv_one

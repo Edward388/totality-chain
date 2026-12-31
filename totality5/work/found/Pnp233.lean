@@ -120,3 +120,5 @@ end Found.Pnp233
 #print axioms Found.Pnp233.ev_both
 #print axioms Found.Pnp233.gates_both
 #print axioms Found.Pnp233.parity_tight
+#print axioms Found.Pnp233.px_assoc
+#print axioms Found.Pnp233.p2_pos

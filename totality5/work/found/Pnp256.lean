@@ -163,3 +163,8 @@ end Found.Pnp256
 #print axioms Found.Pnp256.shape_jmp
 #print axioms Found.Pnp256.shape_halt
 #print axioms Found.Pnp256.shape_step
+#print axioms Found.Pnp256.zpc
+#print axioms Found.Pnp256.zr
+#print axioms Found.Pnp256.k_len
+#print axioms Found.Pnp256.r_lt
+#print axioms Found.Pnp256.w_le

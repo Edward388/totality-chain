@@ -151,3 +151,10 @@ end LibSU2Char2
 #print axioms LibSU2Char2.chi_h
 #print axioms LibSU2Char2.chi_one_sq
 #print axioms LibSU2Char2.pow_chi
+
+#print axioms LibSU2Char2.cgS_one
+#print axioms LibSU2Char2.t_ev
+#print axioms LibSU2Char2.ev_split
+#print axioms LibSU2Char2.ev1_add
+#print axioms LibSU2Char2.ev1_smul
+#print axioms LibSU2Char2.pc_top

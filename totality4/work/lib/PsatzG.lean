@@ -80,3 +80,5 @@ end LibPsatzG
 #print axioms LibPsatzG.psatzGZ_sound
 #print axioms LibPsatzG.psatzGS_sound
 #print axioms LibPsatzG.psatzGS_demo
+
+#print axioms LibPsatzG.psatzGS_ok

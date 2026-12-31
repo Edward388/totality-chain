@@ -117,3 +117,10 @@ end LibNewtonDual345
 #print axioms LibNewtonDual345.newton_dual3
 #print axioms LibNewtonDual345.newton_dual4
 #print axioms LibNewtonDual345.newton_dual5
+
+#print axioms LibNewtonDual345.e4_smul
+#print axioms LibNewtonDual345.e5_smul
+#print axioms LibNewtonDual345.e6_smul
+#print axioms LibNewtonDual345.e4_uu
+#print axioms LibNewtonDual345.e5_uu
+#print axioms LibNewtonDual345.cube_ne_zero

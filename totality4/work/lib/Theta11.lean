@@ -118,3 +118,7 @@ end LibTheta11
 #print axioms LibTheta11.RH_one
 #print axioms LibTheta11.theta11_half
 #print axioms LibTheta11.theta11
+
+#print axioms LibTheta11.chkCases_true
+#print axioms LibTheta11.ieq_eq
+#print axioms LibTheta11.or3

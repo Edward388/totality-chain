@@ -65,3 +65,5 @@ end LibPolyaRay
 #print axioms LibPolyaRay.polyaS_pos
 #print axioms LibPolyaRay.polyaG_sound
 #print axioms LibPolyaRay.polya_demo
+
+#print axioms LibPolyaRay.qd_ok

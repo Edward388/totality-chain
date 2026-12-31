@@ -81,3 +81,5 @@ end Found
 #print axioms Found.Pres.directed
 #print axioms Found.Pres.reflection
 #print axioms Found.Pres.L_local
+#print axioms Found.Pres.mem_app_l
+#print axioms Found.Pres.mem_app_r

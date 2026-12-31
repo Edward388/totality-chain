@@ -169,3 +169,4 @@ end Found.Pnp1438
 #print axioms Found.Pnp1438.ost_tr
 #print axioms Found.Pnp1438.wr_tr
 #print axioms Found.Pnp1438.loop_run
+#print axioms Found.Pnp1438.e_step

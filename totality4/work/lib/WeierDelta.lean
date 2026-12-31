@@ -45,3 +45,5 @@ end LibWeierDelta
 #print axioms LibWeierDelta.b8_change
 #print axioms LibWeierDelta.dl_change
 #print axioms LibWeierDelta.j_inv
+
+#print axioms LibWeierDelta.dl_shift

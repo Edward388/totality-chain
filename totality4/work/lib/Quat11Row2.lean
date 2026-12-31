@@ -111,3 +111,5 @@ end LibQuat11Row2
 #print axioms LibQuat11Row2.w_in_J
 #print axioms LibQuat11Row2.cover
 #print axioms LibQuat11Row2.distinct_prin
+
+#print axioms LibQuat11Row2.cover_tab

@@ -68,3 +68,5 @@ end LibVietaEsym
 
 #print axioms LibVietaEsym.pl_esym
 #print axioms LibVietaEsym.vieta_esym
+
+#print axioms LibVietaEsym.len_Lr

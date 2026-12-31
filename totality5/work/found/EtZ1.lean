@@ -162,3 +162,6 @@ end Found
 #print axioms Found.IZ.comp_id_l
 #print axioms Found.IZ.comp_id_r
 #print axioms Found.IZ.comp_assoc
+#print axioms Found.IZ.slice_ex
+#print axioms Found.IZ.ing_resp
+#print axioms Found.IZ.ing_dom

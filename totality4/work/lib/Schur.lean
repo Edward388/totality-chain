@@ -161,3 +161,8 @@ end LibSchur
 #print axioms LibSchur.mm_E_right
 #print axioms LibSchur.schur_entry
 #print axioms LibSchur.schur_char
+
+#print axioms LibSchur.mm_congr
+#print axioms LibSchur.mm_sum_right
+#print axioms LibSchur.mm_sum_left
+#print axioms LibSchur.mm_ind_left

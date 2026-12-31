@@ -123,3 +123,6 @@ end LibLCSupport
 #print axioms LibLCSupport.cv_zero_above
 #print axioms LibLCSupport.cv_ne_zero
 #print axioms LibLCSupport.es_lc
+
+#print axioms LibLCSupport.cv_zero_l
+#print axioms LibLCSupport.lin_props

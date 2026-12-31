@@ -104,3 +104,4 @@ end Found.Owf446
 #print axioms Found.Owf446.spE_pe
 #print axioms Found.Owf446.comp_rm
 #print axioms Found.Owf446.comp_rm'
+#print axioms Found.Owf446.sub_sp

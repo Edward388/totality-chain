@@ -56,3 +56,5 @@ end LibPhi
 
 #print axioms LibPhi.gcd_one
 #print axioms LibPhi.phi_prime
+
+#print axioms LibPhi.cnt_below

@@ -78,3 +78,6 @@ end LibTheta2Prod
 
 #print axioms LibTheta2Prod.corr2_shift
 #print axioms LibTheta2Prod.prod_theta2
+
+#print axioms LibTheta2Prod.exp_shift
+#print axioms LibTheta2Prod.exp_diag1

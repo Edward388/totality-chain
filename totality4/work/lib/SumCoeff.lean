@@ -55,3 +55,6 @@ end LibSumCoeff
 
 #print axioms LibSumCoeff.ev_pad
 #print axioms LibSumCoeff.sum_is_coeff
+
+#print axioms LibSumCoeff.ev_zs
+#print axioms LibSumCoeff.len_zs

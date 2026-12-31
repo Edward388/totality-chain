@@ -195,3 +195,16 @@ end LibQuotEval
 #print axioms LibQuotEval.evS_gm
 #print axioms LibQuotEval.cong_ev
 #print axioms LibQuotEval.evq_hom
+
+#print axioms LibQuotEval.evS_ext
+#print axioms LibQuotEval.evS_add
+#print axioms LibQuotEval.evS_smul
+#print axioms LibQuotEval.evS_zero
+#print axioms LibQuotEval.evS_supp
+#print axioms LibQuotEval.evS_supp'
+#print axioms LibQuotEval.evS_sh
+#print axioms LibQuotEval.evS_dl
+#print axioms LibQuotEval.evS_split
+#print axioms LibQuotEval.evS_shN
+#print axioms LibQuotEval.le_of_add_r
+#print axioms LibQuotEval.supp_gm

@@ -29,3 +29,8 @@ theorem det_minor : det LibInt.intR 195 S0 = (401472 : Int) := (t1321).trans fin
 theorem det_ne : det LibInt.intR 195 S0 ≠ 0 := fun h => Nat.noConfusion (Int.ofNat.inj (det_minor.symm.trans h))
 
 end BianchiS97
+
+#print axioms BianchiS97.FS
+#print axioms BianchiS97.final
+#print axioms BianchiS97.det_minor
+#print axioms BianchiS97.det_ne

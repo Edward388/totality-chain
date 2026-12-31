@@ -122,3 +122,5 @@ end LibE3Rec
 #print axioms LibE3Rec.D2_Z
 #print axioms LibE3Rec.D3_e3
 #print axioms LibE3Rec.c3_e3
+
+#print axioms LibE3Rec.skip_cr

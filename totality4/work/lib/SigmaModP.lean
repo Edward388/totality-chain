@@ -66,3 +66,6 @@ theorem sigma_p {p : Nat} (hp : LibPrimePow.Prime p) (hc : castN K p = K.zero) {
 end LibSigmaModP
 
 #print axioms LibSigmaModP.sigma_p
+
+#print axioms LibSigmaModP.sum_filt_eq
+#print axioms LibSigmaModP.castN_pdiv

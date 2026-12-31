@@ -365,3 +365,23 @@ end LibABoxCheck
 #print axioms LibABoxCheck.check_sound
 #print axioms LibABoxCheck.not_perfect_box
 #print axioms LibABoxCheck.test_3_5_17_19
+
+#print axioms LibABoxCheck.pm_skel
+#print axioms LibABoxCheck.sg_skel
+#print axioms LibABoxCheck.uN_skel
+#print axioms LibABoxCheck.uD_skel
+#print axioms LibABoxCheck.low_of_inB
+#print axioms LibABoxCheck.exact_eq
+#print axioms LibABoxCheck.len_fst
+#print axioms LibABoxCheck.inB_nth
+#print axioms LibABoxCheck.entry_nth
+#print axioms LibABoxCheck.prime_nth
+#print axioms LibABoxCheck.setHi_in
+#print axioms LibABoxCheck.setLo_in
+#print axioms LibABoxCheck.mod_lin
+#print axioms LibABoxCheck.adm_nth
+#print axioms LibABoxCheck.euler_adm
+#print axioms LibABoxCheck.notIn_false
+#print axioms LibABoxCheck.low_sound
+#print axioms LibABoxCheck.up_sound
+#print axioms LibABoxCheck.in_box0

@@ -131,3 +131,5 @@ end LibLind17QR
 #print axioms LibLind17QR.not_dvd_v
 #print axioms LibLind17QR.sq17_mod_p
 #print axioms LibLind17QR.p_res17
+
+#print axioms LibLind17QR.pr17

@@ -71,3 +71,4 @@ end Found
 #print axioms Found.Gt.from_to
 #print axioms Found.Gt.to_from
 #print axioms Found.Gt.to_nat
+#print axioms Found.Gt.tri_id_lift

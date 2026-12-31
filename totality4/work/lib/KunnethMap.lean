@@ -125,3 +125,10 @@ end LibKunnethMap
 #print axioms LibKunnethMap.cross_cobd_l
 #print axioms LibKunnethMap.cross_cobd_r
 #print axioms LibKunnethMap.cross_desc
+
+#print axioms LibKunnethMap.lapp_zero
+#print axioms LibKunnethMap.rapp_zero
+#print axioms LibKunnethMap.lapp_add
+#print axioms LibKunnethMap.rapp_add
+#print axioms LibKunnethMap.lapp_neg
+#print axioms LibKunnethMap.rapp_neg

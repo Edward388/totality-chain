@@ -18,3 +18,5 @@ theorem ker1 : ColCert2.Rows0 V M1 :=
   ColCert2.rows0_of (fun a b => decide (a = b)) (fun _ _ h => of_decide_eq_true h) V M1 rfl
 
 end Bianchi121
+
+#print axioms Bianchi121.ker1

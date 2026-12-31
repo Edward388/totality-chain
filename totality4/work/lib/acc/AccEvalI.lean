@@ -152,3 +152,11 @@ end LibAccEvalI
 #print axioms LibAccEvalI.bmod_small
 #print axioms LibAccEvalI.amp_cong
 #print axioms LibAccEvalI.fact27
+
+#print axioms LibAccEvalI.cong_refl
+#print axioms LibAccEvalI.cong_add
+#print axioms LibAccEvalI.cong_mul
+#print axioms LibAccEvalI.monI_cong
+#print axioms LibAccEvalI.monI01
+#print axioms LibAccEvalI.pm
+#print axioms LibAccEvalI.sqNat_cast

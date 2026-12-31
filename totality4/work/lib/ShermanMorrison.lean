@@ -76,3 +76,7 @@ end LibSM
 
 #print axioms LibSM.sm_right
 #print axioms LibSM.sm_left
+
+#print axioms LibSM.idM_symm
+#print axioms LibSM.pick_l
+#print axioms LibSM.pick_r

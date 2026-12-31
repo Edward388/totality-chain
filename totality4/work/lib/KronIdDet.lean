@@ -88,3 +88,5 @@ end LibKronIdDet
 #print axioms LibKronIdDet.sz_eq
 #print axioms LibKronIdDet.repE
 #print axioms LibKronIdDet.det_AI
+
+#print axioms LibKronIdDet.lt_flat

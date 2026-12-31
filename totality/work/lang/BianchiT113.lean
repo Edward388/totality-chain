@@ -96,3 +96,14 @@ end BianchiT113
 
 #print axioms BianchiT113.tors7
 #print axioms BianchiT113.tors7_ne
+
+#print axioms BianchiT113.t7_0
+#print axioms BianchiT113.t7_1
+#print axioms BianchiT113.t7_2
+#print axioms BianchiT113.t7_3
+#print axioms BianchiT113.t7_4
+#print axioms BianchiT113.t7_5
+#print axioms BianchiT113.t7_6
+#print axioms BianchiT113.t7_7
+#print axioms BianchiT113.t7_8
+#print axioms BianchiT113.t7_9

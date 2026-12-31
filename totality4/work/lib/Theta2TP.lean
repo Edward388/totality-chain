@@ -109,3 +109,5 @@ end LibTheta2TP
 #print axioms LibTheta2TP.corr2_fixed
 #print axioms LibTheta2TP.corr2_high
 #print axioms LibTheta2TP.theta2_tp
+
+#print axioms LibTheta2TP.tri_mono

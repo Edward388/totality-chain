@@ -102,3 +102,7 @@ end LibAccRSRounds
 #print axioms LibAccRSRounds.cntT_split
 #print axioms LibAccRSRounds.rounds_fail
 #print axioms LibAccRSRounds.rounds_zero
+
+#print axioms LibAccRSRounds.sumN_mul
+#print axioms LibAccRSRounds.pow_add'
+#print axioms LibAccRSRounds.pow_mul_add

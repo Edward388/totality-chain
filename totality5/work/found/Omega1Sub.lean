@@ -77,3 +77,6 @@ end Found
 #print axioms Found.W1Sub.g_spec
 #print axioms Found.W1Sub.g_inj
 #print axioms Found.W1Sub.omega1_sub
+#print axioms Found.W1Sub.lt_le
+#print axioms Found.W1Sub.lt_irrefl
+#print axioms Found.W1Sub.spec_ex

@@ -376,3 +376,19 @@ end LibAccSliceUnc
 #print axioms LibAccSliceUnc.nz_mul_unit
 #print axioms LibAccSliceUnc.par2k
 #print axioms LibAccSliceUnc.len_Mm
+
+#print axioms LibAccSliceUnc.cg_add
+#print axioms LibAccSliceUnc.cg_mul
+#print axioms LibAccSliceUnc.red_cong
+#print axioms LibAccSliceUnc.no3
+#print axioms LibAccSliceUnc.tab_add
+#print axioms LibAccSliceUnc.tab_mul
+#print axioms LibAccSliceUnc.red_m1
+#print axioms LibAccSliceUnc.red_one
+#print axioms LibAccSliceUnc.red_two
+#print axioms LibAccSliceUnc.m2_sub
+#print axioms LibAccSliceUnc.nz_mul_unitR
+#print axioms LibAccSliceUnc.unit_mul
+#print axioms LibAccSliceUnc.unit_pow2
+#print axioms LibAccSliceUnc.sg_sq
+#print axioms LibAccSliceUnc.eps_sq

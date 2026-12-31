@@ -98,3 +98,7 @@ end LibWeierstrass
 #print axioms LibWeierstrass.prod1m_nn
 #print axioms LibWeierstrass.prod1m_ge
 #print axioms LibWeierstrass.prod1p_sub
+
+#print axioms LibWeierstrass.prod1p_nn
+#print axioms LibWeierstrass.prod1p_le_cons
+#print axioms LibWeierstrass.prod1p_cons_mono

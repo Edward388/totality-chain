@@ -149,3 +149,4 @@ end Found.Owf436
 #print axioms Found.Owf436.cf_Np
 #print axioms Found.Owf436.comp_GP
 #print axioms Found.Owf436.dec_GP
+#print axioms Found.Owf436.nl_id

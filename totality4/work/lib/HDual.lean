@@ -81,3 +81,8 @@ end LibHDual
 
 #print axioms LibHDual.hh_rec
 #print axioms LibHDual.duality
+
+#print axioms LibHDual.hh_zero
+#print axioms LibHDual.esg_rec
+#print axioms LibHDual.cv_shift_r
+#print axioms LibHDual.cv_shift_l

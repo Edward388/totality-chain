@@ -49,3 +49,7 @@ theorem e_super_nn (hdec : ∀ a : R, a = K.zero ∨ a ≠ K.zero) (h10 : K.one 
 end LibESuperNN
 
 #print axioms LibESuperNN.e_super_nn
+
+#print axioms LibESuperNN.aseq_nn
+#print axioms LibESuperNN.nz_step
+#print axioms LibESuperNN.nz_down

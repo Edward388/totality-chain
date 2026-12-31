@@ -116,3 +116,7 @@ end LibSU2VerlindeTrunc
 #print axioms LibSU2VerlindeTrunc.point_trunc
 #print axioms LibSU2VerlindeTrunc.verlinde_trunc
 #print axioms LibSU2VerlindeTrunc.verlinde_trunc_zero
+
+#print axioms LibSU2VerlindeTrunc.xy_one
+#print axioms LibSU2VerlindeTrunc.x_top
+#print axioms LibSU2VerlindeTrunc.bound_a

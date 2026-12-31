@@ -109,3 +109,8 @@ end LibCircPow
 #print axioms LibCircPow.Cpow
 #print axioms LibCircPow.tr_C_mid
 #print axioms LibCircPow.tr_C_n
+
+#print axioms LibCircPow.nxt_md
+#print axioms LibCircPow.nxtk_md
+#print axioms LibCircPow.sum_pick
+#print axioms LibCircPow.sum_one

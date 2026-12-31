@@ -156,3 +156,11 @@ end LibGeomTau
 #print axioms LibGeomTau.tau_M1
 #print axioms LibGeomTau.tau_M2
 #print axioms LibGeomTau.quad_tau
+
+#print axioms LibGeomTau.mulL
+#print axioms LibGeomTau.sq_mono
+#print axioms LibGeomTau.cube_mono
+#print axioms LibGeomTau.sub_nn
+#print axioms LibGeomTau.le_of_sub
+#print axioms LibGeomTau.w_le_one
+#print axioms LibGeomTau.pw_le_base

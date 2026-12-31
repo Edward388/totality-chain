@@ -32,3 +32,7 @@ end LibLegDemo
 
 #print axioms LibLegDemo.two_nqr_1000003
 #print axioms LibLegDemo.six_qr_1000003
+
+#print axioms LibLegDemo.hp
+#print axioms LibLegDemo.ne0
+#print axioms LibLegDemo.three_nqr_1000003

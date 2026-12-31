@@ -183,3 +183,16 @@ end Found
 #print axioms Found.TP.lt_keep
 #print axioms Found.TP.X_mix
 #print axioms Found.TP.hmove_reads
+#print axioms Found.TP.X_eq
+#print axioms Found.TP.xr_mix
+#print axioms Found.TP.lin0
+#print axioms Found.TP.lin1
+#print axioms Found.TP.in0
+#print axioms Found.TP.in1
+#print axioms Found.TP.seg_eq
+#print axioms Found.TP.open_eq
+#print axioms Found.TP.xx_keep
+#print axioms Found.TP.xn_keep
+#print axioms Found.TP.lft_eq
+#print axioms Found.TP.rgt_eq
+#print axioms Found.TP.incr_keep

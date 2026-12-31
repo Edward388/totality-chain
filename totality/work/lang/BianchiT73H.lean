@@ -128,3 +128,16 @@ end BianchiT73H
 #print axioms BianchiT73H.hecke2_1_3
 #print axioms BianchiT73H.hecke2_1m_3
 #print axioms BianchiT73H.hecke3_0_3
+
+#print axioms BianchiT73H.h1_1_3_0
+#print axioms BianchiT73H.h1_1_3_1
+#print axioms BianchiT73H.h1_1_3_2
+#print axioms BianchiT73H.h2_1_3_0
+#print axioms BianchiT73H.h2_1_3_1
+#print axioms BianchiT73H.h2_1_3_2
+#print axioms BianchiT73H.h2_1m_3_0
+#print axioms BianchiT73H.h2_1m_3_1
+#print axioms BianchiT73H.h2_1m_3_2
+#print axioms BianchiT73H.h3_0_3_0
+#print axioms BianchiT73H.h3_0_3_1
+#print axioms BianchiT73H.h3_0_3_2

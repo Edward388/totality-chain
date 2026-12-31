@@ -244,3 +244,8 @@ end Found
 #print axioms Found.SNF.interp_inst
 #print axioms Found.SNF.fundF
 #print axioms Found.SNF.strong_normalization_F
+#print axioms Found.SNF.var_in
+#print axioms Found.SNF.interp_ext
+#print axioms Found.SNF.interp_ren
+#print axioms Found.SNF.cand_star
+#print axioms Found.SNF.head_expC

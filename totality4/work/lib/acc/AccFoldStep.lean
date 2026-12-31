@@ -57,3 +57,6 @@ end LibAccFoldStep
 #print axioms LibAccFoldStep.lenS_congr
 #print axioms LibAccFoldStep.fold_step
 #print axioms LibAccFoldStep.lenM_fold
+
+#print axioms LibAccFoldStep.monI_congr
+#print axioms LibAccFoldStep.lenP_congr

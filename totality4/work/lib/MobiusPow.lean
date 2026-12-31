@@ -98,3 +98,8 @@ end LibMobiusPow
 #print axioms LibMobiusPow.dvd_prime_pow
 #print axioms LibMobiusPow.sum_divs_pow
 #print axioms LibMobiusPow.mu_pow
+
+#print axioms LibMobiusPow.pw_pos
+#print axioms LibMobiusPow.pw_dvd_succ
+#print axioms LibMobiusPow.pw_lt_succ
+#print axioms LibMobiusPow.le_pw

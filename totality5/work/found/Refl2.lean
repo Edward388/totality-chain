@@ -173,3 +173,10 @@ end Found
 #print axioms Found.RF.sat_agreeU
 #print axioms Found.RF.fv_bound
 #print axioms Found.RF.tv
+#print axioms Found.RF.ext_eq
+#print axioms Found.RF.mapD_agreeU
+#print axioms Found.RF.ext_agreeU
+#print axioms Found.RF.allLt_of
+#print axioms Found.RF.allLt_mono
+#print axioms Found.RF.fv_mono
+#print axioms Found.RF.C_ext

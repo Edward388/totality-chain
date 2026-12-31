@@ -61,3 +61,5 @@ end LibHHRemoveLe
 #print axioms LibHHRemoveLe.esym_remove_le
 #print axioms LibHHRemoveLe.psum_R1_le
 #print axioms LibHHRemoveLe.psum_Rw_le
+
+#print axioms LibHHRemoveLe.sh_nn

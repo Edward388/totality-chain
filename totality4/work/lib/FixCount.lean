@@ -113,3 +113,5 @@ end LibFixCount
 #print axioms LibFixCount.dec_eq
 #print axioms LibFixCount.len_filt_succ
 #print axioms LibFixCount.fix_count
+
+#print axioms LibFixCount.len_filt_eq

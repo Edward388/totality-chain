@@ -143,3 +143,5 @@ end Found
 #print axioms Found.NFI.lit_inv_r
 #print axioms Found.NFI.lit_inv_l
 #print axioms Found.NFI.free_inflex
+#print axioms Found.NFI.spec_ex
+#print axioms Found.NFI.lit_out

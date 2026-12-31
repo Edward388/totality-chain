@@ -218,3 +218,13 @@ end LibPair24A
 #print axioms LibPair24A.pairA11
 #print axioms LibPair24A.pairA22
 #print axioms LibPair24A.relA
+
+#print axioms LibPair24A.g1_bound
+#print axioms LibPair24A.g1_s
+#print axioms LibPair24A.g2_s
+#print axioms LibPair24A.two_ndvd
+#print axioms LibPair24A.three_ndvd
+#print axioms LibPair24A.six_ndvd
+#print axioms LibPair24A.dB_t
+#print axioms LibPair24A.b_ndvd
+#print axioms LibPair24A.a_ndvd

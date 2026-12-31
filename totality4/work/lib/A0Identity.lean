@@ -105,3 +105,8 @@ end LibA0Identity
 
 #print axioms LibA0Identity.a0_identity
 #print axioms LibA0Identity.a0_vgood
+
+#print axioms LibA0Identity.ssum_neg
+#print axioms LibA0Identity.nn_add0
+#print axioms LibA0Identity.ssum_nonneg_lt
+#print axioms LibA0Identity.S2_ge_D

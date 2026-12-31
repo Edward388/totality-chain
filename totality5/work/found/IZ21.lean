@@ -135,3 +135,4 @@ end Found
 
 #print axioms Found.IZ.zf01
 #print axioms Found.IZ.ist_zfc
+#print axioms Found.IZ.l0_adjF

@@ -200,3 +200,17 @@ end LibKumRing
 #print axioms LibKumRing.red3
 #print axioms LibKumRing.kumR
 #print axioms LibKumRing.coeff_kmul
+
+#print axioms LibKumRing.coeff_zero
+#print axioms LibKumRing.shN_hi
+#print axioms LibKumRing.shN_lo
+#print axioms LibKumRing.cv_shN_hi
+#print axioms LibKumRing.cv_shN_lo
+#print axioms LibKumRing.cv_zero_f
+#print axioms LibKumRing.b_le
+#print axioms LibKumRing.ab_le
+#print axioms LibKumRing.le_split
+#print axioms LibKumRing.two_le
+#print axioms LibKumRing.supp2
+#print axioms LibKumRing.assoc_comm
+#print axioms LibKumRing.coeff_kadd

@@ -80,3 +80,6 @@ end LibSelfConvSmall
 #print axioms LibSelfConvSmall.d1_identity
 #print axioms LibSelfConvSmall.sc_small0
 #print axioms LibSelfConvSmall.sc_small1
+
+#print axioms LibSelfConvSmall.nn_c3
+#print axioms LibSelfConvSmall.nn_c4

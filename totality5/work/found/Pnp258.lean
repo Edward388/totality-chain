@@ -177,3 +177,4 @@ end Found.Pnp258
 #print axioms Found.Pnp258.cf_r1
 #print axioms Found.Pnp258.cf_sum
 #print axioms Found.Pnp258.cf_dgF
+#print axioms Found.Pnp258.sum_eq

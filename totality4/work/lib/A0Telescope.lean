@@ -101,3 +101,9 @@ end LibA0Telescope
 #print axioms LibA0Telescope.D_split
 #print axioms LibA0Telescope.tail_eq
 #print axioms LibA0Telescope.tail_closed
+
+#print axioms LibA0Telescope.ssum_add
+#print axioms LibA0Telescope.tele'
+#print axioms LibA0Telescope.tele_shift
+#print axioms LibA0Telescope.tele_shift'
+#print axioms LibA0Telescope.ssum_ext

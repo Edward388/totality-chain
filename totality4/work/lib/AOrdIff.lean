@@ -79,3 +79,5 @@ end LibAOrdIff
 #print axioms LibAOrdIff.split_ne_zero
 #print axioms LibAOrdIff.powZ_ne_zero
 #print axioms LibAOrdIff.inert_even_ne_zero
+
+#print axioms LibAOrdIff.v0_even

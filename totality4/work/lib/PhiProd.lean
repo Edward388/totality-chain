@@ -77,3 +77,5 @@ end LibPhiProd
 #print axioms LibPhiProd.odd_pm
 #print axioms LibPhiProd.phi_theta
 #print axioms LibPhiProd.phi_prod
+
+#print axioms LibPhiProd.pw_one3

@@ -117,3 +117,6 @@ end Found
 #print axioms Found.IC.termH
 #print axioms Found.IC.term_unique
 #print axioms Found.IC.init_unique
+#print axioms Found.IC.lastV_idv
+#print axioms Found.IC.firstV_idv
+#print axioms Found.IC.initH

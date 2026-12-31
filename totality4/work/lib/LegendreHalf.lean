@@ -116,3 +116,13 @@ end LibLegendreHalf
 #print axioms LibLegendreHalf.chi_pm
 #print axioms LibLegendreHalf.chi_refl_aux
 #print axioms LibLegendreHalf.leg_half_ne
+
+#print axioms LibLegendreHalf.mk_add
+#print axioms LibLegendreHalf.mk_mul
+#print axioms LibLegendreHalf.mk_p
+#print axioms LibLegendreHalf.mk_ne_zero
+#print axioms LibLegendreHalf.leg_pm
+#print axioms LibLegendreHalf.pm_ne
+#print axioms LibLegendreHalf.pw_neg_one
+#print axioms LibLegendreHalf.neg_one_ne_zero
+#print axioms LibLegendreHalf.leg_neg_one

@@ -186,3 +186,22 @@ end LibAOddMod3
 #print axioms LibAOddMod3.sig_m32_odd
 #print axioms LibAOddMod3.two3_sig
 #print axioms LibAOddMod3.perfect_one3
+
+#print axioms LibAOddMod3.tri
+#print axioms LibAOddMod3.ne01
+#print axioms LibAOddMod3.ne02
+#print axioms LibAOddMod3.ne12
+#print axioms LibAOddMod3.unit_of_prime
+#print axioms LibAOddMod3.one_one
+#print axioms LibAOddMod3.one_two
+#print axioms LibAOddMod3.two_two
+#print axioms LibAOddMod3.two_one
+#print axioms LibAOddMod3.unit_mul
+#print axioms LibAOddMod3.one3_pow
+#print axioms LibAOddMod3.unit_pow
+#print axioms LibAOddMod3.unit_sq
+#print axioms LibAOddMod3.res_pow_even
+#print axioms LibAOddMod3.nval_even_one3
+#print axioms LibAOddMod3.nval_unit
+#print axioms LibAOddMod3.dvd3_mul_l
+#print axioms LibAOddMod3.dvd3_mul_r

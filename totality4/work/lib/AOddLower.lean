@@ -170,3 +170,15 @@ end LibAOddLower
 #print axioms LibAOddLower.even_lb
 #print axioms LibAOddLower.euler_lb
 #print axioms LibAOddLower.six_lb
+
+#print axioms LibAOddLower.le_pow_of_pos
+#print axioms LibAOddLower.sq_le_pow
+#print axioms LibAOddLower.two_le_even
+#print axioms LibAOddLower.one_le_special
+#print axioms LibAOddLower.lastV_ge
+#print axioms LibAOddLower.one_le_fs
+#print axioms LibAOddLower.even_step
+#print axioms LibAOddLower.not_prime9
+#print axioms LibAOddLower.not_prime15
+#print axioms LibAOddLower.skip
+#print axioms LibAOddLower.fs_ge_head

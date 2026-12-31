@@ -147,3 +147,10 @@ end LibRat
 #print axioms LibRat.ratPos
 #print axioms LibRat.ratOF
 #print axioms LibRat.ex_one_nn
+
+#print axioms LibRat.num_normQ_ofNat
+#print axioms LibRat.zero_eq
+#print axioms LibRat.num_eq_zero_of
+#print axioms LibRat.nn_normQ
+#print axioms LibRat.rat_total
+#print axioms LibRat.rat_antisymm

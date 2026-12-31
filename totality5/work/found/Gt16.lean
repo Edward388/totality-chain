@@ -147,3 +147,5 @@ end Found
 #print axioms Found.Gt.comp_c
 #print axioms Found.Gt.fv_comp
 #print axioms Found.Gt.comp_arr
+#print axioms Found.Gt.res_block
+#print axioms Found.Gt.body_at

@@ -111,3 +111,8 @@ end LibJacobiFF
 #print axioms LibJacobiFF.sigma_tau
 #print axioms LibJacobiFF.tau_sigma
 #print axioms LibJacobiFF.jac_sum
+
+#print axioms LibJacobiFF.iv_mul
+#print axioms LibJacobiFF.iv_zero
+#print axioms LibJacobiFF.iv_ne
+#print axioms LibJacobiFF.iv_hom

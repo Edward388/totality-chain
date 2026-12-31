@@ -131,3 +131,6 @@ end LibANoSets
 #print axioms LibANoSets.no_3_5_11_13
 #print axioms LibANoSets.no_3_5_11_17
 #print axioms LibANoSets.no_3_5_11_19
+
+#print axioms LibANoSets.even_low
+#print axioms LibANoSets.not_sp3

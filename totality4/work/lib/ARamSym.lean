@@ -71,3 +71,5 @@ end LibARamSym
 #print axioms LibARamSym.comp_dpow
 #print axioms LibARamSym.gOf_dpow
 #print axioms LibARamSym.chiD_dpow
+
+#print axioms LibARamSym.idv_pow

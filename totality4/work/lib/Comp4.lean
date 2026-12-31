@@ -74,3 +74,7 @@ end LibComp4
 
 #print axioms LibComp4.Dm_comp4
 #print axioms LibComp4.comp4_c4
+
+#print axioms LibComp4.comp4_c1
+#print axioms LibComp4.comp4_c2
+#print axioms LibComp4.comp4_c3

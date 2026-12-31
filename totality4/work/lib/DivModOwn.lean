@@ -92,3 +92,5 @@ end LibDivModOwn
 #print axioms LibDivModOwn.dm_inv
 #print axioms LibDivModOwn.dm_spec
 #print axioms LibDivModOwn.dm_lt
+
+#print axioms LibDivModOwn.beq_true

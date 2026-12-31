@@ -68,3 +68,4 @@ end Found
 #print axioms Found.Brouwer.bump_agree
 #print axioms Found.Brouwer.bump_not_zero
 #print axioms Found.Brouwer.wcn_not_lem
+#print axioms Found.Brouwer.bump_self

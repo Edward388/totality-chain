@@ -127,3 +127,20 @@ end LibTheta40
 #print axioms LibTheta40.theta40
 #print axioms LibTheta40.theta40D
 #print axioms LibTheta40.r1_formula40
+
+#print axioms LibTheta40.hb1
+#print axioms LibTheta40.hb2
+#print axioms LibTheta40.chkG_true
+#print axioms LibTheta40.vals
+#print axioms LibTheta40.and4
+#print axioms LibTheta40.imp
+#print axioms LibTheta40.two_vals
+#print axioms LibTheta40.two_vals'
+#print axioms LibTheta40.P2
+#print axioms LibTheta40.P5
+#print axioms LibTheta40.prime_eq
+#print axioms LibTheta40.ndvd5
+#print axioms LibTheta40.n2_5
+#print axioms LibTheta40.n5_2
+#print axioms LibTheta40.RF1_one
+#print axioms LibTheta40.RF2_one

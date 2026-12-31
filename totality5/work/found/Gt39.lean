@@ -54,3 +54,4 @@ end Found
 #print axioms Found.Gt.lr_compI
 #print axioms Found.Gt.relU_loc
 #print axioms Found.Gt.u_closed
+#print axioms Found.Gt.ext_agree1

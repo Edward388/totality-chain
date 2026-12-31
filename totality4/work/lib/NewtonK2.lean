@@ -218,3 +218,15 @@ end LibNewtonK2
 #print axioms LibNewtonK2.pairs_full
 #print axioms LibNewtonK2.pairs_nonneg
 #print axioms LibNewtonK2.newton_k2
+
+#print axioms LibNewtonK2.g_symm
+#print axioms LibNewtonK2.g_diag
+#print axioms LibNewtonK2.col_eq
+#print axioms LibNewtonK2.full_cons_right
+#print axioms LibNewtonK2.sq_nn
+#print axioms LibNewtonK2.nn_add
+#print axioms LibNewtonK2.p2_nonneg
+#print axioms LibNewtonK2.mem_p2
+#print axioms LibNewtonK2.g_nonneg
+#print axioms LibNewtonK2.inner_nonneg
+#print axioms LibNewtonK2.castN_succ_ne_zero

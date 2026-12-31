@@ -61,3 +61,5 @@ theorem D_zero_row : ∀ (n r0 k : Nat) (A B : Nat → Nat → R), r0 < n → (�
 end LibDZeroRow
 
 #print axioms LibDZeroRow.D_zero_row
+
+#print axioms LibDZeroRow.D0_at0

@@ -39,3 +39,5 @@ theorem prod1p_pow : ∀ l : List R, (∀ x, List.Mem x l → O.le K.zero x) →
 end LibProd1pPow
 
 #print axioms LibProd1pPow.prod1p_pow
+
+#print axioms LibProd1pPow.one_add_nn

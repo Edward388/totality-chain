@@ -87,3 +87,5 @@ end LibSU2Quad
 #print axioms LibSU2Quad.quad_odd
 #print axioms LibSU2Quad.quad_two
 #print axioms LibSU2Quad.quad_poly
+
+#print axioms LibSU2Quad.sS_mul_right

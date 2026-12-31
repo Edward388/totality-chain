@@ -83,3 +83,5 @@ end LibASFrob
 #print axioms LibASFrob.t_Qe
 #print axioms LibASFrob.ev_frob
 #print axioms LibASFrob.as_frob
+
+#print axioms LibASFrob.mono0_zeroQ

@@ -125,3 +125,7 @@ end LibQuintCore
 #print axioms LibQuintCore.supp1
 #print axioms LibQuintCore.T_diff
 #print axioms LibQuintCore.quint_core
+
+#print axioms LibQuintCore.A1_negS
+#print axioms LibQuintCore.negS_eq
+#print axioms LibQuintCore.coef_id

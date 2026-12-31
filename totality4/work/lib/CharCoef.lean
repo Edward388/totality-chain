@@ -135,3 +135,7 @@ end LibCharCoef
 #print axioms LibCharCoef.D2_e2
 #print axioms LibCharCoef.D_top
 #print axioms LibCharCoef.char_poly
+
+#print axioms LibCharCoef.D_ext
+#print axioms LibCharCoef.D1_dq
+#print axioms LibCharCoef.skip_ne

@@ -134,3 +134,7 @@ end Found
 #print axioms Found.IC.Slice
 #print axioms Found.IC.limit_hty
 #print axioms Found.IC.limit_unique
+#print axioms Found.IC.mp_comp
+#print axioms Found.IC.mp_resp
+#print axioms Found.IC.mp_idl
+#print axioms Found.IC.mp_eqv

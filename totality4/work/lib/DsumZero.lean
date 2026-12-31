@@ -52,3 +52,6 @@ end LibDsumZero
 #print axioms LibDsumZero.c_zero_mat
 #print axioms LibDsumZero.c_dsum_zero
 #print axioms LibDsumZero.c_dsum_scal
+
+#print axioms LibDsumZero.rconv_delta
+#print axioms LibDsumZero.c_zero_mat0

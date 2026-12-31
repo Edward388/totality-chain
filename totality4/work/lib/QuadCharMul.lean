@@ -117,3 +117,5 @@ end LibQuadCharMul
 #print axioms LibQuadCharMul.chi_mul
 #print axioms LibQuadCharMul.chi_sq
 #print axioms LibQuadCharMul.chi_sum
+
+#print axioms LibQuadCharMul.sum_indI

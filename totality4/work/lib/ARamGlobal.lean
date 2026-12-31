@@ -141,3 +141,5 @@ end LibARamGlobal
 #print axioms LibARamGlobal.ram_all
 #print axioms LibARamGlobal.ram_all7
 #print axioms LibARamGlobal.ram_all163
+
+#print axioms LibARamGlobal.one1_mult

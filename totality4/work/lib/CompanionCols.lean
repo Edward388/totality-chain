@@ -59,3 +59,5 @@ end LibCompanionCols
 #print axioms LibCompanionCols.cv_succ
 #print axioms LibCompanionCols.beyond
 #print axioms LibCompanionCols.below
+
+#print axioms LibCompanionCols.cv_split

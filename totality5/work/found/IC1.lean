@@ -168,3 +168,13 @@ end Found
 #print axioms Found.IC.hornOf_fills
 #print axioms Found.IC.kan_quasi
 #print axioms Found.IC.quasi_inner2
+#print axioms Found.IC.gtb_t
+#print axioms Found.IC.gtb_f
+#print axioms Found.IC.lt_gtb
+#print axioms Found.IC.le_gtb
+#print axioms Found.IC.sk_lt
+#print axioms Found.IC.sk_ge
+#print axioms Found.IC.self_le_sk
+#print axioms Found.IC.sk_le_succ
+#print axioms Found.IC.sk_mono
+#print axioms Found.IC.face_face

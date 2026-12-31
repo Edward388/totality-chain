@@ -66,3 +66,5 @@ end LibRemoveMono
 #print axioms LibRemoveMono.Rw_mono
 #print axioms LibRemoveMono.R1_nn
 #print axioms LibRemoveMono.Rw_nn
+
+#print axioms LibRemoveMono.cons_nn

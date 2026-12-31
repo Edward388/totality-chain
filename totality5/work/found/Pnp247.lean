@@ -171,3 +171,6 @@ end Found.Pnp247
 #print axioms Found.Pnp247.push_val
 #print axioms Found.Pnp247.jmp_val
 #print axioms Found.Pnp247.halt_val
+#print axioms Found.Pnp247.cf_lf
+#print axioms Found.Pnp247.wE_bound
+#print axioms Found.Pnp247.cf_pushV

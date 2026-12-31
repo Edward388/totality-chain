@@ -85,3 +85,5 @@ end LibRSTrace
 #print axioms LibRSTrace.tr_3_4
 #print axioms LibRSTrace.tr_4_4
 #print axioms LibRSTrace.tr_twist_pow
+
+#print axioms LibRSTrace.mpow_smul

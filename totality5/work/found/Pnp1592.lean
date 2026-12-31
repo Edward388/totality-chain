@@ -111,3 +111,4 @@ end Found.Pnp1592
 #print axioms Found.Pnp1592.ga
 #print axioms Found.Pnp1592.gb
 #print axioms Found.Pnp1592.co_ready
+#print axioms Found.Pnp1592.le24

@@ -109,3 +109,6 @@ end LibNormP0C
 #print axioms LibNormP0C.cover
 #print axioms LibNormP0C.both_dvd
 #print axioms LibNormP0C.dvd_both
+
+#print axioms LibNormP0C.cA2
+#print axioms LibNormP0C.cB1

@@ -104,3 +104,9 @@ end LibResSum
 #print axioms LibResSum.sum_affine
 #print axioms LibResSum.sumTo_id
 #print axioms LibResSum.residue_sum
+
+#print axioms LibResSum.lt_mul_of
+#print axioms LibResSum.affine_inv
+#print axioms LibResSum.affine_inv'
+#print axioms LibResSum.sumTo_lin
+#print axioms LibResSum.sumTo_ext

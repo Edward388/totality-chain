@@ -75,3 +75,8 @@ end LibCharShiftDiag
 
 #print axioms LibCharShiftDiag.c_smul_diag
 #print axioms LibCharShiftDiag.c_shift_diag
+
+#print axioms LibCharShiftDiag.mm_smul_r
+#print axioms LibCharShiftDiag.mm_smul_l
+#print axioms LibCharShiftDiag.mm_add_r
+#print axioms LibCharShiftDiag.mm_add_l

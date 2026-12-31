@@ -125,3 +125,8 @@ end LibNonRes
 #print axioms LibNonRes.some_or_all
 #print axioms LibNonRes.nonres_exists
 #print axioms LibNonRes.nonsquare_exists
+
+#print axioms LibNonRes.mem_nzs
+#print axioms LibNonRes.len_nzs
+#print axioms LibNonRes.dist_nzs
+#print axioms LibNonRes.nz_of_mem

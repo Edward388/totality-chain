@@ -179,3 +179,10 @@ end Found
 
 #print axioms Found.IZ.stage_step
 #print axioms Found.IZ.reflection_D
+#print axioms Found.IZ.def_Val
+#print axioms Found.IZ.val_resp
+#print axioms Found.IZ.wbl_get
+#print axioms Found.IZ.witG_of
+#print axioms Found.IZ.stage_ord
+#print axioms Found.IZ.mem_lapp_inv
+#print axioms Found.IZ.mem_qbL_inv

@@ -119,3 +119,7 @@ end Found.Owf243
 #print axioms Found.Owf243.padT_eq
 #print axioms Found.Owf243.gk_padT
 #print axioms Found.Owf243.cf_padT
+#print axioms Found.Owf243.tk_len_ge
+#print axioms Found.Owf243.len_app
+#print axioms Found.Owf243.kS_val
+#print axioms Found.Owf243.kOut_val

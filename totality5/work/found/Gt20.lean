@@ -109,3 +109,8 @@ end Found
 #print axioms Found.Gt.pb_body
 #print axioms Found.Gt.pi1_arr
 #print axioms Found.Gt.pi2_arr
+#print axioms Found.Gt.val_θP
+#print axioms Found.Gt.allLtG_mono
+#print axioms Found.Gt.fvg_mono
+#print axioms Found.Gt.pb_A'
+#print axioms Found.Gt.pb_B

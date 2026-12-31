@@ -42,3 +42,4 @@ end Found
 
 #print axioms Found.CD.desc_factor
 #print axioms Found.CD.desc_unique
+#print axioms Found.CD.factor_const

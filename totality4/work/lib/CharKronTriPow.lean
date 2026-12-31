@@ -55,3 +55,7 @@ theorem c_kron_tri_pow (n' m' k e : Nat) (T U : Nat → Nat → R)
 end LibCharKronTriPow
 
 #print axioms LibCharKronTriPow.c_kron_tri_pow
+
+#print axioms LibCharKronTriPow.msk_eq
+#print axioms LibCharKronTriPow.msk_low
+#print axioms LibCharKronTriPow.msk_diag

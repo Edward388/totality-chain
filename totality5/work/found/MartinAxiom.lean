@@ -63,3 +63,4 @@ end Found
 #print axioms Found.MA.meets
 #print axioms Found.MA.filter_directed
 #print axioms Found.MA.filter_up
+#print axioms Found.MA.descending

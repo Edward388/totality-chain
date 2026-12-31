@@ -71,3 +71,12 @@ end LibExt2Adj3
 
 #print axioms LibExt2Adj3.prod_lin3
 #print axioms LibExt2Adj3.ea_1_2
+
+#print axioms LibExt2Adj3.ea_0_0
+#print axioms LibExt2Adj3.ea_0_1
+#print axioms LibExt2Adj3.ea_0_2
+#print axioms LibExt2Adj3.ea_1_0
+#print axioms LibExt2Adj3.ea_1_1
+#print axioms LibExt2Adj3.ea_2_0
+#print axioms LibExt2Adj3.ea_2_1
+#print axioms LibExt2Adj3.ea_2_2

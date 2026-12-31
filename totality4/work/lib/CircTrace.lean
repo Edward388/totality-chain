@@ -85,3 +85,5 @@ end LibCircTrace
 #print axioms LibCircTrace.lam_cp
 #print axioms LibCircTrace.mpow_circ
 #print axioms LibCircTrace.tr_circ_pow
+
+#print axioms LibCircTrace.cp_per

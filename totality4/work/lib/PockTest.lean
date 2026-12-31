@@ -75,3 +75,5 @@ theorem pock_test (N' a q e R0 : Nat) (hq : LibPrimePow.Prime q) (hN : N' = q ^ 
 end LibPockTest
 
 #print axioms LibPockTest.pock_test
+
+#print axioms LibPockTest.one_ne_zero

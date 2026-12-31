@@ -111,3 +111,7 @@ end LibQuat11Ideals3
 #print axioms LibQuat11Ideals3.d3_list
 #print axioms LibQuat11Ideals3.classify3
 #print axioms LibQuat11Ideals3.distinct3
+
+#print axioms LibQuat11Ideals3.three_left
+#print axioms LibQuat11Ideals3.or4
+#print axioms LibQuat11Ideals3.not_mem3

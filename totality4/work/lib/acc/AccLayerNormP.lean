@@ -225,3 +225,9 @@ end LibAccLayerNormP
 #print axioms LibAccLayerNormP.gate_normP
 #print axioms LibAccLayerNormP.gQ_normP
 #print axioms LibAccLayerNormP.layer_bdP
+
+#print axioms LibAccLayerNormP.one_add_le
+#print axioms LibAccLayerNormP.one_le_Fk
+#print axioms LibAccLayerNormP.pp_pos'
+#print axioms LibAccLayerNormP.le_pow_mono
+#print axioms LibAccLayerNormP.one_le_BP

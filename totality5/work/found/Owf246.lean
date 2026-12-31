@@ -102,3 +102,4 @@ end Found.Owf246
 #print axioms Found.Owf246.cf_insS
 #print axioms Found.Owf246.cf_GCf
 #print axioms Found.Owf246.cf_GCfPad
+#print axioms Found.Owf246.cf_qc

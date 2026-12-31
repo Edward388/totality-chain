@@ -204,3 +204,7 @@ end LibARec
 #print axioms LibARec.sum_G
 #print axioms LibARec.rec_alg
 #print axioms LibARec.a_rec
+
+#print axioms LibARec.mem_single
+#print axioms LibARec.nrm_pw
+#print axioms LibARec.norm_one

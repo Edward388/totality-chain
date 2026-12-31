@@ -78,3 +78,4 @@ end Found
 #print axioms Found.NFT.act_one
 #print axioms Found.NFT.act_mul
 #print axioms Found.NFT.act_resp
+#print axioms Found.NFT.E_iff

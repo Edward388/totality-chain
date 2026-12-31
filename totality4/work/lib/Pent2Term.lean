@@ -90,3 +90,10 @@ end LibPent2Term
 #print axioms LibPent2Term.hfac_odd
 #print axioms LibPent2Term.H_zero_j
 #print axioms LibPent2Term.H_zero_k
+
+#print axioms LibPent2Term.c_E1p
+#print axioms LibPent2Term.ex_even
+#print axioms LibPent2Term.ex_odd
+#print axioms LibPent2Term.C1_pos_big
+#print axioms LibPent2Term.C1_neg_big
+#print axioms LibPent2Term.H_zero

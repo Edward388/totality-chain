@@ -176,3 +176,11 @@ end LibASum
 #print axioms LibASum.pair_list
 #print axioms LibASum.a_split
 #print axioms LibASum.ex_a41
+
+#print axioms LibASum.collect_fst
+#print axioms LibASum.nd_collect
+#print axioms LibASum.grid_snd
+#print axioms LibASum.nd_app
+#print axioms LibASum.nd_grid
+#print axioms LibASum.mem_cons_split
+#print axioms LibASum.norm_cj

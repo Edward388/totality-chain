@@ -58,3 +58,5 @@ end LibGruss
 
 #print axioms LibGruss.mem_map_fst
 #print axioms LibGruss.gruss
+
+#print axioms LibGruss.mem_map_snd

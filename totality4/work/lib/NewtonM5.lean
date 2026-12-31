@@ -211,3 +211,6 @@ end LibNewtonM5
 
 #print axioms LibNewtonM5.nn_term
 #print axioms LibNewtonM5.newton5_2
+
+#print axioms LibNewtonM5.nn_add
+#print axioms LibNewtonM5.castN_succ_ne_zero

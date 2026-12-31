@@ -158,3 +158,4 @@ end Found.Owf33
 #print axioms Found.Owf33.sq_sum
 #print axioms Found.Owf33.pair_bound
 #print axioms Found.Owf33.coll_bound
+#print axioms Found.Owf33.sumL_mulL

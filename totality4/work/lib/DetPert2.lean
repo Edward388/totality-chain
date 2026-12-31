@@ -58,3 +58,5 @@ end LibDetPert2
 
 #print axioms LibDetPert2.dq_split
 #print axioms LibDetPert2.det_pert2
+
+#print axioms LibDetPert2.pl_zero

@@ -201,3 +201,15 @@ end LibQuat11NonPrin
 #print axioms LibQuat11NonPrin.chk2
 #print axioms LibQuat11NonPrin.no_norm2_1
 #print axioms LibQuat11NonPrin.no_norm2_2
+
+#print axioms LibQuat11NonPrin.padd_assoc
+#print axioms LibQuat11NonPrin.nn
+#print axioms LibQuat11NonPrin.ev_two
+#print axioms LibQuat11NonPrin.oddI_two
+#print axioms LibQuat11NonPrin.two_coord
+#print axioms LibQuat11NonPrin.par
+#print axioms LibQuat11NonPrin.split_y
+#print axioms LibQuat11NonPrin.two_scal
+#print axioms LibQuat11NonPrin.allL_spec
+#print axioms LibQuat11NonPrin.no_hit
+#print axioms LibQuat11NonPrin.norm2_mem

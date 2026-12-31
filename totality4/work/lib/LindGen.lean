@@ -251,3 +251,8 @@ end LibLindGen
 #print axioms LibLindGen.w_qrP
 #print axioms LibLindGen.sq_modP
 #print axioms LibLindGen.lindP
+
+#print axioms LibLindGen.PP_pos
+#print axioms LibLindGen.PP_cast
+#print axioms LibLindGen.two_le_PP
+#print axioms LibLindGen.qr_mulP

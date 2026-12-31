@@ -165,3 +165,5 @@ end Found
 #print axioms Found.DE.allN_ok
 #print axioms Found.DE.exN_elim
 #print axioms Found.DE.exN_intro
+#print axioms Found.DE.firstL_app
+#print axioms Found.DE.hd_tl

@@ -217,3 +217,10 @@ end Found
 #print axioms Found.IC.boxCan_ex
 #print axioms Found.IC.boxMap
 #print axioms Found.IC.box_ext
+#print axioms Found.IC.ins_k
+#print axioms Found.IC.ins_ne
+#print axioms Found.IC.ins_full
+#print axioms Found.IC.ceq_sub
+#print axioms Found.IC.desc_zero
+#print axioms Found.IC.boxMap_spec
+#print axioms Found.IC.kan_top

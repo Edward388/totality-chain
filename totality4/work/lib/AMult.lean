@@ -214,3 +214,7 @@ end LibAMult
 #print axioms LibAMult.amult43
 #print axioms LibAMult.amult67
 #print axioms LibAMult.amult163
+
+#print axioms LibAMult.dvd_trans'
+#print axioms LibAMult.zero_mul''
+#print axioms LibAMult.mult_of

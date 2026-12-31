@@ -116,3 +116,7 @@ end Found
 #print axioms Found.CP.csb_surj
 #print axioms Found.CP.csb_inv_left
 #print axioms Found.CP.csb_inv_right
+#print axioms Found.CP.dne
+#print axioms Found.CP.not_inC_range
+#print axioms Found.CP.pcsb_ex
+#print axioms Found.CP.csb_spec

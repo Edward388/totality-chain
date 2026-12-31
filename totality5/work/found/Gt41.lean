@@ -96,3 +96,6 @@ end Found
 #print axioms Found.Gt.tl_eq
 #print axioms Found.Gt.tl_top
 #print axioms Found.Gt.tl_conj
+#print axioms Found.Gt.lr_map
+#print axioms Found.Gt.leq_of_lr
+#print axioms Found.Gt.tl_eq_dir

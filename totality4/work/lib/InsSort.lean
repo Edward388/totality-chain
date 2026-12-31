@@ -101,3 +101,8 @@ end LibISort
 #print axioms LibISort.isort_cnt
 #print axioms LibISort.isort_len
 #print axioms LibISort.ins_sorted
+
+#print axioms LibISort.sorted_cons
+#print axioms LibISort.ins_head
+#print axioms LibISort.ins_cnt
+#print axioms LibISort.ins_len

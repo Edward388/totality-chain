@@ -33,3 +33,6 @@ end LibCharThree
 
 #print axioms LibCharThree.c3_3
 #print axioms LibCharThree.newton3_3
+
+#print axioms LibCharThree.c1_3
+#print axioms LibCharThree.c2_3

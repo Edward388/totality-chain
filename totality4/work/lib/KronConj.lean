@@ -71,3 +71,5 @@ end LibKronConj
 #print axioms LibKronConj.pq6
 #print axioms LibKronConj.conj6
 #print axioms LibKronConj.cg_conj_det
+
+#print axioms LibKronConj.rng_dm

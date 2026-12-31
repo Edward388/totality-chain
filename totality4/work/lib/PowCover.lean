@@ -118,3 +118,5 @@ end LibPowCover
 #print axioms LibPowCover.pm_step_pi
 #print axioms LibPowCover.pm_step_cj
 #print axioms LibPowCover.cover
+
+#print axioms LibPowCover.pair_eq

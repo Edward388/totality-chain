@@ -184,3 +184,4 @@ end Found
 #print axioms Found.ETB.ETCS.memN_l
 #print axioms Found.ETB.ETCS.memN_r
 #print axioms Found.ETB.ETCS.ext
+#print axioms Found.ETB.ETCS.mem_pair_iff

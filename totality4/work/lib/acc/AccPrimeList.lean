@@ -243,3 +243,10 @@ end LibAccPrimeList
 #print axioms LibAccPrimeList.expLe_max
 #print axioms LibAccPrimeList.mods_le
 #print axioms LibAccPrimeList.mods_le_E
+
+#print axioms LibAccPrimeList.memB_eq
+#print axioms LibAccPrimeList.le_maxL
+#print axioms LibAccPrimeList.le_maxR
+#print axioms LibAccPrimeList.mods_subL
+#print axioms LibAccPrimeList.expLe_mono
+#print axioms LibAccPrimeList.mods_leL

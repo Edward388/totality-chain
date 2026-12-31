@@ -399,3 +399,4 @@ end Found.Pnp2107
 #print axioms Found.Pnp2107.inc_incB
 #print axioms Found.Pnp2107.cone_bound
 #print axioms Found.Pnp2107.sound_accC
+#print axioms Found.Pnp2107.not_t

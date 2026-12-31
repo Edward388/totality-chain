@@ -73,3 +73,7 @@ end LibPsi3
 #print axioms LibPsi3.tri_3c2
 #print axioms LibPsi3.tri_3c3
 #print axioms LibPsi3.psi3
+
+#print axioms LibPsi3.nat_half
+#print axioms LibPsi3.C1_ofNat_dbl
+#print axioms LibPsi3.C1_neg_dbl

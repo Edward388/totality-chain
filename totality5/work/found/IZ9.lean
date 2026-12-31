@@ -159,3 +159,8 @@ end Found
 #print axioms Found.IZ.def_GS
 #print axioms Found.IZ.qs_ex
 #print axioms Found.IZ.stepS
+#print axioms Found.IZ.fv_b
+#print axioms Found.IZ.wbl_mono
+#print axioms Found.IZ.ord_join
+#print axioms Found.IZ.def_QS
+#print axioms Found.IZ.qs_loc

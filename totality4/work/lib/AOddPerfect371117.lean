@@ -102,3 +102,8 @@ end LibAOddPerfect371117
 #print axioms LibAOddPerfect371117.euler3
 #print axioms LibAOddPerfect371117.c_zero
 #print axioms LibAOddPerfect371117.not_perfect_371117
+
+#print axioms LibAOddPerfect371117.p7
+#print axioms LibAOddPerfect371117.p17
+#print axioms LibAOddPerfect371117.not_special3
+#print axioms LibAOddPerfect371117.nval4

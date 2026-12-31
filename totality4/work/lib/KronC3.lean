@@ -55,3 +55,5 @@ end LibKronC3
 
 #print axioms LibKronC3.e3_kron6
 #print axioms LibKronC3.c_two
+
+#print axioms LibKronC3.tr_cube_kron

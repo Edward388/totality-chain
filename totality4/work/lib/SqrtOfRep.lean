@@ -116,3 +116,7 @@ end LibSqrtOfRep
 #print axioms LibSqrtOfRep.f_eq
 #print axioms LibSqrtOfRep.rep_iff_sqrt
 #print axioms LibSqrtOfRep.euler163_iff
+
+#print axioms LibSqrtOfRep.idv_mul_r
+#print axioms LibSqrtOfRep.idv_sub
+#print axioms LibSqrtOfRep.not_idv_one

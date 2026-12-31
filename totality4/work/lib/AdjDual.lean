@@ -47,3 +47,13 @@ end LibAdjDual
 
 #print axioms LibAdjDual.adj2_c
 #print axioms LibAdjDual.adj3_c
+
+#print axioms LibAdjDual.a00
+#print axioms LibAdjDual.a01
+#print axioms LibAdjDual.a02
+#print axioms LibAdjDual.a10
+#print axioms LibAdjDual.a11
+#print axioms LibAdjDual.a12
+#print axioms LibAdjDual.a20
+#print axioms LibAdjDual.a21
+#print axioms LibAdjDual.a22

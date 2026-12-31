@@ -184,3 +184,12 @@ end Found
 #print axioms Found.TP.lo_hi
 #print axioms Found.TP.lo_lt_hi
 #print axioms Found.TP.life
+#print axioms Found.TP.Hhi_lt
+#print axioms Found.TP.Hhi_N
+#print axioms Found.TP.mono_le
+#print axioms Found.TP.box_hi
+#print axioms Found.TP.box_lo
+#print axioms Found.TP.hi_box
+#print axioms Found.TP.s0_le
+#print axioms Found.TP.le_s1
+#print axioms Found.TP.op_bw

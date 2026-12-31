@@ -133,3 +133,4 @@ end Found
 #print axioms Found.Gt.eqz_heq
 #print axioms Found.Gt.fn_eqz
 #print axioms Found.Gt.fn_flat
+#print axioms Found.Gt.fv_eqzF

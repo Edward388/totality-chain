@@ -141,3 +141,36 @@ theorem cert_ok : checkR [⟨2, (some 2), 1, none⟩, ⟨10, (some 10), 1, none�
 end LibAOmega6Q11Box
 
 #print axioms LibAOmega6Q11Box.cert_ok
+
+#print axioms LibAOmega6Q11Box.ok50
+#print axioms LibAOmega6Q11Box.ok48
+#print axioms LibAOmega6Q11Box.ok47
+#print axioms LibAOmega6Q11Box.ok46
+#print axioms LibAOmega6Q11Box.ok45
+#print axioms LibAOmega6Q11Box.ok44
+#print axioms LibAOmega6Q11Box.ok43
+#print axioms LibAOmega6Q11Box.ok42
+#print axioms LibAOmega6Q11Box.ok40
+#print axioms LibAOmega6Q11Box.ok38
+#print axioms LibAOmega6Q11Box.ok36
+#print axioms LibAOmega6Q11Box.ok34
+#print axioms LibAOmega6Q11Box.ok32
+#print axioms LibAOmega6Q11Box.ok30
+#print axioms LibAOmega6Q11Box.ok28
+#print axioms LibAOmega6Q11Box.ok26
+#print axioms LibAOmega6Q11Box.ok24
+#print axioms LibAOmega6Q11Box.ok22
+#print axioms LibAOmega6Q11Box.ok20
+#print axioms LibAOmega6Q11Box.ok18
+#print axioms LibAOmega6Q11Box.ok16
+#print axioms LibAOmega6Q11Box.ok14
+#print axioms LibAOmega6Q11Box.ok12
+#print axioms LibAOmega6Q11Box.ok11
+#print axioms LibAOmega6Q11Box.ok9
+#print axioms LibAOmega6Q11Box.ok8
+#print axioms LibAOmega6Q11Box.ok7
+#print axioms LibAOmega6Q11Box.ok5
+#print axioms LibAOmega6Q11Box.ok4
+#print axioms LibAOmega6Q11Box.ok3
+#print axioms LibAOmega6Q11Box.ok2
+#print axioms LibAOmega6Q11Box.ok0

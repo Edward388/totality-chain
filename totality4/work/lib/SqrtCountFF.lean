@@ -105,3 +105,6 @@ end LibSqrtFF
 #print axioms LibSqrtFF.two_ne
 #print axioms LibSqrtFF.sqrt_count
 #print axioms LibSqrtFF.point_count
+
+#print axioms LibSqrtFF.sum_addK
+#print axioms LibSqrtFF.ind_eq

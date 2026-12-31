@@ -121,3 +121,7 @@ end LibLCHeat
 #print axioms LibLCHeat.lc_gauss
 #print axioms LibLCHeat.lc_heat
 #print axioms LibLCHeat.heat_conv_lc
+
+#print axioms LibLCHeat.castN_nonneg
+#print axioms LibLCHeat.castN_succ_pos
+#print axioms LibLCHeat.pw_pos

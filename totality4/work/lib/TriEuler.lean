@@ -62,3 +62,5 @@ end LibTriEuler
 #print axioms LibTriEuler.prodN_last
 #print axioms LibTriEuler.tri_euler
 #print axioms LibTriEuler.tri_psum
+
+#print axioms LibTriEuler.mpow_one

@@ -113,3 +113,8 @@ theorem e3_minors : ∀ (n : Nat) (B : Nat → Nat → R), e3 K n B = S3m K n B
 end LibE3Minors
 
 #print axioms LibE3Minors.e3_minors
+
+#print axioms LibE3Minors.m3_split
+#print axioms LibE3Minors.G_diag
+#print axioms LibE3Minors.GG
+#print axioms LibE3Minors.symm2

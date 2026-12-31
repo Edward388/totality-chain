@@ -172,3 +172,12 @@ end LibQMono
 #print axioms LibQMono.mul_t
 #print axioms LibQMono.ev_cl
 #print axioms LibQMono.decompQ
+
+#print axioms LibQMono.coeff_qadd
+#print axioms LibQMono.supp_m
+#print axioms LibQMono.cv_m
+#print axioms LibQMono.mono0_mul
+#print axioms LibQMono.mono0_add
+#print axioms LibQMono.tf_supp
+#print axioms LibQMono.tf_val
+#print axioms LibQMono.ev_clL

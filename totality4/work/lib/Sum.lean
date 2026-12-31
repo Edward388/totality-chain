@@ -258,3 +258,24 @@ end LibSum
 #print axioms LibSum.sum_le
 #print axioms LibSum.telescope
 #print axioms LibSum.gauss
+
+#print axioms LibSum.sum_nil
+#print axioms LibSum.sum_cons
+#print axioms LibSum.sum_map
+#print axioms LibSum.sum_ext
+#print axioms LibSum.sum_ext_mem
+#print axioms LibSum.add_mid4
+#print axioms LibSum.sum_add
+#print axioms LibSum.sum_zero
+#print axioms LibSum.mul_sum
+#print axioms LibSum.sum_mul
+#print axioms LibSum.sum_const
+#print axioms LibSum.sum_rng_succ
+#print axioms LibSum.app_nil
+#print axioms LibSum.app_assoc
+#print axioms LibSum.map_app
+#print axioms LibSum.rng_add
+#print axioms LibSum.sum_bij
+#print axioms LibSum.nat_add_le_add
+#print axioms LibSum.sum_neg
+#print axioms LibSum.sum_sub

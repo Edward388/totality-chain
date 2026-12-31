@@ -232,3 +232,10 @@ end LibPair15A
 #print axioms LibPair15A.pairA11
 #print axioms LibPair15A.pairA22
 #print axioms LibPair15A.relA
+
+#print axioms LibPair15A.key
+#print axioms LibPair15A.f1_s
+#print axioms LibPair15A.f2_s
+#print axioms LibPair15A.b_ndvd
+#print axioms LibPair15A.two_ndvd
+#print axioms LibPair15A.dB_t

@@ -123,3 +123,11 @@ end LibInterp
 #print axioms LibInterp.len_interp
 #print axioms LibInterp.interp_ok
 #print axioms LibInterp.interp_unique
+
+#print axioms LibInterp.len_addP_le
+#print axioms LibInterp.len_mulC
+#print axioms LibInterp.len_mulLin
+#print axioms LibInterp.ev_mulLin
+#print axioms LibInterp.len_bas
+#print axioms LibInterp.ev_allZ
+#print axioms LibInterp.ev_interp_cons

@@ -156,3 +156,8 @@ end Found
 #print axioms Found.NFB.inv_mul
 #print axioms Found.NFB.act_near
 #print axioms Found.NFB.img_mem
+#print axioms Found.NFB.irrefl_wf
+#print axioms Found.NFB.asymm_wf
+#print axioms Found.NFB.symm_self_empty
+#print axioms Found.NFB.one_mul
+#print axioms Found.NFB.mul_one

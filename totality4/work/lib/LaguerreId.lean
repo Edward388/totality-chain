@@ -107,3 +107,5 @@ end LibLaguerreId
 #print axioms LibLaguerreId.laguerre
 #print axioms LibLaguerreId.P_nonneg
 #print axioms LibLaguerreId.laguerre_ineq
+
+#print axioms LibLaguerreId.S_nonneg

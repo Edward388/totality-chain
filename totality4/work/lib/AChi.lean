@@ -106,3 +106,7 @@ end LibAChi
 #print axioms LibAChi.chiD_mult
 #print axioms LibAChi.chiD_split
 #print axioms LibAChi.chiD_inert
+
+#print axioms LibAChi.poly10_tail
+#print axioms LibAChi.chiD_pow
+#print axioms LibAChi.alt_V

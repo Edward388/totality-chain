@@ -145,3 +145,7 @@ end LibOrbitGrp
 #print axioms LibOrbitGrp.colB_true
 #print axioms LibOrbitGrp.colB_false
 #print axioms LibOrbitGrp.grp_orbit
+
+#print axioms LibOrbitGrp.colRow_true
+#print axioms LibOrbitGrp.colRow_false
+#print axioms LibOrbitGrp.count1g

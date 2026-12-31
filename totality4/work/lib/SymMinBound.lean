@@ -29,3 +29,5 @@ end LibSymMinBound
 
 #print axioms LibSymMinBound.esym_min
 #print axioms LibSymMinBound.hh_min
+
+#print axioms LibSymMinBound.rep_LeL

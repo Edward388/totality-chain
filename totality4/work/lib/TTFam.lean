@@ -62,3 +62,8 @@ end LibTTFam
 #print axioms LibTTFam.eh_esym
 #print axioms LibTTFam.TT_cons
 #print axioms LibTTFam.TT_left0
+
+#print axioms LibTTFam.eh_cons
+#print axioms LibTTFam.eh_zero
+#print axioms LibTTFam.eh_one
+#print axioms LibTTFam.TT_right0

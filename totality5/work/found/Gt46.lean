@@ -108,3 +108,5 @@ end Found
 #print axioms Found.Gt.res_tv
 #print axioms Found.Gt.FP
 #print axioms Found.Gt.fp_sheaf
+#print axioms Found.Gt.tv_lt
+#print axioms Found.Gt.tv_ge

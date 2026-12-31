@@ -88,3 +88,5 @@ end LibConvBridge
 #print axioms LibConvBridge.conv_le
 #print axioms LibConvBridge.anti_zero_or
 #print axioms LibConvBridge.conv_zero_or
+
+#print axioms LibConvBridge.mul_le_mul_nn

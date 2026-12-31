@@ -134,3 +134,14 @@ end LibThetaClassOne
 #print axioms LibThetaClassOne.theta43
 #print axioms LibThetaClassOne.theta67
 #print axioms LibThetaClassOne.theta163
+
+#print axioms LibThetaClassOne.sqS_eq_sqF
+#print axioms LibThetaClassOne.cnt_oneQ
+#print axioms LibThetaClassOne.data19
+#print axioms LibThetaClassOne.data43
+#print axioms LibThetaClassOne.data67
+#print axioms LibThetaClassOne.data163
+#print axioms LibThetaClassOne.prime19
+#print axioms LibThetaClassOne.prime43
+#print axioms LibThetaClassOne.prime67
+#print axioms LibThetaClassOne.prime163

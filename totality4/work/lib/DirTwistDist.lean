@@ -67,3 +67,5 @@ end LibDirTwistDist
 #print axioms LibDirTwistDist.twist_inv
 #print axioms LibDirTwistDist.idk_tau
 #print axioms LibDirTwistDist.idk_inv
+
+#print axioms LibDirTwistDist.idk_cmult

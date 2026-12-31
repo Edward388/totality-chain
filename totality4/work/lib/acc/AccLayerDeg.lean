@@ -77,3 +77,6 @@ end LibAccLayerDeg
 #print axioms LibAccLayerDeg.le_Eb3
 #print axioms LibAccLayerDeg.gate_deg
 #print axioms LibAccLayerDeg.gQ_deg
+
+#print axioms LibAccLayerDeg.le_Eb1
+#print axioms LibAccLayerDeg.le_Eb2

@@ -55,3 +55,5 @@ end LibBernoulli
 #print axioms LibBernoulli.mem_rep
 #print axioms LibBernoulli.bernoulli_p
 #print axioms LibBernoulli.bernoulli_m
+
+#print axioms LibBernoulli.prod1m_rep

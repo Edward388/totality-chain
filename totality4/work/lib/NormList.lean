@@ -143,3 +143,6 @@ end LibNormList
 #print axioms LibNormList.grid_complete
 #print axioms LibNormList.nrmL_iff
 #print axioms LibNormList.ex41
+
+#print axioms LibNormList.mem_app_l
+#print axioms LibNormList.mem_app_r

@@ -71,3 +71,5 @@ end LibASymCM
 #print axioms LibASymCM.sym3_split
 #print axioms LibASymCM.aZ_sym_cm
 #print axioms LibASymCM.aZ_sym3_cm
+
+#print axioms LibASymCM.hecke_V_pair

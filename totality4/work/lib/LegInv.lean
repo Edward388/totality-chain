@@ -54,3 +54,5 @@ end LibLegInv
 #print axioms LibLegInv.sum_rev
 #print axioms LibLegInv.pw_split
 #print axioms LibLegInv.hasse_inv
+
+#print axioms LibLegInv.sub_lt

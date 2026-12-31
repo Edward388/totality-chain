@@ -68,3 +68,6 @@ theorem count_eta (i2 : R) (hi2 : K.mul i2 (castN K 2) = K.one) (els : List R) (
 end LibWeierCount
 
 #print axioms LibWeierCount.count_eta
+
+#print axioms LibWeierCount.ind_iff
+#print axioms LibWeierCount.mem_map_of

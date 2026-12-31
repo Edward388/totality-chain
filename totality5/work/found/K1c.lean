@@ -144,3 +144,8 @@ end Found
 #print axioms Found.K1C.gP_eval
 #print axioms Found.K1C.s_ok
 #print axioms Found.K1C.K1
+#print axioms Found.K1C.church_inj
+#print axioms Found.K1C.appP_eval
+#print axioms Found.K1C.lamP_eval
+#print axioms Found.K1C.hP_eval
+#print axioms Found.K1C.inst_app

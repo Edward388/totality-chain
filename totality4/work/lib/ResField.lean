@@ -45,3 +45,5 @@ end LibResField
 
 #print axioms LibResField.res_field
 #print axioms LibResField.res_field2
+
+#print axioms LibResField.ne_one_of_ord

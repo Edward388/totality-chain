@@ -35,3 +35,5 @@ end LibPermMul
 
 #print axioms LibPermMul.nth_map
 #print axioms LibPermMul.sign_mul
+
+#print axioms LibPermMul.sel_mul

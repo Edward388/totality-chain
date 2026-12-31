@@ -198,3 +198,4 @@ theorem pre_runQ (xs : List (List Bool)) (q : List IIns) (o k R WS SS Kc a1 a2 a
 end Found.Pnp1451
 
 #print axioms Found.Pnp1451.pre_runQ
+#print axioms Found.Pnp1451.cp1

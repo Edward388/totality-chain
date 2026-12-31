@@ -126,3 +126,7 @@ end LibWalkFace
 #print axioms LibWalkFace.face_ff
 #print axioms LibWalkFace.face_first_t
 #print axioms LibWalkFace.face_first_f
+
+#print axioms LibWalkFace.walk_nil_r
+#print axioms LibWalkFace.walk_nil_l
+#print axioms LibWalkFace.ntrue_swap

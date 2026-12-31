@@ -378,3 +378,17 @@ end LibSelfConvNB1
 #print axioms LibSelfConvNB1.sum_drop_left
 #print axioms LibSelfConvNB1.cb_ge
 #print axioms LibSelfConvNB1.nb1
+
+#print axioms LibSelfConvNB1.le_cancel_r
+#print axioms LibSelfConvNB1.eq_cancel_l
+#print axioms LibSelfConvNB1.pair_le_mid_low
+#print axioms LibSelfConvNB1.high_step
+#print axioms LibSelfConvNB1.tz_col1
+#print axioms LibSelfConvNB1.tz_succ
+#print axioms LibSelfConvNB1.D_eq
+#print axioms LibSelfConvNB1.sub_succ'
+#print axioms LibSelfConvNB1.sub_succ2
+#print axioms LibSelfConvNB1.sum_nn
+#print axioms LibSelfConvNB1.sum_drop_right
+#print axioms LibSelfConvNB1.term_nonneg
+#print axioms LibSelfConvNB1.half_split

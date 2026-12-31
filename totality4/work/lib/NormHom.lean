@@ -126,3 +126,12 @@ end LibNormHom
 #print axioms LibNormHom.map_hom
 #print axioms LibNormHom.map_t
 #print axioms LibNormHom.norm_hom
+
+#print axioms LibNormHom.hom_sum
+#print axioms LibNormHom.hom_sg
+#print axioms LibNormHom.supp_map
+#print axioms LibNormHom.evS_congr2
+#print axioms LibNormHom.coeff_map
+#print axioms LibNormHom.c0_hom
+#print axioms LibNormHom.map_eq_evq
+#print axioms LibNormHom.MA_map

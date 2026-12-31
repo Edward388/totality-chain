@@ -78,3 +78,5 @@ end LibNewtonBinom
 
 #print axioms LibNewtonBinom.absorb_ring
 #print axioms LibNewtonBinom.newton_binom
+
+#print axioms LibNewtonBinom.nn_add_one

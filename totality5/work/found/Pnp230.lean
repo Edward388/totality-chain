@@ -119,3 +119,9 @@ end Found.Pnp230
 #print axioms Found.Pnp230.Yb_disj
 #print axioms Found.Pnp230.sum_lY
 #print axioms Found.Pnp230.nechiporuk
+#print axioms Found.Pnp230.and_tt
+#print axioms Found.Pnp230.sumJ_zero
+#print axioms Found.Pnp230.sum_var
+#print axioms Found.Pnp230.sumJ_add
+#print axioms Found.Pnp230.pow16_mono
+#print axioms Found.Pnp230.sumJ_ge

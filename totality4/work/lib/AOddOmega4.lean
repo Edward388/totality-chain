@@ -50,3 +50,6 @@ theorem omega_ge4 : ∀ (L : List (Nat × Nat)), primesP L → chainP L → odds
 end LibAOddOmega4
 
 #print axioms LibAOddOmega4.omega_ge4
+
+#print axioms LibAOddOmega4.ne2
+#print axioms LibAOddOmega4.pos1

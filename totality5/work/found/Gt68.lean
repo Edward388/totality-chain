@@ -149,3 +149,5 @@ end Found
 #print axioms Found.Gt.tau_rel
 #print axioms Found.Gt.tau_nat
 #print axioms Found.Gt.f_iso_fnf
+#print axioms Found.Gt.selG_lt
+#print axioms Found.Gt.selG_ge

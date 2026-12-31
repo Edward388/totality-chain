@@ -65,3 +65,8 @@ end LibTriSymRS
 #print axioms LibTriSymRS.sym3_gen_rs
 #print axioms LibTriSymRS.tri_gen_psum
 #print axioms LibTriSymRS.sym2_sym2_tri
+
+#print axioms LibTriSymRS.s3d0
+#print axioms LibTriSymRS.s3d1
+#print axioms LibTriSymRS.s3d2
+#print axioms LibTriSymRS.s3d3

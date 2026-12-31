@@ -121,3 +121,13 @@ end LibQuintTerm
 #print axioms LibQuintTerm.e2
 #print axioms LibQuintTerm.fac_gen
 #print axioms LibQuintTerm.fac2
+
+#print axioms LibQuintTerm.c_prN
+#print axioms LibQuintTerm.c_A0
+#print axioms LibQuintTerm.c_A1
+#print axioms LibQuintTerm.c_B0
+#print axioms LibQuintTerm.nat_eq
+#print axioms LibQuintTerm.e0
+#print axioms LibQuintTerm.e1
+#print axioms LibQuintTerm.fac0
+#print axioms LibQuintTerm.fac1

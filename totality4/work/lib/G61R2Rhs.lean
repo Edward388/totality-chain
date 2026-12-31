@@ -182,3 +182,17 @@ end LibG61R2Rhs
 #print axioms LibG61R2Rhs.part2
 #print axioms LibG61R2Rhs.part3
 #print axioms LibG61R2Rhs.part4
+
+#print axioms LibG61R2Rhs.ind_mul_eq
+#print axioms LibG61R2Rhs.sl
+#print axioms LibG61R2Rhs.d2_add
+#print axioms LibG61R2Rhs.d2_sub
+#print axioms LibG61R2Rhs.d2_ext
+#print axioms LibG61R2Rhs.alphaP_eq
+#print axioms LibG61R2Rhs.betaP_eq
+#print axioms LibG61R2Rhs.not_le_succ
+#print axioms LibG61R2Rhs.betaR_big_a
+#print axioms LibG61R2Rhs.betaR_big_b
+#print axioms LibG61R2Rhs.betaP_big_a
+#print axioms LibG61R2Rhs.betaP_big_b
+#print axioms LibG61R2Rhs.part1

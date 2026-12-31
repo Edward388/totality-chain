@@ -190,3 +190,6 @@ end Found
 #print axioms Found.IC.mainK
 #print axioms Found.IC.secN
 #print axioms Found.IC.secN_proj
+#print axioms Found.IC.eqv_of_eq
+#print axioms Found.IC.pull
+#print axioms Found.IC.stepK

@@ -84,3 +84,4 @@ end Found
 #print axioms Found.GameLL.won_lolli
 #print axioms Found.GameLL.won_wth
 #print axioms Found.GameLL.won_bang
+#print axioms Found.GameLL.all_of

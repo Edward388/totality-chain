@@ -217,3 +217,12 @@ end Found
 #print axioms Found.NFJ.nfu_comp
 #print axioms Found.NFJ.nf_ext
 #print axioms Found.NFJ.ttt_nfu_comp
+#print axioms Found.NFJ.ite_t
+#print axioms Found.NFJ.ite_f
+#print axioms Found.NFJ.pw_L
+#print axioms Found.NFJ.pw_onto
+#print axioms Found.NFJ.pw_E
+#print axioms Found.NFJ.pw_shift
+#print axioms Found.NFJ.pw_inj
+#print axioms Found.NFJ.satT_ext
+#print axioms Found.NFJ.tr_upd

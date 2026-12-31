@@ -82,3 +82,5 @@ end LibDirInvCons
 #print axioms LibDirInvCons.G_stab
 #print axioms LibDirInvCons.finv_left
 #print axioms LibDirInvCons.finv_right
+
+#print axioms LibDirInvCons.G_finv

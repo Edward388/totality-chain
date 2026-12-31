@@ -529,3 +529,5 @@ theorem newton6_3 (h10 : K.one ≠ K.zero) (a b c d f g : R) :
 end LibNewtonM6
 
 #print axioms LibNewtonM6.newton6_3
+
+#print axioms LibNewtonM6.add_zero'

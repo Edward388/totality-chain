@@ -114,3 +114,6 @@ end LibPair31Small
 
 #print axioms LibPair31Small.pair01_2
 #print axioms LibPair31Small.trip_2
+
+#print axioms LibPair31Small.e2
+#print axioms LibPair31Small.c2

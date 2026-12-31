@@ -120,3 +120,8 @@ end LibVandDet
 #print axioms LibVandDet.vand_det
 #print axioms LibVandDet.vp_ne
 #print axioms LibVandDet.vand_ne
+
+#print axioms LibVandDet.len_pts
+#print axioms LibVandDet.mem_pts
+#print axioms LibVandDet.sg_ne
+#print axioms LibVandDet.not_mem_pts

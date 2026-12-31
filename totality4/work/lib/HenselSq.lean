@@ -69,3 +69,5 @@ end LibHensel
 
 #print axioms LibHensel.lift_step
 #print axioms LibHensel.hensel_sq
+
+#print axioms LibHensel.idv_mul_r

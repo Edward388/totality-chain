@@ -210,3 +210,7 @@ end Found
 #print axioms Found.RZ.smd_trans
 #print axioms Found.RZ.smd_sub
 #print axioms Found.RZ.smd_der
+#print axioms Found.RZ.jsub_cons
+#print axioms Found.RZ.der_id
+#print axioms Found.RZ.mem_mapF
+#print axioms Found.RZ.lax_sub

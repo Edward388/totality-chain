@@ -273,3 +273,19 @@ end DE
 
 end Found
 #print axioms Found.DE.phi2_intro
+#print axioms Found.DE.beqN_t
+#print axioms Found.DE.beqN_self
+#print axioms Found.DE.le_maxN_l
+#print axioms Found.DE.le_maxN_r
+#print axioms Found.DE.amax_ge
+#print axioms Found.DE.len_range'
+#print axioms Found.DE.allLt_range'
+#print axioms Found.DE.occ_sc
+#print axioms Found.DE.zb_lt
+#print axioms Found.DE.ts_depsD
+#print axioms Found.DE.nos_cpair
+#print axioms Found.DE.nos_flat
+#print axioms Found.DE.len_gv
+#print axioms Found.DE.get_gv
+#print axioms Found.DE.andB_t
+#print axioms Found.DE.val_ab

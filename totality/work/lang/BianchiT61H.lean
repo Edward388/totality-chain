@@ -188,3 +188,20 @@ end BianchiT61H
 #print axioms BianchiT61H.hecke2_1m_5
 #print axioms BianchiT61H.hecke3_0_3
 #print axioms BianchiT61H.hecke3_0_5
+
+#print axioms BianchiT61H.h1_1_3_0
+#print axioms BianchiT61H.h1_1_3_1
+#print axioms BianchiT61H.h1_1_5_0
+#print axioms BianchiT61H.h1_1_5_1
+#print axioms BianchiT61H.h2_1_3_0
+#print axioms BianchiT61H.h2_1_3_1
+#print axioms BianchiT61H.h2_1_5_0
+#print axioms BianchiT61H.h2_1_5_1
+#print axioms BianchiT61H.h2_1m_3_0
+#print axioms BianchiT61H.h2_1m_3_1
+#print axioms BianchiT61H.h2_1m_5_0
+#print axioms BianchiT61H.h2_1m_5_1
+#print axioms BianchiT61H.h3_0_3_0
+#print axioms BianchiT61H.h3_0_3_1
+#print axioms BianchiT61H.h3_0_5_0
+#print axioms BianchiT61H.h3_0_5_1

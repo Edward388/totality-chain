@@ -99,3 +99,5 @@ end LibQuat11ThetaP
 #print axioms LibQuat11ThetaP.rI_sound
 #print axioms LibQuat11ThetaP.ex_J2
 #print axioms LibQuat11ThetaP.ex_P5
+
+#print axioms LibQuat11ThetaP.zero_mod

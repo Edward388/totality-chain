@@ -207,3 +207,11 @@ end Found
 #print axioms Found.NBGc.pairing_of
 #print axioms Found.NBGc.op_ex
 #print axioms Found.NBGc.op_inj
+#print axioms Found.NBGc.ext_val
+#print axioms Found.NBGc.ceq_trans
+#print axioms Found.NBGc.c2
+#print axioms Found.NBGc.c1
+#print axioms Found.NBGc.orC
+#print axioms Found.NBGc.sing_ex
+#print axioms Found.NBGc.dbl_ex
+#print axioms Found.NBGc.sing_self

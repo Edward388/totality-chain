@@ -136,3 +136,8 @@ end Found
 #print axioms Found.Gt.force_grK
 #print axioms Found.Gt.TotS
 #print axioms Found.Gt.cov_tot
+#print axioms Found.Gt.fv_gσ
+#print axioms Found.Gt.pick_lt
+#print axioms Found.Gt.pick_eq
+#print axioms Found.Gt.ext_resR
+#print axioms Found.Gt.ext_comp

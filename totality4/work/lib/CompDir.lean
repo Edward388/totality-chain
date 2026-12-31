@@ -45,3 +45,7 @@ end LibCompDir
 
 #print axioms LibCompDir.comp3_rec
 #print axioms LibCompDir.comp4_rec
+
+#print axioms LibCompDir.comp3_a1
+#print axioms LibCompDir.comp3_a2
+#print axioms LibCompDir.comp4_a1

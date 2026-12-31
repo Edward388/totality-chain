@@ -85,3 +85,7 @@ end BI
 end Found
 
 #print axioms Found.BI.bar_induction
+#print axioms Found.BI.ext_lt
+#print axioms Found.BI.ext_eq
+#print axioms Found.BI.child
+#print axioms Found.BI.stable

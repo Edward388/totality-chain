@@ -212,3 +212,11 @@ end LibRat
 #print axioms LibRat.normQ
 #print axioms LibRat.normQ_cross
 #print axioms LibRat.normQ_eq_iff
+
+#print axioms LibRat.absN_negOfNat
+#print axioms LibRat.absM
+#print axioms LibRat.nat_pos_of_ne
+#print axioms LibRat.dvd_spec
+#print axioms LibRat.divI_mul
+#print axioms LibRat.absN_divI
+#print axioms LibRat.Q_ext

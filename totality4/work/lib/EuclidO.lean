@@ -231,3 +231,5 @@ end LibEuclidO
 #print axioms LibEuclidO.unit_of_norm1
 #print axioms LibEuclidO.atom_of_dvd
 #print axioms LibEuclidO.pi_in_list
+
+#print axioms LibEuclidO.dv_scal

@@ -222,3 +222,6 @@ end LibAPow
 #print axioms LibAPow.pmn_char
 #print axioms LibAPow.pmn_nd
 #print axioms LibAPow.a_pmn
+
+#print axioms LibAPow.nd_mapM_on
+#print axioms LibAPow.no_dv_mix

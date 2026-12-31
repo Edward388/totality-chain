@@ -234,3 +234,8 @@ end LibCubicCrit
 #print axioms LibCubicCrit.fiber_sum
 #print axioms LibCubicCrit.roots_xd
 #print axioms LibCubicCrit.cubic_criterion
+
+#print axioms LibCubicCrit.cnt_zero
+#print axioms LibCubicCrit.sum_ind_len
+#print axioms LibCubicCrit.len_eq_sum_one
+#print axioms LibCubicCrit.one_ne_zero'

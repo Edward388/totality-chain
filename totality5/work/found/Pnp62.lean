@@ -228,3 +228,9 @@ end Found.Pnp62
 #print axioms Found.Pnp62.res_sound
 #print axioms Found.Pnp62.sound
 #print axioms Found.Pnp62.refute_unsat
+#print axioms Found.Pnp62.and_l
+#print axioms Found.Pnp62.and_r
+#print axioms Found.Pnp62.or_l
+#print axioms Found.Pnp62.or_r
+#print axioms Found.Pnp62.beqB_refl
+#print axioms Found.Pnp62.beq_refl

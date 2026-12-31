@@ -159,3 +159,6 @@ end LibOct256C
 #print axioms LibOct256C.fiber_w
 #print axioms LibOct256C.curve_diff
 #print axioms LibOct256C.curve256
+
+#print axioms LibOct256C.zero_ne_one'
+#print axioms LibOct256C.q4_zero

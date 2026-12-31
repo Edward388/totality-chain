@@ -101,3 +101,7 @@ end LibAntiTri
 #print axioms LibAntiTri.ssum_pad
 #print axioms LibAntiTri.rect_anti
 #print axioms LibAntiTri.box_anti
+
+#print axioms LibAntiTri.ssum_zero
+#print axioms LibAntiTri.rows_zero
+#print axioms LibAntiTri.rect_rows

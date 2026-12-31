@@ -230,3 +230,19 @@ end LibKumUnits
 #print axioms LibKumUnits.mem_erase
 #print axioms LibKumUnits.dist_erase
 #print axioms LibKumUnits.len_erase
+
+#print axioms LibKumUnits.len_app
+#print axioms LibKumUnits.mem_app_l
+#print axioms LibKumUnits.mem_app_r
+#print axioms LibKumUnits.mem_app_inv
+#print axioms LibKumUnits.len_pairs
+#print axioms LibKumUnits.mem_pairs
+#print axioms LibKumUnits.mem_pairs_inv
+#print axioms LibKumUnits.mem_prodL
+#print axioms LibKumUnits.mem_prodL_inv
+#print axioms LibKumUnits.dist_app
+#print axioms LibKumUnits.dist_pairs
+#print axioms LibKumUnits.dec_t
+#print axioms LibKumUnits.dec_f
+#print axioms LibKumUnits.mem_erase_inv
+#print axioms LibKumUnits.erase_absent

@@ -29,3 +29,5 @@ end LibE4Tp
 
 #print axioms LibE4Tp.e4_tp
 #print axioms LibE4Tp.c_tp4
+
+#print axioms LibE4Tp.m4_tp

@@ -154,3 +154,6 @@ end LibPolyCells2
 #print axioms LibPolyCells2.all_of
 #print axioms LibPolyCells2.chk2_sound
 #print axioms LibPolyCells2.ex_quad2
+
+#print axioms LibPolyCells2.ep_nn
+#print axioms LibPolyCells2.en_nn

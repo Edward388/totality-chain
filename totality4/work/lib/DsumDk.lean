@@ -206,3 +206,10 @@ end LibDsumDk
 
 #print axioms LibDsumDk.D_dsum
 #print axioms LibDsumDk.c_dsum_all
+
+#print axioms LibDsumDk.sum_trunc
+#print axioms LibDsumDk.rconv_sum
+#print axioms LibDsumDk.rconv_sg
+#print axioms LibDsumDk.add_cancel_l
+#print axioms LibDsumDk.id_dsum
+#print axioms LibDsumDk.neg_dsum

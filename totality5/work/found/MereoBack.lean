@@ -225,3 +225,22 @@ end Found
 
 #print axioms Found.MB.ov_sup
 #print axioms Found.MB.toCBA
+#print axioms Found.MB.le_refl
+#print axioms Found.MB.le_trans
+#print axioms Found.MB.le_antisymm
+#print axioms Found.MB.sup_ex
+#print axioms Found.MB.sup_spec
+#print axioms Found.MB.some_ne
+#print axioms Found.MB.ne_none_some
+#print axioms Found.MB.ssp'
+#print axioms Found.MB.meet_l
+#print axioms Found.MB.meet_r
+#print axioms Found.MB.meet_univ
+#print axioms Found.MB.join_l
+#print axioms Found.MB.join_r
+#print axioms Found.MB.join_univ
+#print axioms Found.MB.ov_self
+#print axioms Found.MB.ov_mono
+#print axioms Found.MB.meet_neg
+#print axioms Found.MB.join_neg
+#print axioms Found.MB.distrib

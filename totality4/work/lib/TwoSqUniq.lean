@@ -162,3 +162,7 @@ end LibTwoSqUniq
 #print axioms LibTwoSqUniq.le_of_balance
 #print axioms LibTwoSqUniq.case_s
 #print axioms LibTwoSqUniq.two_sq_uniq
+
+#print axioms LibTwoSqUniq.zero_of_sq
+#print axioms LibTwoSqUniq.amgm2_le
+#print axioms LibTwoSqUniq.sq_eq2_aux

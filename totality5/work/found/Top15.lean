@@ -242,3 +242,12 @@ end Found
 #print axioms Found.TP.fam_rev
 #print axioms Found.TP.swap_reads
 #print axioms Found.TP.fam_reads0
+#print axioms Found.TP.ins_sorted
+#print axioms Found.TP.nd_of_incr
+#print axioms Found.TP.nd_rng
+#print axioms Found.TP.mem_segsFrom
+#print axioms Found.TP.nd_segsFrom
+#print axioms Found.TP.seg_all
+#print axioms Found.TP.rev_in
+#print axioms Found.TP.lin_rev
+#print axioms Found.TP.swap_rev

@@ -59,3 +59,8 @@ end LibMaclaurinTop
 
 #print axioms LibMaclaurinTop.prod_uu
 #print axioms LibMaclaurinTop.mac_top
+
+#print axioms LibMaclaurinTop.prod_smul
+#print axioms LibMaclaurinTop.pr_nonneg
+#print axioms LibMaclaurinTop.smul_nonneg
+#print axioms LibMaclaurinTop.uu_nonneg

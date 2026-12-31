@@ -104,3 +104,5 @@ end LibATouchard
 #print axioms LibATouchard.nine_one4
 #print axioms LibATouchard.ne_list
 #print axioms LibATouchard.touchard
+
+#print axioms LibATouchard.p3

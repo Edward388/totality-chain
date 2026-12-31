@@ -130,3 +130,6 @@ end LibHeckeMultS
 #print axioms LibHeckeMultS.mult_pow2S
 #print axioms LibHeckeMultS.cancel
 #print axioms LibHeckeMultS.hecke_multS
+
+#print axioms LibHeckeMultS.mult_powS
+#print axioms LibHeckeMultS.hecke_multS_aux

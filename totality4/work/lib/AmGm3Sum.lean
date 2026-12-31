@@ -34,3 +34,6 @@ theorem amgm3_sum (h10 : K.one ≠ K.zero) (x y z : R) (hx : O.le K.zero x) (hy 
 end LibAmGm3Sum
 
 #print axioms LibAmGm3Sum.amgm3_sum
+
+#print axioms LibAmGm3Sum.nn_add0
+#print axioms LibAmGm3Sum.sq_nn0

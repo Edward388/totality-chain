@@ -69,3 +69,10 @@ end LibEsymRec
 #print axioms LibEsymRec.sel_cons
 #print axioms LibEsymRec.esym_zero
 #print axioms LibEsymRec.esym_succ
+
+#print axioms LibEsymRec.app_assoc
+#print axioms LibEsymRec.app_nil
+#print axioms LibEsymRec.prod_app
+#print axioms LibEsymRec.prod_map
+#print axioms LibEsymRec.sel_none
+#print axioms LibEsymRec.esym_empty

@@ -133,3 +133,5 @@ end Found
 #print axioms Found.Gt.arr_ext
 #print axioms Found.Gt.tup_arr
 #print axioms Found.Gt.tup_proj
+#print axioms Found.Gt.tup_read
+#print axioms Found.Gt.tup_make

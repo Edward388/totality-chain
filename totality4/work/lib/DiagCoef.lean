@@ -97,3 +97,16 @@ end LibDiagCoef
 #print axioms LibDiagCoef.c_tp3
 #print axioms LibDiagCoef.c4_tp4
 
+
+#print axioms LibDiagCoef.c_ext1
+#print axioms LibDiagCoef.c_ext2
+#print axioms LibDiagCoef.c_ext3
+#print axioms LibDiagCoef.c_ext4
+#print axioms LibDiagCoef.dg_split
+#print axioms LibDiagCoef.es_zero
+#print axioms LibDiagCoef.c1_one
+#print axioms LibDiagCoef.c_dg1
+#print axioms LibDiagCoef.c_dg2
+#print axioms LibDiagCoef.c_dg3
+#print axioms LibDiagCoef.c_tp1
+#print axioms LibDiagCoef.c_tp2

@@ -72,3 +72,6 @@ end LibGridShift
 #print axioms LibGridShift.gs_pad_col
 #print axioms LibGridShift.gs_transpose
 #print axioms LibGridShift.shift_uv
+
+#print axioms LibGridShift.ind_zero_le
+#print axioms LibGridShift.ind_succ_le

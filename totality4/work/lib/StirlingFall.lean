@@ -161,3 +161,7 @@ end LibStirlingFall
 #print axioms LibStirlingFall.W_cast
 #print axioms LibStirlingFall.MD_eq
 #print axioms LibStirlingFall.mom_fall
+
+#print axioms LibStirlingFall.sumTo_ext
+#print axioms LibStirlingFall.sumTo_add
+#print axioms LibStirlingFall.sumTo_mul

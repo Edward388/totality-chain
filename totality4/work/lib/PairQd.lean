@@ -342,3 +342,15 @@ end LibPairQd
 #print axioms LibPairQd.pair00
 #print axioms LibPairQd.pair11
 #print axioms LibPairQd.pair01
+
+#print axioms LibPairQd.f0_s
+#print axioms LibPairQd.fQ_s
+#print axioms LibPairQd.dB_t
+#print axioms LibPairQd.ab_both0
+#print axioms LibPairQd.b_ndvd0
+#print axioms LibPairQd.a_ndvd0
+#print axioms LibPairQd.s_ndvd0
+#print axioms LibPairQd.ab_both1
+#print axioms LibPairQd.a_ndvd1
+#print axioms LibPairQd.b_ndvd1
+#print axioms LibPairQd.from_a

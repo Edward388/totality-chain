@@ -203,3 +203,8 @@ end LibPair31B
 #print axioms LibPair31B.b_ndvd1
 #print axioms LibPair31B.pair01
 #print axioms LibPair31B.trip
+
+#print axioms LibPair31B.ab_both
+#print axioms LibPair31B.two_of4
+#print axioms LibPair31B.dB_t
+#print axioms LibPair31B.from31a

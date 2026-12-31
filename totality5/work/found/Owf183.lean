@@ -122,3 +122,4 @@ end Found.Owf183
 #print axioms Found.Owf183.glB_le
 #print axioms Found.Owf183.eA_ge
 #print axioms Found.Owf183.eA_e
+#print axioms Found.Owf183.gKE_pe

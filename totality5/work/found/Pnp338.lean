@@ -190,3 +190,8 @@ end Found.Pnp338
 #print axioms Found.Pnp338.mem_app_r
 #print axioms Found.Pnp338.ev_congr
 #print axioms Found.Pnp338.restr_none
+#print axioms Found.Pnp338.evOr_restr
+#print axioms Found.Pnp338.evAnd_restr
+#print axioms Found.Pnp338.lvL_restr
+#print axioms Found.Pnp338.evOr_congr
+#print axioms Found.Pnp338.evAnd_congr

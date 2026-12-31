@@ -165,3 +165,6 @@ end TP
 end Found
 
 #print axioms Found.TP.swap_layers
+#print axioms Found.TP.ndG_app
+#print axioms Found.TP.map_app'
+#print axioms Found.TP.labs_eq

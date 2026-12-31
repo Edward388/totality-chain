@@ -107,3 +107,9 @@ end LibNewtonSmall
 #print axioms LibNewtonSmall.ni_rev
 #print axioms LibNewtonSmall.ni_small
 #print axioms LibNewtonSmall.newton_le11
+
+#print axioms LibNewtonSmall.ni_k2
+#print axioms LibNewtonSmall.ni_k3
+#print axioms LibNewtonSmall.ni_k4
+#print axioms LibNewtonSmall.cancel_l
+#print axioms LibNewtonSmall.split11

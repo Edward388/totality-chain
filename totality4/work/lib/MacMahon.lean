@@ -149,3 +149,9 @@ end LibMacMahon
 #print axioms LibMacMahon.exists_add
 #print axioms LibMacMahon.le_add_of_lt_succ
 #print axioms LibMacMahon.macmahon_scaled
+
+#print axioms LibMacMahon.pw_sq
+#print axioms LibMacMahon.pw_pw
+#print axioms LibMacMahon.pw_one'
+#print axioms LibMacMahon.sub_left'
+#print axioms LibMacMahon.sub_right'

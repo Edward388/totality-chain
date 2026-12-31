@@ -83,3 +83,4 @@ end Found
 #print axioms Found.Gt.rep_res
 #print axioms Found.Gt.FacS
 #print axioms Found.Gt.eqz_pairs
+#print axioms Found.Gt.fcomp

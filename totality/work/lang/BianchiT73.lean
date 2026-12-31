@@ -68,3 +68,10 @@ end BianchiT73
 
 #print axioms BianchiT73.tors3
 #print axioms BianchiT73.tors3_ne
+
+#print axioms BianchiT73.t3_0
+#print axioms BianchiT73.t3_1
+#print axioms BianchiT73.t3_2
+#print axioms BianchiT73.t3_3
+#print axioms BianchiT73.t3_4
+#print axioms BianchiT73.t3_5

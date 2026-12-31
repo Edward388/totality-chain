@@ -72,3 +72,6 @@ end LibFp2F
 #print axioms LibFp2F.fermat_q
 #print axioms LibFp2F.fermat_q_unit
 #print axioms LibFp2F.norm_pw
+
+#print axioms LibFp2F.conj_conj
+#print axioms LibFp2F.n_ne_zero

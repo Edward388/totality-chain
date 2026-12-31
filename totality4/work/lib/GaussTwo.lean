@@ -167,3 +167,13 @@ end LibGaussTwo
 #print axioms LibGaussTwo.fG_range
 #print axioms LibGaussTwo.fG_inj
 #print axioms LibGaussTwo.fG_perm
+
+#print axioms LibGaussTwo.dist_rng
+#print axioms LibGaussTwo.mem_oneTo
+#print axioms LibGaussTwo.oneTo_mem
+#print axioms LibGaussTwo.dist_oneTo
+#print axioms LibGaussTwo.len_oneTo
+#print axioms LibGaussTwo.fG_small
+#print axioms LibGaussTwo.fG_large
+#print axioms LibGaussTwo.mem_or_not
+#print axioms LibGaussTwo.len_remN

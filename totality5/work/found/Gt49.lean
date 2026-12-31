@@ -64,3 +64,4 @@ end Found
 #print axioms Found.Gt.id_rel
 #print axioms Found.Gt.comp_rel
 #print axioms Found.Gt.FN
+#print axioms Found.Gt.tv_tl

@@ -244,3 +244,8 @@ end Found
 #print axioms Found.IZ.def_Pall
 #print axioms Found.IZ.aeu_not
 #print axioms Found.IZ.los
+#print axioms Found.IZ.def_PSx
+#print axioms Found.IZ.xset
+#print axioms Found.IZ.aeu_mono
+#print axioms Found.IZ.aeu_and
+#print axioms Found.IZ.aeu_false

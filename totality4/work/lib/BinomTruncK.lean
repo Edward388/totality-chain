@@ -158,3 +158,8 @@ end LibBinomTruncK
 #print axioms LibBinomTruncK.hb_le
 #print axioms LibBinomTruncK.st_le
 #print axioms LibBinomTruncK.term_le
+
+#print axioms LibBinomTruncK.st_zero_n
+#print axioms LibBinomTruncK.st_n_zero
+#print axioms LibBinomTruncK.add_nn
+#print axioms LibBinomTruncK.hb_nn

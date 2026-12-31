@@ -160,3 +160,9 @@ end LibPowRes
 #print axioms LibPowRes.partition_len
 #print axioms LibPowRes.pow_res_conv
 #print axioms LibPowRes.pow_res
+
+#print axioms LibPowRes.dd_sup
+#print axioms LibPowRes.dd_cover
+#print axioms LibPowRes.dd_sub
+#print axioms LibPowRes.sum_le_const
+#print axioms LibPowRes.pw_ne

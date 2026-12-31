@@ -315,3 +315,6 @@ end Found
 #print axioms Found.TP.src_rel
 #print axioms Found.TP.tgt_rel
 #print axioms Found.TP.rn_istep
+#print axioms Found.TP.lev_ge
+#print axioms Found.TP.lenN
+#print axioms Found.TP.levN

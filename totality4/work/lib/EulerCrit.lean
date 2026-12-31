@@ -257,3 +257,17 @@ end LibEulerCrit
 #print axioms LibEulerCrit.sq_ne
 #print axioms LibEulerCrit.euler_nonsquare
 #print axioms LibEulerCrit.euler_criterion
+
+#print axioms LibEulerCrit.ev_monoP
+#print axioms LibEulerCrit.len_monoP
+#print axioms LibEulerCrit.small
+#print axioms LibEulerCrit.le_two
+#print axioms LibEulerCrit.one_lt
+#print axioms LibEulerCrit.two_lt
+#print axioms LibEulerCrit.val_mk
+#print axioms LibEulerCrit.mk_ne_zero
+#print axioms LibEulerCrit.mem_sqs
+#print axioms LibEulerCrit.len_sqs
+#print axioms LibEulerCrit.dist_sqs
+#print axioms LibEulerCrit.anySq_true
+#print axioms LibEulerCrit.anySq_false

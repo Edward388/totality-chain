@@ -61,3 +61,7 @@ end LibLegNeg
 
 #print axioms LibLegNeg.legB_neg_one
 #print axioms LibLegNeg.pr1_of_Pr
+
+#print axioms LibLegNeg.par_split
+#print axioms LibLegNeg.mk_neg_one
+#print axioms LibLegNeg.mk_ne

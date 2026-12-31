@@ -147,3 +147,7 @@ end LibLat27Split
 #print axioms LibLat27Split.odd_inner
 #print axioms LibLat27Split.suppW
 #print axioms LibLat27Split.even_part
+
+#print axioms LibLat27Split.big_sq
+#print axioms LibLat27Split.ybig_pos
+#print axioms LibLat27Split.suppS

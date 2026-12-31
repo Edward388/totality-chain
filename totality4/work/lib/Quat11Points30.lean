@@ -52,3 +52,7 @@ end LibQuat11Points30
 
 #print axioms LibQuat11Points30.newform30
 #print axioms LibQuat11Points30.modular29
+
+#print axioms LibQuat11Points30.newformA
+#print axioms LibQuat11Points30.newformB
+#print axioms LibQuat11Points30.newformC

@@ -69,3 +69,6 @@ end LibBlock
 
 #print axioms LibBlock.sR_add
 #print axioms LibBlock.block_sum
+
+#print axioms LibBlock.block_zero
+#print axioms LibBlock.block_one

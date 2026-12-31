@@ -193,3 +193,19 @@ theorem orbit_p (els : List A) (hinj : ∀ u v, code u = code v → u = v) (hper
 end LibOrbitP
 
 #print axioms LibOrbitP.orbit_p
+
+#print axioms LibOrbitP.it_comm
+#print axioms LibOrbitP.it_add
+#print axioms LibOrbitP.mn_le_l
+#print axioms LibOrbitP.mn_le_r
+#print axioms LibOrbitP.mn_mem
+#print axioms LibOrbitP.mnf_le
+#print axioms LibOrbitP.mnf_att
+#print axioms LibOrbitP.mnf_att'
+#print axioms LibOrbitP.mnf_eq
+#print axioms LibOrbitP.mo_tau
+#print axioms LibOrbitP.mo_it
+#print axioms LibOrbitP.uniq
+#print axioms LibOrbitP.count1
+#print axioms LibOrbitP.sum_it
+#print axioms LibOrbitP.H_it

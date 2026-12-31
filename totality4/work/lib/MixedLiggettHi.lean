@@ -61,3 +61,12 @@ end LibMixedLiggettHi
 #print axioms LibMixedLiggettHi.mixed23
 #print axioms LibMixedLiggettHi.identity24
 #print axioms LibMixedLiggettHi.mixed24
+
+#print axioms LibMixedLiggettHi.TT23_eq
+#print axioms LibMixedLiggettHi.TT24_eq
+#print axioms LibMixedLiggettHi.TT25_eq
+#print axioms LibMixedLiggettHi.TT26_eq
+#print axioms LibMixedLiggettHi.VV21_eq
+#print axioms LibMixedLiggettHi.VV22_eq
+#print axioms LibMixedLiggettHi.VV23_eq
+#print axioms LibMixedLiggettHi.VV24_eq

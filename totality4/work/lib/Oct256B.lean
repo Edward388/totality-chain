@@ -127,3 +127,5 @@ end LibOct256B
 
 #print axioms LibOct256B.stepB
 #print axioms LibOct256B.w5_sum
+
+#print axioms LibOct256B.shift_sum

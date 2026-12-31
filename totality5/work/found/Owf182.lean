@@ -182,3 +182,16 @@ end Found.Owf182
 #print axioms Found.Owf182.glStream_len
 #print axioms Found.Owf182.glStream_in
 #print axioms Found.Owf182.gl_streamE
+#print axioms Found.Owf182.xorL_len
+#print axioms Found.Owf182.eU_len
+#print axioms Found.Owf182.votes_len
+#print axioms Found.Owf182.bit_len
+#print axioms Found.Owf182.blocks_len
+#print axioms Found.Owf182.allD_len
+#print axioms Found.Owf182.mapP_len
+#print axioms Found.Owf182.appP_len
+#print axioms Found.Owf182.prodL_len
+#print axioms Found.Owf182.votes_in
+#print axioms Found.Owf182.bit_in
+#print axioms Found.Owf182.blocks_in
+#print axioms Found.Owf182.allD_in

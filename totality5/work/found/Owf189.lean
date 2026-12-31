@@ -263,3 +263,6 @@ end Found.Owf189
 #print axioms Found.Owf189.round
 #print axioms Found.Owf189.sq_fail
 #print axioms Found.Owf189.sq_run
+#print axioms Found.Owf189.sq_ar
+#print axioms Found.Owf189.sq_ar2
+#print axioms Found.Owf189.cost_ar

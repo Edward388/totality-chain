@@ -34,3 +34,5 @@ end LibDFTVand
 
 #print axioms LibDFTVand.dft_vand
 #print axioms LibDFTVand.dft_ne
+
+#print axioms LibDFTVand.distinct

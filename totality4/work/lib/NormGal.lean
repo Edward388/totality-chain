@@ -98,3 +98,5 @@ end LibNormGal
 #print axioms LibNormGal.sig_inv
 #print axioms LibNormGal.P_inv
 #print axioms LibNormGal.norm_gal
+
+#print axioms LibNormGal.sig_c'

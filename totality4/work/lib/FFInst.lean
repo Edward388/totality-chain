@@ -109,3 +109,12 @@ end LibFFInst
 #print axioms LibFFInst.coeff_top_Fp
 #print axioms LibFFInst.mem_allQ
 #print axioms LibFFInst.coeff_top_Fp2
+
+#print axioms LibFFInst.mem_app_l
+#print axioms LibFFInst.mem_app_r
+#print axioms LibFFInst.mem_map_of
+#print axioms LibFFInst.mem_rng_of
+#print axioms LibFFInst.mem_join_map
+#print axioms LibFFInst.mem_prodL
+#print axioms LibFFInst.dist_allZN
+#print axioms LibFFInst.castN_p_zero

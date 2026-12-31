@@ -196,3 +196,12 @@ end Found
 #print axioms Found.FZ.opc_resp
 #print axioms Found.FZ.tsup
 #print axioms Found.FZ.prod_codes
+#print axioms Found.FZ.co_refl
+#print axioms Found.FZ.co_symm
+#print axioms Found.FZ.co_trans
+#print axioms Found.FZ.def_co
+#print axioms Found.FZ.def_sing
+#print axioms Found.FZ.def_dbl
+#print axioms Found.FZ.sep2
+#print axioms Found.FZ.sing_uniq
+#print axioms Found.FZ.def_trans

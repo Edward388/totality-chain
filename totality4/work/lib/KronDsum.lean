@@ -70,3 +70,5 @@ end LibKronDsum
 #print axioms LibKronDsum.dm_ge
 #print axioms LibKronDsum.dm_shift
 #print axioms LibKronDsum.kron_dsum_euler
+
+#print axioms LibKronDsum.add_mul'

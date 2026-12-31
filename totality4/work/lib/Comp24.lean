@@ -117,3 +117,17 @@ end LibComp24
 #print axioms LibComp24.gen1
 #print axioms LibComp24.gen2
 #print axioms LibComp24.not_both
+
+#print axioms LibComp24.comp11
+#print axioms LibComp24.comp12c
+#print axioms LibComp24.comp22
+#print axioms LibComp24.chk1_true
+#print axioms LibComp24.chk2_true
+#print axioms LibComp24.res24
+#print axioms LibComp24.md2_of_md24
+#print axioms LibComp24.md3_of_md24
+#print axioms LibComp24.conclude
+#print axioms LibComp24.sh1
+#print axioms LibComp24.sh2
+#print axioms LibComp24.c6
+#print axioms LibComp24.c24

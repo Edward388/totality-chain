@@ -95,3 +95,4 @@ end Found
 #print axioms Found.IC.J_face_back
 #print axioms Found.IC.J_degen_front
 #print axioms Found.IC.J_degen_back
+#print axioms Found.IC.add1_comm

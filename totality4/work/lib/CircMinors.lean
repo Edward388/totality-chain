@@ -121,3 +121,7 @@ end LibCircMinors
 #print axioms LibCircMinors.boundary
 #print axioms LibCircMinors.sel_index
 #print axioms LibCircMinors.PM_circ_zero
+
+#print axioms LibCircMinors.searchB
+#print axioms LibCircMinors.walk
+#print axioms LibCircMinors.sel_true

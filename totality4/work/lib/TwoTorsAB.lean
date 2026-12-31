@@ -55,3 +55,6 @@ end LibTwoTorsAB
 #print axioms LibTwoTorsAB.tauA_on
 #print axioms LibTwoTorsAB.tauB_A_inv
 #print axioms LibTwoTorsAB.tauA_tauB
+
+#print axioms LibTwoTorsAB.shift_on
+#print axioms LibTwoTorsAB.unshift_on

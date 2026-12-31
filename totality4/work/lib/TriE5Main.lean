@@ -189,3 +189,5 @@ end LibTriE5Main
 
 #print axioms LibTriE5Main.Q4_tri
 #print axioms LibTriE5Main.tri_e5
+
+#print axioms LibTriE5Main.Q4_low

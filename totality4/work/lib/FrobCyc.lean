@@ -131,3 +131,11 @@ end LibFrobCyc
 #print axioms LibFrobCyc.t_pow_r
 #print axioms LibFrobCyc.sig_hom
 #print axioms LibFrobCyc.frob_red
+
+#print axioms LibFrobCyc.hom_neg
+#print axioms LibFrobCyc.hom_pw
+#print axioms LibFrobCyc.hom_castZ
+#print axioms LibFrobCyc.hom_comp
+#print axioms LibFrobCyc.ev_clL_hom
+#print axioms LibFrobCyc.red_mono0
+#print axioms LibFrobCyc.frob_hom

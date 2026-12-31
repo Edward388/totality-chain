@@ -55,3 +55,6 @@ example : LibPolyD.D LibInt.intR [0, 0, 0, 1] = [0, 0, 3, 0] := by decide
 
 #print axioms LibPolyD.ev_D_cons
 #print axioms LibPolyD.leibniz
+
+#print axioms LibPolyD.ev_D_add
+#print axioms LibPolyD.ev_D_mulC

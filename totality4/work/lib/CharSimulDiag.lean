@@ -60,3 +60,5 @@ end LibCharSimulDiag
 
 #print axioms LibCharSimulDiag.mul_conj
 #print axioms LibCharSimulDiag.c_mul_diag
+
+#print axioms LibCharSimulDiag.dg_mul

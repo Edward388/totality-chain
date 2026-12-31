@@ -159,3 +159,5 @@ end Found.Pnp252
 #print axioms Found.Pnp252.nth_code
 #print axioms Found.Pnp252.wf_of_wfj
 #print axioms Found.Pnp252.inv0
+#print axioms Found.Pnp252.le_app_l
+#print axioms Found.Pnp252.le_app_r

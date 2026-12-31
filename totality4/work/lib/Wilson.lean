@@ -113,3 +113,6 @@ end LibWilson
 #print axioms LibWilson.prod_nzs
 #print axioms LibWilson.prod_fact
 #print axioms LibWilson.wilson
+
+#print axioms LibWilson.lead_app_one
+#print axioms LibWilson.pw_neg_one_even

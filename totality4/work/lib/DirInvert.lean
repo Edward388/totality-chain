@@ -63,3 +63,7 @@ end LibDirInvert
 #print axioms LibDirInvert.invert_zeta
 #print axioms LibDirInvert.invert_mu
 #print axioms LibDirInvert.jordan_gauss
+
+#print axioms LibDirInvert.dconv_congr_r
+#print axioms LibDirInvert.idk_one
+#print axioms LibDirInvert.jphi_mult

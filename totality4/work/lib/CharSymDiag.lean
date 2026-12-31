@@ -106,3 +106,6 @@ end LibCharSymDiag
 
 #print axioms LibCharSymDiag.c_s2_diag
 #print axioms LibCharSymDiag.c_s3_diag
+
+#print axioms LibCharSymDiag.s2_congr_lt
+#print axioms LibCharSymDiag.s3_congr_lt

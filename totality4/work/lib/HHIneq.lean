@@ -49,3 +49,6 @@ end LibHHIneq
 
 #print axioms LibHHIneq.hh_nn
 #print axioms LibHHIneq.esym_le_hh
+
+#print axioms LibHHIneq.hstep_nn
+#print axioms LibHHIneq.hh_mono

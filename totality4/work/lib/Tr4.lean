@@ -134,3 +134,8 @@ end LibTr4
 
 #print axioms LibTr4.bNNc
 #print axioms LibTr4.tr4_succ
+
+#print axioms LibTr4.sum4
+#print axioms LibTr4.X1v
+#print axioms LibTr4.X2v
+#print axioms LibTr4.X3v

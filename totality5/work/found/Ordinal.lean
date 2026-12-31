@@ -240,3 +240,12 @@ end Found
 #print axioms Found.Ord.trichotomy
 #print axioms Found.Ord.tower_nf
 #print axioms Found.Ord.cmp_swap
+#print axioms Found.Ord.cmpN_eq
+#print axioms Found.Ord.cmpN_lt
+#print axioms Found.Ord.cmpN_refl
+#print axioms Found.Ord.cmp_refl
+#print axioms Found.Ord.lt_irrefl
+#print axioms Found.Ord.acc_zero
+#print axioms Found.Ord.lt_succ_cases
+#print axioms Found.Ord.cmpN_swap
+#print axioms Found.Ord.omega_lt_omega_omega

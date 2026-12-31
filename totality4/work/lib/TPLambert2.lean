@@ -61,3 +61,7 @@ end LibTPLambert2
 
 #print axioms LibTPLambert2.lambert
 #print axioms LibTPLambert2.lambert_divs
+
+#print axioms LibTPLambert2.coeff_Lm
+#print axioms LibTPLambert2.qr2
+#print axioms LibTPLambert2.divs_sum

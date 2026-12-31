@@ -316,3 +316,13 @@ end LibPair59
 #print axioms LibPair59.trip_3
 #print axioms LibPair59.pair01_5
 #print axioms LibPair59.trip_5
+
+#print axioms LibPair59.q3
+#print axioms LibPair59.d5
+#print axioms LibPair59.amb_ndvd
+#print axioms LibPair59.e3
+#print axioms LibPair59.e5
+#print axioms LibPair59.c3
+#print axioms LibPair59.c5
+#print axioms LibPair59.P3
+#print axioms LibPair59.P5

@@ -388,3 +388,16 @@ end Found
 #print axioms Found.IC.liftEL10
 #print axioms Found.IC.gcBK
 #print axioms Found.IC.lam1_ext
+#print axioms Found.IC.lam1_map
+#print axioms Found.IC.lam1_eqv
+#print axioms Found.IC.pt1_comp
+#print axioms Found.IC.pt1_face
+#print axioms Found.IC.can1_F
+#print axioms Found.IC.can1_unique
+#print axioms Found.IC.can1_eqv
+#print axioms Found.IC.can1_map
+#print axioms Found.IC.can1_ex
+#print axioms Found.IC.canMap1_spec
+#print axioms Found.IC.miss_or_A1
+#print axioms Found.IC.lam1_of_A1
+#print axioms Found.IC.gc1K

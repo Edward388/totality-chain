@@ -66,3 +66,5 @@ end LibQRStep
 
 #print axioms LibQRStep.recip_step
 #print axioms LibQRStep.quad_recip_E
+
+#print axioms LibQRStep.pw_odd

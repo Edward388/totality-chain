@@ -62,3 +62,6 @@ end LibEsymMore
 #print axioms LibEsymMore.esym_ones
 #print axioms LibEsymMore.c_ident
 #print axioms LibEsymMore.c_scal
+
+#print axioms LibEsymMore.prod_congr
+#print axioms LibEsymMore.esym_congr

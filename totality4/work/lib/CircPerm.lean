@@ -76,3 +76,5 @@ end LibCircPerm
 
 #print axioms LibCircPerm.C_tp
 #print axioms LibCircPerm.det_C
+
+#print axioms LibCircPerm.nxt_le

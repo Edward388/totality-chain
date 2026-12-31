@@ -107,3 +107,5 @@ end LibGaussSum
 
 #print axioms LibGaussSum.zpow_add
 #print axioms LibGaussSum.gauss_sum_sq
+
+#print axioms LibGaussSum.castZ_ind

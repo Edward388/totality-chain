@@ -87,3 +87,11 @@ end LibTPFrob
 
 #print axioms LibTPFrob.frob_eta
 #print axioms LibTPFrob.eta_prod
+
+#print axioms LibTPFrob.castN_iota
+#print axioms LibTPFrob.tp_char
+#print axioms LibTPFrob.pw_add
+#print axioms LibTPFrob.pw_pw
+#print axioms LibTPFrob.prodN_congr
+#print axioms LibTPFrob.neg_one_p
+#print axioms LibTPFrob.frob_one_sub

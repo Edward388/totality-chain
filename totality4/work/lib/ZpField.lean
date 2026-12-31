@@ -61,3 +61,8 @@ end LibZp
 
 #print axioms LibZp.zp_noZD
 #print axioms LibZp.zp_inv
+
+#print axioms LibZp.zero_val
+#print axioms LibZp.eq_zero_of_val
+#print axioms LibZp.val_of_eq_zero
+#print axioms LibZp.zero_of_dvd_lt

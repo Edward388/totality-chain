@@ -286,3 +286,5 @@ end LibAccWalsh4
 #print axioms LibAccWalsh4.wn2_small
 #print axioms LibAccWalsh4.wn2_all
 #print axioms LibAccWalsh4.walsh_b2_win
+
+#print axioms LibAccWalsh4.it_add

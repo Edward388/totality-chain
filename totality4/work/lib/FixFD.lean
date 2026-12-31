@@ -116,3 +116,7 @@ end LibFixFD
 #print axioms LibFixFD.fix_fd
 #print axioms LibFixFD.exact_ff
 #print axioms LibFixFD.exact_ff2
+
+#print axioms LibFixFD.len_attach
+#print axioms LibFixFD.mem_attach
+#print axioms LibFixFD.val_mem

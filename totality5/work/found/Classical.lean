@@ -161,3 +161,9 @@ end Found
 #print axioms Found.Prp.cd_sound
 #print axioms Found.Prp.omega_boolean_iff
 #print axioms Found.Prp.three_not_boolean
+#print axioms Found.Prp.hasDNE_ext
+#print axioms Found.Prp.h0
+#print axioms Found.Prp.h1
+#print axioms Found.Prp.h2
+#print axioms Found.Prp.wk
+#print axioms Found.Prp.dne_has

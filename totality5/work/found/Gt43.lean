@@ -153,3 +153,7 @@ end Found
 #print axioms Found.Gt.force_projF
 #print axioms Found.Gt.πY
 #print axioms Found.Gt.πA
+#print axioms Found.Gt.skip_lt
+#print axioms Found.Gt.skip_ge
+#print axioms Found.Gt.fv_skip
+#print axioms Found.Gt.fv_swap

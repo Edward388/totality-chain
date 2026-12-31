@@ -147,3 +147,8 @@ end LibUnitRow
 #print axioms LibUnitRow.det_moveR
 #print axioms LibUnitRow.moveR_succ
 #print axioms LibUnitRow.det_unit_row
+
+#print axioms LibUnitRow.beq_ne
+#print axioms LibUnitRow.moveR_zero
+#print axioms LibUnitRow.det_tp
+#print axioms LibUnitRow.det_moveC

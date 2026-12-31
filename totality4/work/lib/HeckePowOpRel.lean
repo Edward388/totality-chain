@@ -74,3 +74,6 @@ end LibHeckePowOpRel
 #print axioms LibHeckePowOpRel.hk_hkr
 #print axioms LibHeckePowOpRel.op_step
 #print axioms LibHeckePowOpRel.op_mul_rel
+
+#print axioms LibHeckePowOpRel.hk_hkr2
+#print axioms LibHeckePowOpRel.hkr_two

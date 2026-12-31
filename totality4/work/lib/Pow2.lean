@@ -61,3 +61,9 @@ theorem pow2 (A : Nat → Nat → R) : ∀ k i j, i < 2 → j < 2 →
 end LibPow2
 
 #print axioms LibPow2.pow2
+
+#print axioms LibPow2.id00
+#print axioms LibPow2.id11
+#print axioms LibPow2.id01
+#print axioms LibPow2.id10
+#print axioms LibPow2.two

@@ -270,3 +270,6 @@ end Found.Pnp139
 #print axioms Found.Pnp139.restrLP_inch
 #print axioms Found.Pnp139.restrLH_inch
 #print axioms Found.Pnp139.ht_restr
+#print axioms Found.Pnp139.ht_sel
+#print axioms Found.Pnp139.ht_LP
+#print axioms Found.Pnp139.ht_LH

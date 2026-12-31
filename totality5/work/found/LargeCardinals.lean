@@ -46,3 +46,4 @@ end Found
 #print axioms Found.LC.liftU_eq
 #print axioms Found.LC.in_U
 #print axioms Found.LC.tower
+#print axioms Found.LC.U_resp

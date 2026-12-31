@@ -80,3 +80,6 @@ end LibFrob
 #print axioms LibFrob.castN_mul
 #print axioms LibFrob.frob_add
 #print axioms LibFrob.frob_sum
+
+#print axioms LibFrob.castN_dvd_zero
+#print axioms LibFrob.frob_mul

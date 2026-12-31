@@ -165,3 +165,6 @@ end Found
 #print axioms Found.IC.yF
 #print axioms Found.IC.yF_eq
 #print axioms Found.IC.ycompat
+#print axioms Found.IC.kan_cast
+#print axioms Found.IC.sk_succ
+#print axioms Found.IC.hcompat

@@ -119,3 +119,7 @@ end LibLucasMore
 #print axioms LibLucasMore.sumU
 #print axioms LibLucasMore.per4
 #print axioms LibLucasMore.V_comp
+
+#print axioms LibLucasMore.cassini_gen
+#print axioms LibLucasMore.rec_P0
+#print axioms LibLucasMore.V_embG

@@ -134,3 +134,5 @@ end LibNormPiA
 #print axioms LibNormPiA.cancel_int
 #print axioms LibNormPiA.natCast_ne
 #print axioms LibNormPiA.Nf_bound
+
+#print axioms LibNormPiA.le_sq'

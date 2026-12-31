@@ -45,3 +45,7 @@ theorem h_ones : ∀ n k, LibTPHomog.hseq K (fun _ => K.one) (n + 1) k = castN K
 end LibTPHomogOnes
 
 #print axioms LibTPHomogOnes.h_ones
+
+#print axioms LibTPHomogOnes.pw_one
+#print axioms LibTPHomogOnes.C_self
+#print axioms LibTPHomogOnes.cv_ones_C

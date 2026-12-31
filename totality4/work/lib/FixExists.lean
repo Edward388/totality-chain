@@ -59,3 +59,5 @@ end LibFixExists
 #print axioms LibFixExists.fix_exists
 #print axioms LibFixExists.odd_ne0
 #print axioms LibFixExists.fix_odd
+
+#print axioms LibFixExists.fix_or_none

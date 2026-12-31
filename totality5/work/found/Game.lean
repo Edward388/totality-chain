@@ -98,3 +98,11 @@ end Found
 
 #print axioms Found.GameSem.win_iff
 #print axioms Found.GameSem.determined
+#print axioms Found.GameSem.band_t
+#print axioms Found.GameSem.band_f
+#print axioms Found.GameSem.bor_t
+#print axioms Found.GameSem.bor_f
+#print axioms Found.GameSem.bnot_t
+#print axioms Found.GameSem.bnot_f
+#print axioms Found.GameSem.and_iff
+#print axioms Found.GameSem.or_iff

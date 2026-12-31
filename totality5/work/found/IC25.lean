@@ -232,3 +232,12 @@ end Found
 #print axioms Found.IC.tau_hornOut
 #print axioms Found.IC.inclT
 #print axioms Found.IC.stepT
+#print axioms Found.IC.nS0
+#print axioms Found.IC.nT0
+#print axioms Found.IC.nS1
+#print axioms Found.IC.nT1
+#print axioms Found.IC.nS2
+#print axioms Found.IC.uW_ne2
+#print axioms Found.IC.memT_pred
+#print axioms Found.IC.memS_tauB
+#print axioms Found.IC.memS_tauC

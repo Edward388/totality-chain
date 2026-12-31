@@ -122,3 +122,8 @@ end Found
 #print axioms Found.Gt.witL_val
 #print axioms Found.Gt.force_conjG
 #print axioms Found.Gt.force_eqBlock
+#print axioms Found.Gt.len_witL
+#print axioms Found.Gt.mem_rangeG
+#print axioms Found.Gt.rangeG_mem
+#print axioms Found.Gt.mem_lmapG
+#print axioms Found.Gt.lmapG_mem

@@ -98,3 +98,8 @@ end LibNewtonK3Sum
 #print axioms LibNewtonK3Sum.inner_eq
 #print axioms LibNewtonK3Sum.full_eq
 #print axioms LibNewtonK3Sum.pairs_full
+
+#print axioms LibNewtonK3Sum.h_symm
+#print axioms LibNewtonK3Sum.h_diag
+#print axioms LibNewtonK3Sum.col_eq
+#print axioms LibNewtonK3Sum.full_cons_right

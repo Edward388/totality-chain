@@ -93,3 +93,4 @@ end Found.Pnp242
 #print axioms Found.Pnp242.len_enc
 #print axioms Found.Pnp242.fetch_val
 #print axioms Found.Pnp242.cf_fetch
+#print axioms Found.Pnp242.fr_isE

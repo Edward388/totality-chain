@@ -84,3 +84,7 @@ end LibTriCoefAll
 #print axioms LibTriCoefAll.c_lower
 #print axioms LibTriCoefAll.c_upper
 #print axioms LibTriCoefAll.c_diag
+
+#print axioms LibTriCoefAll.diag_sel
+#print axioms LibTriCoefAll.nth_all
+#print axioms LibTriCoefAll.sorted_app

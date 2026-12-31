@@ -111,3 +111,6 @@ end Found
 #print axioms Found.K1B.er_wk
 #print axioms Found.K1B.sub_wk
 #print axioms Found.K1B.wk_closed
+#print axioms Found.K1B.lam1_red
+#print axioms Found.K1B.er_ren
+#print axioms Found.K1B.ren_fix

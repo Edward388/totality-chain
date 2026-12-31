@@ -63,3 +63,6 @@ end LibSU2Satake
 #print axioms LibSU2Satake.chi_s
 #print axioms LibSU2Satake.sat_ps
 #print axioms LibSU2Satake.sat_x
+
+#print axioms LibSU2Satake.satT_succ
+#print axioms LibSU2Satake.ps_scale

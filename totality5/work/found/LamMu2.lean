@@ -205,3 +205,5 @@ end Found
 #print axioms Found.LM.top_run
 #print axioms Found.LM.loop_halts
 #print axioms Found.LM.machine_value
+#print axioms Found.LM.mtrans
+#print axioms Found.LM.m1

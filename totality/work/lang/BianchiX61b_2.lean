@@ -89,3 +89,48 @@ theorem s811 : det LibInt.intR 187 S811 = det LibInt.intR 187 S810 :=
 theorem t811 : det LibInt.intR 187 S0 = det LibInt.intR 187 S811 := t810.trans (s811).symm
 
 end BianchiX61b
+
+#print axioms BianchiX61b.a801
+#print axioms BianchiX61b.b801
+#print axioms BianchiX61b.s801
+#print axioms BianchiX61b.t801
+#print axioms BianchiX61b.a802
+#print axioms BianchiX61b.b802
+#print axioms BianchiX61b.s802
+#print axioms BianchiX61b.t802
+#print axioms BianchiX61b.a803
+#print axioms BianchiX61b.b803
+#print axioms BianchiX61b.s803
+#print axioms BianchiX61b.t803
+#print axioms BianchiX61b.a804
+#print axioms BianchiX61b.b804
+#print axioms BianchiX61b.s804
+#print axioms BianchiX61b.t804
+#print axioms BianchiX61b.a805
+#print axioms BianchiX61b.b805
+#print axioms BianchiX61b.s805
+#print axioms BianchiX61b.t805
+#print axioms BianchiX61b.a806
+#print axioms BianchiX61b.b806
+#print axioms BianchiX61b.s806
+#print axioms BianchiX61b.t806
+#print axioms BianchiX61b.a807
+#print axioms BianchiX61b.b807
+#print axioms BianchiX61b.s807
+#print axioms BianchiX61b.t807
+#print axioms BianchiX61b.a808
+#print axioms BianchiX61b.b808
+#print axioms BianchiX61b.s808
+#print axioms BianchiX61b.t808
+#print axioms BianchiX61b.a809
+#print axioms BianchiX61b.b809
+#print axioms BianchiX61b.s809
+#print axioms BianchiX61b.t809
+#print axioms BianchiX61b.a810
+#print axioms BianchiX61b.b810
+#print axioms BianchiX61b.s810
+#print axioms BianchiX61b.t810
+#print axioms BianchiX61b.a811
+#print axioms BianchiX61b.b811
+#print axioms BianchiX61b.s811
+#print axioms BianchiX61b.t811

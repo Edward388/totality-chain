@@ -307,3 +307,6 @@ end Found.Pnp12
 #print axioms Found.Pnp12.head_eq2
 #print axioms Found.Pnp12.step_inside
 #print axioms Found.Pnp12.step_boundary
+#print axioms Found.Pnp12.lt0
+#print axioms Found.Pnp12.lt1
+#print axioms Found.Pnp12.ltS

@@ -260,3 +260,20 @@ end LibKumFrob
 #print axioms LibKumFrob.castN_kum
 #print axioms LibKumFrob.frob_coeff
 #print axioms LibKumFrob.frob_char
+
+#print axioms LibKumFrob.shN_shift
+#print axioms LibKumFrob.shN_far
+#print axioms LibKumFrob.coeff_all
+#print axioms LibKumFrob.coeff_mono
+#print axioms LibKumFrob.kmul_coeffs
+#print axioms LibKumFrob.s_le
+#print axioms LibKumFrob.shN_dl_smul
+#print axioms LibKumFrob.S_coeff
+#print axioms LibKumFrob.emb_pw
+#print axioms LibKumFrob.mono_congr
+#print axioms LibKumFrob.tpow
+#print axioms LibKumFrob.mono_scal
+#print axioms LibKumFrob.t_Q
+#print axioms LibKumFrob.mono_frob
+#print axioms LibKumFrob.pw_zero_Q
+#print axioms LibKumFrob.S_frob

@@ -234,3 +234,14 @@ end Found
 #print axioms Found.IZ.ss_resp
 #print axioms Found.IZ.trans_S
 #print axioms Found.IZ.std_S
+#print axioms Found.IZ.isC_ex
+#print axioms Found.IZ.isC_val
+#print axioms Found.IZ.aeu_const
+#print axioms Found.IZ.eu_const
+#print axioms Found.IZ.stu_const
+#print axioms Found.IZ.sim_C
+#print axioms Found.IZ.std_sim
+#print axioms Found.IZ.sim_trans
+#print axioms Found.IZ.fnY_ext
+#print axioms Found.IZ.sim_ext
+#print axioms Found.IZ.simCC

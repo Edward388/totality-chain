@@ -189,3 +189,16 @@ end LibCohDirectSum
 #print axioms LibCohDirectSum.cobd_split
 #print axioms LibCohDirectSum.coh_cat
 #print axioms LibCohDirectSum.coh_split
+
+#print axioms LibCohDirectSum.blt_t
+#print axioms LibCohDirectSum.blt_f
+#print axioms LibCohDirectSum.add_sub_self
+#print axioms LibCohDirectSum.not_lt_add
+#print axioms LibCohDirectSum.sub_add_c
+#print axioms LibCohDirectSum.lt_sub
+#print axioms LibCohDirectSum.le_of_not_lt'
+#print axioms LibCohDirectSum.vcat_lo
+#print axioms LibCohDirectSum.vcat_hi
+#print axioms LibCohDirectSum.cat_cases
+#print axioms LibCohDirectSum.cat_eq
+#print axioms LibCohDirectSum.vcat_sub

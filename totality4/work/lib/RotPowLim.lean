@@ -84,3 +84,8 @@ end LibRotPowLim
 #print axioms LibRotPowLim.peq_pow
 #print axioms LibRotPowLim.pow_sq
 #print axioms LibRotPowLim.pow8_lim
+
+#print axioms LibRotPowLim.peq_refl
+#print axioms LibRotPowLim.peq_trans
+#print axioms LibRotPowLim.peq_of_pt
+#print axioms LibRotPowLim.pc_one

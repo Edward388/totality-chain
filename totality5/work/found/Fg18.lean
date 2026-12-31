@@ -97,3 +97,9 @@ end Found
 #print axioms Found.Fg.sep_ne_bit
 #print axioms Found.Fg.bit_inj
 #print axioms Found.Fg.region_lt_end
+#print axioms Found.Fg.le_split'
+#print axioms Found.Fg.offE_ge
+#print axioms Found.Fg.offE_succ_le
+#print axioms Found.Fg.bit_lt_next
+#print axioms Found.Fg.offE_lt
+#print axioms Found.Fg.offE_mono

@@ -274,3 +274,4 @@ end Found
 #print axioms Found.CHL.varsub_ren
 #print axioms Found.CHL.single_den
 #print axioms Found.CHL.conv_sound
+#print axioms Found.ND.ctxP_cons

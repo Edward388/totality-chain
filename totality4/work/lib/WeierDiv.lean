@@ -71,3 +71,6 @@ end LibWeierDiv
 #print axioms LibWeierDiv.psi3_rel
 #print axioms LibWeierDiv.dup_rel
 #print axioms LibWeierDiv.three_tors
+
+#print axioms LibWeierDiv.psi3_key
+#print axioms LibWeierDiv.dup_key

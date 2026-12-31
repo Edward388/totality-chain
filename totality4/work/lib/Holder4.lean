@@ -84,3 +84,9 @@ end LibHolder4
 
 #print axioms LibHolder4.cs_seq
 #print axioms LibHolder4.holder4
+
+#print axioms LibHolder4.nn_add0
+#print axioms LibHolder4.sum_nonneg'
+#print axioms LibHolder4.sq_nn0
+#print axioms LibHolder4.S_nonneg
+#print axioms LibHolder4.le_mul2

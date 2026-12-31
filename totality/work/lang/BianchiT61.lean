@@ -92,3 +92,14 @@ end BianchiT61
 #print axioms BianchiT61.tors3_ne
 #print axioms BianchiT61.tors5
 #print axioms BianchiT61.tors5_ne
+
+#print axioms BianchiT61.t3_0
+#print axioms BianchiT61.t3_1
+#print axioms BianchiT61.t3_2
+#print axioms BianchiT61.t3_3
+#print axioms BianchiT61.t3_4
+#print axioms BianchiT61.t5_0
+#print axioms BianchiT61.t5_1
+#print axioms BianchiT61.t5_2
+#print axioms BianchiT61.t5_3
+#print axioms BianchiT61.t5_4

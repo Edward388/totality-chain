@@ -171,3 +171,9 @@ end LibPockMulti
 
 #print axioms LibPockMulti.Fp_dvd
 #print axioms LibPockMulti.pock_multi
+
+#print axioms LibPockMulti.dvd_of_dvd_pow
+#print axioms LibPockMulti.dvd_tr
+#print axioms LibPockMulti.not_dvd_Fp
+#print axioms LibPockMulti.cop_Fp
+#print axioms LibPockMulti.all_prime

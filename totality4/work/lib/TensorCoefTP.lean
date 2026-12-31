@@ -98,3 +98,7 @@ end LibTensorCoefTP
 #print axioms LibTensorCoefTP.k4_c2
 #print axioms LibTensorCoefTP.k4_c3
 #print axioms LibTensorCoefTP.k4_c4
+
+#print axioms LibTensorCoefTP.coeff_P4
+#print axioms LibTensorCoefTP.Dm_k4
+#print axioms LibTensorCoefTP.sgc

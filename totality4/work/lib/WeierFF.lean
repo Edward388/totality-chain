@@ -32,3 +32,5 @@ theorem count_ff :
 end LibWeierFF
 
 #print axioms LibWeierFF.count_ff
+
+#print axioms LibWeierFF.inv2

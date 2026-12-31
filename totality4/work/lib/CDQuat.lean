@@ -112,3 +112,5 @@ end LibCDQuat
 #print axioms LibCDQuat.qm_assoc
 #print axioms LibCDQuat.qm_qc
 #print axioms LibCDQuat.qn_qc
+
+#print axioms LibCDQuat.sg2

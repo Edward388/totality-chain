@@ -40,3 +40,5 @@ end LibSU2Cassini
 
 #print axioms LibSU2Cassini.cassini
 #print axioms LibSU2Cassini.haar_moments
+
+#print axioms LibSU2Cassini.pcN_zero_succ

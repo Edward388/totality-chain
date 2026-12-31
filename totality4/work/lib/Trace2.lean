@@ -56,3 +56,5 @@ end LibTrace2
 
 #print axioms LibTrace2.tr_step
 #print axioms LibTrace2.tr_pow
+
+#print axioms LibTrace2.tr_pow_aux

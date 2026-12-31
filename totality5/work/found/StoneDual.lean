@@ -203,3 +203,7 @@ end Found
 #print axioms Found.StoneD.pt_surj
 #print axioms Found.StoneD.spec_map
 #print axioms Found.StoneD.spec_map_cont
+#print axioms Found.StoneD.mL_mem
+#print axioms Found.StoneD.mL_mem'
+#print axioms Found.StoneD.pick
+#print axioms Found.StoneD.v_mL

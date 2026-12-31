@@ -224,3 +224,5 @@ end Found.Owf39
 #print axioms Found.Owf39.pow_two_mul
 #print axioms Found.Owf39.hyb_chain
 #print axioms Found.Owf39.hyb_full
+#print axioms Found.Owf39.app_nil3
+#print axioms Found.Owf39.sumL_pre

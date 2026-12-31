@@ -64,3 +64,5 @@ end LibTMIR
 
 #print axioms LibTMIR.close_rndI
 #print axioms LibTMIR.rep_round_int
+
+#print axioms LibTMIR.le_nat_close

@@ -125,3 +125,7 @@ end LibEta27Red
 #print axioms LibEta27Red.s6m_refl
 #print axioms LibEta27Red.A1_ext
 #print axioms LibEta27Red.eta27_red
+
+#print axioms LibEta27Red.od27_eq
+#print axioms LibEta27Red.sqN_big_pos
+#print axioms LibEta27Red.sqN_big_neg

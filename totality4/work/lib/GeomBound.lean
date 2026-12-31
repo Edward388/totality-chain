@@ -60,3 +60,5 @@ end LibGeomB
 #print axioms LibGeomB.gsum_id
 #print axioms LibGeomB.gsum_le
 #print axioms LibGeomB.tail_le
+
+#print axioms LibGeomB.pw_nn

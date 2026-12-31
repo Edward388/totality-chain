@@ -162,3 +162,9 @@ end Found
 #print axioms Found.Lind.fv_presF
 #print axioms Found.Lind.fv_theta
 #print axioms Found.Lind.fv_Ch
+#print axioms Found.Lind.fv_mono
+#print axioms Found.Lind.fv_allN
+#print axioms Found.Lind.fv_conjL
+#print axioms Found.Lind.allLt_idx
+#print axioms Found.Lind.allLt_shift
+#print axioms Found.Lind.fv_chain

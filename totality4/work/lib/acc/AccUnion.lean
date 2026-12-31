@@ -105,3 +105,7 @@ end LibAccUnion
 #print axioms LibAccUnion.union_cnt
 #print axioms LibAccUnion.sumC_rare
 #print axioms LibAccUnion.union_rounds
+
+#print axioms LibAccUnion.cntV_mono
+#print axioms LibAccUnion.cntT_zero
+#print axioms LibAccUnion.cnt_sumI

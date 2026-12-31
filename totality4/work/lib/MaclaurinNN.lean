@@ -73,3 +73,5 @@ theorem maclaurin_nn (hdec : ∀ a : R, a = K.zero ∨ a ≠ K.zero) (h10 : K.on
 end LibMaclaurinNN
 #print axioms LibMaclaurinNN.esym_zero_next
 #print axioms LibMaclaurinNN.maclaurin_nn
+
+#print axioms LibMaclaurinNN.lc_pow_nn

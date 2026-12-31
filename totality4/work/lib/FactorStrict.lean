@@ -165,3 +165,9 @@ end LibFactorStrict
 #print axioms LibFactorStrict.dich7
 #print axioms LibFactorStrict.factorS7
 #print axioms LibFactorStrict.factorS163
+
+#print axioms LibFactorStrict.consS
+#print axioms LibFactorStrict.factorS11
+#print axioms LibFactorStrict.factorS19
+#print axioms LibFactorStrict.factorS43
+#print axioms LibFactorStrict.factorS67

@@ -102,3 +102,5 @@ end LibASym3G
 #print axioms LibASym3G.sym3_global_inert
 #print axioms LibASym3G.sym3c_mult7
 #print axioms LibASym3G.sym3c_mult163
+
+#print axioms LibASym3G.powZ_nat

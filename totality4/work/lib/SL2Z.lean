@@ -226,3 +226,9 @@ end LibSL2Z
 #print axioms LibSL2Z.t_step
 #print axioms LibSL2Z.main
 #print axioms LibSL2Z.sl2z_gen
+
+#print axioms LibSL2Z.gen_sS3
+#print axioms LibSL2Z.det_e12Z
+#print axioms LibSL2Z.det_sS
+#print axioms LibSL2Z.t_entries
+#print axioms LibSL2Z.s_entries

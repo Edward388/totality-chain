@@ -87,3 +87,5 @@ end LibCharSymConj
 #print axioms LibCharSymConj.s3_congr
 #print axioms LibCharSymConj.c_s2_sim
 #print axioms LibCharSymConj.c_s3_sim
+
+#print axioms LibCharSymConj.s2_congr

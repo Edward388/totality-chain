@@ -58,3 +58,9 @@ end LibAOddMod4
 #print axioms LibAOddMod4.odd_sq_pow
 #print axioms LibAOddMod4.nval_one4
 #print axioms LibAOddMod4.perfect_one4
+
+#print axioms LibAOddMod4.one4_mul
+#print axioms LibAOddMod4.one4_pow
+#print axioms LibAOddMod4.odd_sq
+#print axioms LibAOddMod4.even_one4
+#print axioms LibAOddMod4.all_even_one4

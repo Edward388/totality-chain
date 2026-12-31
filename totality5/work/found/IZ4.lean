@@ -233,3 +233,8 @@ end Found
 #print axioms Found.IZ.att_uniq
 #print axioms Found.IZ.att_exists
 #print axioms Found.IZ.val_exists
+#print axioms Found.IZ.def_InG
+#print axioms Found.IZ.InG_resp
+#print axioms Found.IZ.G_resp
+#print axioms Found.IZ.def_G
+#print axioms Found.IZ.val_uniq

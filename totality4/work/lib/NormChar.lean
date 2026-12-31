@@ -109,3 +109,12 @@ end LibNormChar
 #print axioms LibNormChar.t_top
 #print axioms LibNormChar.MA_xc
 #print axioms LibNormChar.norm_char
+
+#print axioms LibNormChar.coeff_tpow_lt
+#print axioms LibNormChar.coeff_tpow_top
+#print axioms LibNormChar.coeff_qneg
+#print axioms LibNormChar.MA_sub
+#print axioms LibNormChar.beq_self
+#print axioms LibNormChar.beq_ne
+#print axioms LibNormChar.idM_ne
+#print axioms LibNormChar.idM_eq

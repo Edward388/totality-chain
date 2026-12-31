@@ -51,3 +51,5 @@ end LibCircDiag
 
 #print axioms LibCircDiag.circ_F
 #print axioms LibCircDiag.diag
+
+#print axioms LibCircDiag.swap_pw

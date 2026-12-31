@@ -77,3 +77,5 @@ end LibE2KronCor
 #print axioms LibE2KronCor.e2_kron3
 #print axioms LibE2KronCor.e2_kron_id
 #print axioms LibE2KronCor.e2_kron_self
+
+#print axioms LibE2KronCor.sq_C2

@@ -283,3 +283,19 @@ theorem co_run (xs : List (List Bool)) (q : List IIns) (o k G B a12 a5 a6 Nn : N
 end Found.Pnp1591
 
 #print axioms Found.Pnp1591.co_run
+#print axioms Found.Pnp1591.sy
+#print axioms Found.Pnp1591.Lt
+#print axioms Found.Pnp1591.obi
+#print axioms Found.Pnp1591.gi
+#print axioms Found.Pnp1591.inG
+#print axioms Found.Pnp1591.gout
+#print axioms Found.Pnp1591.lb
+#print axioms Found.Pnp1591.ub
+#print axioms Found.Pnp1591.lw
+#print axioms Found.Pnp1591.uw
+#print axioms Found.Pnp1591.outW
+#print axioms Found.Pnp1591.inW
+#print axioms Found.Pnp1591.lwn
+#print axioms Found.Pnp1591.le4_abs
+#print axioms Found.Pnp1591.coB_eq
+#print axioms Found.Pnp1591.offB_t

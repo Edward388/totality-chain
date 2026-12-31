@@ -148,3 +148,12 @@ end Found
 #print axioms Found.TP.py_std
 #print axioms Found.TP.lvl_box
 #print axioms Found.TP.hh_low
+#print axioms Found.TP.lin_const'
+#print axioms Found.TP.natF_le
+#print axioms Found.TP.natF_lt_inv
+#print axioms Found.TP.natF_inj
+#print axioms Found.TP.lvl_le
+#print axioms Found.TP.lvl_boxv
+#print axioms Found.TP.vlow_in
+#print axioms Found.TP.hlow_ne
+#print axioms Found.TP.hlow_eq

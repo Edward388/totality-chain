@@ -85,3 +85,5 @@ end LibHeckeUnique
 
 #print axioms LibHeckeUnique.pow_eq
 #print axioms LibHeckeUnique.hecke_unique
+
+#print axioms LibHeckeUnique.unique_aux

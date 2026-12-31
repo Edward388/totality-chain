@@ -262,3 +262,15 @@ end Found
 #print axioms Found.AK.ack_A
 #print axioms Found.AK.extract
 #print axioms Found.AK.ack_meta
+#print axioms Found.AK.allLt_ren
+#print axioms Found.AK.up_lt
+#print axioms Found.AK.σc_lt
+#print axioms Found.AK.SL_resp
+#print axioms Found.AK.mem_gapp_l
+#print axioms Found.AK.mem_gapp_r
+#print axioms Found.AK.mem_gapp_inv
+#print axioms Found.AK.ackIn_mono
+#print axioms Found.AK.ack_in
+#print axioms Found.AK.rlist_mem
+#print axioms Found.AK.rlist_l0
+#print axioms Found.AK.clo_sat

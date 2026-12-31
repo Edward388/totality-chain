@@ -182,3 +182,12 @@ end LibAOddPerfectNo3
 #print axioms LibAOddPerfectNo3.chain_distinct
 #print axioms LibAOddPerfectNo3.ppT_le
 #print axioms LibAOddPerfectNo3.no3_lt7
+
+#print axioms LibAOddPerfectNo3.ratio
+#print axioms LibAOddPerfectNo3.qqT_pos
+#print axioms LibAOddPerfectNo3.gap46
+#print axioms LibAOddPerfectNo3.gap1012
+#print axioms LibAOddPerfectNo3.gap1618
+#print axioms LibAOddPerfectNo3.chain_gt
+#print axioms LibAOddPerfectNo3.valid6
+#print axioms LibAOddPerfectNo3.pos6

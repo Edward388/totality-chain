@@ -140,3 +140,10 @@ end LibPrimGen
 #print axioms LibPrimGen.dist_pl
 #print axioms LibPrimGen.gen_all
 #print axioms LibPrimGen.gen_Fp
+
+#print axioms LibPrimGen.mem_dec
+#print axioms LibPrimGen.len_pl
+#print axioms LibPrimGen.mem_pl
+#print axioms LibPrimGen.ex_add
+#print axioms LibPrimGen.pw_ne
+#print axioms LibPrimGen.pw_add'

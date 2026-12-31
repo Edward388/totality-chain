@@ -115,3 +115,5 @@ end LibCubic
 #print axioms LibCubic.chi3_nontrivial
 #print axioms LibCubic.omega_props
 #print axioms LibCubic.chi3_sum_zero
+
+#print axioms LibCubic.e_pos

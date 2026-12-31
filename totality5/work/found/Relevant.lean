@@ -182,3 +182,7 @@ end Found
 #print axioms Found.Lin.ofHA_weakening
 #print axioms Found.Lin.ofHA_contraction
 #print axioms Found.Lin.relAffToHA
+#print axioms Found.Lin.RM.tens_n
+#print axioms Found.Lin.RM.tens_e
+#print axioms Found.Lin.RM.ctx_bang
+#print axioms Found.Lin.RM.key

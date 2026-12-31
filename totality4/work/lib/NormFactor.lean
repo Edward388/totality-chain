@@ -137,3 +137,8 @@ end LibNormFactor
 #print axioms LibNormFactor.nlist
 #print axioms LibNormFactor.norm_factor
 #print axioms LibNormFactor.nf163
+
+#print axioms LibNormFactor.atomN_of_neg
+#print axioms LibNormFactor.p163
+#print axioms LibNormFactor.n163
+#print axioms LibNormFactor.pm163

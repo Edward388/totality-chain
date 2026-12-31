@@ -116,3 +116,6 @@ end LibOct256A
 
 #print axioms LibOct256A.stepA
 #print axioms LibOct256A.stepC
+
+#print axioms LibOct256A.sq_zero
+#print axioms LibOct256A.leg_eq_of_prod

@@ -139,3 +139,8 @@ end Found
 #print axioms Found.OP.fill
 #print axioms Found.OP.fill_ext
 #print axioms Found.OP.fill_start
+#print axioms Found.OP.castT_rfl
+#print axioms Found.OP.castT_back
+#print axioms Found.OP.castT_self
+#print axioms Found.OP.castT_app
+#print axioms Found.OP.cof_empty

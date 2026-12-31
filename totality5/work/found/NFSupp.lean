@@ -81,3 +81,5 @@ end Found
 #print axioms Found.NFU.act_congr
 #print axioms Found.NFU.supp_act
 #print axioms Found.NFU.tact
+#print axioms Found.NFU.peq_symm
+#print axioms Found.NFU.peq_trans

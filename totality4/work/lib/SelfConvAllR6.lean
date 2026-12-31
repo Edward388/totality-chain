@@ -79,3 +79,5 @@ end LibSelfConvAllR6
 
 #print axioms LibSelfConvAllR6.identity
 #print axioms LibSelfConvAllR6.all_r
+
+#print axioms LibSelfConvAllR6.le_add_nn

@@ -70,3 +70,7 @@ end LibSymMono
 
 #print axioms LibSymMono.esym_mono
 #print axioms LibSymMono.hh_mono2
+
+#print axioms LibSymMono.LeL_nn_l
+#print axioms LibSymMono.LeL_nn_r
+#print axioms LibSymMono.hstep_mono

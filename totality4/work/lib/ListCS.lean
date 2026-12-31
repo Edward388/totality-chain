@@ -95,3 +95,10 @@ end LibListCS
 #print axioms LibListCS.lag_id
 #print axioms LibListCS.list_cs
 #print axioms LibListCS.p3_sq
+
+#print axioms LibListCS.lin_eq
+#print axioms LibListCS.lin_nonneg
+#print axioms LibListCS.lag_nonneg
+#print axioms LibListCS.sF_p2
+#print axioms LibListCS.sF_p3
+#print axioms LibListCS.sF_p4

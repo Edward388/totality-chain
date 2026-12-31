@@ -204,3 +204,11 @@ end LibPair20A
 #print axioms LibPair20A.pairA11
 #print axioms LibPair20A.pairA22
 #print axioms LibPair20A.relA
+
+#print axioms LibPair20A.f1_bound
+#print axioms LibPair20A.f1_s
+#print axioms LibPair20A.f2_s
+#print axioms LibPair20A.b_ndvd
+#print axioms LibPair20A.a_ndvd
+#print axioms LibPair20A.two_ndvd
+#print axioms LibPair20A.dB_t

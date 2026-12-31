@@ -125,3 +125,20 @@ end BianchiT97
 #print axioms BianchiT97.tors3_ne
 #print axioms BianchiT97.tors5
 #print axioms BianchiT97.tors5_ne
+
+#print axioms BianchiT97.t3_0
+#print axioms BianchiT97.t3_1
+#print axioms BianchiT97.t3_2
+#print axioms BianchiT97.t3_3
+#print axioms BianchiT97.t3_4
+#print axioms BianchiT97.t3_5
+#print axioms BianchiT97.t3_6
+#print axioms BianchiT97.t3_7
+#print axioms BianchiT97.t5_0
+#print axioms BianchiT97.t5_1
+#print axioms BianchiT97.t5_2
+#print axioms BianchiT97.t5_3
+#print axioms BianchiT97.t5_4
+#print axioms BianchiT97.t5_5
+#print axioms BianchiT97.t5_6
+#print axioms BianchiT97.t5_7

@@ -116,3 +116,5 @@ end LibLind17
 #print axioms LibLind17.w_not17
 #print axioms LibLind17.finalP
 #print axioms LibLind17.final17
+
+#print axioms LibLind17.p17

@@ -191,3 +191,10 @@ end Found.Pnp2112
 #print axioms Found.Pnp2112.lckZ_c
 #print axioms Found.Pnp2112.fN_c
 #print axioms Found.Pnp2112.chk_congr
+#print axioms Found.Pnp2112.rb_c
+#print axioms Found.Pnp2112.cof_c
+#print axioms Found.Pnp2112.jAny_c
+#print axioms Found.Pnp2112.lckB_congr
+#print axioms Found.Pnp2112.anyB_congr
+#print axioms Found.Pnp2112.prC_congr
+#print axioms Found.Pnp2112.zrow_c

@@ -451,3 +451,9 @@ end Found.Pnp56
 #print axioms Found.Pnp56.pop_erase
 #print axioms Found.Pnp56.jmp_turn
 #print axioms Found.Pnp56.code_len
+#print axioms Found.Pnp56.lt_addR
+#print axioms Found.Pnp56.bAA
+#print axioms Found.Pnp56.k_eq
+#print axioms Found.Pnp56.wrt_id_of
+#print axioms Found.Pnp56.ist_look
+#print axioms Found.Pnp56.keep_ist

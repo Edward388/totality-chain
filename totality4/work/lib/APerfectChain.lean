@@ -155,3 +155,10 @@ end LibAPerfectChain
 #print axioms LibAPerfectChain.valid14
 #print axioms LibAPerfectChain.no35_lt15
 #print axioms LibAPerfectChain.no357_lt27
+
+#print axioms LibAPerfectChain.and_true'
+#print axioms LibAPerfectChain.qqT_eq
+#print axioms LibAPerfectChain.len_le
+#print axioms LibAPerfectChain.pos14
+#print axioms LibAPerfectChain.valid26
+#print axioms LibAPerfectChain.pos26

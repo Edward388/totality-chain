@@ -101,3 +101,5 @@ end LibTridiagEig
 #print axioms LibTridiagEig.pick_out
 #print axioms LibTridiagEig.split3
 #print axioms LibTridiagEig.tri_eig
+
+#print axioms LibTridiagEig.pick_le

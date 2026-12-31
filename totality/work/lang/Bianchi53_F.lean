@@ -29,3 +29,8 @@ theorem det_minor : det LibInt.intR 163 S0 = (-416 : Int) := (t852).trans final
 theorem det_ne : det LibInt.intR 163 S0 ≠ 0 := fun h => Int.noConfusion (det_minor.symm.trans h)
 
 end Bianchi53
+
+#print axioms Bianchi53.FS
+#print axioms Bianchi53.final
+#print axioms Bianchi53.det_minor
+#print axioms Bianchi53.det_ne

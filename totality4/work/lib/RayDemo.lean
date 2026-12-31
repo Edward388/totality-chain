@@ -84,3 +84,16 @@ end LibRayDemo
 #print axioms LibRayDemo.ry1
 #print axioms LibRayDemo.ry2
 #print axioms LibRayDemo.ry3
+
+#print axioms LibRayDemo.ry1_homog
+#print axioms LibRayDemo.ry1_deh
+#print axioms LibRayDemo.ry1_q
+#print axioms LibRayDemo.ry1_nn
+#print axioms LibRayDemo.ry2_homog
+#print axioms LibRayDemo.ry2_deh
+#print axioms LibRayDemo.ry2_q
+#print axioms LibRayDemo.ry2_nn
+#print axioms LibRayDemo.ry3_homog
+#print axioms LibRayDemo.ry3_deh
+#print axioms LibRayDemo.ry3_q
+#print axioms LibRayDemo.ry3_nn

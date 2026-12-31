@@ -100,3 +100,7 @@ end Found
 
 #print axioms Found.KC.truth
 #print axioms Found.KC.kripke_completeness
+#print axioms Found.KC.filt_gen
+#print axioms Found.KC.filt_of_gen
+#print axioms Found.KC.extend
+#print axioms Found.KC.tops

@@ -138,3 +138,5 @@ end LibDLog
 #print axioms LibDLog.pw_inj
 #print axioms LibDLog.dlog_mul
 #print axioms LibDLog.chi_mul
+
+#print axioms LibDLog.srch_spec

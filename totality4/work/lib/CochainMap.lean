@@ -129,3 +129,9 @@ end LibCochainMap
 #print axioms LibCochainMap.coh_map_add
 #print axioms LibCochainMap.coh_map_smul
 #print axioms LibCochainMap.homotopic
+
+#print axioms LibCochainMap.cobd_sub
+#print axioms LibCochainMap.cocyc_sub
+#print axioms LibCochainMap.coh_refl
+#print axioms LibCochainMap.coh_symm
+#print axioms LibCochainMap.after_cocyc

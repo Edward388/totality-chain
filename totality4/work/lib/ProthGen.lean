@@ -122,3 +122,10 @@ end LibProthGen
 #print axioms LibProthGen.proth_test
 #print axioms LibProthGen.p7681
 #print axioms LibProthGen.p40961
+
+#print axioms LibProthGen.pc_val
+#print axioms LibProthGen.sqc_val
+#print axioms LibProthGen.proth_calc
+#print axioms LibProthGen.p13
+#print axioms LibProthGen.p97
+#print axioms LibProthGen.p3329

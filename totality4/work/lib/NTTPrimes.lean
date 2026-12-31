@@ -24,3 +24,6 @@ end LibNTTPrimes
 #print axioms LibNTTPrimes.p998244353
 #print axioms LibNTTPrimes.p754974721
 #print axioms LibNTTPrimes.f5_comp
+
+#print axioms LibNTTPrimes.p167772161
+#print axioms LibNTTPrimes.p469762049

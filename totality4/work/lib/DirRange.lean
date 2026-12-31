@@ -174,3 +174,16 @@ end LibDirRange
 #print axioms LibDirRange.coll_one
 #print axioms LibDirRange.inner_coll
 #print axioms LibDirRange.dconv_D2
+
+#print axioms LibDirRange.mem_app
+#print axioms LibDirRange.mem_rg
+#print axioms LibDirRange.beq_false_of_ne
+#print axioms LibDirRange.beq_true_of_eq
+#print axioms LibDirRange.az
+#print axioms LibDirRange.za
+#print axioms LibDirRange.coll_zero
+#print axioms LibDirRange.pad
+#print axioms LibDirRange.upto_rg
+#print axioms LibDirRange.mul_ne
+#print axioms LibDirRange.mul_ne'
+#print axioms LibDirRange.dconv_D2n

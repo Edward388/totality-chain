@@ -103,3 +103,8 @@ end LibFibModP
 #print axioms LibFibModP.fib_rank_plus
 #print axioms LibFibModP.fib_rank_minus
 #print axioms LibFibModP.fib10_mod11
+
+#print axioms LibFibModP.D_five
+#print axioms LibFibModP.two_ne
+#print axioms LibFibModP.two_pow
+#print axioms LibFibModP.p11

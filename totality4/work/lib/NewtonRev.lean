@@ -91,3 +91,6 @@ end LibNewtonRev
 
 #print axioms LibNewtonRev.mul_ne
 #print axioms LibNewtonRev.rev_ne
+
+#print axioms LibNewtonRev.pw_ne
+#print axioms LibNewtonRev.cancel_scale

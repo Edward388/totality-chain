@@ -49,3 +49,5 @@ end LibBinomTransLC
 #print axioms LibBinomTransLC.btr_rec
 #print axioms LibBinomTransLC.btr_lc
 #print axioms LibBinomTransLC.btr_shift_lc
+
+#print axioms LibBinomTransLC.one_lc

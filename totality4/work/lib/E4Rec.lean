@@ -154,3 +154,6 @@ end LibE4Rec
 #print axioms LibE4Rec.D3_Z
 #print axioms LibE4Rec.D4_e4
 #print axioms LibE4Rec.c4_e4
+
+#print axioms LibE4Rec.q_neg
+#print axioms LibE4Rec.Q3_neg

@@ -86,3 +86,7 @@ end Found
 
 #print axioms Found.Gt.chiN
 #print axioms Found.Gt.jepi_loc
+#print axioms Found.Gt.hitQ_move
+#print axioms Found.Gt.hitQ_pull
+#print axioms Found.Gt.hitQ_eq
+#print axioms Found.Gt.chiS_closed

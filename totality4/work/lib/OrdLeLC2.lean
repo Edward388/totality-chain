@@ -39,3 +39,5 @@ end LibOrdLeLC2
 
 #print axioms LibOrdLeLC2.t1
 #print axioms LibOrdLeLC2.t_rat
+
+#print axioms LibOrdLeLC2.step'

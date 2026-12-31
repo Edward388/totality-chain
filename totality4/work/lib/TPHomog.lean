@@ -57,3 +57,5 @@ end LibTPHomog
 #print axioms LibTPHomog.prod_geom
 #print axioms LibTPHomog.inv_det_trz
 #print axioms LibTPHomog.coeff_inv_det
+
+#print axioms LibTPHomog.mul_build

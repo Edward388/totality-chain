@@ -214,3 +214,12 @@ end LibAJMult2
 #print axioms LibAJMult2.amultJ
 #print axioms LibAJMult2.amultJ7
 #print axioms LibAJMult2.amultJ163
+
+#print axioms LibAJMult2.pw_one_base
+#print axioms LibAJMult2.aJ_empty
+#print axioms LibAJMult2.aJ_inert_once
+#print axioms LibAJMult2.multJ_of
+#print axioms LibAJMult2.amultJ11
+#print axioms LibAJMult2.amultJ19
+#print axioms LibAJMult2.amultJ43
+#print axioms LibAJMult2.amultJ67

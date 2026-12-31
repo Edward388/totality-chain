@@ -106,3 +106,9 @@ end LibLucasDbl
 #print axioms LibLucasDbl.V_mul
 #print axioms LibLucasDbl.V_dbl
 #print axioms LibLucasDbl.U_dbl2
+
+#print axioms LibLucasDbl.pw_add'
+#print axioms LibLucasDbl.mul_pw'
+#print axioms LibLucasDbl.V_emb2
+#print axioms LibLucasDbl.V_emb
+#print axioms LibLucasDbl.pw_emb

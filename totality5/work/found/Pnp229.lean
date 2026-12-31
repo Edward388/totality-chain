@@ -196,3 +196,13 @@ end Found.Pnp229
 #print axioms Found.Pnp229.code_lt
 #print axioms Found.Pnp229.count_by
 #print axioms Found.Pnp229.nech_block
+#print axioms Found.Pnp229.bv_le1
+#print axioms Found.Pnp229.bv_inj
+#print axioms Found.Pnp229.side2
+#print axioms Found.Pnp229.cU_lt
+#print axioms Found.Pnp229.len_mapN
+#print axioms Found.Pnp229.mem_mapN
+#print axioms Found.Pnp229.dist_mapN
+#print axioms Found.Pnp229.pow_add4
+#print axioms Found.Pnp229.pow_odd
+#print axioms Found.Pnp229.pow_mono4

@@ -192,3 +192,5 @@ end Found
 #print axioms Found.IZ.choice_fam
 #print axioms Found.IZ.def_PSG
 #print axioms Found.IZ.pt_val
+#print axioms Found.IZ.P_resp
+#print axioms Found.IZ.def_Ept

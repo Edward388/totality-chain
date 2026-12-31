@@ -85,3 +85,6 @@ end LibASU2
 #print axioms LibASU2.chi_negtwo
 #print axioms LibASU2.chi_zero
 #print axioms LibASU2.chi_zero_init
+
+#print axioms LibASU2.chi_two_pair
+#print axioms LibASU2.chi_negtwo_pair

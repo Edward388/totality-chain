@@ -254,3 +254,15 @@ end LibEulerFF
 #print axioms LibEulerFF.euler_pm
 #print axioms LibEulerFF.euler_sq
 #print axioms LibEulerFF.euler_hard
+
+#print axioms LibEulerFF.len_app
+#print axioms LibEulerFF.len_map
+#print axioms LibEulerFF.mem_map_inv
+#print axioms LibEulerFF.mem_app_l
+#print axioms LibEulerFF.mem_app_r
+#print axioms LibEulerFF.mem_of_memB
+#print axioms LibEulerFF.not_mem_of_memB
+#print axioms LibEulerFF.go_sup
+#print axioms LibEulerFF.go_sub
+#print axioms LibEulerFF.sq_eq
+#print axioms LibEulerFF.units_ne

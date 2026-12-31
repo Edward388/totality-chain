@@ -408,3 +408,5 @@ end Found.Pnp2109
 #print axioms Found.Pnp2109.dZ_cone
 #print axioms Found.Pnp2109.all_chk
 #print axioms Found.Pnp2109.sound_accU
+#print axioms Found.Pnp2109.app_assoc'
+#print axioms Found.Pnp2109.num_code

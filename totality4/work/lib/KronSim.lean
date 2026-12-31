@@ -72,3 +72,5 @@ end LibKronSim
 #print axioms LibKronSim.flk_mul
 #print axioms LibKronSim.sim_tensor
 #print axioms LibKronSim.rs_diag_gen
+
+#print axioms LibKronSim.rng2

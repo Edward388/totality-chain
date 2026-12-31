@@ -40,3 +40,5 @@ end LibSU2SatakeTop
 
 #print axioms LibSU2SatakeTop.prod_top
 #print axioms LibSU2SatakeTop.sat_top
+
+#print axioms LibSU2SatakeTop.prod_scale

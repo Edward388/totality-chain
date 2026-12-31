@@ -148,3 +148,5 @@ end Found
 #print axioms Found.Gt.assoc_rl
 #print axioms Found.Gt.assoc_arr
 #print axioms Found.Gt.SynCat
+#print axioms Found.Gt.comp_resp_dir
+#print axioms Found.Gt.agree2

@@ -206,3 +206,7 @@ end LibPairSymB
 #print axioms LibPairSymB.sq_ndvd
 #print axioms LibPairSymB.pairB12
 #print axioms LibPairSymB.pairB21
+
+#print axioms LibPairSymB.hp'
+#print axioms LibPairSymB.ab_ndvd
+#print axioms LibPairSymB.b_ndvd

@@ -86,3 +86,5 @@ end LibEsymCG2
 #print axioms LibEsymCG2.sq_perm
 #print axioms LibEsymCG2.two_ways
 #print axioms LibEsymCG2.sym2_cg
+
+#print axioms LibEsymCG2.ee_of_perm

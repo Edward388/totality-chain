@@ -74,3 +74,5 @@ end LibDetUpper
 #print axioms LibDetUpper.det_split0
 #print axioms LibDetUpper.det_col0_zero
 #print axioms LibDetUpper.det_upper
+
+#print axioms LibDetUpper.rng_split

@@ -176,3 +176,16 @@ end LibASTrace
 #print axioms LibASTrace.len_trP
 #print axioms LibASTrace.not_allZ_trP
 #print axioms LibASTrace.trc_ex
+
+#print axioms LibASTrace.ev_zeros_app
+#print axioms LibASTrace.ev_frobP
+#print axioms LibASTrace.allFx_zeros
+#print axioms LibASTrace.allFx_app
+#print axioms LibASTrace.allFx_frobP
+#print axioms LibASTrace.allFx_addP
+#print axioms LibASTrace.allFx_trP
+#print axioms LibASTrace.len_zeros_app
+#print axioms LibASTrace.len_frobP
+#print axioms LibASTrace.len_addP_le
+#print axioms LibASTrace.two_le_pow
+#print axioms LibASTrace.find_ne

@@ -100,3 +100,6 @@ end LibMixTower
 #print axioms LibMixTower.step_prime
 #print axioms LibMixTower.deg_mult
 #print axioms LibMixTower.ell_any
+
+#print axioms LibMixTower.pow_one'
+#print axioms LibMixTower.not_one

@@ -62,3 +62,6 @@ theorem sq_distrib (A B d W : Nat) (hd : 0 < d) (hAB : ∀ c, c ∣ A → c ∣ 
 end LibSqDistrib
 
 #print axioms LibSqDistrib.sq_distrib
+
+#print axioms LibSqDistrib.pos_left
+#print axioms LibSqDistrib.pos_right

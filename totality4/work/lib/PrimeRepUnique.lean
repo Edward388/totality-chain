@@ -134,3 +134,7 @@ end LibPrimeRepUnique
 #print axioms LibPrimeRepUnique.m_zero
 #print axioms LibPrimeRepUnique.same_root
 #print axioms LibPrimeRepUnique.prime_rep_unique
+
+#print axioms LibPrimeRepUnique.natAbs_zero
+#print axioms LibPrimeRepUnique.nat_mul_zero
+#print axioms LibPrimeRepUnique.sq_zero

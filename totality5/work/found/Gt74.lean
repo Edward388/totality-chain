@@ -107,3 +107,5 @@ end Found
 #print axioms Found.Gt.DirP
 #print axioms Found.Gt.dir_wd
 #print axioms Found.Gt.valL_spec
+#print axioms Found.Gt.dir_side
+#print axioms Found.Gt.lift_ex

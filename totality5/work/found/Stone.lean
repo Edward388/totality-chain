@@ -71,3 +71,7 @@ end Found
 #print axioms Found.Stone.rep_reflects
 #print axioms Found.Stone.rep_inj
 #print axioms Found.Stone.rep_neg
+#print axioms Found.Stone.rep_top
+#print axioms Found.Stone.rep_bot
+#print axioms Found.Stone.rep_meet
+#print axioms Found.Stone.rep_join

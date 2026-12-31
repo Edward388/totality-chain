@@ -66,3 +66,5 @@ end LibPsatzMul
 #print axioms LibPsatzMul.mult_pos
 #print axioms LibPsatzMul.psatzM_sound
 #print axioms LibPsatzMul.amgm_demo
+
+#print axioms LibPsatzMul.pm_ok

@@ -272,3 +272,14 @@ end Found
 #print axioms Found.IZ.bnd_mono
 #print axioms Found.IZ.bnd_ex
 #print axioms Found.IZ.witness_bound
+#print axioms Found.IZ.eqc
+#print axioms Found.IZ.def_pw
+#print axioms Found.IZ.upd_σ
+#print axioms Found.IZ.psi_agree
+#print axioms Found.IZ.upd_upd
+#print axioms Found.IZ.upd_comm
+#print axioms Found.IZ.upd_ρ2
+#print axioms Found.IZ.def_Bnd2
+#print axioms Found.IZ.empty_ord
+#print axioms Found.IZ.mixk_lt
+#print axioms Found.IZ.mixk_ge

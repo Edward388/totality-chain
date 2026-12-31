@@ -70,3 +70,5 @@ end LibLCUnimodal
 #print axioms LibLCUnimodal.le_cancel_add_right
 #print axioms LibLCUnimodal.C_le_succ
 #print axioms LibLCUnimodal.C_succ_le
+
+#print axioms LibLCUnimodal.key

@@ -106,3 +106,8 @@ end LibNewtonK5Pos
 
 #print axioms LibNewtonK5Pos.h5_nonneg_of
 #print axioms LibNewtonK5Pos.pairs_self_nonneg
+
+#print axioms LibNewtonK5Pos.p7_cat
+#print axioms LibNewtonK5Pos.p8_cat
+#print axioms LibNewtonK5Pos.inner_nonneg
+#print axioms LibNewtonK5Pos.pairs_nonneg

@@ -88,3 +88,6 @@ end LibOrbitPrime
 
 #print axioms LibOrbitPrime.prime_noper
 #print axioms LibOrbitPrime.orbit_prime
+
+#print axioms LibOrbitPrime.per_euclid
+#print axioms LibOrbitPrime.le_of_dvd'

@@ -103,3 +103,7 @@ end LibDiagSum
 #print axioms LibDiagSum.sq_succ
 #print axioms LibDiagSum.tri_split
 #print axioms LibDiagSum.diag_split
+
+#print axioms LibDiagSum.add_comm_nat
+#print axioms LibDiagSum.row_ext
+#print axioms LibDiagSum.col_ext

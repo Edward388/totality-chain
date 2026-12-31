@@ -168,3 +168,15 @@ end Found
 #print axioms Found.Fg.TabP.def_CUniq
 #print axioms Found.Fg.TabP.def_CTrans
 #print axioms Found.Fg.TabP.def_Tab
+#print axioms Found.Fg.defFE_of
+#print axioms Found.Fg.defFE_allTu
+#print axioms Found.Fg.defFE_exTu
+#print axioms Found.Fg.defFE_imp
+#print axioms Found.Fg.defFE_dec
+#print axioms Found.Fg.defFE_R1
+#print axioms Found.Fg.defFE_R2
+#print axioms Found.Fg.TabP.def_UnaryLast
+#print axioms Found.Fg.TabP.def_InitSym
+#print axioms Found.Fg.TabP.def_MoveOK
+#print axioms Found.Fg.TabP.def_Trans
+#print axioms Found.Fg.TabP.def_CAcc

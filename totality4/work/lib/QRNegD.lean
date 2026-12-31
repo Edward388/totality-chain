@@ -123,3 +123,9 @@ end LibQRNegD
 #print axioms LibQRNegD.sq_neg_one
 #print axioms LibQRNegD.neg_one_sq
 #print axioms LibQRNegD.negd_sq
+
+#print axioms LibQRNegD.even_or_odd
+#print axioms LibQRNegD.one_pow'
+#print axioms LibQRNegD.mul_pow'
+#print axioms LibQRNegD.not_dv_small
+#print axioms LibQRNegD.not_dv_of_pow_one

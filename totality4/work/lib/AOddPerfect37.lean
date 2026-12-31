@@ -168,3 +168,10 @@ end LibAOddPerfect37
 #print axioms LibAOddPerfect37.not_perfect_371113
 #print axioms LibAOddPerfect37.b_zero
 #print axioms LibAOddPerfect37.not_perfect_371317
+
+#print axioms LibAOddPerfect37.p13
+#print axioms LibAOddPerfect37.no13_sig11
+#print axioms LibAOddPerfect37.no13_sig7
+#print axioms LibAOddPerfect37.no17_sig7
+#print axioms LibAOddPerfect37.nvalM
+#print axioms LibAOddPerfect37.nvalN

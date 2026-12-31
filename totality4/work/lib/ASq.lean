@@ -130,3 +130,6 @@ end LibASq
 #print axioms LibASq.not_dv_cj
 #print axioms LibASq.sq_ne
 #print axioms LibASq.a_sq
+
+#print axioms LibASq.mem_cons3'
+#print axioms LibASq.mem_of3

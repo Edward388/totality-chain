@@ -98,3 +98,5 @@ end LibTrForm
 #print axioms LibTrForm.sig_decomp
 #print axioms LibTrForm.term
 #print axioms LibTrForm.tr_form
+
+#print axioms LibTrForm.hab_m1

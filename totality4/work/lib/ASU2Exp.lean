@@ -155,3 +155,9 @@ end LibASU2Exp
 #print axioms LibASU2Exp.expand
 #print axioms LibASU2Exp.ballot_par
 #print axioms LibASU2Exp.ballot_diag
+
+#print axioms LibASU2Exp.sr_add
+#print axioms LibASU2Exp.sr_mul
+#print axioms LibASU2Exp.sr_congr
+#print axioms LibASU2Exp.odd_two
+#print axioms LibASU2Exp.ballot_par_pair

@@ -218,3 +218,12 @@ end LibLocalTern
 #print axioms LibLocalTern.no_point
 #print axioms LibLocalTern.ex3
 #print axioms LibLocalTern.ex3_no
+
+#print axioms LibLocalTern.cg_refl
+#print axioms LibLocalTern.lt_add_pos
+#print axioms LibLocalTern.add_lt_of
+#print axioms LibLocalTern.beq_of_eq
+#print axioms LibLocalTern.and_l
+#print axioms LibLocalTern.and_r
+#print axioms LibLocalTern.cg_of_rem
+#print axioms LibLocalTern.idv_trans_cg

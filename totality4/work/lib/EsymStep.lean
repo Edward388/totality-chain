@@ -81,3 +81,5 @@ end LibEsymStep
 #print axioms LibEsymStep.Rw_le_R1
 #print axioms LibEsymStep.esym_step
 #print axioms LibEsymStep.esym_step_ge
+
+#print axioms LibEsymStep.Rw_ge_R1

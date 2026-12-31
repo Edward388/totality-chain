@@ -49,3 +49,5 @@ end LibPairSqApp
 #print axioms LibPairSqApp.rowSq_app
 #print axioms LibPairSqApp.pairSq_app
 #print axioms LibPairSqApp.pairSq_app_ge
+
+#print axioms LibPairSqApp.crossSq_nn

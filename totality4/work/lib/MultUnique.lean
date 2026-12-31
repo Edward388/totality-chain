@@ -73,3 +73,6 @@ end LibMultUnique
 #print axioms LibMultUnique.split_one
 #print axioms LibMultUnique.mult_unique
 #print axioms LibMultUnique.euler_dsum
+
+#print axioms LibMultUnique.lt_mul_left
+#print axioms LibMultUnique.prime2

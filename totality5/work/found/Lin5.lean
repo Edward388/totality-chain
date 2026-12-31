@@ -200,3 +200,7 @@ end Found
 #print axioms Found.Lind.pair_ix
 #print axioms Found.Lind.sat_pairsF
 #print axioms Found.Lind.sat_presF
+#print axioms Found.Lind.map_ys
+#print axioms Found.Lind.len_fst
+#print axioms Found.Lind.len_snd
+#print axioms Found.Lind.mem_range
